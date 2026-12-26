@@ -1,0 +1,29 @@
+RootWebArea "Unraveled Road: door to door trips. You pay us ₹0." [focused=true]
+  dialog "Personalise your trips" description="Step 2 of 3" [modal=true describedby=onboarding-step]
+    paragraph
+      StaticText "Door to door trips."
+      StaticText " "
+      StaticText "You pay us "
+      StaticText "₹0"
+      StaticText "."
+    paragraph
+      StaticText "Step "
+      StaticText "2"
+      StaticText " of "
+      StaticText "3"
+    button "Close"
+      image "Close"
+    heading "Which city are you leaving from?" [focused=true level=2]
+      LabelText
+        StaticText "Which city are you leaving from?"
+    combobox "Which city are you leaving from?" value="Delhi"
+      MenuListPopup
+        option "Delhi" [selected=true]
+        option "Chandigarh"
+        option "Mumbai"
+        option "Bengaluru"
+        option "Jaipur"
+    button "Back"
+      StaticText "Back"
+    button "Next"
+      StaticText "Next"

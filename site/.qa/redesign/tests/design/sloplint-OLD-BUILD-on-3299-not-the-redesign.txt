@@ -1,0 +1,19 @@
+render tier: 5 screenshots in /home/recruitkr-server/unraveled road/.hallmark/shots (1280x800, 1440x900, 1920x1080 folds; 1440 and 375 full pages)
+http://localhost:3299/?loader=off
+  FAIL 40 :1 [1280px] contrast 1.52:1 against the pixels behind < 4.5:1 on span.font-display.text-sm "ALL" | fix: Raise the contrast to threshold
+  REFLEX 3 :1 [1440px] equal columns of icon-above-heading tiles (ul.card) | fix: Vary the widths, set the icon inline with the heading, or drop the icons
+  REFLEX 44c :1 [1440px] hero ends at 543px of a 900px screen | fix: Fill the first screen with the visual or the headline, not with copy
+  REFLEX 59 :1 [1440px] smallest gap between sections is 105px (gaps: 128, 128, 128, 128, 105) | fix: 120px or more between sections, by the --section-gap steps
+  REFLEX 78 :1 [1440px] section heads render at 16px under a 68px hero head | fix: h2 at --text-section (about 52px at 1440), item titles at --text-title (layout.md § 2)
+  WARN F26 :1 [1280px] h3 "LEH, NUBRA AND PANGONG CIRCUIT" ends on a stub | fix: text-wrap: balance on heads and pretty on body copy, or rewrite the line; a <br> goes only between phrases and is checked at 375
+  NOTE 58 :1 [1440px] 195 words on one screen (from y=2700) | fix: One idea per screen: cut to about 80 words, make the section an object
+site/src/components/loader/Loader.tsx
+  FAIL 48 :97 colour literal bg-[#0b0d10] in a class on <div class="fixed inset-0 z-50 hidden touch…"> | fix: Lift the value into the token block (@theme or :root) and use its utility name
+  FAIL 67 :104 uppercase at 14px tracked 0.35em on <p class="pointer-events-none absolute in…"> | fix: Sentence case in the body face, a step smaller, untracked: drop uppercase and the tracking-* class
+  FAIL 67 :111 "Skip" uppercase at 16px tracked 0.04em on <button class="absolute right-3 top-3 inline-f…">
+.hallmark/before.json
+  FAIL kept :1 handlers the page had before and no longer has: onClick={finish} | fix: Restore each one, or record it in the stamp: /* Hallmark · dropped <item>, <item> · <the reason> */
+sloplint: 5 FAIL, 4 REFLEX, 1 WARN, 1 NOTE across 22 file(s) and 1 URL(s).
+kept: links 26/26, fields 9/11 (2 dropped on record), handlers 21/22, headings 27/27, figures 71/71; before 29 FAIL, 5 REFLEX, now 5 FAIL, 4 REFLEX
+compare: .hallmark/compare.html shows before and after side by side
+exit 1

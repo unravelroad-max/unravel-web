@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The public pages. When a trip is added to or removed from private_data/packages.json, edit this
+     list to match: php tests/run.php compares the two. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://unraveledroad.com/</loc></url>
+  <url><loc>https://unraveledroad.com/trips/</loc></url>
+  <url><loc>https://unraveledroad.com/trips/goa-couple-getaway/</loc></url>
+  <url><loc>https://unraveledroad.com/trips/kashmir-couple/</loc></url>
+  <url><loc>https://unraveledroad.com/trips/jaisalmer-desert-camp/</loc></url>
+  <url><loc>https://unraveledroad.com/trips/meghalaya/</loc></url>
+  <url><loc>https://unraveledroad.com/custom-trip/</loc></url>
+  <url><loc>https://unraveledroad.com/how-it-works/</loc></url>
+  <url><loc>https://unraveledroad.com/about/</loc></url>
+  <url><loc>https://unraveledroad.com/cancellation-policy/</loc></url>
+  <url><loc>https://unraveledroad.com/payment-terms/</loc></url>
+  <url><loc>https://unraveledroad.com/privacy/</loc></url>
+</urlset>

@@ -1,0 +1,9 @@
+{
+  "name": "ur-anime-bundle",
+  "private": true,
+  "description": "Builds the trimmed anime.js file the site ships. Run: npm install && npm run build. Not needed on the server.",
+  "scripts": {
+    "build": "esbuild entry.js --bundle --minify --format=iife --global-name=anime --legal-comments=inline --outfile=../../public_html/assets/js/anime.v1.min.js"
+  },
+  "devDependencies": { "animejs": "5.1.0", "esbuild": "0.28.2" }
+}

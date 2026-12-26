@@ -1,0 +1,98 @@
+{
+  "intro-390": {
+    "timeline": {
+      "overlayShown": 22,
+      "pageInert": 134,
+      "slideStarts": 4943,
+      "overlayGone": 5746,
+      "popupOpen": 5757
+    },
+    "motionMs": 5724,
+    "flash": {
+      "frames": 324,
+      "seconds": 5.67,
+      "fps": 57,
+      "grid": "16x35",
+      "meanLuminanceOverTime": [
+        0,
+        0.01,
+        0.04,
+        0.06,
+        0.04,
+        0.04,
+        0.06,
+        0.04,
+        0.05,
+        0.07,
+        0.06,
+        0.07,
+        0.28,
+        0.67,
+        0.47,
+        0.34,
+        0.26,
+        0.27,
+        0.27,
+        0.28,
+        0.28,
+        0.33,
+        0.5,
+        0.54
+      ],
+      "peakMeanLuminance": 0.81,
+      "peakAtSecond": 2.95,
+      "mostSwingsOneCellInOneSecond": 15,
+      "shareOfScreenWith7OrMoreSwingsInOneSecond": "23%",
+      "shareOfScreenWith4OrMoreSwingsInOneSecond": "64.8%",
+      "thatWindowStartsAtSecond": 4.7
+    }
+  },
+  "intro-1440": {
+    "timeline": {
+      "overlayShown": 34,
+      "pageInert": 138,
+      "slideStarts": 4951,
+      "overlayGone": 5755,
+      "popupOpen": 5768
+    },
+    "motionMs": 5721,
+    "flash": {
+      "frames": 325,
+      "seconds": 5.78,
+      "fps": 56,
+      "grid": "16x10",
+      "meanLuminanceOverTime": [
+        1,
+        0.01,
+        0.02,
+        0.04,
+        0.03,
+        0.03,
+        0.05,
+        0.03,
+        0.04,
+        0.06,
+        0.06,
+        0.09,
+        0.3,
+        0.73,
+        0.5,
+        0.37,
+        0.28,
+        0.29,
+        0.28,
+        0.29,
+        0.31,
+        0.33,
+        0.54,
+        0.6
+      ],
+      "peakMeanLuminance": 1,
+      "peakAtSecond": 0,
+      "mostSwingsOneCellInOneSecond": 12,
+      "shareOfScreenWith7OrMoreSwingsInOneSecond": "25%",
+      "shareOfScreenWith4OrMoreSwingsInOneSecond": "71.3%",
+      "thatWindowStartsAtSecond": 4.8
+    }
+  }
+}

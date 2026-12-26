@@ -1,0 +1,85 @@
+valley 390  home               stops:30 notFocusVisible:0 weakRing:1 covered/offscreen:3 outsideDialog:0
+     weak ring  a "Skip to content"  changed 12000px  ring #214375 behind #214375  1:1  median 8.57
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+     covered    a "Plan on WhatsApp"  underHeader 0%  underFloat 5%  inViewport true rect 16,736,358,52
+     covered    button "Call me back"  underHeader 0%  underFloat 11%  inViewport false rect 16,792,358,52
+valley 390  solo-5000-empty    stops:18 notFocusVisible:0 weakRing:1 covered/offscreen:3 outsideDialog:0
+     weak ring  a "Skip to content"  changed 12408px  ring #214375 behind #214375  1:1  median 8.26
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+     covered    a "Plan on WhatsApp"  underHeader 0%  underFloat 5%  inViewport true rect 16,736,358,52
+     covered    button "Call me back"  underHeader 0%  underFloat 11%  inViewport false rect 16,792,358,52
+valley 390  popup-1-who        stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 390  popup-2-city       stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 390  popup-3-budget     stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 390  callback-empty     stops:7 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 390  callback-invalid   stops:7 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 390  callback-not-sent  stops:7 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 1440 home               stops:41 notFocusVisible:0 weakRing:0 covered/offscreen:1 outsideDialog:0
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+valley 1440 solo-5000-empty    stops:18 notFocusVisible:0 weakRing:0 covered/offscreen:1 outsideDialog:0
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+valley 1440 popup-1-who        stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 1440 popup-2-city       stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 1440 popup-3-budget     stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 1440 callback-empty     stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 1440 callback-invalid   stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 1440 callback-not-sent  stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+mist   390  home               stops:30 notFocusVisible:0 weakRing:1 covered/offscreen:3 outsideDialog:0
+     weak ring  a "Skip to content"  changed 12002px  ring #294875 behind #294875  1:1  median 8.1
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+     covered    a "Plan on WhatsApp"  underHeader 0%  underFloat 5%  inViewport true rect 16,736,358,52
+     covered    button "Call me back"  underHeader 0%  underFloat 11%  inViewport false rect 16,792,358,52
+mist   390  solo-5000-empty    stops:18 notFocusVisible:0 weakRing:1 covered/offscreen:3 outsideDialog:0
+     weak ring  a "Skip to content"  changed 12410px  ring #294875 behind #294875  1:1  median 7.81
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+     covered    a "Plan on WhatsApp"  underHeader 0%  underFloat 5%  inViewport true rect 16,736,358,52
+     covered    button "Call me back"  underHeader 0%  underFloat 11%  inViewport false rect 16,792,358,52
+mist   390  popup-1-who        stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+mist   390  popup-2-city       stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+mist   390  popup-3-budget     stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+mist   390  callback-empty     stops:7 notFocusVisible:0 weakRing:1 covered/offscreen:0 outsideDialog:0
+     weak ring  dialog "Call me back Leave your number. Our team calls you"  changed 11553px  ring #263e6c behind #7189a9  2.94:1  median 2.94
+mist   390  callback-invalid   stops:7 notFocusVisible:0 weakRing:1 covered/offscreen:0 outsideDialog:0
+     weak ring  dialog "Call me back Leave your number. Our team calls you"  changed 12228px  ring #263e6c behind #7189a9  2.94:1  median 2.94
+mist   390  callback-not-sent  stops:7 notFocusVisible:0 weakRing:1 covered/offscreen:0 outsideDialog:0
+     weak ring  dialog "Call me back Leave your number. Our team calls you"  changed 11853px  ring #263e6c behind #7189a9  2.94:1  median 2.94
+mist   1440 home               stops:41 notFocusVisible:0 weakRing:0 covered/offscreen:1 outsideDialog:0
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+mist   1440 solo-5000-empty    stops:18 notFocusVisible:0 weakRing:0 covered/offscreen:1 outsideDialog:0
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+mist   1440 popup-1-who        stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+mist   1440 popup-2-city       stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+mist   1440 popup-3-budget     stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+mist   1440 callback-empty     stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+mist   1440 callback-invalid   stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+mist   1440 callback-not-sent  stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   390  home               stops:30 notFocusVisible:0 weakRing:2 covered/offscreen:3 outsideDialog:0
+     weak ring  a "Skip to content"  changed 13132px  ring #233c67 behind #233c67  1:1  median 8.48
+     weak ring  a "Plan on WhatsApp (number not set yet)"  changed 7281px  ring #3e5b87 behind #233c67  1.59:1  median 1.59
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+     covered    a "Plan on WhatsApp"  underHeader 0%  underFloat 5%  inViewport true rect 16,736,358,52
+     covered    button "Call me back"  underHeader 0%  underFloat 11%  inViewport false rect 16,792,358,52
+dusk   390  solo-5000-empty    stops:18 notFocusVisible:0 weakRing:2 covered/offscreen:3 outsideDialog:0
+     weak ring  a "Skip to content"  changed 13127px  ring #233c67 behind #233c67  1:1  median 8.48
+     weak ring  a "Plan on WhatsApp (number not set yet)"  changed 7281px  ring #3e5b87 behind #233c67  1.59:1  median 1.59
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+     covered    a "Plan on WhatsApp"  underHeader 0%  underFloat 5%  inViewport true rect 16,736,358,52
+     covered    button "Call me back"  underHeader 0%  underFloat 11%  inViewport false rect 16,792,358,52
+dusk   390  popup-1-who        stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   390  popup-2-city       stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   390  popup-3-budget     stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   390  callback-empty     stops:7 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   390  callback-invalid   stops:7 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   390  callback-not-sent  stops:7 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   1440 home               stops:41 notFocusVisible:0 weakRing:1 covered/offscreen:1 outsideDialog:0
+     weak ring  a "Plan on WhatsApp (number not set yet)"  changed 1846px  ring #3e5b87 behind #233c67  1.59:1  median 1.93
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+dusk   1440 solo-5000-empty    stops:18 notFocusVisible:0 weakRing:1 covered/offscreen:1 outsideDialog:0
+     weak ring  a "Plan on WhatsApp (number not set yet)"  changed 1846px  ring #3e5b87 behind #233c67  1.59:1  median 1.93
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+dusk   1440 popup-1-who        stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   1440 popup-2-city       stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   1440 popup-3-budget     stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   1440 callback-empty     stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   1440 callback-invalid   stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   1440 callback-not-sent  stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0

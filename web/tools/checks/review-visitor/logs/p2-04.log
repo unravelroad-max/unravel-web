@@ -1,0 +1,9 @@
+GOTO /trips/ 54ms -> http://127.0.0.1:8034/trips/
+TAP "Women-first" href= null
+  now at http://127.0.0.1:8034/trips/ 935ms
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p2-04-extra-women-first.png
+VISIBLE: Trips | How it works | About | Chat on WhatsApp | Plan my trip | Four trips, four directions. | Price on request — we quote for your exact dates in 24 hours. | Starting from | Jaipur | Delhi | 30 | 60 | 120 | 150 | 210 | 240 | 300 | 330 | N | E | S | W | Goa | Kashmir | Jaisalmer | Meghalaya | Goa | South | · | 189 | ° | about | 1,290 | km in a straight line | Bearings and straight-line distances from | Jaipur | to Panaji, Srinagar, Jaisalmer and Shillong, rounded. They are approximate, and they are not travel distances. A compass, not a route. | Get my quote | Chat on WhatsApp | Who’s travelling? | Couples | Small groups | Women-first | Women-first trips — coming with a named female trip captain. | Join the list | . | South | · | 189 | ° | about | 1,290 | km in a straight line from | Jaipur | Goa | Couple Getaway | 4 nights · 5 days · Couple | On the Arabian Sea. | Price on request | Departures from February 2027
+GOTO /trips/kashmir-couple/ 36ms -> http://127.0.0.1:8034/trips/kashmir-couple/
+TAP "Delhi" href= null
+STEP 8 FAILED: locator.click: Timeout 8000ms exceeded.
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p2-04-extra-fail-step8.png

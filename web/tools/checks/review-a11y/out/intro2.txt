@@ -1,0 +1,21 @@
+-- 390: playing after 252 ms. body children: div#ur-intro[hidden] a.ur-skip[inert] svg[inert] header.ur-header[inert] main#main[inert] dialog#quote.ur-sheet[inert] footer.ur-footer[inert] div.ur-bar[inert] script[inert] script[inert] script[inert] | focus on BODY | html overflow hidden
+   Tab -> BUTTON.ur-intro__skip "Skip intro" 79x44 outline solid 3px rgb(248, 239, 226) bg rgba(13, 15, 18, 0.8) color rgb(241, 243, 245) font 16px
+   Tab again -> BODY.; Shift+Tab -> BUTTON.ur-intro__skip
+   accessibility tree while playing (2 nodes): button:"Skip intro", StaticText:"SKIP"
+   ended by itself 5735 ms after navigation (5483 ms after it began to play); focus now BODY.; inert left: none
+   reduced motion: data-intro=null, overlay display=none, intro.js fetched=false
+-- 1440: playing after 206 ms. body children: div#ur-intro[hidden] a.ur-skip[inert] svg[inert] header.ur-header[inert] main#main[inert] dialog#quote.ur-sheet[inert] footer.ur-footer[inert] div.ur-bar[inert] script[inert] script[inert] script[inert] | focus on BODY | html overflow hidden
+   Tab -> BUTTON.ur-intro__skip "Skip intro" 79x44 outline solid 3px rgb(248, 239, 226) bg rgba(13, 15, 18, 0.8) color rgb(241, 243, 245) font 16px
+   Tab again -> BODY.; Shift+Tab -> BUTTON.ur-intro__skip
+   accessibility tree while playing (2 nodes): button:"Skip intro", StaticText:"SKIP"
+   ended by itself 5642 ms after navigation (5436 ms after it began to play); focus now BODY.; inert left: none
+   reduced motion: data-intro=null, overlay display=none, intro.js fetched=false
+
+-- viewport-only stillness (no full-page capture): two frames 1.2 s apart, 6 s after load
+1440 /trips/ reduce: top still=true, mid-page still=true
+1440 /trips/ no-preference: top still=true, mid-page still=true
+390 /trips/goa-couple-getaway/ reduce: top still=true, mid-page still=true
+390 /trips/goa-couple-getaway/ no-preference: top still=true, mid-page still=true
+1440 /how-it-works/ reduce: top still=true, mid-page still=true
+1440 /?loader=off no-preference: top still=true, mid-page still=true
+390 /about/ no-preference: top still=true, mid-page still=true

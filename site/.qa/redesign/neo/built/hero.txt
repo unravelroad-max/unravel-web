@@ -1,0 +1,6 @@
+1440x900 {"bar":68,"heroTop":68,"heroEnd":772,"cTop":207.3,"cBottom":692.7,"low":"DIV.container-road lg:grid lg:grid","nextTop":832,"band79":139.3,"topPad":139.3,"bottomPad":139.3,"panel":[258.6,641.4,382.8],"h1":[207.3,410.7],"lead":20}
+   gate 79 (band <= 160): pass 139px | 44c (hero ends 756..908; 760 or later at 900): pass 772 | 44a (below >= above - 8): pass above 139 below 139
+1280x800 {"bar":68,"heroTop":68,"heroEnd":713.2,"cTop":188,"cBottom":653.2,"low":"DIV.container-road lg:grid lg:grid","nextTop":773.2,"band79":120,"topPad":120,"bottomPad":120,"panel":[229.6,611.6,382],"h1":[188,371.9],"lead":19.8}
+   gate 79 (band <= 160): pass 120px | 44c (hero ends 672..808; 760 or later at 900): pass 713 | 44a (below >= above - 8): pass above 120 below 120
+1024x768 {"bar":68,"heroTop":68,"heroEnd":698.6,"cTop":188,"cBottom":638.6,"low":"DIV.container-road lg:grid lg:grid","nextTop":758.6,"band79":120,"topPad":120,"bottomPad":120,"panel":[224.3,602.4,378.1],"h1":[188,340.8],"lead":19.1}
+   gate 79 (band <= 160): pass 120px | 44c (hero ends 645..776; 760 or later at 900): pass 699 | 44a (below >= above - 8): pass above 120 below 120

@@ -1,0 +1,57 @@
+1440 Chrome font size 32px         home               outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"32px","leadLineBoxPx":43,"switchLabelBoxPx":41,"bodyComputed":"36.32px"}
+1440 Chrome font size 32px         solo-5000-empty    outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"32px","leadLineBoxPx":43,"switchLabelBoxPx":41,"bodyComputed":"36.32px"}
+1440 Chrome font size 32px         popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"32px","leadLineBoxPx":43,"switchLabelBoxPx":41,"bodyComputed":"36.32px"}
+1440 Chrome font size 32px         popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"32px","leadLineBoxPx":43,"switchLabelBoxPx":41,"bodyComputed":"36.32px"}
+1440 Chrome font size 32px         callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"32px","leadLineBoxPx":43,"switchLabelBoxPx":41,"bodyComputed":"36.32px"}
+1440 Chrome font size 24px (Very large) home               outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"24px","leadLineBoxPx":34,"switchLabelBoxPx":31,"bodyComputed":"28.32px"}
+1440 Chrome font size 24px (Very large) solo-5000-empty    outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"24px","leadLineBoxPx":34,"switchLabelBoxPx":31,"bodyComputed":"28.32px"}
+1440 Chrome font size 24px (Very large) popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"24px","leadLineBoxPx":34,"switchLabelBoxPx":31,"bodyComputed":"28.32px"}
+1440 Chrome font size 24px (Very large) popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"24px","leadLineBoxPx":34,"switchLabelBoxPx":31,"bodyComputed":"28.32px"}
+1440 Chrome font size 24px (Very large) callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"24px","leadLineBoxPx":34,"switchLabelBoxPx":31,"bodyComputed":"28.32px"}
+390 Chrome font size 32px          home               outside:0 clipped:0 spills:1 collisions:0 fonts {"rootPx":"32px","leadLineBoxPx":41,"switchLabelBoxPx":41,"bodyComputed":"34px"}
+      spills: a "12 trips fit See them" label spills 5px outside its 258x106 box
+390 Chrome font size 32px          solo-5000-empty    outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"32px","leadLineBoxPx":41,"switchLabelBoxPx":41,"bodyComputed":"34px"}
+390 Chrome font size 32px          popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"32px","leadLineBoxPx":41,"switchLabelBoxPx":41,"bodyComputed":"34px"}
+390 Chrome font size 32px          popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"32px","leadLineBoxPx":41,"switchLabelBoxPx":41,"bodyComputed":"34px"}
+390 Chrome font size 32px          callback-not-sent  outside:0 clipped:0 spills:1 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"32px","leadLineBoxPx":41,"switchLabelBoxPx":41,"bodyComputed":"34px"}
+      spills: label "Afternoon" label spills 3px outside its 113x88 box
+360 text-spacing                   home               outside:0 clipped:0 spills:0 collisions:0
+360 text-spacing                   solo-5000-empty    outside:0 clipped:0 spills:0 collisions:0
+360 text-spacing                   popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0
+360 text-spacing                   popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0
+360 text-spacing                   callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0
+375 text-spacing                   home               outside:0 clipped:0 spills:0 collisions:0
+375 text-spacing                   solo-5000-empty    outside:0 clipped:0 spills:0 collisions:0
+375 text-spacing                   popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0
+375 text-spacing                   popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0
+375 text-spacing                   callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0
+360 Android text scale 1 (emulated) home               outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 1 (emulated) solo-5000-empty    outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 1 (emulated) popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 1 (emulated) popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 1 (emulated) callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+390 Android text scale 1 (emulated) home               outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 1 (emulated) solo-5000-empty    outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 1 (emulated) popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 1 (emulated) popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 1 (emulated) callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+360 Android text scale 1.3 (emulated) home               outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 1.3 (emulated) solo-5000-empty    outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 1.3 (emulated) popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 1.3 (emulated) popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 1.3 (emulated) callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+390 Android text scale 1.3 (emulated) home               outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 1.3 (emulated) solo-5000-empty    outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 1.3 (emulated) popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 1.3 (emulated) popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 1.3 (emulated) callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+360 Android text scale 2 (emulated) home               outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 2 (emulated) solo-5000-empty    outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 2 (emulated) popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 2 (emulated) popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 2 (emulated) callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+390 Android text scale 2 (emulated) home               outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 2 (emulated) solo-5000-empty    outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 2 (emulated) popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 2 (emulated) popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 2 (emulated) callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}

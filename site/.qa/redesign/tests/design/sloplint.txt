@@ -1,0 +1,16 @@
+render tier: 5 screenshots in /home/recruitkr-server/unraveled road/.hallmark/shots (1280x800, 1440x900, 1920x1080 folds; 1440 and 375 full pages)
+http://localhost:3240/?loader=off
+  FAIL 40 :1 [1280px] contrast 2.96:1 against the pixels behind < 4.5:1 on span.relative.font-display "All" | fix: Raise the contrast to threshold
+  REFLEX 79 :1 [1440px] 205px of nothing between the hero's last content (y 627) and the next section | fix: Centre the content in the screen and grow the visual or the head (layout.md § 6); never fill it with copy
+  WARN F25 :1 [375px] 442 words shown at 1440 are hidden on a phone (first: "Couple, 4 days, from DelhiCoorg coff") | fix: If it matters, make it work on a phone; if it does not, cut it everywhere
+  NOTE 58 :1 [1440px] 225 words on one screen (from y=2400) | fix: One idea per screen: cut to about 80 words, make the section an object
+site/src/components/loader/Loader.tsx
+  FAIL 48 :97 colour literal bg-[#0b0d10] in a class on <div class="fixed inset-0 z-50 hidden touch…"> | fix: Lift the value into the token block (@theme or :root) and use its utility name
+  FAIL 67 :104 uppercase at 14px tracked 0.35em on <p class="pointer-events-none absolute in…"> | fix: Sentence case in the body face, a step smaller, untracked: drop uppercase and the tracking-* class
+  FAIL 67 :111 "Skip" uppercase at 16px tracked 0.04em on <button class="absolute right-3 top-3 inline-f…">
+.hallmark/before.json
+  FAIL kept :1 handlers the page had before and no longer has: onClick={finish} | fix: Restore each one, or record it in the stamp: /* Hallmark · dropped <item>, <item> · <the reason> */
+  WARN kept :1 not compared, because this run did not render them: http://localhost:3299/?loader=off | fix: Render the same pages or URLs the before record holds
+sloplint: 5 FAIL, 1 REFLEX, 2 WARN, 1 NOTE across 22 file(s) and 1 URL(s).
+kept: links 8/8, fields 7/9 (2 dropped on record), handlers 21/22; before 29 FAIL, 5 REFLEX, now 5 FAIL, 1 REFLEX
+exit 1

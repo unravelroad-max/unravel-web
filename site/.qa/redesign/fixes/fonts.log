@@ -1,0 +1,9 @@
+ok   first visit, intro played: 4 preload links, 4 font files fetched by them (59.8 KB); expected 4
+     7 font requests in all (87.3 KB). Not preloaded, fetched from the CSS: 3 (27.5 KB), asked for at 57, 45, 66 ms; first paint at 100 ms; priority VeryHigh, VeryHigh, VeryHigh (preloaded ones: High)
+ok   first visit, loader off: 4 preload links, 4 font files fetched by them (59.8 KB); expected 4
+     7 font requests in all (87.3 KB). Not preloaded, fetched from the CSS: 3 (27.5 KB), asked for at 36, 38, 41 ms; first paint at 56 ms; priority VeryHigh, VeryHigh, VeryHigh (preloaded ones: High)
+ok   106 rupee signs in the page, 52 laid out: 0 without a glyph; drawn by {"Noto Sans (system font)":52}
+ok   returning visitor: 4 preload links, 4 font files fetched by them (59.8 KB); expected 4
+     7 font requests in all (87.3 KB). Not preloaded, fetched from the CSS: 3 (27.5 KB), asked for at 35, 37, 40 ms; first paint at 56 ms; priority VeryHigh, VeryHigh, VeryHigh (preloaded ones: High)
+
+All passed.

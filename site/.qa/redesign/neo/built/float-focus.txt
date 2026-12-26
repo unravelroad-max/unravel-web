@@ -1,0 +1,3 @@
+1440 {"label":"Plan on WhatsApp (number not set yet)","visible":"visible","outline":"3px solid rgb(32, 59, 110) offset 3px","shadow":"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(231, 241, 252) 0px 0px 0px 9px","box":[1368,828,56,56]}
+390 {"label":"Plan on WhatsApp (number not set yet)","visible":"visible","outline":"3px solid rgb(32, 59, 110) offset 3px","shadow":"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(231, 241, 252) 0px 0px 0px 9px","box":[318,772,56,56]}
+390 at 32px {"position":"static","height":424,"cols":"155px 155px","root":"32px"}

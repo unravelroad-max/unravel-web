@@ -1,0 +1,4311 @@
+{
+ "390": {
+  "popup1": {
+   "x": 16,
+   "y": 222.90625,
+   "w": 358,
+   "h": 398.1875,
+   "text": "Door to door trips. You pay us ₹0.\n\nStep 1 of 3\n\nWho is travelling?\nSolo\nJust me\nCouple\nTwo of us\nCorporate team\nAn office offsite"
+  },
+  "afterShow": {
+   "active": "trips-count",
+   "scrollY": 1517,
+   "url": "?loader=off&for=solo&from=delhi&budget=100000"
+  },
+  "solo20000": {
+   "docW": 390,
+   "viewW": 390,
+   "docH": 4479,
+   "sections": [
+    {
+     "tag": "HEADER",
+     "id": "",
+     "x": 0,
+     "y": 0,
+     "w": 390,
+     "h": 120
+    },
+    {
+     "tag": "SECTION",
+     "id": "hero-title",
+     "x": 0,
+     "y": 120,
+     "w": 390,
+     "h": 788
+    },
+    {
+     "tag": "SECTION",
+     "id": "how-we-earn",
+     "x": 0,
+     "y": 908,
+     "w": 390,
+     "h": 688.9
+    },
+    {
+     "tag": "SECTION",
+     "id": "trips",
+     "x": 0,
+     "y": 1597,
+     "w": 390,
+     "h": 1220.8
+    },
+    {
+     "tag": "SECTION",
+     "id": "meet-ups",
+     "x": 0,
+     "y": 2818,
+     "w": 390,
+     "h": 780.3
+    },
+    {
+     "tag": "SECTION",
+     "id": "trust",
+     "x": 0,
+     "y": 3598,
+     "w": 390,
+     "h": 536.8
+    },
+    {
+     "tag": "FOOTER",
+     "id": "",
+     "x": 0,
+     "y": 4135,
+     "w": 390,
+     "h": 344
+    }
+   ],
+   "headings": [
+    {
+     "tag": "H1",
+     "text": "Door to door trips. You pay us ₹0.",
+     "size": 58.6,
+     "lines": [
+      358,
+      358
+     ],
+     "x": 16,
+     "y": 148,
+     "w": 358
+    },
+    {
+     "tag": "H2",
+     "text": "Partners pay us. You never do.",
+     "size": 32,
+     "lines": [
+      352
+     ],
+     "x": 16,
+     "y": 936,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "You pay us ₹0",
+     "size": 24,
+     "lines": [
+      122
+     ],
+     "x": 36,
+     "y": 1086,
+     "w": 318
+    },
+    {
+     "tag": "H3",
+     "text": "Same price as booking direct",
+     "size": 24,
+     "lines": [
+      253
+     ],
+     "x": 36,
+     "y": 1272,
+     "w": 318
+    },
+    {
+     "tag": "H3",
+     "text": "We earn 5–10% from partners",
+     "size": 24,
+     "lines": [
+      257
+     ],
+     "x": 36,
+     "y": 1458,
+     "w": 318
+    },
+    {
+     "tag": "H2",
+     "text": "Trips",
+     "size": 32,
+     "lines": [
+      59
+     ],
+     "x": 16,
+     "y": 1625,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "Rishikesh backpacking",
+     "size": 24,
+     "lines": [
+      200
+     ],
+     "x": 32,
+     "y": 1796,
+     "w": 326
+    },
+    {
+     "tag": "H3",
+     "text": "Kasol and Kheerganga trek",
+     "size": 24,
+     "lines": [
+      235
+     ],
+     "x": 32,
+     "y": 2313,
+     "w": 326
+    },
+    {
+     "tag": "H2",
+     "text": "Meet travellers on your route",
+     "size": 32,
+     "lines": [
+      334
+     ],
+     "x": 16,
+     "y": 2846,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "Delhi to Rishikesh",
+     "size": 24,
+     "lines": [
+      154
+     ],
+     "x": 16,
+     "y": 3013,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "Shimla to Kaza, Spiti Valley",
+     "size": 24,
+     "lines": [
+      233
+     ],
+     "x": 16,
+     "y": 3201,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "Leh, Nubra and Pangong circuit",
+     "size": 24,
+     "lines": [
+      272
+     ],
+     "x": 16,
+     "y": 3389,
+     "w": 358
+    },
+    {
+     "tag": "H2",
+     "text": "Why trust us",
+     "size": 32,
+     "lines": [
+      146
+     ],
+     "x": 16,
+     "y": 3626,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "Our group’s own cabs",
+     "size": 24,
+     "lines": [
+      184
+     ],
+     "x": 16,
+     "y": 3709,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "Every traveller ID-verified",
+     "size": 24,
+     "lines": [
+      224
+     ],
+     "x": 16,
+     "y": 3842,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "Plans built by our team",
+     "size": 24,
+     "lines": [
+      199
+     ],
+     "x": 16,
+     "y": 3998,
+     "w": 358
+    }
+   ],
+   "controls": [
+    {
+     "tag": "A",
+     "text": "Skip to content",
+     "w": 1,
+     "h": 1,
+     "x": -1,
+     "y": -1,
+     "rows": 1
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Personalise",
+     "w": 44,
+     "h": 44,
+     "x": 212,
+     "y": 10,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back",
+     "w": 114,
+     "h": 44,
+     "x": 260,
+     "y": 10,
+     "rows": 1
+    },
+    {
+     "tag": "LABEL",
+     "text": "All",
+     "w": 88,
+     "h": 44,
+     "x": 20,
+     "y": 64,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 63,
+     "y": 86,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Solo",
+     "w": 88,
+     "h": 44,
+     "x": 108,
+     "y": 64,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 151,
+     "y": 86,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Couple",
+     "w": 88,
+     "h": 44,
+     "x": 195,
+     "y": 64,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 238,
+     "y": 86,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Corporate",
+     "w": 88,
+     "h": 44,
+     "x": 283,
+     "y": 64,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 326,
+     "y": 86,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Leaving from",
+     "w": 326,
+     "h": 20,
+     "x": 32,
+     "y": 391,
+     "rows": 1
+    },
+    {
+     "tag": "SELECT",
+     "text": "DelhiChandigarhMumbaiBengaluruJaipur",
+     "w": 326,
+     "h": 48,
+     "x": 32,
+     "y": 419,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Budget per person, door to door",
+     "w": 326,
+     "h": 20,
+     "x": 32,
+     "y": 505,
+     "rows": 1
+    },
+    {
+     "tag": "INPUT",
+     "text": "hero-budget",
+     "w": 326,
+     "h": 44,
+     "x": 32,
+     "y": 589,
+     "rows": 0
+    },
+    {
+     "tag": "A",
+     "text": "2 trips fitSee them",
+     "w": 326,
+     "h": 44,
+     "x": 32,
+     "y": 656,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp",
+     "w": 358,
+     "h": 52,
+     "x": 16,
+     "y": 732,
+     "rows": 1
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back",
+     "w": 358,
+     "h": 52,
+     "x": 16,
+     "y": 796,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Rishikesh backpacking",
+     "w": 198,
+     "h": 48,
+     "x": 32,
+     "y": 2189,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Rishikesh backpacking",
+     "w": 120,
+     "h": 48,
+     "x": 238,
+     "y": 2189,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Kasol and Kheerganga t",
+     "w": 198,
+     "h": 48,
+     "x": 32,
+     "y": 2726,
+     "rows": 1
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Kasol and Kheerganga ",
+     "w": 120,
+     "h": 48,
+     "x": 238,
+     "y": 2726,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Delhi to Rishikesh",
+     "w": 358,
+     "h": 48,
+     "x": 16,
+     "y": 3087,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Shimla to Kaza, Spi",
+     "w": 358,
+     "h": 48,
+     "x": 16,
+     "y": 3275,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Leh, Nubra and Pang",
+     "w": 358,
+     "h": 48,
+     "x": 16,
+     "y": 3464,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "How we earn",
+     "w": 113,
+     "h": 44,
+     "x": 4,
+     "y": 4339,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Trips",
+     "w": 59,
+     "h": 44,
+     "x": 117,
+     "y": 4339,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Why trust us",
+     "w": 112,
+     "h": 44,
+     "x": 177,
+     "y": 4339,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp (placeholder number)",
+     "w": 56,
+     "h": 56,
+     "x": 318,
+     "y": 772,
+     "rows": 2
+    }
+   ],
+   "small": [
+    {
+     "tag": "A",
+     "text": "Skip to content",
+     "w": 1,
+     "h": 1,
+     "x": -1,
+     "y": -1,
+     "rows": 1
+    }
+   ],
+   "wrapped": [
+    {
+     "tag": "BUTTON",
+     "text": "Personalise",
+     "w": 44,
+     "h": 44,
+     "x": 212,
+     "y": 10,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "2 trips fitSee them",
+     "w": 326,
+     "h": 44,
+     "x": 32,
+     "y": 656,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Rishikesh backpacking",
+     "w": 198,
+     "h": 48,
+     "x": 32,
+     "y": 2189,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Rishikesh backpacking",
+     "w": 120,
+     "h": 48,
+     "x": 238,
+     "y": 2189,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Delhi to Rishikesh",
+     "w": 358,
+     "h": 48,
+     "x": 16,
+     "y": 3087,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Leh, Nubra and Pang",
+     "w": 358,
+     "h": 48,
+     "x": 16,
+     "y": 3464,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp (placeholder number)",
+     "w": 56,
+     "h": 56,
+     "x": 318,
+     "y": 772,
+     "rows": 2
+    }
+   ],
+   "cards": [
+    {
+     "title": "Rishikesh backpacking",
+     "x": 16,
+     "y": 1752,
+     "w": 358,
+     "h": 500.6,
+     "titleLines": 1,
+     "priceBottom": 1905,
+     "priceRight": 160,
+     "perTop": 1885,
+     "perLeft": 168,
+     "perWrapped": false,
+     "ddRights": [
+      358,
+      358,
+      358,
+      358
+     ],
+     "tagRight": 358,
+     "earnRight": 358,
+     "btns": [
+      {
+       "w": 198,
+       "h": 48,
+       "y": 2189
+      },
+      {
+       "w": 120,
+       "h": 48,
+       "y": 2189
+      }
+     ]
+    },
+    {
+     "title": "Kasol and Kheerganga trek",
+     "x": 16,
+     "y": 2269,
+     "w": 358,
+     "h": 520.6,
+     "titleLines": 1,
+     "priceBottom": 2441,
+     "priceRight": 183,
+     "perTop": 2421,
+     "perLeft": 191,
+     "perWrapped": false,
+     "ddRights": [
+      358,
+      358,
+      358,
+      358
+     ],
+     "tagRight": 358,
+     "earnRight": 358,
+     "btns": [
+      {
+       "w": 198,
+       "h": 48,
+       "y": 2726
+      },
+      {
+       "w": 120,
+       "h": 48,
+       "y": 2726
+      }
+     ]
+    }
+   ],
+   "leftEdges": [
+    {
+     "what": "H1#hero-title.h-display",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "DIV.panel",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "H2#how-we-earn-heading.h-section",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "UL.panel",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "H2#trips-heading.h-section",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "UL.relative",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "ARTICLE.on-ground-alt",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "ARTICLE.on-ground-alt",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "H2#meet-ups-heading.h-section",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "UL.mt-6",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "H2#trust-heading.h-section",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "UL.",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "P.font-display",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "P.mt-2",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "P.mt-4",
+     "x": 16,
+     "right": 374
+    }
+   ],
+   "fab": {
+    "x": 318,
+    "y": 772,
+    "w": 56,
+    "h": 56,
+    "vy": 772
+   }
+  },
+  "solo5000": {
+   "docW": 390,
+   "viewW": 390,
+   "docH": 3694,
+   "sections": [
+    {
+     "tag": "HEADER",
+     "id": "",
+     "x": 0,
+     "y": 0,
+     "w": 390,
+     "h": 120
+    },
+    {
+     "tag": "SECTION",
+     "id": "hero-title",
+     "x": 0,
+     "y": 120,
+     "w": 390,
+     "h": 788
+    },
+    {
+     "tag": "SECTION",
+     "id": "how-we-earn",
+     "x": 0,
+     "y": 908,
+     "w": 390,
+     "h": 688.9
+    },
+    {
+     "tag": "SECTION",
+     "id": "trips",
+     "x": 0,
+     "y": 1597,
+     "w": 390,
+     "h": 436
+    },
+    {
+     "tag": "SECTION",
+     "id": "meet-ups",
+     "x": 0,
+     "y": 2033,
+     "w": 390,
+     "h": 780.3
+    },
+    {
+     "tag": "SECTION",
+     "id": "trust",
+     "x": 0,
+     "y": 2813,
+     "w": 390,
+     "h": 536.8
+    },
+    {
+     "tag": "FOOTER",
+     "id": "",
+     "x": 0,
+     "y": 3350,
+     "w": 390,
+     "h": 344
+    }
+   ],
+   "headings": [
+    {
+     "tag": "H1",
+     "text": "Door to door trips. You pay us ₹0.",
+     "size": 58.6,
+     "lines": [
+      358,
+      358
+     ],
+     "x": 16,
+     "y": 148,
+     "w": 358
+    },
+    {
+     "tag": "H2",
+     "text": "Partners pay us. You never do.",
+     "size": 32,
+     "lines": [
+      352
+     ],
+     "x": 16,
+     "y": 936,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "You pay us ₹0",
+     "size": 24,
+     "lines": [
+      122
+     ],
+     "x": 36,
+     "y": 1086,
+     "w": 318
+    },
+    {
+     "tag": "H3",
+     "text": "Same price as booking direct",
+     "size": 24,
+     "lines": [
+      253
+     ],
+     "x": 36,
+     "y": 1272,
+     "w": 318
+    },
+    {
+     "tag": "H3",
+     "text": "We earn 5–10% from partners",
+     "size": 24,
+     "lines": [
+      257
+     ],
+     "x": 36,
+     "y": 1458,
+     "w": 318
+    },
+    {
+     "tag": "H2",
+     "text": "Trips",
+     "size": 32,
+     "lines": [
+      59
+     ],
+     "x": 16,
+     "y": 1625,
+     "w": 358
+    },
+    {
+     "tag": "H2",
+     "text": "Meet travellers on your route",
+     "size": 32,
+     "lines": [
+      334
+     ],
+     "x": 16,
+     "y": 2061,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "Delhi to Rishikesh",
+     "size": 24,
+     "lines": [
+      154
+     ],
+     "x": 16,
+     "y": 2228,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "Shimla to Kaza, Spiti Valley",
+     "size": 24,
+     "lines": [
+      233
+     ],
+     "x": 16,
+     "y": 2416,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "Leh, Nubra and Pangong circuit",
+     "size": 24,
+     "lines": [
+      272
+     ],
+     "x": 16,
+     "y": 2605,
+     "w": 358
+    },
+    {
+     "tag": "H2",
+     "text": "Why trust us",
+     "size": 32,
+     "lines": [
+      146
+     ],
+     "x": 16,
+     "y": 2841,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "Our group’s own cabs",
+     "size": 24,
+     "lines": [
+      184
+     ],
+     "x": 16,
+     "y": 2925,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "Every traveller ID-verified",
+     "size": 24,
+     "lines": [
+      224
+     ],
+     "x": 16,
+     "y": 3057,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "Plans built by our team",
+     "size": 24,
+     "lines": [
+      199
+     ],
+     "x": 16,
+     "y": 3213,
+     "w": 358
+    }
+   ],
+   "controls": [
+    {
+     "tag": "A",
+     "text": "Skip to content",
+     "w": 1,
+     "h": 1,
+     "x": -1,
+     "y": -1,
+     "rows": 1
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Personalise",
+     "w": 44,
+     "h": 44,
+     "x": 212,
+     "y": 10,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back",
+     "w": 114,
+     "h": 44,
+     "x": 260,
+     "y": 10,
+     "rows": 1
+    },
+    {
+     "tag": "LABEL",
+     "text": "All",
+     "w": 88,
+     "h": 44,
+     "x": 20,
+     "y": 64,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 63,
+     "y": 86,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Solo",
+     "w": 88,
+     "h": 44,
+     "x": 108,
+     "y": 64,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 151,
+     "y": 86,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Couple",
+     "w": 88,
+     "h": 44,
+     "x": 195,
+     "y": 64,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 238,
+     "y": 86,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Corporate",
+     "w": 88,
+     "h": 44,
+     "x": 283,
+     "y": 64,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 326,
+     "y": 86,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Leaving from",
+     "w": 326,
+     "h": 20,
+     "x": 32,
+     "y": 391,
+     "rows": 1
+    },
+    {
+     "tag": "SELECT",
+     "text": "DelhiChandigarhMumbaiBengaluruJaipur",
+     "w": 326,
+     "h": 48,
+     "x": 32,
+     "y": 419,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Budget per person, door to door",
+     "w": 326,
+     "h": 20,
+     "x": 32,
+     "y": 505,
+     "rows": 1
+    },
+    {
+     "tag": "INPUT",
+     "text": "hero-budget",
+     "w": 326,
+     "h": 44,
+     "x": 32,
+     "y": 589,
+     "rows": 0
+    },
+    {
+     "tag": "A",
+     "text": "No trips fit. Cheapest is ₹8,500See them",
+     "w": 326,
+     "h": 44,
+     "x": 32,
+     "y": 656,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp",
+     "w": 358,
+     "h": 52,
+     "x": 16,
+     "y": 732,
+     "rows": 1
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back",
+     "w": 358,
+     "h": 52,
+     "x": 16,
+     "y": 796,
+     "rows": 1
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Raise budget to ₹9,000",
+     "w": 318,
+     "h": 52,
+     "x": 36,
+     "y": 1933,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Delhi to Rishikesh",
+     "w": 358,
+     "h": 48,
+     "x": 16,
+     "y": 2302,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Shimla to Kaza, Spi",
+     "w": 358,
+     "h": 48,
+     "x": 16,
+     "y": 2491,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Leh, Nubra and Pang",
+     "w": 358,
+     "h": 48,
+     "x": 16,
+     "y": 2679,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "How we earn",
+     "w": 113,
+     "h": 44,
+     "x": 4,
+     "y": 3554,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Trips",
+     "w": 59,
+     "h": 44,
+     "x": 117,
+     "y": 3554,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Why trust us",
+     "w": 112,
+     "h": 44,
+     "x": 177,
+     "y": 3554,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp (placeholder number)",
+     "w": 56,
+     "h": 56,
+     "x": 318,
+     "y": 772,
+     "rows": 2
+    }
+   ],
+   "small": [
+    {
+     "tag": "A",
+     "text": "Skip to content",
+     "w": 1,
+     "h": 1,
+     "x": -1,
+     "y": -1,
+     "rows": 1
+    }
+   ],
+   "wrapped": [
+    {
+     "tag": "BUTTON",
+     "text": "Personalise",
+     "w": 44,
+     "h": 44,
+     "x": 212,
+     "y": 10,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Delhi to Rishikesh",
+     "w": 358,
+     "h": 48,
+     "x": 16,
+     "y": 2302,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Leh, Nubra and Pang",
+     "w": 358,
+     "h": 48,
+     "x": 16,
+     "y": 2679,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp (placeholder number)",
+     "w": 56,
+     "h": 56,
+     "x": 318,
+     "y": 772,
+     "rows": 2
+    }
+   ],
+   "cards": [],
+   "leftEdges": [
+    {
+     "what": "H1#hero-title.h-display",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "DIV.panel",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "H2#how-we-earn-heading.h-section",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "UL.panel",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "H2#trips-heading.h-section",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "DIV.panel",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "H2#meet-ups-heading.h-section",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "UL.mt-6",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "H2#trust-heading.h-section",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "UL.",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "P.font-display",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "P.mt-2",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "P.mt-4",
+     "x": 16,
+     "right": 374
+    }
+   ],
+   "fab": {
+    "x": 318,
+    "y": 772,
+    "w": 56,
+    "h": 56,
+    "vy": 772
+   }
+  },
+  "corporate": {
+   "docW": 390,
+   "viewW": 390,
+   "docH": 4797,
+   "sections": [
+    {
+     "tag": "HEADER",
+     "id": "",
+     "x": 0,
+     "y": 0,
+     "w": 390,
+     "h": 120
+    },
+    {
+     "tag": "SECTION",
+     "id": "hero-title",
+     "x": 0,
+     "y": 120,
+     "w": 390,
+     "h": 813.7
+    },
+    {
+     "tag": "SECTION",
+     "id": "how-we-earn",
+     "x": 0,
+     "y": 934,
+     "w": 390,
+     "h": 688.9
+    },
+    {
+     "tag": "SECTION",
+     "id": "trips",
+     "x": 0,
+     "y": 1623,
+     "w": 390,
+     "h": 2293.9
+    },
+    {
+     "tag": "SECTION",
+     "id": "trust",
+     "x": 0,
+     "y": 3916,
+     "w": 390,
+     "h": 536.8
+    },
+    {
+     "tag": "FOOTER",
+     "id": "",
+     "x": 0,
+     "y": 4453,
+     "w": 390,
+     "h": 344
+    }
+   ],
+   "headings": [
+    {
+     "tag": "H1",
+     "text": "Door to door trips. You pay us ₹0.",
+     "size": 58.6,
+     "lines": [
+      358,
+      358
+     ],
+     "x": 16,
+     "y": 148,
+     "w": 358
+    },
+    {
+     "tag": "H2",
+     "text": "Partners pay us. You never do.",
+     "size": 32,
+     "lines": [
+      352
+     ],
+     "x": 16,
+     "y": 962,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "You pay us ₹0",
+     "size": 24,
+     "lines": [
+      122
+     ],
+     "x": 36,
+     "y": 1111,
+     "w": 318
+    },
+    {
+     "tag": "H3",
+     "text": "Same price as booking direct",
+     "size": 24,
+     "lines": [
+      253
+     ],
+     "x": 36,
+     "y": 1298,
+     "w": 318
+    },
+    {
+     "tag": "H3",
+     "text": "We earn 5–10% from partners",
+     "size": 24,
+     "lines": [
+      257
+     ],
+     "x": 36,
+     "y": 1484,
+     "w": 318
+    },
+    {
+     "tag": "H2",
+     "text": "Trips",
+     "size": 32,
+     "lines": [
+      59
+     ],
+     "x": 16,
+     "y": 1651,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "Jim Corbett offsite",
+     "size": 24,
+     "lines": [
+      164
+     ],
+     "x": 32,
+     "y": 1822,
+     "w": 326
+    },
+    {
+     "tag": "H3",
+     "text": "Lonavala strategy weekend",
+     "size": 24,
+     "lines": [
+      239
+     ],
+     "x": 32,
+     "y": 2359,
+     "w": 326
+    },
+    {
+     "tag": "H3",
+     "text": "Jaisalmer desert camp offsite",
+     "size": 24,
+     "lines": [
+      263
+     ],
+     "x": 32,
+     "y": 2875,
+     "w": 326
+    },
+    {
+     "tag": "H3",
+     "text": "Goa team retreat",
+     "size": 24,
+     "lines": [
+      147
+     ],
+     "x": 32,
+     "y": 3412,
+     "w": 326
+    },
+    {
+     "tag": "H2",
+     "text": "Why trust us",
+     "size": 32,
+     "lines": [
+      146
+     ],
+     "x": 16,
+     "y": 3944,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "Our group’s own cabs",
+     "size": 24,
+     "lines": [
+      184
+     ],
+     "x": 16,
+     "y": 4028,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "Every traveller ID-verified",
+     "size": 24,
+     "lines": [
+      224
+     ],
+     "x": 16,
+     "y": 4160,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "Plans built by our team",
+     "size": 24,
+     "lines": [
+      199
+     ],
+     "x": 16,
+     "y": 4317,
+     "w": 358
+    }
+   ],
+   "controls": [
+    {
+     "tag": "A",
+     "text": "Skip to content",
+     "w": 1,
+     "h": 1,
+     "x": -1,
+     "y": -1,
+     "rows": 1
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Personalise",
+     "w": 44,
+     "h": 44,
+     "x": 212,
+     "y": 10,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back",
+     "w": 114,
+     "h": 44,
+     "x": 260,
+     "y": 10,
+     "rows": 1
+    },
+    {
+     "tag": "LABEL",
+     "text": "All",
+     "w": 88,
+     "h": 44,
+     "x": 20,
+     "y": 64,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 63,
+     "y": 86,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Solo",
+     "w": 88,
+     "h": 44,
+     "x": 108,
+     "y": 64,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 151,
+     "y": 86,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Couple",
+     "w": 88,
+     "h": 44,
+     "x": 195,
+     "y": 64,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 238,
+     "y": 86,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Corporate",
+     "w": 88,
+     "h": 44,
+     "x": 283,
+     "y": 64,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 326,
+     "y": 86,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Leaving from",
+     "w": 326,
+     "h": 20,
+     "x": 32,
+     "y": 417,
+     "rows": 1
+    },
+    {
+     "tag": "SELECT",
+     "text": "DelhiChandigarhMumbaiBengaluruJaipur",
+     "w": 326,
+     "h": 48,
+     "x": 32,
+     "y": 445,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Budget per head, door to door",
+     "w": 326,
+     "h": 20,
+     "x": 32,
+     "y": 531,
+     "rows": 1
+    },
+    {
+     "tag": "INPUT",
+     "text": "hero-budget",
+     "w": 326,
+     "h": 44,
+     "x": 32,
+     "y": 615,
+     "rows": 0
+    },
+    {
+     "tag": "A",
+     "text": "4 trips fitSee them",
+     "w": 326,
+     "h": 44,
+     "x": 32,
+     "y": 682,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp",
+     "w": 358,
+     "h": 52,
+     "x": 16,
+     "y": 758,
+     "rows": 1
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back",
+     "w": 358,
+     "h": 52,
+     "x": 16,
+     "y": 822,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Jim Corbett offsite",
+     "w": 198,
+     "h": 48,
+     "x": 32,
+     "y": 2235,
+     "rows": 1
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Jim Corbett offsite",
+     "w": 120,
+     "h": 48,
+     "x": 238,
+     "y": 2235,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Lonavala strategy week",
+     "w": 198,
+     "h": 48,
+     "x": 32,
+     "y": 2751,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Lonavala strategy wee",
+     "w": 120,
+     "h": 48,
+     "x": 238,
+     "y": 2751,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Jaisalmer desert camp ",
+     "w": 198,
+     "h": 48,
+     "x": 32,
+     "y": 3288,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Jaisalmer desert camp",
+     "w": 120,
+     "h": 48,
+     "x": 238,
+     "y": 3288,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Goa team retreat",
+     "w": 198,
+     "h": 48,
+     "x": 32,
+     "y": 3824,
+     "rows": 1
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Goa team retreat",
+     "w": 120,
+     "h": 48,
+     "x": 238,
+     "y": 3824,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "How we earn",
+     "w": 113,
+     "h": 44,
+     "x": 4,
+     "y": 4657,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Trips",
+     "w": 59,
+     "h": 44,
+     "x": 117,
+     "y": 4657,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Why trust us",
+     "w": 112,
+     "h": 44,
+     "x": 177,
+     "y": 4657,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp (placeholder number)",
+     "w": 56,
+     "h": 56,
+     "x": 318,
+     "y": 772,
+     "rows": 2
+    }
+   ],
+   "small": [
+    {
+     "tag": "A",
+     "text": "Skip to content",
+     "w": 1,
+     "h": 1,
+     "x": -1,
+     "y": -1,
+     "rows": 1
+    }
+   ],
+   "wrapped": [
+    {
+     "tag": "BUTTON",
+     "text": "Personalise",
+     "w": 44,
+     "h": 44,
+     "x": 212,
+     "y": 10,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Lonavala strategy week",
+     "w": 198,
+     "h": 48,
+     "x": 32,
+     "y": 2751,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Lonavala strategy wee",
+     "w": 120,
+     "h": 48,
+     "x": 238,
+     "y": 2751,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Jaisalmer desert camp ",
+     "w": 198,
+     "h": 48,
+     "x": 32,
+     "y": 3288,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Jaisalmer desert camp",
+     "w": 120,
+     "h": 48,
+     "x": 238,
+     "y": 3288,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp (placeholder number)",
+     "w": 56,
+     "h": 56,
+     "x": 318,
+     "y": 772,
+     "rows": 2
+    }
+   ],
+   "cards": [
+    {
+     "title": "Jim Corbett offsite",
+     "x": 16,
+     "y": 1778,
+     "w": 358,
+     "h": 520.6,
+     "titleLines": 1,
+     "priceBottom": 1951,
+     "priceRight": 183,
+     "perTop": 1931,
+     "perLeft": 191,
+     "perWrapped": false,
+     "ddRights": [
+      358,
+      358,
+      358,
+      358
+     ],
+     "tagRight": 358,
+     "earnRight": 358,
+     "btns": [
+      {
+       "w": 198,
+       "h": 48,
+       "y": 2235
+      },
+      {
+       "w": 120,
+       "h": 48,
+       "y": 2235
+      }
+     ]
+    },
+    {
+     "title": "Lonavala strategy weekend",
+     "x": 16,
+     "y": 2315,
+     "w": 358,
+     "h": 500.6,
+     "titleLines": 1,
+     "priceBottom": 2467,
+     "priceRight": 183,
+     "perTop": 2447,
+     "perLeft": 191,
+     "perWrapped": false,
+     "ddRights": [
+      358,
+      358,
+      358,
+      358
+     ],
+     "tagRight": 358,
+     "earnRight": 358,
+     "btns": [
+      {
+       "w": 198,
+       "h": 48,
+       "y": 2751
+      },
+      {
+       "w": 120,
+       "h": 48,
+       "y": 2751
+      }
+     ]
+    },
+    {
+     "title": "Jaisalmer desert camp offsite",
+     "x": 16,
+     "y": 2831,
+     "w": 358,
+     "h": 520.6,
+     "titleLines": 1,
+     "priceBottom": 3004,
+     "priceRight": 183,
+     "perTop": 2984,
+     "perLeft": 191,
+     "perWrapped": false,
+     "ddRights": [
+      358,
+      358,
+      358,
+      358
+     ],
+     "tagRight": 358,
+     "earnRight": 358,
+     "btns": [
+      {
+       "w": 198,
+       "h": 48,
+       "y": 3288
+      },
+      {
+       "w": 120,
+       "h": 48,
+       "y": 3288
+      }
+     ]
+    },
+    {
+     "title": "Goa team retreat",
+     "x": 16,
+     "y": 3368,
+     "w": 358,
+     "h": 520.6,
+     "titleLines": 1,
+     "priceBottom": 3540,
+     "priceRight": 183,
+     "perTop": 3520,
+     "perLeft": 191,
+     "perWrapped": false,
+     "ddRights": [
+      358,
+      358,
+      358,
+      358
+     ],
+     "tagRight": 358,
+     "earnRight": 358,
+     "btns": [
+      {
+       "w": 198,
+       "h": 48,
+       "y": 3824
+      },
+      {
+       "w": 120,
+       "h": 48,
+       "y": 3824
+      }
+     ]
+    }
+   ],
+   "leftEdges": [
+    {
+     "what": "H1#hero-title.h-display",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "DIV.panel",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "H2#how-we-earn-heading.h-section",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "UL.panel",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "H2#trips-heading.h-section",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "UL.relative",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "ARTICLE.on-ground-alt",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "ARTICLE.on-ground-alt",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "ARTICLE.on-ground-alt",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "ARTICLE.on-ground-alt",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "H2#trust-heading.h-section",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "UL.",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "P.font-display",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "P.mt-2",
+     "x": 16,
+     "right": 374
+    },
+    {
+     "what": "P.mt-4",
+     "x": 16,
+     "right": 374
+    }
+   ],
+   "fab": {
+    "x": 318,
+    "y": 772,
+    "w": 56,
+    "h": 56,
+    "vy": 772
+   }
+  },
+  "cbEmpty": {
+   "x": 16,
+   "y": 104,
+   "w": 358,
+   "h": 636,
+   "scrollH": 636,
+   "clientH": 636
+  },
+  "cbNotSent": {
+   "alert": {
+    "top": 552,
+    "bottom": 716,
+    "text": "Your request was not sent.\n\nCall-backs are not switched on yet. Message us on WhatsApp instead.\n\nPlan on WhatsApp"
+   },
+   "active": "alert",
+   "dialogH": 748,
+   "vh": 844,
+   "buttons": [
+    "",
+    "Plan on WhatsApp"
+   ]
+  },
+  "showAll": {
+   "before": {
+    "cards": 12,
+    "docH": 6689
+   },
+   "after": {
+    "cards": 12,
+    "docH": 9804,
+    "meetups": 8143.359375,
+    "trust": 8923.625,
+    "active": "Couple, 4 days, from DelhiCoor"
+   }
+  },
+  "tabStops": []
+ },
+ "1440": {
+  "popup1": {
+   "x": 488.5,
+   "y": 260.65625,
+   "w": 448,
+   "h": 378.6875,
+   "text": "Door to door trips. You pay us ₹0.\n\nStep 1 of 3\n\nWho is travelling?\nSolo\nJust me\nCouple\nTwo of us\nCorporate team\nAn office offsite"
+  },
+  "afterShow": {
+   "active": "trips-count",
+   "scrollY": 1243,
+   "url": "?loader=off&for=solo&from=delhi&budget=100000"
+  },
+  "solo20000": {
+   "docW": 1440,
+   "viewW": 1440,
+   "docH": 3309,
+   "sections": [
+    {
+     "tag": "HEADER",
+     "id": "",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 68
+    },
+    {
+     "tag": "SECTION",
+     "id": "hero-title",
+     "x": 0,
+     "y": 68,
+     "w": 1440,
+     "h": 704
+    },
+    {
+     "tag": "SECTION",
+     "id": "how-we-earn",
+     "x": 0,
+     "y": 772,
+     "w": 1440,
+     "h": 555.2
+    },
+    {
+     "tag": "SECTION",
+     "id": "trips",
+     "x": 0,
+     "y": 1327,
+     "w": 1440,
+     "h": 741.6
+    },
+    {
+     "tag": "SECTION",
+     "id": "meet-ups",
+     "x": 0,
+     "y": 2069,
+     "w": 1440,
+     "h": 548.6
+    },
+    {
+     "tag": "SECTION",
+     "id": "trust",
+     "x": 0,
+     "y": 2617,
+     "w": 1440,
+     "h": 428
+    },
+    {
+     "tag": "FOOTER",
+     "id": "",
+     "x": 0,
+     "y": 3045,
+     "w": 1440,
+     "h": 264
+    }
+   ],
+   "headings": [
+    {
+     "tag": "H1",
+     "text": "Door to door trips. You pay us ₹0.",
+     "size": 98.4,
+     "lines": [
+      608,
+      608
+     ],
+     "x": 176,
+     "y": 213,
+     "w": 608
+    },
+    {
+     "tag": "H2",
+     "text": "Partners pay us. You never do.",
+     "size": 52,
+     "lines": [
+      308,
+      253
+     ],
+     "x": 176,
+     "y": 832,
+     "w": 341.3
+    },
+    {
+     "tag": "H3",
+     "text": "You pay us ₹0",
+     "size": 24,
+     "lines": [
+      122
+     ],
+     "x": 805.3,
+     "y": 872,
+     "w": 426.7
+    },
+    {
+     "tag": "H3",
+     "text": "Same price as booking direct",
+     "size": 24,
+     "lines": [
+      253
+     ],
+     "x": 805.3,
+     "y": 996,
+     "w": 426.7
+    },
+    {
+     "tag": "H3",
+     "text": "We earn 5–10% from partners",
+     "size": 24,
+     "lines": [
+      257
+     ],
+     "x": 805.3,
+     "y": 1145,
+     "w": 426.7
+    },
+    {
+     "tag": "H2",
+     "text": "Trips",
+     "size": 52,
+     "lines": [
+      96
+     ],
+     "x": 176,
+     "y": 1406,
+     "w": 95.8
+    },
+    {
+     "tag": "H3",
+     "text": "Rishikesh backpacking",
+     "size": 24,
+     "lines": [
+      200
+     ],
+     "x": 196,
+     "y": 1528,
+     "w": 306.7
+    },
+    {
+     "tag": "H3",
+     "text": "Kasol and Kheerganga trek",
+     "size": 24,
+     "lines": [
+      235
+     ],
+     "x": 566.7,
+     "y": 1528,
+     "w": 306.7
+    },
+    {
+     "tag": "H2",
+     "text": "Meet travellers on your route",
+     "size": 52,
+     "lines": [
+      543
+     ],
+     "x": 176,
+     "y": 2129,
+     "w": 1088
+    },
+    {
+     "tag": "H3",
+     "text": "Delhi to Rishikesh",
+     "size": 24,
+     "lines": [
+      154
+     ],
+     "x": 344,
+     "y": 2282,
+     "w": 506.6
+    },
+    {
+     "tag": "H3",
+     "text": "Shimla to Kaza, Spiti Valley",
+     "size": 24,
+     "lines": [
+      233
+     ],
+     "x": 344,
+     "y": 2372,
+     "w": 506.6
+    },
+    {
+     "tag": "H3",
+     "text": "Leh, Nubra and Pangong circuit",
+     "size": 24,
+     "lines": [
+      272
+     ],
+     "x": 344,
+     "y": 2462,
+     "w": 506.6
+    },
+    {
+     "tag": "H2",
+     "text": "Why trust us",
+     "size": 52,
+     "lines": [
+      238
+     ],
+     "x": 176,
+     "y": 2677,
+     "w": 341.3
+    },
+    {
+     "tag": "H3",
+     "text": "Our group’s own cabs",
+     "size": 24,
+     "lines": [
+      184
+     ],
+     "x": 581.3,
+     "y": 2703,
+     "w": 256
+    },
+    {
+     "tag": "H3",
+     "text": "Every traveller ID-verified",
+     "size": 24,
+     "lines": [
+      224
+     ],
+     "x": 581.3,
+     "y": 2805,
+     "w": 256
+    },
+    {
+     "tag": "H3",
+     "text": "Plans built by our team",
+     "size": 24,
+     "lines": [
+      199
+     ],
+     "x": 581.3,
+     "y": 2907,
+     "w": 256
+    }
+   ],
+   "controls": [
+    {
+     "tag": "A",
+     "text": "Skip to content",
+     "w": 1,
+     "h": 1,
+     "x": -1,
+     "y": -1,
+     "rows": 1
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Personalise",
+     "w": 124,
+     "h": 44,
+     "x": 1017,
+     "y": 12,
+     "rows": 1
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back",
+     "w": 114,
+     "h": 44,
+     "x": 1150,
+     "y": 12,
+     "rows": 1
+    },
+    {
+     "tag": "LABEL",
+     "text": "All",
+     "w": 102,
+     "h": 44,
+     "x": 516,
+     "y": 12,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 567,
+     "y": 34,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Solo",
+     "w": 102,
+     "h": 44,
+     "x": 618,
+     "y": 12,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 669,
+     "y": 34,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Couple",
+     "w": 102,
+     "h": 44,
+     "x": 720,
+     "y": 12,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 771,
+     "y": 34,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Corporate",
+     "w": 102,
+     "h": 44,
+     "x": 822,
+     "y": 12,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 873,
+     "y": 34,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Leaving from",
+     "w": 360,
+     "h": 20,
+     "x": 876,
+     "y": 263,
+     "rows": 1
+    },
+    {
+     "tag": "SELECT",
+     "text": "DelhiChandigarhMumbaiBengaluruJaipur",
+     "w": 360,
+     "h": 48,
+     "x": 876,
+     "y": 291,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Budget per person, door to door",
+     "w": 360,
+     "h": 20,
+     "x": 876,
+     "y": 377,
+     "rows": 1
+    },
+    {
+     "tag": "INPUT",
+     "text": "hero-budget",
+     "w": 360,
+     "h": 44,
+     "x": 876,
+     "y": 475,
+     "rows": 0
+    },
+    {
+     "tag": "A",
+     "text": "2 trips fitSee them",
+     "w": 360,
+     "h": 44,
+     "x": 876,
+     "y": 541,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp",
+     "w": 210,
+     "h": 52,
+     "x": 176,
+     "y": 543,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back",
+     "w": 173,
+     "h": 52,
+     "x": 398,
+     "y": 543,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Rishikesh backpacking",
+     "w": 184,
+     "h": 48,
+     "x": 196,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Rishikesh backpacking",
+     "w": 115,
+     "h": 48,
+     "x": 388,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Kasol and Kheerganga t",
+     "w": 184,
+     "h": 48,
+     "x": 567,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Kasol and Kheerganga ",
+     "w": 115,
+     "h": 48,
+     "x": 758,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Delhi to Rishikesh",
+     "w": 178,
+     "h": 48,
+     "x": 1086,
+     "y": 2271,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Shimla to Kaza, Spi",
+     "w": 178,
+     "h": 48,
+     "x": 1086,
+     "y": 2361,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Leh, Nubra and Pang",
+     "w": 178,
+     "h": 48,
+     "x": 1086,
+     "y": 2451,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "How we earn",
+     "w": 113,
+     "h": 44,
+     "x": 1163,
+     "y": 3081,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Trips",
+     "w": 59,
+     "h": 44,
+     "x": 1217,
+     "y": 3125,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Why trust us",
+     "w": 112,
+     "h": 44,
+     "x": 1164,
+     "y": 3169,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp (placeholder number)",
+     "w": 56,
+     "h": 56,
+     "x": 1368,
+     "y": 828,
+     "rows": 1
+    }
+   ],
+   "small": [
+    {
+     "tag": "A",
+     "text": "Skip to content",
+     "w": 1,
+     "h": 1,
+     "x": -1,
+     "y": -1,
+     "rows": 1
+    }
+   ],
+   "wrapped": [
+    {
+     "tag": "A",
+     "text": "2 trips fitSee them",
+     "w": 360,
+     "h": 44,
+     "x": 876,
+     "y": 541,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp",
+     "w": 210,
+     "h": 52,
+     "x": 176,
+     "y": 543,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back",
+     "w": 173,
+     "h": 52,
+     "x": 398,
+     "y": 543,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Rishikesh backpacking",
+     "w": 184,
+     "h": 48,
+     "x": 196,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Rishikesh backpacking",
+     "w": 115,
+     "h": 48,
+     "x": 388,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Kasol and Kheerganga t",
+     "w": 184,
+     "h": 48,
+     "x": 567,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Kasol and Kheerganga ",
+     "w": 115,
+     "h": 48,
+     "x": 758,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Shimla to Kaza, Spi",
+     "w": 178,
+     "h": 48,
+     "x": 1086,
+     "y": 2361,
+     "rows": 2
+    }
+   ],
+   "cards": [
+    {
+     "title": "Rishikesh backpacking",
+     "x": 176,
+     "y": 1484,
+     "w": 346.7,
+     "h": 524.6,
+     "titleLines": 1,
+     "priceBottom": 1657,
+     "priceRight": 324,
+     "perTop": 1637,
+     "perLeft": 332,
+     "perWrapped": false,
+     "ddRights": [
+      502.7,
+      502.7,
+      502.7,
+      502.7
+     ],
+     "tagRight": 502.7,
+     "earnRight": 502.7,
+     "btns": [
+      {
+       "w": 184,
+       "h": 48,
+       "y": 1945
+      },
+      {
+       "w": 115,
+       "h": 48,
+       "y": 1945
+      }
+     ]
+    },
+    {
+     "title": "Kasol and Kheerganga trek",
+     "x": 546.7,
+     "y": 1484,
+     "w": 346.7,
+     "h": 524.6,
+     "titleLines": 1,
+     "priceBottom": 1657,
+     "priceRight": 717,
+     "perTop": 1637,
+     "perLeft": 725,
+     "perWrapped": false,
+     "ddRights": [
+      873.3,
+      873.3,
+      873.3,
+      873.3
+     ],
+     "tagRight": 873.3,
+     "earnRight": 873.3,
+     "btns": [
+      {
+       "w": 184,
+       "h": 48,
+       "y": 1945
+      },
+      {
+       "w": 115,
+       "h": 48,
+       "y": 1945
+      }
+     ]
+    }
+   ],
+   "leftEdges": [
+    {
+     "what": "H1#hero-title.h-display",
+     "x": 176,
+     "right": 784
+    },
+    {
+     "what": "DIV.panel",
+     "x": 848,
+     "right": 1264
+    },
+    {
+     "what": "H2#how-we-earn-heading.h-section",
+     "x": 176,
+     "right": 517.3
+    },
+    {
+     "what": "UL.panel",
+     "x": 581.3,
+     "right": 1264
+    },
+    {
+     "what": "H2#trips-heading.h-section",
+     "x": 176,
+     "right": 271.8
+    },
+    {
+     "what": "UL.relative",
+     "x": 176,
+     "right": 1264
+    },
+    {
+     "what": "ARTICLE.on-ground-alt",
+     "x": 176,
+     "right": 522.7
+    },
+    {
+     "what": "ARTICLE.on-ground-alt",
+     "x": 546.7,
+     "right": 893.3
+    },
+    {
+     "what": "H2#meet-ups-heading.h-section",
+     "x": 176,
+     "right": 1264
+    },
+    {
+     "what": "UL.mt-6",
+     "x": 176,
+     "right": 1264
+    },
+    {
+     "what": "H2#trust-heading.h-section",
+     "x": 176,
+     "right": 517.3
+    },
+    {
+     "what": "UL.",
+     "x": 581.3,
+     "right": 1264
+    },
+    {
+     "what": "P.font-display",
+     "x": 176,
+     "right": 624
+    },
+    {
+     "what": "P.mt-2",
+     "x": 176,
+     "right": 624
+    },
+    {
+     "what": "P.mt-4",
+     "x": 176,
+     "right": 624
+    }
+   ],
+   "fab": {
+    "x": 1368,
+    "y": 828,
+    "w": 56,
+    "h": 56,
+    "vy": 828
+   }
+  },
+  "solo5000": {
+   "docW": 1440,
+   "viewW": 1440,
+   "docH": 3021,
+   "sections": [
+    {
+     "tag": "HEADER",
+     "id": "",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 68
+    },
+    {
+     "tag": "SECTION",
+     "id": "hero-title",
+     "x": 0,
+     "y": 68,
+     "w": 1440,
+     "h": 704
+    },
+    {
+     "tag": "SECTION",
+     "id": "how-we-earn",
+     "x": 0,
+     "y": 772,
+     "w": 1440,
+     "h": 555.2
+    },
+    {
+     "tag": "SECTION",
+     "id": "trips",
+     "x": 0,
+     "y": 1327,
+     "w": 1440,
+     "h": 453.4
+    },
+    {
+     "tag": "SECTION",
+     "id": "meet-ups",
+     "x": 0,
+     "y": 1781,
+     "w": 1440,
+     "h": 548.6
+    },
+    {
+     "tag": "SECTION",
+     "id": "trust",
+     "x": 0,
+     "y": 2329,
+     "w": 1440,
+     "h": 428
+    },
+    {
+     "tag": "FOOTER",
+     "id": "",
+     "x": 0,
+     "y": 2757,
+     "w": 1440,
+     "h": 264
+    }
+   ],
+   "headings": [
+    {
+     "tag": "H1",
+     "text": "Door to door trips. You pay us ₹0.",
+     "size": 98.4,
+     "lines": [
+      608,
+      608
+     ],
+     "x": 176,
+     "y": 213,
+     "w": 608
+    },
+    {
+     "tag": "H2",
+     "text": "Partners pay us. You never do.",
+     "size": 52,
+     "lines": [
+      308,
+      253
+     ],
+     "x": 176,
+     "y": 832,
+     "w": 341.3
+    },
+    {
+     "tag": "H3",
+     "text": "You pay us ₹0",
+     "size": 24,
+     "lines": [
+      122
+     ],
+     "x": 805.3,
+     "y": 872,
+     "w": 426.7
+    },
+    {
+     "tag": "H3",
+     "text": "Same price as booking direct",
+     "size": 24,
+     "lines": [
+      253
+     ],
+     "x": 805.3,
+     "y": 996,
+     "w": 426.7
+    },
+    {
+     "tag": "H3",
+     "text": "We earn 5–10% from partners",
+     "size": 24,
+     "lines": [
+      257
+     ],
+     "x": 805.3,
+     "y": 1145,
+     "w": 426.7
+    },
+    {
+     "tag": "H2",
+     "text": "Trips",
+     "size": 52,
+     "lines": [
+      96
+     ],
+     "x": 176,
+     "y": 1406,
+     "w": 95.8
+    },
+    {
+     "tag": "H2",
+     "text": "Meet travellers on your route",
+     "size": 52,
+     "lines": [
+      543
+     ],
+     "x": 176,
+     "y": 1841,
+     "w": 1088
+    },
+    {
+     "tag": "H3",
+     "text": "Delhi to Rishikesh",
+     "size": 24,
+     "lines": [
+      154
+     ],
+     "x": 344,
+     "y": 1994,
+     "w": 506.6
+    },
+    {
+     "tag": "H3",
+     "text": "Shimla to Kaza, Spiti Valley",
+     "size": 24,
+     "lines": [
+      233
+     ],
+     "x": 344,
+     "y": 2084,
+     "w": 506.6
+    },
+    {
+     "tag": "H3",
+     "text": "Leh, Nubra and Pangong circuit",
+     "size": 24,
+     "lines": [
+      272
+     ],
+     "x": 344,
+     "y": 2174,
+     "w": 506.6
+    },
+    {
+     "tag": "H2",
+     "text": "Why trust us",
+     "size": 52,
+     "lines": [
+      238
+     ],
+     "x": 176,
+     "y": 2389,
+     "w": 341.3
+    },
+    {
+     "tag": "H3",
+     "text": "Our group’s own cabs",
+     "size": 24,
+     "lines": [
+      184
+     ],
+     "x": 581.3,
+     "y": 2415,
+     "w": 256
+    },
+    {
+     "tag": "H3",
+     "text": "Every traveller ID-verified",
+     "size": 24,
+     "lines": [
+      224
+     ],
+     "x": 581.3,
+     "y": 2517,
+     "w": 256
+    },
+    {
+     "tag": "H3",
+     "text": "Plans built by our team",
+     "size": 24,
+     "lines": [
+      199
+     ],
+     "x": 581.3,
+     "y": 2619,
+     "w": 256
+    }
+   ],
+   "controls": [
+    {
+     "tag": "A",
+     "text": "Skip to content",
+     "w": 1,
+     "h": 1,
+     "x": -1,
+     "y": -1,
+     "rows": 1
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Personalise",
+     "w": 124,
+     "h": 44,
+     "x": 1017,
+     "y": 12,
+     "rows": 1
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back",
+     "w": 114,
+     "h": 44,
+     "x": 1150,
+     "y": 12,
+     "rows": 1
+    },
+    {
+     "tag": "LABEL",
+     "text": "All",
+     "w": 102,
+     "h": 44,
+     "x": 516,
+     "y": 12,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 567,
+     "y": 34,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Solo",
+     "w": 102,
+     "h": 44,
+     "x": 618,
+     "y": 12,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 669,
+     "y": 34,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Couple",
+     "w": 102,
+     "h": 44,
+     "x": 720,
+     "y": 12,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 771,
+     "y": 34,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Corporate",
+     "w": 102,
+     "h": 44,
+     "x": 822,
+     "y": 12,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 873,
+     "y": 34,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Leaving from",
+     "w": 360,
+     "h": 20,
+     "x": 876,
+     "y": 263,
+     "rows": 1
+    },
+    {
+     "tag": "SELECT",
+     "text": "DelhiChandigarhMumbaiBengaluruJaipur",
+     "w": 360,
+     "h": 48,
+     "x": 876,
+     "y": 291,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Budget per person, door to door",
+     "w": 360,
+     "h": 20,
+     "x": 876,
+     "y": 377,
+     "rows": 1
+    },
+    {
+     "tag": "INPUT",
+     "text": "hero-budget",
+     "w": 360,
+     "h": 44,
+     "x": 876,
+     "y": 475,
+     "rows": 0
+    },
+    {
+     "tag": "A",
+     "text": "No trips fit. Cheapest is ₹8,500See them",
+     "w": 360,
+     "h": 44,
+     "x": 876,
+     "y": 541,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp",
+     "w": 210,
+     "h": 52,
+     "x": 176,
+     "y": 543,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back",
+     "w": 173,
+     "h": 52,
+     "x": 398,
+     "y": 543,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Raise budget to ₹9,000",
+     "w": 219,
+     "h": 52,
+     "x": 200,
+     "y": 1645,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Delhi to Rishikesh",
+     "w": 178,
+     "h": 48,
+     "x": 1086,
+     "y": 1983,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Shimla to Kaza, Spi",
+     "w": 178,
+     "h": 48,
+     "x": 1086,
+     "y": 2073,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Leh, Nubra and Pang",
+     "w": 178,
+     "h": 48,
+     "x": 1086,
+     "y": 2163,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "How we earn",
+     "w": 113,
+     "h": 44,
+     "x": 1163,
+     "y": 2793,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Trips",
+     "w": 59,
+     "h": 44,
+     "x": 1217,
+     "y": 2837,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Why trust us",
+     "w": 112,
+     "h": 44,
+     "x": 1164,
+     "y": 2881,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp (placeholder number)",
+     "w": 56,
+     "h": 56,
+     "x": 1368,
+     "y": 828,
+     "rows": 1
+    }
+   ],
+   "small": [
+    {
+     "tag": "A",
+     "text": "Skip to content",
+     "w": 1,
+     "h": 1,
+     "x": -1,
+     "y": -1,
+     "rows": 1
+    }
+   ],
+   "wrapped": [
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp",
+     "w": 210,
+     "h": 52,
+     "x": 176,
+     "y": 543,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back",
+     "w": 173,
+     "h": 52,
+     "x": 398,
+     "y": 543,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Delhi to Rishikesh",
+     "w": 178,
+     "h": 48,
+     "x": 1086,
+     "y": 1983,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Shimla to Kaza, Spi",
+     "w": 178,
+     "h": 48,
+     "x": 1086,
+     "y": 2073,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Ask on WhatsAppabout Leh, Nubra and Pang",
+     "w": 178,
+     "h": 48,
+     "x": 1086,
+     "y": 2163,
+     "rows": 2
+    }
+   ],
+   "cards": [],
+   "leftEdges": [
+    {
+     "what": "H1#hero-title.h-display",
+     "x": 176,
+     "right": 784
+    },
+    {
+     "what": "DIV.panel",
+     "x": 848,
+     "right": 1264
+    },
+    {
+     "what": "H2#how-we-earn-heading.h-section",
+     "x": 176,
+     "right": 517.3
+    },
+    {
+     "what": "UL.panel",
+     "x": 581.3,
+     "right": 1264
+    },
+    {
+     "what": "H2#trips-heading.h-section",
+     "x": 176,
+     "right": 271.8
+    },
+    {
+     "what": "DIV.panel",
+     "x": 176,
+     "right": 752
+    },
+    {
+     "what": "H2#meet-ups-heading.h-section",
+     "x": 176,
+     "right": 1264
+    },
+    {
+     "what": "UL.mt-6",
+     "x": 176,
+     "right": 1264
+    },
+    {
+     "what": "H2#trust-heading.h-section",
+     "x": 176,
+     "right": 517.3
+    },
+    {
+     "what": "UL.",
+     "x": 581.3,
+     "right": 1264
+    },
+    {
+     "what": "P.font-display",
+     "x": 176,
+     "right": 624
+    },
+    {
+     "what": "P.mt-2",
+     "x": 176,
+     "right": 624
+    },
+    {
+     "what": "P.mt-4",
+     "x": 176,
+     "right": 624
+    }
+   ],
+   "fab": {
+    "x": 1368,
+    "y": 828,
+    "w": 56,
+    "h": 56,
+    "vy": 828
+   }
+  },
+  "corporate": {
+   "docW": 1440,
+   "viewW": 1440,
+   "docH": 3309,
+   "sections": [
+    {
+     "tag": "HEADER",
+     "id": "",
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 68
+    },
+    {
+     "tag": "SECTION",
+     "id": "hero-title",
+     "x": 0,
+     "y": 68,
+     "w": 1440,
+     "h": 704
+    },
+    {
+     "tag": "SECTION",
+     "id": "how-we-earn",
+     "x": 0,
+     "y": 772,
+     "w": 1440,
+     "h": 555.2
+    },
+    {
+     "tag": "SECTION",
+     "id": "trips",
+     "x": 0,
+     "y": 1327,
+     "w": 1440,
+     "h": 1290.2
+    },
+    {
+     "tag": "SECTION",
+     "id": "trust",
+     "x": 0,
+     "y": 2617,
+     "w": 1440,
+     "h": 428
+    },
+    {
+     "tag": "FOOTER",
+     "id": "",
+     "x": 0,
+     "y": 3045,
+     "w": 1440,
+     "h": 264
+    }
+   ],
+   "headings": [
+    {
+     "tag": "H1",
+     "text": "Door to door trips. You pay us ₹0.",
+     "size": 98.4,
+     "lines": [
+      608,
+      608
+     ],
+     "x": 176,
+     "y": 198,
+     "w": 608
+    },
+    {
+     "tag": "H2",
+     "text": "Partners pay us. You never do.",
+     "size": 52,
+     "lines": [
+      308,
+      253
+     ],
+     "x": 176,
+     "y": 832,
+     "w": 341.3
+    },
+    {
+     "tag": "H3",
+     "text": "You pay us ₹0",
+     "size": 24,
+     "lines": [
+      122
+     ],
+     "x": 805.3,
+     "y": 872,
+     "w": 426.7
+    },
+    {
+     "tag": "H3",
+     "text": "Same price as booking direct",
+     "size": 24,
+     "lines": [
+      253
+     ],
+     "x": 805.3,
+     "y": 996,
+     "w": 426.7
+    },
+    {
+     "tag": "H3",
+     "text": "We earn 5–10% from partners",
+     "size": 24,
+     "lines": [
+      257
+     ],
+     "x": 805.3,
+     "y": 1145,
+     "w": 426.7
+    },
+    {
+     "tag": "H2",
+     "text": "Trips",
+     "size": 52,
+     "lines": [
+      96
+     ],
+     "x": 176,
+     "y": 1406,
+     "w": 95.8
+    },
+    {
+     "tag": "H3",
+     "text": "Jim Corbett offsite",
+     "size": 24,
+     "lines": [
+      164
+     ],
+     "x": 196,
+     "y": 1528,
+     "w": 306.7
+    },
+    {
+     "tag": "H3",
+     "text": "Lonavala strategy weekend",
+     "size": 24,
+     "lines": [
+      239
+     ],
+     "x": 566.7,
+     "y": 1528,
+     "w": 306.7
+    },
+    {
+     "tag": "H3",
+     "text": "Jaisalmer desert camp offsite",
+     "size": 24,
+     "lines": [
+      263
+     ],
+     "x": 937.3,
+     "y": 1528,
+     "w": 306.7
+    },
+    {
+     "tag": "H3",
+     "text": "Goa team retreat",
+     "size": 24,
+     "lines": [
+      147
+     ],
+     "x": 196,
+     "y": 2077,
+     "w": 306.7
+    },
+    {
+     "tag": "H2",
+     "text": "Why trust us",
+     "size": 52,
+     "lines": [
+      238
+     ],
+     "x": 176,
+     "y": 2677,
+     "w": 341.3
+    },
+    {
+     "tag": "H3",
+     "text": "Our group’s own cabs",
+     "size": 24,
+     "lines": [
+      184
+     ],
+     "x": 581.3,
+     "y": 2703,
+     "w": 256
+    },
+    {
+     "tag": "H3",
+     "text": "Every traveller ID-verified",
+     "size": 24,
+     "lines": [
+      224
+     ],
+     "x": 581.3,
+     "y": 2805,
+     "w": 256
+    },
+    {
+     "tag": "H3",
+     "text": "Plans built by our team",
+     "size": 24,
+     "lines": [
+      199
+     ],
+     "x": 581.3,
+     "y": 2907,
+     "w": 256
+    }
+   ],
+   "controls": [
+    {
+     "tag": "A",
+     "text": "Skip to content",
+     "w": 1,
+     "h": 1,
+     "x": -1,
+     "y": -1,
+     "rows": 1
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Personalise",
+     "w": 124,
+     "h": 44,
+     "x": 1017,
+     "y": 12,
+     "rows": 1
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back",
+     "w": 114,
+     "h": 44,
+     "x": 1150,
+     "y": 12,
+     "rows": 1
+    },
+    {
+     "tag": "LABEL",
+     "text": "All",
+     "w": 102,
+     "h": 44,
+     "x": 516,
+     "y": 12,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 567,
+     "y": 34,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Solo",
+     "w": 102,
+     "h": 44,
+     "x": 618,
+     "y": 12,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 669,
+     "y": 34,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Couple",
+     "w": 102,
+     "h": 44,
+     "x": 720,
+     "y": 12,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 771,
+     "y": 34,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Corporate",
+     "w": 102,
+     "h": 44,
+     "x": 822,
+     "y": 12,
+     "rows": 2
+    },
+    {
+     "tag": "INPUT",
+     "text": "",
+     "w": 1,
+     "h": 1,
+     "x": 873,
+     "y": 34,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Leaving from",
+     "w": 360,
+     "h": 20,
+     "x": 876,
+     "y": 263,
+     "rows": 1
+    },
+    {
+     "tag": "SELECT",
+     "text": "DelhiChandigarhMumbaiBengaluruJaipur",
+     "w": 360,
+     "h": 48,
+     "x": 876,
+     "y": 291,
+     "rows": 0
+    },
+    {
+     "tag": "LABEL",
+     "text": "Budget per head, door to door",
+     "w": 360,
+     "h": 20,
+     "x": 876,
+     "y": 377,
+     "rows": 1
+    },
+    {
+     "tag": "INPUT",
+     "text": "hero-budget",
+     "w": 360,
+     "h": 44,
+     "x": 876,
+     "y": 475,
+     "rows": 0
+    },
+    {
+     "tag": "A",
+     "text": "4 trips fitSee them",
+     "w": 360,
+     "h": 44,
+     "x": 876,
+     "y": 541,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp",
+     "w": 210,
+     "h": 52,
+     "x": 176,
+     "y": 558,
+     "rows": 1
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back",
+     "w": 173,
+     "h": 52,
+     "x": 398,
+     "y": 558,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Jim Corbett offsite",
+     "w": 184,
+     "h": 48,
+     "x": 196,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Jim Corbett offsite",
+     "w": 115,
+     "h": 48,
+     "x": 388,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Lonavala strategy week",
+     "w": 184,
+     "h": 48,
+     "x": 567,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Lonavala strategy wee",
+     "w": 115,
+     "h": 48,
+     "x": 758,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Jaisalmer desert camp ",
+     "w": 184,
+     "h": 48,
+     "x": 937,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Jaisalmer desert camp",
+     "w": 115,
+     "h": 48,
+     "x": 1129,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Goa team retreat",
+     "w": 184,
+     "h": 48,
+     "x": 196,
+     "y": 2493,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Goa team retreat",
+     "w": 115,
+     "h": 48,
+     "x": 388,
+     "y": 2493,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "How we earn",
+     "w": 113,
+     "h": 44,
+     "x": 1163,
+     "y": 3081,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Trips",
+     "w": 59,
+     "h": 44,
+     "x": 1217,
+     "y": 3125,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Why trust us",
+     "w": 112,
+     "h": 44,
+     "x": 1164,
+     "y": 3169,
+     "rows": 1
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp (placeholder number)",
+     "w": 56,
+     "h": 56,
+     "x": 1368,
+     "y": 828,
+     "rows": 1
+    }
+   ],
+   "small": [
+    {
+     "tag": "A",
+     "text": "Skip to content",
+     "w": 1,
+     "h": 1,
+     "x": -1,
+     "y": -1,
+     "rows": 1
+    }
+   ],
+   "wrapped": [
+    {
+     "tag": "A",
+     "text": "4 trips fitSee them",
+     "w": 360,
+     "h": 44,
+     "x": 876,
+     "y": 541,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Jim Corbett offsite",
+     "w": 184,
+     "h": 48,
+     "x": 196,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Jim Corbett offsite",
+     "w": 115,
+     "h": 48,
+     "x": 388,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Lonavala strategy week",
+     "w": 184,
+     "h": 48,
+     "x": 567,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Lonavala strategy wee",
+     "w": 115,
+     "h": 48,
+     "x": 758,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Jaisalmer desert camp ",
+     "w": 184,
+     "h": 48,
+     "x": 937,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Jaisalmer desert camp",
+     "w": 115,
+     "h": 48,
+     "x": 1129,
+     "y": 1945,
+     "rows": 2
+    },
+    {
+     "tag": "A",
+     "text": "Plan on WhatsApp: Goa team retreat",
+     "w": 184,
+     "h": 48,
+     "x": 196,
+     "y": 2493,
+     "rows": 2
+    },
+    {
+     "tag": "BUTTON",
+     "text": "Call me back about Goa team retreat",
+     "w": 115,
+     "h": 48,
+     "x": 388,
+     "y": 2493,
+     "rows": 2
+    }
+   ],
+   "cards": [
+    {
+     "title": "Jim Corbett offsite",
+     "x": 176,
+     "y": 1484,
+     "w": 346.7,
+     "h": 524.6,
+     "titleLines": 1,
+     "priceBottom": 1657,
+     "priceRight": 347,
+     "perTop": 1637,
+     "perLeft": 355,
+     "perWrapped": false,
+     "ddRights": [
+      502.7,
+      502.7,
+      502.7,
+      502.7
+     ],
+     "tagRight": 502.7,
+     "earnRight": 502.7,
+     "btns": [
+      {
+       "w": 184,
+       "h": 48,
+       "y": 1945
+      },
+      {
+       "w": 115,
+       "h": 48,
+       "y": 1945
+      }
+     ]
+    },
+    {
+     "title": "Lonavala strategy weekend",
+     "x": 546.7,
+     "y": 1484,
+     "w": 346.7,
+     "h": 524.6,
+     "titleLines": 1,
+     "priceBottom": 1657,
+     "priceRight": 717,
+     "perTop": 1637,
+     "perLeft": 725,
+     "perWrapped": false,
+     "ddRights": [
+      873.3,
+      873.3,
+      873.3,
+      873.3
+     ],
+     "tagRight": 873.3,
+     "earnRight": 873.3,
+     "btns": [
+      {
+       "w": 184,
+       "h": 48,
+       "y": 1945
+      },
+      {
+       "w": 115,
+       "h": 48,
+       "y": 1945
+      }
+     ]
+    },
+    {
+     "title": "Jaisalmer desert camp offsite",
+     "x": 917.3,
+     "y": 1484,
+     "w": 346.7,
+     "h": 524.6,
+     "titleLines": 1,
+     "priceBottom": 1657,
+     "priceRight": 1088,
+     "perTop": 1637,
+     "perLeft": 1096,
+     "perWrapped": false,
+     "ddRights": [
+      1244,
+      1244,
+      1244,
+      1244
+     ],
+     "tagRight": 1244,
+     "earnRight": 1244,
+     "btns": [
+      {
+       "w": 184,
+       "h": 48,
+       "y": 1945
+      },
+      {
+       "w": 115,
+       "h": 48,
+       "y": 1945
+      }
+     ]
+    },
+    {
+     "title": "Goa team retreat",
+     "x": 176,
+     "y": 2033,
+     "w": 346.7,
+     "h": 524.6,
+     "titleLines": 1,
+     "priceBottom": 2205,
+     "priceRight": 347,
+     "perTop": 2185,
+     "perLeft": 355,
+     "perWrapped": false,
+     "ddRights": [
+      502.7,
+      502.7,
+      502.7,
+      502.7
+     ],
+     "tagRight": 502.7,
+     "earnRight": 502.7,
+     "btns": [
+      {
+       "w": 184,
+       "h": 48,
+       "y": 2493
+      },
+      {
+       "w": 115,
+       "h": 48,
+       "y": 2493
+      }
+     ]
+    }
+   ],
+   "leftEdges": [
+    {
+     "what": "H1#hero-title.h-display",
+     "x": 176,
+     "right": 784
+    },
+    {
+     "what": "DIV.panel",
+     "x": 848,
+     "right": 1264
+    },
+    {
+     "what": "H2#how-we-earn-heading.h-section",
+     "x": 176,
+     "right": 517.3
+    },
+    {
+     "what": "UL.panel",
+     "x": 581.3,
+     "right": 1264
+    },
+    {
+     "what": "H2#trips-heading.h-section",
+     "x": 176,
+     "right": 271.8
+    },
+    {
+     "what": "UL.relative",
+     "x": 176,
+     "right": 1264
+    },
+    {
+     "what": "ARTICLE.on-ground-alt",
+     "x": 176,
+     "right": 522.7
+    },
+    {
+     "what": "ARTICLE.on-ground-alt",
+     "x": 546.7,
+     "right": 893.3
+    },
+    {
+     "what": "ARTICLE.on-ground-alt",
+     "x": 917.3,
+     "right": 1264
+    },
+    {
+     "what": "ARTICLE.on-ground-alt",
+     "x": 176,
+     "right": 522.7
+    },
+    {
+     "what": "H2#trust-heading.h-section",
+     "x": 176,
+     "right": 517.3
+    },
+    {
+     "what": "UL.",
+     "x": 581.3,
+     "right": 1264
+    },
+    {
+     "what": "P.font-display",
+     "x": 176,
+     "right": 624
+    },
+    {
+     "what": "P.mt-2",
+     "x": 176,
+     "right": 624
+    },
+    {
+     "what": "P.mt-4",
+     "x": 176,
+     "right": 624
+    }
+   ],
+   "fab": {
+    "x": 1368,
+    "y": 828,
+    "w": 56,
+    "h": 56,
+    "vy": 828
+   }
+  },
+  "cbEmpty": {
+   "x": 488.5,
+   "y": 150,
+   "w": 448,
+   "h": 600,
+   "scrollH": 600,
+   "clientH": 600
+  },
+  "cbNotSent": {
+   "alert": {
+    "top": 578,
+    "bottom": 742,
+    "text": "Your request was not sent.\n\nCall-backs are not switched on yet. Message us on WhatsApp instead.\n\nPlan on WhatsApp"
+   },
+   "active": "alert",
+   "dialogH": 712,
+   "vh": 900,
+   "buttons": [
+    "",
+    "Plan on WhatsApp"
+   ]
+  },
+  "tabStops": [],
+  "pressedPrimary": {
+   "bg": "rgb(219, 93, 22)",
+   "transform": "matrix(1, 0, 0, 1, 0, 1)"
+  }
+ },
+ "short": {
+  "alertTop": 240,
+  "alertBottom": 404,
+  "vh": 420,
+  "activeIsAlert": true
+ }
+}

@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /api/
+Disallow: /ops/
+Disallow: /partner/
+Disallow: /plan-my-trip/
+
+Sitemap: https://unraveledroad.com/sitemap.xml

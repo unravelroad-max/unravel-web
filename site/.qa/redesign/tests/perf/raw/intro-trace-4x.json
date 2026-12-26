@@ -1,0 +1,116 @@
+{
+ "cpu": 4,
+ "frames": 285,
+ "seconds": 4.82,
+ "note": "CDP CPU throttling slows the renderer main thread only; raster and GPU threads run at this machine's full speed",
+ "perFrameMs": {
+  "CrRendererMain | RunTask": {
+   "total": 2999,
+   "perFrame": 10.52,
+   "max": 49.5,
+   "n": 1602
+  },
+  "ThreadPoolForegroundWorker | RasterTask": {
+   "total": 2116,
+   "perFrame": 7.42,
+   "max": 4,
+   "n": 1574
+  },
+  "CrRendererMain | UpdateLayoutTree": {
+   "total": 824,
+   "perFrame": 2.89,
+   "max": 20.8,
+   "n": 285
+  },
+  "CrRendererMain | FunctionCall": {
+   "total": 675,
+   "perFrame": 2.37,
+   "max": 40.5,
+   "n": 596
+  },
+  "CrRendererMain | FireAnimationFrame": {
+   "total": 668,
+   "perFrame": 2.34,
+   "max": 40.5,
+   "n": 570
+  },
+  "CrRendererMain | Layout": {
+   "total": 516,
+   "perFrame": 1.81,
+   "max": 6.3,
+   "n": 285
+  },
+  "CrRendererMain | Paint": {
+   "total": 374,
+   "perFrame": 1.31,
+   "max": 5.1,
+   "n": 571
+  },
+  "CrRendererMain | Layerize": {
+   "total": 214,
+   "perFrame": 0.75,
+   "max": 3.1,
+   "n": 285
+  },
+  "VizCompositorThread | RunTask": {
+   "total": 158,
+   "perFrame": 0.55,
+   "max": 1,
+   "n": 1219
+  },
+  "CrRendererMain | PrePaint": {
+   "total": 150,
+   "perFrame": 0.53,
+   "max": 1.7,
+   "n": 285
+  },
+  "CrRendererMain | Commit": {
+   "total": 98,
+   "perFrame": 0.35,
+   "max": 2.4,
+   "n": 285
+  },
+  "CrRendererMain | ParseHTML": {
+   "total": 97,
+   "perFrame": 0.34,
+   "max": 2,
+   "n": 822
+  },
+  "Compositor | RunTask": {
+   "total": 90,
+   "perFrame": 0.32,
+   "max": 0.6,
+   "n": 3041
+  },
+  "CrRendererMain | MajorGC": {
+   "total": 54,
+   "perFrame": 0.19,
+   "max": 35.6,
+   "n": 2
+  },
+  "CrBrowserMain | RunTask": {
+   "total": 50,
+   "perFrame": 0.18,
+   "max": 1.1,
+   "n": 994
+  },
+  "CrRendererMain | UpdateLayer": {
+   "total": 46,
+   "perFrame": 0.16,
+   "max": 2.3,
+   "n": 829
+  },
+  "CrRendererMain | MinorGC": {
+   "total": 15,
+   "perFrame": 0.05,
+   "max": 3.1,
+   "n": 13
+  },
+  "D-Bus thread | RunTask": {
+   "total": 12,
+   "perFrame": 0.04,
+   "max": 0.3,
+   "n": 800
+  }
+ }
+}

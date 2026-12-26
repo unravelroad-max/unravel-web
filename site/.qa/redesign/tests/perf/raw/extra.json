@@ -1,0 +1,340 @@
+{
+ "skipBeforeHydration": {
+  "atPaint": {
+   "t": 2182,
+   "overlayShown": true,
+   "sceneDrawn": false,
+   "sliding": false,
+   "dialogOpen": false,
+   "elementAtCentre": "div",
+   "pageInert": false
+  },
+  "afterTap": {
+   "t": 2545,
+   "overlayShown": true,
+   "sceneDrawn": false,
+   "sliding": false,
+   "dialogOpen": false,
+   "elementAtCentre": "div",
+   "pageInert": false
+  },
+  "introGoneAtMs": 9024,
+  "skipWorked": false
+ },
+ "scriptsNeverArrive": {
+  "first visit /": {
+   "t": 8017,
+   "overlayShown": true,
+   "sceneDrawn": false,
+   "sliding": false,
+   "dialogOpen": false,
+   "elementAtCentre": "div",
+   "pageInert": false
+  },
+  "first visit /?loader=off": {
+   "t": 8015,
+   "overlayShown": false,
+   "sceneDrawn": false,
+   "sliding": false,
+   "dialogOpen": false,
+   "elementAtCentre": "label",
+   "pageInert": false
+  },
+  "returning visitor /": {
+   "t": 8017,
+   "overlayShown": false,
+   "sceneDrawn": false,
+   "sliding": false,
+   "dialogOpen": false,
+   "elementAtCentre": "label",
+   "pageInert": false
+  }
+ },
+ "loaderOffSlow4g": [
+  {
+   "cpu": 4,
+   "paints": [
+    {
+     "name": "first-paint",
+     "t": 2020
+    },
+    {
+     "name": "first-contentful-paint",
+     "t": 2104
+    }
+   ],
+   "lcp": [
+    {
+     "t": 2104,
+     "size": 28710,
+     "node": "p.mt-3.max-w-[36ch].text-pretty \"Travel, stay, food and activities from y\""
+    }
+   ],
+   "dialogOpenAtMs": 3468,
+   "longtasks": [
+    {
+     "t": 2024,
+     "dur": 64
+    },
+    {
+     "t": 2750,
+     "dur": 51
+    }
+   ],
+   "shifts": [
+    {
+     "t": 2303,
+     "value": 0.00044,
+     "input": true,
+     "sources": [
+      {
+       "node": "label.label.block \"Budget per person, door to door\"",
+       "from": [
+        32,
+        532,
+        326,
+        17
+       ],
+       "to": [
+        32,
+        532,
+        326,
+        17
+       ]
+      },
+      {
+       "node": "span.font-semibold.underline.decoration-[1.5px] \"See them\"",
+       "from": [
+        283,
+        692,
+        75,
+        24
+       ],
+       "to": [
+        291,
+        692,
+        67,
+        24
+       ]
+      }
+     ]
+    },
+    {
+     "t": 2327,
+     "value": 0.01725,
+     "input": true,
+     "sources": [
+      {
+       "node": "div.panel.mt-6.p-4 \"Leaving fromDelhiChandigarhMumbaiBengalu\"",
+       "from": [
+        0,
+        387,
+        390,
+        385
+       ],
+       "to": [
+        0,
+        361,
+        390,
+        385
+       ]
+      },
+      {
+       "node": "div.mt-6.lg:col-start-1.lg:row-start-2 \"Plan on WhatsApp Call me backPlaceholder\"",
+       "from": [
+        16,
+        758,
+        358,
+        86
+       ],
+       "to": [
+        16,
+        732,
+        358,
+        112
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cpu": 6,
+   "paints": [
+    {
+     "name": "first-paint",
+     "t": 1576
+    },
+    {
+     "name": "first-contentful-paint",
+     "t": 1576
+    }
+   ],
+   "lcp": [
+    {
+     "t": 1576,
+     "size": 28710,
+     "node": "p.mt-3.max-w-[36ch].text-pretty \"Travel, stay, food and activities from y\""
+    }
+   ],
+   "dialogOpenAtMs": 3587,
+   "longtasks": [
+    {
+     "t": 1430,
+     "dur": 82
+    },
+    {
+     "t": 2688,
+     "dur": 79
+    },
+    {
+     "t": 3197,
+     "dur": 66
+    }
+   ],
+   "shifts": [
+    {
+     "t": 1922,
+     "value": 0.00019,
+     "input": true,
+     "sources": [
+      {
+       "node": "span.relative.font-display.text-[1.0625rem] \"Corporate\"",
+       "from": [
+        286,
+        76,
+        82,
+        21
+       ],
+       "to": [
+        296,
+        76,
+        60,
+        20
+       ]
+      },
+      {
+       "node": "span \"₹1,00,000\"",
+       "from": [
+        291,
+        659,
+        67,
+        19
+       ],
+       "to": [
+        301,
+        659,
+        57,
+        19
+       ]
+      },
+      {
+       "node": "span.relative.font-display.text-[1.0625rem] \"Couple\"",
+       "from": [
+        210,
+        76,
+        58,
+        21
+       ],
+       "to": [
+        218,
+        76,
+        41,
+        20
+       ]
+      },
+      {
+       "node": "span.relative.font-display.text-[1.0625rem] \"Solo\"",
+       "from": [
+        133,
+        76,
+        37,
+        20
+       ],
+       "to": [
+        139,
+        76,
+        25,
+        20
+       ]
+      }
+     ]
+    },
+    {
+     "t": 2270,
+     "value": 0.00044,
+     "input": false,
+     "sources": [
+      {
+       "node": "label.label.block \"Budget per person, door to door\"",
+       "from": [
+        32,
+        532,
+        326,
+        17
+       ],
+       "to": [
+        32,
+        532,
+        326,
+        17
+       ]
+      },
+      {
+       "node": "span.font-semibold.underline.decoration-[1.5px] \"See them\"",
+       "from": [
+        283,
+        692,
+        75,
+        24
+       ],
+       "to": [
+        291,
+        692,
+        67,
+        24
+       ]
+      }
+     ]
+    },
+    {
+     "t": 2306,
+     "value": 0.01725,
+     "input": false,
+     "sources": [
+      {
+       "node": "div.panel.mt-6.p-4 \"Leaving fromDelhiChandigarhMumbaiBengalu\"",
+       "from": [
+        0,
+        387,
+        390,
+        385
+       ],
+       "to": [
+        0,
+        361,
+        390,
+        385
+       ]
+      },
+      {
+       "node": "div.mt-6.lg:col-start-1.lg:row-start-2 \"Plan on WhatsApp Call me backPlaceholder\"",
+       "from": [
+        16,
+        758,
+        358,
+        86
+       ],
+       "to": [
+        16,
+        732,
+        358,
+        112
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6031 @@
+{
+ "360": {
+  "docH": 6961,
+  "steps": 260,
+  "covered": 174,
+  "rows": [
+   {
+    "y": 0,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "12 trips fitSee them",
+      "area": 1760,
+      "pctOfControl": 14
+     }
+    ]
+   },
+   {
+    "y": 24,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "12 trips fitSee them",
+      "area": 998,
+      "pctOfControl": 8
+     }
+    ]
+   },
+   {
+    "y": 48,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "12 trips fitSee them",
+      "area": 38,
+      "pctOfControl": 0
+     },
+     {
+      "kind": "control",
+      "text": "Plan on WhatsApp",
+      "area": 1291,
+      "pctOfControl": 8
+     }
+    ]
+   },
+   {
+    "y": 72,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Plan on WhatsApp",
+      "area": 2635,
+      "pctOfControl": 15
+     }
+    ]
+   },
+   {
+    "y": 96,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Plan on WhatsApp",
+      "area": 2069,
+      "pctOfControl": 12
+     },
+     {
+      "kind": "control",
+      "text": "Call me back",
+      "area": 395,
+      "pctOfControl": 2
+     }
+    ]
+   },
+   {
+    "y": 120,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Plan on WhatsApp",
+      "area": 725,
+      "pctOfControl": 4
+     },
+     {
+      "kind": "control",
+      "text": "Call me back",
+      "area": 1739,
+      "pctOfControl": 10
+     }
+    ]
+   },
+   {
+    "y": 144,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back",
+      "area": 2912,
+      "pctOfControl": 17
+     }
+    ]
+   },
+   {
+    "y": 168,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back",
+      "area": 1621,
+      "pctOfControl": 10
+     },
+     {
+      "kind": "text",
+      "text": "Placeholder WhatsApp number. T",
+      "area": 743
+     }
+    ]
+   },
+   {
+    "y": 192,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back",
+      "area": 277,
+      "pctOfControl": 2
+     },
+     {
+      "kind": "text",
+      "text": "Placeholder WhatsApp number. T",
+      "area": 900
+     }
+    ]
+   },
+   {
+    "y": 216,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Placeholder WhatsApp number. T",
+      "area": 580
+     }
+    ]
+   },
+   {
+    "y": 480,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "No booking fee. No service fee",
+      "area": 397
+     }
+    ]
+   },
+   {
+    "y": 504,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "No booking fee. No service fee",
+      "area": 665
+     }
+    ]
+   },
+   {
+    "y": 528,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "No booking fee. No service fee",
+      "area": 547
+     }
+    ]
+   },
+   {
+    "y": 648,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Same price as booking direct",
+      "area": 29
+     }
+    ]
+   },
+   {
+    "y": 672,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Same price as booking direct",
+      "area": 29
+     },
+     {
+      "kind": "text",
+      "text": "You pay the hotel, the cab and",
+      "area": 342
+     }
+    ]
+   },
+   {
+    "y": 696,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "You pay the hotel, the cab and",
+      "area": 383
+     }
+    ]
+   },
+   {
+    "y": 720,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "You pay the hotel, the cab and",
+      "area": 202
+     }
+    ]
+   },
+   {
+    "y": 744,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "You pay the hotel, the cab and",
+      "area": 53
+     }
+    ]
+   },
+   {
+    "y": 840,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "We earn 5–10% from partners",
+      "area": 64
+     }
+    ]
+   },
+   {
+    "y": 864,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "We earn 5–10% from partners",
+      "area": 143
+     }
+    ]
+   },
+   {
+    "y": 888,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "We earn 5–10% from partners",
+      "area": 118
+     },
+     {
+      "kind": "text",
+      "text": "Hotels and partners pay us for",
+      "area": 216
+     }
+    ]
+   },
+   {
+    "y": 912,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Hotels and partners pay us for",
+      "area": 216
+     }
+    ]
+   },
+   {
+    "y": 936,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Hotels and partners pay us for",
+      "area": 50
+     }
+    ]
+   },
+   {
+    "y": 960,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Hotels and partners pay us for",
+      "area": 118
+     }
+    ]
+   },
+   {
+    "y": 1104,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "per person",
+      "area": 457
+     }
+    ]
+   },
+   {
+    "y": 1128,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "per person",
+      "area": 649
+     }
+    ]
+   },
+   {
+    "y": 1152,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "per person",
+      "area": 497
+     }
+    ]
+   },
+   {
+    "y": 1320,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", door to door",
+      "area": 426
+     }
+    ]
+   },
+   {
+    "y": 1344,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", door to door",
+      "area": 426
+     }
+    ]
+   },
+   {
+    "y": 1368,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", door to door",
+      "area": 135
+     },
+     {
+      "kind": "text",
+      "text": "₹1,800",
+      "area": 464
+     }
+    ]
+   },
+   {
+    "y": 1392,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹1,800",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹2,400",
+      "area": 144
+     }
+    ]
+   },
+   {
+    "y": 1416,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹1,800",
+      "area": 776
+     },
+     {
+      "kind": "text",
+      "text": "₹2,400",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 1440,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,400",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹1,600",
+      "area": 784
+     }
+    ]
+   },
+   {
+    "y": 1464,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,400",
+      "area": 136
+     },
+     {
+      "kind": "text",
+      "text": "₹1,600",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹2,700",
+      "area": 464
+     }
+    ]
+   },
+   {
+    "y": 1488,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹1,600",
+      "area": 456
+     },
+     {
+      "kind": "text",
+      "text": "₹2,700",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 1512,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,700",
+      "area": 776
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 267
+     }
+    ]
+   },
+   {
+    "y": 1536,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 863
+     }
+    ]
+   },
+   {
+    "y": 1560,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 818
+     },
+     {
+      "kind": "text",
+      "text": "₹632",
+      "area": 737
+     }
+    ]
+   },
+   {
+    "y": 1584,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 150
+     },
+     {
+      "kind": "text",
+      "text": "₹632",
+      "area": 873
+     }
+    ]
+   },
+   {
+    "y": 1608,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Rishikesh b",
+      "area": 176,
+      "pctOfControl": 3
+     },
+     {
+      "kind": "text",
+      "text": "₹632",
+      "area": 440
+     }
+    ]
+   },
+   {
+    "y": 1632,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Rishikesh b",
+      "area": 1136,
+      "pctOfControl": 21
+     }
+    ]
+   },
+   {
+    "y": 1656,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Rishikesh b",
+      "area": 1920,
+      "pctOfControl": 36
+     }
+    ]
+   },
+   {
+    "y": 1680,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Rishikesh b",
+      "area": 1104,
+      "pctOfControl": 20
+     }
+    ]
+   },
+   {
+    "y": 1704,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Rishikesh b",
+      "area": 144,
+      "pctOfControl": 3
+     }
+    ]
+   },
+   {
+    "y": 1776,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Parvati valley cafes, then a n",
+      "area": 200
+     }
+    ]
+   },
+   {
+    "y": 1800,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Parvati valley cafes, then a n",
+      "area": 200
+     }
+    ]
+   },
+   {
+    "y": 1824,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Parvati valley cafes, then a n",
+      "area": 94
+     }
+    ]
+   },
+   {
+    "y": 1920,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹3,200",
+      "area": 281
+     }
+    ]
+   },
+   {
+    "y": 1944,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹3,200",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 1968,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹3,200",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹3,500",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 1992,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹3,500",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹2,500",
+      "area": 601
+     }
+    ]
+   },
+   {
+    "y": 2016,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹3,500",
+      "area": 319
+     },
+     {
+      "kind": "text",
+      "text": "₹2,500",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹2,000",
+      "area": 281
+     }
+    ]
+   },
+   {
+    "y": 2040,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,500",
+      "area": 639
+     },
+     {
+      "kind": "text",
+      "text": "₹2,000",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 2064,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,000",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 140
+     }
+    ]
+   },
+   {
+    "y": 2088,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 807
+     }
+    ]
+   },
+   {
+    "y": 2112,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 863
+     },
+     {
+      "kind": "text",
+      "text": "₹765",
+      "area": 563
+     }
+    ]
+   },
+   {
+    "y": 2136,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 278
+     },
+     {
+      "kind": "text",
+      "text": "₹765",
+      "area": 873
+     }
+    ]
+   },
+   {
+    "y": 2160,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹765",
+      "area": 614
+     }
+    ]
+   },
+   {
+    "y": 2184,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Kasol and K",
+      "area": 953,
+      "pctOfControl": 18
+     }
+    ]
+   },
+   {
+    "y": 2208,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Kasol and K",
+      "area": 1913,
+      "pctOfControl": 35
+     }
+    ]
+   },
+   {
+    "y": 2232,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Kasol and K",
+      "area": 1287,
+      "pctOfControl": 24
+     }
+    ]
+   },
+   {
+    "y": 2256,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Kasol and K",
+      "area": 327,
+      "pctOfControl": 6
+     }
+    ]
+   },
+   {
+    "y": 2328,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Kaza, Key monastery and Chandr",
+      "area": 171
+     }
+    ]
+   },
+   {
+    "y": 2352,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Kaza, Key monastery and Chandr",
+      "area": 234
+     }
+    ]
+   },
+   {
+    "y": 2376,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Kaza, Key monastery and Chandr",
+      "area": 173
+     }
+    ]
+   },
+   {
+    "y": 2472,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹7,000",
+      "area": 98
+     }
+    ]
+   },
+   {
+    "y": 2496,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹7,000",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 2520,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹7,000",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹8,400",
+      "area": 738
+     }
+    ]
+   },
+   {
+    "y": 2544,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹7,000",
+      "area": 183
+     },
+     {
+      "kind": "text",
+      "text": "₹8,400",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹4,200",
+      "area": 418
+     }
+    ]
+   },
+   {
+    "y": 2568,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹8,400",
+      "area": 503
+     },
+     {
+      "kind": "text",
+      "text": "₹4,200",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹4,900",
+      "area": 98
+     }
+    ]
+   },
+   {
+    "y": 2592,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,200",
+      "area": 823
+     },
+     {
+      "kind": "text",
+      "text": "₹4,900",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 2616,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,900",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 2640,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,900",
+      "area": 183
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 680
+     }
+    ]
+   },
+   {
+    "y": 2664,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 863
+     },
+     {
+      "kind": "text",
+      "text": "₹1,743",
+      "area": 410
+     }
+    ]
+   },
+   {
+    "y": 2688,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 405
+     },
+     {
+      "kind": "text",
+      "text": "₹1,743",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 2712,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹1,743",
+      "area": 830
+     }
+    ]
+   },
+   {
+    "y": 2736,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Spiti road ",
+      "area": 770,
+      "pctOfControl": 14
+     }
+    ]
+   },
+   {
+    "y": 2760,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Spiti road ",
+      "area": 1730,
+      "pctOfControl": 32
+     }
+    ]
+   },
+   {
+    "y": 2784,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Spiti road ",
+      "area": 1470,
+      "pctOfControl": 27
+     }
+    ]
+   },
+   {
+    "y": 2808,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Spiti road ",
+      "area": 510,
+      "pctOfControl": 9
+     }
+    ]
+   },
+   {
+    "y": 2880,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Nubra, Pangong and Khardung La",
+      "area": 133
+     }
+    ]
+   },
+   {
+    "y": 2904,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Nubra, Pangong and Khardung La",
+      "area": 287
+     }
+    ]
+   },
+   {
+    "y": 2928,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Nubra, Pangong and Khardung La",
+      "area": 287
+     }
+    ]
+   },
+   {
+    "y": 3048,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹12,000",
+      "area": 874
+     }
+    ]
+   },
+   {
+    "y": 3072,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹12,000",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹18,000",
+      "area": 554
+     }
+    ]
+   },
+   {
+    "y": 3096,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹12,000",
+      "area": 366
+     },
+     {
+      "kind": "text",
+      "text": "₹18,000",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹7,200",
+      "area": 234
+     }
+    ]
+   },
+   {
+    "y": 3120,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹18,000",
+      "area": 686
+     },
+     {
+      "kind": "text",
+      "text": "₹7,200",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3144,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹7,200",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹9,000",
+      "area": 874
+     }
+    ]
+   },
+   {
+    "y": 3168,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹7,200",
+      "area": 46
+     },
+     {
+      "kind": "text",
+      "text": "₹9,000",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3192,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹9,000",
+      "area": 366
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 553
+     }
+    ]
+   },
+   {
+    "y": 3216,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 863
+     },
+     {
+      "kind": "text",
+      "text": "₹3,552",
+      "area": 227
+     }
+    ]
+   },
+   {
+    "y": 3240,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 533
+     },
+     {
+      "kind": "text",
+      "text": "₹3,552",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3264,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹3,552",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3288,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Leh and Lad",
+      "area": 587,
+      "pctOfControl": 11
+     },
+     {
+      "kind": "text",
+      "text": "₹3,552",
+      "area": 53
+     }
+    ]
+   },
+   {
+    "y": 3312,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Leh and Lad",
+      "area": 1547,
+      "pctOfControl": 29
+     }
+    ]
+   },
+   {
+    "y": 3336,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Leh and Lad",
+      "area": 1653,
+      "pctOfControl": 31
+     }
+    ]
+   },
+   {
+    "y": 3360,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Leh and Lad",
+      "area": 693,
+      "pctOfControl": 13
+     }
+    ]
+   },
+   {
+    "y": 3432,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "A haveli room on Lake Pichola,",
+      "area": 60
+     }
+    ]
+   },
+   {
+    "y": 3456,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "A haveli room on Lake Pichola,",
+      "area": 309
+     }
+    ]
+   },
+   {
+    "y": 3480,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "A haveli room on Lake Pichola,",
+      "area": 309
+     }
+    ]
+   },
+   {
+    "y": 3600,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹6,000",
+      "area": 691
+     }
+    ]
+   },
+   {
+    "y": 3624,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹6,000",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹13,500",
+      "area": 371
+     }
+    ]
+   },
+   {
+    "y": 3648,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹6,000",
+      "area": 549
+     },
+     {
+      "kind": "text",
+      "text": "₹13,500",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹4,500",
+      "area": 51
+     }
+    ]
+   },
+   {
+    "y": 3672,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹13,500",
+      "area": 869
+     },
+     {
+      "kind": "text",
+      "text": "₹4,500",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3696,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,500",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹4,000",
+      "area": 691
+     }
+    ]
+   },
+   {
+    "y": 3720,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,500",
+      "area": 229
+     },
+     {
+      "kind": "text",
+      "text": "₹4,000",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3744,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,000",
+      "area": 549
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 425
+     }
+    ]
+   },
+   {
+    "y": 3768,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 863
+     },
+     {
+      "kind": "text",
+      "text": "₹2,105",
+      "area": 44
+     }
+    ]
+   },
+   {
+    "y": 3792,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 660
+     },
+     {
+      "kind": "text",
+      "text": "₹2,105",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3816,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,105",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3840,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Udaipur lak",
+      "area": 404,
+      "pctOfControl": 7
+     },
+     {
+      "kind": "text",
+      "text": "₹2,105",
+      "area": 236
+     }
+    ]
+   },
+   {
+    "y": 3864,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Udaipur lak",
+      "area": 1364,
+      "pctOfControl": 25
+     }
+    ]
+   },
+   {
+    "y": 3888,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Udaipur lak",
+      "area": 1836,
+      "pctOfControl": 34
+     }
+    ]
+   },
+   {
+    "y": 3912,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Udaipur lak",
+      "area": 876,
+      "pctOfControl": 16
+     }
+    ]
+   },
+   {
+    "y": 4008,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "A wooden cottage above Old Man",
+      "area": 650
+     }
+    ]
+   },
+   {
+    "y": 4032,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "A wooden cottage above Old Man",
+      "area": 650
+     }
+    ]
+   },
+   {
+    "y": 4056,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "A wooden cottage above Old Man",
+      "area": 88
+     }
+    ]
+   },
+   {
+    "y": 4152,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹5,500",
+      "area": 508
+     }
+    ]
+   },
+   {
+    "y": 4176,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹5,500",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹12,500",
+      "area": 188
+     }
+    ]
+   },
+   {
+    "y": 4200,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹5,500",
+      "area": 732
+     },
+     {
+      "kind": "text",
+      "text": "₹12,500",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 4224,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹12,500",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹5,000",
+      "area": 828
+     }
+    ]
+   },
+   {
+    "y": 4248,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹12,500",
+      "area": 92
+     },
+     {
+      "kind": "text",
+      "text": "₹5,000",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹4,500",
+      "area": 508
+     }
+    ]
+   },
+   {
+    "y": 4272,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹5,000",
+      "area": 412
+     },
+     {
+      "kind": "text",
+      "text": "₹4,500",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 4296,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,500",
+      "area": 732
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 298
+     }
+    ]
+   },
+   {
+    "y": 4320,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 863
+     }
+    ]
+   },
+   {
+    "y": 4344,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 787
+     },
+     {
+      "kind": "text",
+      "text": "₹2,060",
+      "area": 821
+     }
+    ]
+   },
+   {
+    "y": 4368,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 120
+     },
+     {
+      "kind": "text",
+      "text": "₹2,060",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 4392,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Manali snow",
+      "area": 221,
+      "pctOfControl": 4
+     },
+     {
+      "kind": "text",
+      "text": "₹2,060",
+      "area": 419
+     }
+    ]
+   },
+   {
+    "y": 4416,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Manali snow",
+      "area": 1181,
+      "pctOfControl": 22
+     }
+    ]
+   },
+   {
+    "y": 4440,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Manali snow",
+      "area": 1920,
+      "pctOfControl": 36
+     }
+    ]
+   },
+   {
+    "y": 4464,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Manali snow",
+      "area": 1059,
+      "pctOfControl": 20
+     }
+    ]
+   },
+   {
+    "y": 4488,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Manali snow",
+      "area": 99,
+      "pctOfControl": 2
+     },
+     {
+      "kind": "control",
+      "text": "Show all 12 trips",
+      "area": 1205,
+      "pctOfControl": 8
+     }
+    ]
+   },
+   {
+    "y": 4512,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Show all 12 trips",
+      "area": 2549,
+      "pctOfControl": 16
+     }
+    ]
+   },
+   {
+    "y": 4536,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Show all 12 trips",
+      "area": 1931,
+      "pctOfControl": 12
+     }
+    ]
+   },
+   {
+    "y": 4560,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Show all 12 trips",
+      "area": 587,
+      "pctOfControl": 4
+     }
+    ]
+   },
+   {
+    "y": 4656,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Sharing a stay only if you cho",
+      "area": 199
+     }
+    ]
+   },
+   {
+    "y": 4680,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Sharing a stay only if you cho",
+      "area": 922
+     }
+    ]
+   },
+   {
+    "y": 4704,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Sharing a stay only if you cho",
+      "area": 922
+     }
+    ]
+   },
+   {
+    "y": 4848,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Delhi to ",
+      "area": 152,
+      "pctOfControl": 1
+     }
+    ]
+   },
+   {
+    "y": 4872,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Delhi to ",
+      "area": 1496,
+      "pctOfControl": 10
+     }
+    ]
+   },
+   {
+    "y": 4896,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Delhi to ",
+      "area": 2688,
+      "pctOfControl": 17
+     }
+    ]
+   },
+   {
+    "y": 4920,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Delhi to ",
+      "area": 1640,
+      "pctOfControl": 10
+     }
+    ]
+   },
+   {
+    "y": 4944,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Delhi to ",
+      "area": 296,
+      "pctOfControl": 2
+     }
+    ]
+   },
+   {
+    "y": 5040,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Shimla to",
+      "area": 354,
+      "pctOfControl": 2
+     }
+    ]
+   },
+   {
+    "y": 5064,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Shimla to",
+      "area": 1698,
+      "pctOfControl": 11
+     }
+    ]
+   },
+   {
+    "y": 5088,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Shimla to",
+      "area": 2688,
+      "pctOfControl": 17
+     }
+    ]
+   },
+   {
+    "y": 5112,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Shimla to",
+      "area": 1438,
+      "pctOfControl": 9
+     }
+    ]
+   },
+   {
+    "y": 5136,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Shimla to",
+      "area": 94,
+      "pctOfControl": 1
+     }
+    ]
+   },
+   {
+    "y": 5232,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Leh, Nubr",
+      "area": 557,
+      "pctOfControl": 4
+     }
+    ]
+   },
+   {
+    "y": 5256,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Leh, Nubr",
+      "area": 1901,
+      "pctOfControl": 12
+     }
+    ]
+   },
+   {
+    "y": 5280,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Leh, Nubr",
+      "area": 2580,
+      "pctOfControl": 16
+     }
+    ]
+   },
+   {
+    "y": 5304,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Leh, Nubr",
+      "area": 1236,
+      "pctOfControl": 8
+     }
+    ]
+   },
+   {
+    "y": 5328,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Sample routes for now. Ask us ",
+      "area": 815
+     }
+    ]
+   },
+   {
+    "y": 5352,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Sample routes for now. Ask us ",
+      "area": 815
+     }
+    ]
+   },
+   {
+    "y": 5376,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Sample routes for now. Ask us ",
+      "area": 291
+     }
+    ]
+   },
+   {
+    "y": 5520,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", a company in our own group.",
+      "area": 249
+     }
+    ]
+   },
+   {
+    "y": 5544,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", a company in our own group.",
+      "area": 297
+     }
+    ]
+   },
+   {
+    "y": 5568,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", a company in our own group.",
+      "area": 172
+     }
+    ]
+   },
+   {
+    "y": 5640,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Aadhaar and phone are checked ",
+      "area": 174
+     }
+    ]
+   },
+   {
+    "y": 5664,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Aadhaar and phone are checked ",
+      "area": 926
+     }
+    ]
+   },
+   {
+    "y": 5688,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Aadhaar and phone are checked ",
+      "area": 926
+     }
+    ]
+   },
+   {
+    "y": 5712,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Aadhaar and phone are checked ",
+      "area": 753
+     }
+    ]
+   },
+   {
+    "y": 5808,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "People on our team build every",
+      "area": 617
+     }
+    ]
+   },
+   {
+    "y": 5832,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "People on our team build every",
+      "area": 773
+     }
+    ]
+   },
+   {
+    "y": 5856,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "People on our team build every",
+      "area": 481
+     }
+    ]
+   },
+   {
+    "y": 5976,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ". Prices are the same as booki",
+      "area": 63
+     }
+    ]
+   },
+   {
+    "y": 6000,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ". Prices are the same as booki",
+      "area": 1022
+     }
+    ]
+   },
+   {
+    "y": 6024,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ". Prices are the same as booki",
+      "area": 1022
+     }
+    ]
+   },
+   {
+    "y": 6048,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ". Prices are the same as booki",
+      "area": 98
+     }
+    ]
+   },
+   {
+    "y": 6072,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ". Prices are the same as booki",
+      "area": 65
+     }
+    ]
+   },
+   {
+    "y": 6120,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Why trust us",
+      "area": 10,
+      "pctOfControl": 0
+     }
+    ]
+   },
+   {
+    "y": 6144,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Why trust us",
+      "area": 19,
+      "pctOfControl": 0
+     }
+    ]
+   },
+   {
+    "y": 6168,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Why trust us",
+      "area": 13,
+      "pctOfControl": 0
+     }
+    ]
+   },
+   {
+    "y": 6192,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Why trust us",
+      "area": 2,
+      "pctOfControl": 0
+     }
+    ]
+   }
+  ]
+ },
+ "390": {
+  "docH": 6689,
+  "steps": 244,
+  "covered": 169,
+  "rows": [
+   {
+    "y": 0,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Plan on WhatsApp",
+      "area": 669,
+      "pctOfControl": 4
+     },
+     {
+      "kind": "control",
+      "text": "Call me back",
+      "area": 1795,
+      "pctOfControl": 10
+     }
+    ]
+   },
+   {
+    "y": 24,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back",
+      "area": 2909,
+      "pctOfControl": 16
+     }
+    ]
+   },
+   {
+    "y": 48,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back",
+      "area": 1565,
+      "pctOfControl": 8
+     },
+     {
+      "kind": "text",
+      "text": "Placeholder WhatsApp number. T",
+      "area": 726
+     }
+    ]
+   },
+   {
+    "y": 72,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back",
+      "area": 221,
+      "pctOfControl": 1
+     },
+     {
+      "kind": "text",
+      "text": "Placeholder WhatsApp number. T",
+      "area": 821
+     }
+    ]
+   },
+   {
+    "y": 96,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Placeholder WhatsApp number. T",
+      "area": 481
+     }
+    ]
+   },
+   {
+    "y": 120,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Partners pay us. You never do.",
+      "area": 748
+     }
+    ]
+   },
+   {
+    "y": 144,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Partners pay us. You never do.",
+      "area": 1888
+     }
+    ]
+   },
+   {
+    "y": 168,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Partners pay us. You never do.",
+      "area": 1538
+     }
+    ]
+   },
+   {
+    "y": 192,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Partners pay us. You never do.",
+      "area": 345
+     }
+    ]
+   },
+   {
+    "y": 312,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "No booking fee. No service fee",
+      "area": 89
+     }
+    ]
+   },
+   {
+    "y": 336,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "No booking fee. No service fee",
+      "area": 95
+     }
+    ]
+   },
+   {
+    "y": 360,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "No booking fee. No service fee",
+      "area": 45
+     }
+    ]
+   },
+   {
+    "y": 504,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "You pay the hotel, the cab and",
+      "area": 496
+     }
+    ]
+   },
+   {
+    "y": 528,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "You pay the hotel, the cab and",
+      "area": 496
+     }
+    ]
+   },
+   {
+    "y": 552,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "You pay the hotel, the cab and",
+      "area": 90
+     }
+    ]
+   },
+   {
+    "y": 672,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Hotels and partners pay us for",
+      "area": 185
+     }
+    ]
+   },
+   {
+    "y": 696,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Hotels and partners pay us for",
+      "area": 679
+     }
+    ]
+   },
+   {
+    "y": 720,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Hotels and partners pay us for",
+      "area": 679
+     }
+    ]
+   },
+   {
+    "y": 744,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Hotels and partners pay us for",
+      "area": 58
+     }
+    ]
+   },
+   {
+    "y": 888,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "per person",
+      "area": 139
+     }
+    ]
+   },
+   {
+    "y": 912,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "per person",
+      "area": 139
+     }
+    ]
+   },
+   {
+    "y": 936,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "per person",
+      "area": 52
+     }
+    ]
+   },
+   {
+    "y": 1008,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Riverside hostel, a rafting da",
+      "area": 203
+     }
+    ]
+   },
+   {
+    "y": 1032,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Riverside hostel, a rafting da",
+      "area": 422
+     }
+    ]
+   },
+   {
+    "y": 1056,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Riverside hostel, a rafting da",
+      "area": 417
+     }
+    ]
+   },
+   {
+    "y": 1128,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹1,800",
+      "area": 568
+     }
+    ]
+   },
+   {
+    "y": 1152,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹1,800",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹2,400",
+      "area": 248
+     }
+    ]
+   },
+   {
+    "y": 1176,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹1,800",
+      "area": 673
+     },
+     {
+      "kind": "text",
+      "text": "₹2,400",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 1200,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,400",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹1,600",
+      "area": 888
+     }
+    ]
+   },
+   {
+    "y": 1224,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,400",
+      "area": 33
+     },
+     {
+      "kind": "text",
+      "text": "₹1,600",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹2,700",
+      "area": 568
+     }
+    ]
+   },
+   {
+    "y": 1248,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹1,600",
+      "area": 353
+     },
+     {
+      "kind": "text",
+      "text": "₹2,700",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 1272,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,700",
+      "area": 673
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 339
+     }
+    ]
+   },
+   {
+    "y": 1296,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 863
+     }
+    ]
+   },
+   {
+    "y": 1320,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 746
+     },
+     {
+      "kind": "text",
+      "text": "₹632",
+      "area": 835
+     }
+    ]
+   },
+   {
+    "y": 1344,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 78
+     },
+     {
+      "kind": "text",
+      "text": "₹632",
+      "area": 873
+     }
+    ]
+   },
+   {
+    "y": 1368,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Rishikesh b",
+      "area": 280,
+      "pctOfControl": 5
+     },
+     {
+      "kind": "text",
+      "text": "₹632",
+      "area": 342
+     }
+    ]
+   },
+   {
+    "y": 1392,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Rishikesh b",
+      "area": 1240,
+      "pctOfControl": 22
+     }
+    ]
+   },
+   {
+    "y": 1416,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Rishikesh b",
+      "area": 1920,
+      "pctOfControl": 33
+     }
+    ]
+   },
+   {
+    "y": 1440,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Rishikesh b",
+      "area": 1000,
+      "pctOfControl": 17
+     }
+    ]
+   },
+   {
+    "y": 1464,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Rishikesh b",
+      "area": 40,
+      "pctOfControl": 1
+     }
+    ]
+   },
+   {
+    "y": 1608,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", door to door",
+      "area": 244
+     }
+    ]
+   },
+   {
+    "y": 1632,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", door to door",
+      "area": 305
+     }
+    ]
+   },
+   {
+    "y": 1656,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", door to door",
+      "area": 204
+     },
+     {
+      "kind": "text",
+      "text": "₹3,200",
+      "area": 224
+     }
+    ]
+   },
+   {
+    "y": 1680,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹3,200",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 1704,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹3,200",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹3,500",
+      "area": 864
+     }
+    ]
+   },
+   {
+    "y": 1728,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹3,200",
+      "area": 56
+     },
+     {
+      "kind": "text",
+      "text": "₹3,500",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹2,500",
+      "area": 544
+     }
+    ]
+   },
+   {
+    "y": 1752,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹3,500",
+      "area": 376
+     },
+     {
+      "kind": "text",
+      "text": "₹2,500",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹2,000",
+      "area": 224
+     }
+    ]
+   },
+   {
+    "y": 1776,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,500",
+      "area": 696
+     },
+     {
+      "kind": "text",
+      "text": "₹2,000",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 1800,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,000",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 100
+     }
+    ]
+   },
+   {
+    "y": 1824,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,000",
+      "area": 56
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 768
+     }
+    ]
+   },
+   {
+    "y": 1848,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 863
+     },
+     {
+      "kind": "text",
+      "text": "₹765",
+      "area": 509
+     }
+    ]
+   },
+   {
+    "y": 1872,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 317
+     },
+     {
+      "kind": "text",
+      "text": "₹765",
+      "area": 873
+     }
+    ]
+   },
+   {
+    "y": 1896,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹765",
+      "area": 667
+     }
+    ]
+   },
+   {
+    "y": 1920,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Kasol and K",
+      "area": 897,
+      "pctOfControl": 16
+     }
+    ]
+   },
+   {
+    "y": 1944,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Kasol and K",
+      "area": 1857,
+      "pctOfControl": 32
+     }
+    ]
+   },
+   {
+    "y": 1968,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Kasol and K",
+      "area": 1343,
+      "pctOfControl": 23
+     }
+    ]
+   },
+   {
+    "y": 1992,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Kasol and K",
+      "area": 383,
+      "pctOfControl": 7
+     }
+    ]
+   },
+   {
+    "y": 2136,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", door to door",
+      "area": 90
+     }
+    ]
+   },
+   {
+    "y": 2160,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", door to door",
+      "area": 305
+     }
+    ]
+   },
+   {
+    "y": 2184,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", door to door",
+      "area": 305
+     }
+    ]
+   },
+   {
+    "y": 2208,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹7,000",
+      "area": 841
+     }
+    ]
+   },
+   {
+    "y": 2232,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹7,000",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹8,400",
+      "area": 521
+     }
+    ]
+   },
+   {
+    "y": 2256,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹7,000",
+      "area": 399
+     },
+     {
+      "kind": "text",
+      "text": "₹8,400",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹4,200",
+      "area": 201
+     }
+    ]
+   },
+   {
+    "y": 2280,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹8,400",
+      "area": 719
+     },
+     {
+      "kind": "text",
+      "text": "₹4,200",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 2304,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,200",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹4,900",
+      "area": 841
+     }
+    ]
+   },
+   {
+    "y": 2328,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,200",
+      "area": 79
+     },
+     {
+      "kind": "text",
+      "text": "₹4,900",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 2352,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,900",
+      "area": 399
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 530
+     }
+    ]
+   },
+   {
+    "y": 2376,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 863
+     },
+     {
+      "kind": "text",
+      "text": "₹1,743",
+      "area": 194
+     }
+    ]
+   },
+   {
+    "y": 2400,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 556
+     },
+     {
+      "kind": "text",
+      "text": "₹1,743",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 2424,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹1,743",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 2448,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Spiti road ",
+      "area": 554,
+      "pctOfControl": 10
+     },
+     {
+      "kind": "text",
+      "text": "₹1,743",
+      "area": 86
+     }
+    ]
+   },
+   {
+    "y": 2472,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Spiti road ",
+      "area": 1514,
+      "pctOfControl": 26
+     }
+    ]
+   },
+   {
+    "y": 2496,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Spiti road ",
+      "area": 1686,
+      "pctOfControl": 29
+     }
+    ]
+   },
+   {
+    "y": 2520,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Spiti road ",
+      "area": 726,
+      "pctOfControl": 13
+     }
+    ]
+   },
+   {
+    "y": 2592,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Nubra, Pangong and Khardung La",
+      "area": 50
+     }
+    ]
+   },
+   {
+    "y": 2616,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Nubra, Pangong and Khardung La",
+      "area": 345
+     }
+    ]
+   },
+   {
+    "y": 2640,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Nubra, Pangong and Khardung La",
+      "area": 345
+     }
+    ]
+   },
+   {
+    "y": 2688,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", door to door",
+      "area": 305
+     }
+    ]
+   },
+   {
+    "y": 2712,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", door to door",
+      "area": 305
+     }
+    ]
+   },
+   {
+    "y": 2736,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", door to door",
+      "area": 82
+     },
+     {
+      "kind": "text",
+      "text": "₹12,000",
+      "area": 498
+     }
+    ]
+   },
+   {
+    "y": 2760,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹12,000",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹18,000",
+      "area": 178
+     }
+    ]
+   },
+   {
+    "y": 2784,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹12,000",
+      "area": 742
+     },
+     {
+      "kind": "text",
+      "text": "₹18,000",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 2808,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹18,000",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹7,200",
+      "area": 818
+     }
+    ]
+   },
+   {
+    "y": 2832,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹18,000",
+      "area": 102
+     },
+     {
+      "kind": "text",
+      "text": "₹7,200",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹9,000",
+      "area": 498
+     }
+    ]
+   },
+   {
+    "y": 2856,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹7,200",
+      "area": 422
+     },
+     {
+      "kind": "text",
+      "text": "₹9,000",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 2880,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹9,000",
+      "area": 742
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 291
+     }
+    ]
+   },
+   {
+    "y": 2904,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 863
+     }
+    ]
+   },
+   {
+    "y": 2928,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 794
+     },
+     {
+      "kind": "text",
+      "text": "₹3,552",
+      "area": 811
+     }
+    ]
+   },
+   {
+    "y": 2952,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 127
+     },
+     {
+      "kind": "text",
+      "text": "₹3,552",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 2976,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Leh and Lad",
+      "area": 211,
+      "pctOfControl": 4
+     },
+     {
+      "kind": "text",
+      "text": "₹3,552",
+      "area": 429
+     }
+    ]
+   },
+   {
+    "y": 3000,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Leh and Lad",
+      "area": 1171,
+      "pctOfControl": 20
+     }
+    ]
+   },
+   {
+    "y": 3024,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Leh and Lad",
+      "area": 1920,
+      "pctOfControl": 33
+     }
+    ]
+   },
+   {
+    "y": 3048,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Leh and Lad",
+      "area": 1069,
+      "pctOfControl": 19
+     }
+    ]
+   },
+   {
+    "y": 3072,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Leh and Lad",
+      "area": 109,
+      "pctOfControl": 2
+     }
+    ]
+   },
+   {
+    "y": 3216,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", door to door",
+      "area": 213
+     }
+    ]
+   },
+   {
+    "y": 3240,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", door to door",
+      "area": 305
+     }
+    ]
+   },
+   {
+    "y": 3264,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", door to door",
+      "area": 235
+     },
+     {
+      "kind": "text",
+      "text": "₹6,000",
+      "area": 155
+     }
+    ]
+   },
+   {
+    "y": 3288,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹6,000",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3312,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹6,000",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹13,500",
+      "area": 795
+     }
+    ]
+   },
+   {
+    "y": 3336,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹6,000",
+      "area": 125
+     },
+     {
+      "kind": "text",
+      "text": "₹13,500",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹4,500",
+      "area": 475
+     }
+    ]
+   },
+   {
+    "y": 3360,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹13,500",
+      "area": 445
+     },
+     {
+      "kind": "text",
+      "text": "₹4,500",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹4,000",
+      "area": 155
+     }
+    ]
+   },
+   {
+    "y": 3384,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,500",
+      "area": 765
+     },
+     {
+      "kind": "text",
+      "text": "₹4,000",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3408,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,000",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 52
+     }
+    ]
+   },
+   {
+    "y": 3432,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,000",
+      "area": 125
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 720
+     }
+    ]
+   },
+   {
+    "y": 3456,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 863
+     },
+     {
+      "kind": "text",
+      "text": "₹2,105",
+      "area": 468
+     }
+    ]
+   },
+   {
+    "y": 3480,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 365
+     },
+     {
+      "kind": "text",
+      "text": "₹2,105",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3504,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,105",
+      "area": 773
+     }
+    ]
+   },
+   {
+    "y": 3528,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Udaipur lak",
+      "area": 828,
+      "pctOfControl": 14
+     }
+    ]
+   },
+   {
+    "y": 3552,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Udaipur lak",
+      "area": 1788,
+      "pctOfControl": 31
+     }
+    ]
+   },
+   {
+    "y": 3576,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Udaipur lak",
+      "area": 1413,
+      "pctOfControl": 25
+     }
+    ]
+   },
+   {
+    "y": 3600,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Udaipur lak",
+      "area": 453,
+      "pctOfControl": 8
+     }
+    ]
+   },
+   {
+    "y": 3672,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "A wooden cottage above Old Man",
+      "area": 299
+     }
+    ]
+   },
+   {
+    "y": 3696,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "A wooden cottage above Old Man",
+      "area": 547
+     }
+    ]
+   },
+   {
+    "y": 3720,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "A wooden cottage above Old Man",
+      "area": 505
+     }
+    ]
+   },
+   {
+    "y": 3744,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", door to door",
+      "area": 59
+     }
+    ]
+   },
+   {
+    "y": 3768,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", door to door",
+      "area": 305
+     }
+    ]
+   },
+   {
+    "y": 3792,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", door to door",
+      "area": 305
+     }
+    ]
+   },
+   {
+    "y": 3816,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹5,500",
+      "area": 772
+     }
+    ]
+   },
+   {
+    "y": 3840,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹5,500",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹12,500",
+      "area": 452
+     }
+    ]
+   },
+   {
+    "y": 3864,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹5,500",
+      "area": 468
+     },
+     {
+      "kind": "text",
+      "text": "₹12,500",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹5,000",
+      "area": 132
+     }
+    ]
+   },
+   {
+    "y": 3888,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹12,500",
+      "area": 788
+     },
+     {
+      "kind": "text",
+      "text": "₹5,000",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3912,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹5,000",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹4,500",
+      "area": 772
+     }
+    ]
+   },
+   {
+    "y": 3936,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹5,000",
+      "area": 148
+     },
+     {
+      "kind": "text",
+      "text": "₹4,500",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3960,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,500",
+      "area": 468
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 481
+     }
+    ]
+   },
+   {
+    "y": 3984,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 863
+     },
+     {
+      "kind": "text",
+      "text": "₹2,060",
+      "area": 124
+     }
+    ]
+   },
+   {
+    "y": 4008,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 604
+     },
+     {
+      "kind": "text",
+      "text": "₹2,060",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 4032,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,060",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 4056,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Manali snow",
+      "area": 484,
+      "pctOfControl": 8
+     },
+     {
+      "kind": "text",
+      "text": "₹2,060",
+      "area": 156
+     }
+    ]
+   },
+   {
+    "y": 4080,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Manali snow",
+      "area": 1444,
+      "pctOfControl": 25
+     }
+    ]
+   },
+   {
+    "y": 4104,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Manali snow",
+      "area": 1756,
+      "pctOfControl": 31
+     }
+    ]
+   },
+   {
+    "y": 4128,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Manali snow",
+      "area": 796,
+      "pctOfControl": 14
+     },
+     {
+      "kind": "control",
+      "text": "Show all 12 trips",
+      "area": 230,
+      "pctOfControl": 1
+     }
+    ]
+   },
+   {
+    "y": 4152,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Show all 12 trips",
+      "area": 1574,
+      "pctOfControl": 9
+     }
+    ]
+   },
+   {
+    "y": 4176,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Show all 12 trips",
+      "area": 2688,
+      "pctOfControl": 16
+     }
+    ]
+   },
+   {
+    "y": 4200,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Show all 12 trips",
+      "area": 1562,
+      "pctOfControl": 9
+     }
+    ]
+   },
+   {
+    "y": 4224,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Show all 12 trips",
+      "area": 218,
+      "pctOfControl": 1
+     }
+    ]
+   },
+   {
+    "y": 4248,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Meet travellers on your route",
+      "area": 740
+     }
+    ]
+   },
+   {
+    "y": 4272,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Meet travellers on your route",
+      "area": 1217
+     }
+    ]
+   },
+   {
+    "y": 4296,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Meet travellers on your route",
+      "area": 733
+     },
+     {
+      "kind": "text",
+      "text": "Sharing a stay only if you cho",
+      "area": 351
+     }
+    ]
+   },
+   {
+    "y": 4320,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Sharing a stay only if you cho",
+      "area": 351
+     }
+    ]
+   },
+   {
+    "y": 4344,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Sharing a stay only if you cho",
+      "area": 131
+     }
+    ]
+   },
+   {
+    "y": 4488,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Delhi to ",
+      "area": 1043,
+      "pctOfControl": 6
+     }
+    ]
+   },
+   {
+    "y": 4512,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Delhi to ",
+      "area": 2387,
+      "pctOfControl": 14
+     }
+    ]
+   },
+   {
+    "y": 4536,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Delhi to ",
+      "area": 2093,
+      "pctOfControl": 12
+     }
+    ]
+   },
+   {
+    "y": 4560,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Delhi to ",
+      "area": 749,
+      "pctOfControl": 4
+     }
+    ]
+   },
+   {
+    "y": 4680,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Shimla to",
+      "area": 1245,
+      "pctOfControl": 7
+     }
+    ]
+   },
+   {
+    "y": 4704,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Shimla to",
+      "area": 2589,
+      "pctOfControl": 15
+     }
+    ]
+   },
+   {
+    "y": 4728,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Shimla to",
+      "area": 1891,
+      "pctOfControl": 11
+     }
+    ]
+   },
+   {
+    "y": 4752,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Shimla to",
+      "area": 547,
+      "pctOfControl": 3
+     }
+    ]
+   },
+   {
+    "y": 4848,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Leh, Nubr",
+      "area": 103,
+      "pctOfControl": 1
+     }
+    ]
+   },
+   {
+    "y": 4872,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Leh, Nubr",
+      "area": 1447,
+      "pctOfControl": 8
+     }
+    ]
+   },
+   {
+    "y": 4896,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Leh, Nubr",
+      "area": 2688,
+      "pctOfControl": 16
+     }
+    ]
+   },
+   {
+    "y": 4920,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Leh, Nubr",
+      "area": 1689,
+      "pctOfControl": 10
+     }
+    ]
+   },
+   {
+    "y": 4944,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Leh, Nubr",
+      "area": 345,
+      "pctOfControl": 2
+     },
+     {
+      "kind": "text",
+      "text": "Sample routes for now. Ask us ",
+      "area": 195
+     }
+    ]
+   },
+   {
+    "y": 4968,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Sample routes for now. Ask us ",
+      "area": 305
+     }
+    ]
+   },
+   {
+    "y": 4992,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Sample routes for now. Ask us ",
+      "area": 254
+     }
+    ]
+   },
+   {
+    "y": 5136,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", a company in our own group.",
+      "area": 437
+     }
+    ]
+   },
+   {
+    "y": 5160,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", a company in our own group.",
+      "area": 1057
+     }
+    ]
+   },
+   {
+    "y": 5184,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", a company in our own group.",
+      "area": 1057
+     }
+    ]
+   },
+   {
+    "y": 5280,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Aadhaar and phone are checked ",
+      "area": 356
+     }
+    ]
+   },
+   {
+    "y": 5304,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Aadhaar and phone are checked ",
+      "area": 356
+     }
+    ]
+   },
+   {
+    "y": 5328,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Aadhaar and phone are checked ",
+      "area": 141
+     }
+    ]
+   },
+   {
+    "y": 5352,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Aadhaar and phone are checked ",
+      "area": 203
+     }
+    ]
+   },
+   {
+    "y": 5424,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "People on our team build every",
+      "area": 325
+     }
+    ]
+   },
+   {
+    "y": 5448,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "People on our team build every",
+      "area": 872
+     }
+    ]
+   },
+   {
+    "y": 5472,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "People on our team build every",
+      "area": 872
+     }
+    ]
+   },
+   {
+    "y": 5616,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ". Prices are the same as booki",
+      "area": 406
+     }
+    ]
+   },
+   {
+    "y": 5640,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ". Prices are the same as booki",
+      "area": 452
+     }
+    ]
+   },
+   {
+    "y": 5664,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ". Prices are the same as booki",
+      "area": 236
+     }
+    ]
+   },
+   {
+    "y": 5688,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ". Prices are the same as booki",
+      "area": 427
+     }
+    ]
+   }
+  ]
+ },
+ "412": {
+  "docH": 6676,
+  "steps": 241,
+  "covered": 147,
+  "rows": [
+   {
+    "y": 0,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back",
+      "area": 639,
+      "pctOfControl": 3
+     },
+     {
+      "kind": "text",
+      "text": "Placeholder WhatsApp number. T",
+      "area": 447
+     }
+    ]
+   },
+   {
+    "y": 24,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Placeholder WhatsApp number. T",
+      "area": 447
+     }
+    ]
+   },
+   {
+    "y": 48,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Partners pay us. You never do.",
+      "area": 210
+     }
+    ]
+   },
+   {
+    "y": 72,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Partners pay us. You never do.",
+      "area": 875
+     }
+    ]
+   },
+   {
+    "y": 96,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Partners pay us. You never do.",
+      "area": 1052
+     }
+    ]
+   },
+   {
+    "y": 120,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Partners pay us. You never do.",
+      "area": 399
+     }
+    ]
+   },
+   {
+    "y": 240,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "No booking fee. No service fee",
+      "area": 305
+     }
+    ]
+   },
+   {
+    "y": 264,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "No booking fee. No service fee",
+      "area": 553
+     }
+    ]
+   },
+   {
+    "y": 288,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "No booking fee. No service fee",
+      "area": 480
+     }
+    ]
+   },
+   {
+    "y": 432,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "You pay the hotel, the cab and",
+      "area": 66
+     }
+    ]
+   },
+   {
+    "y": 456,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "You pay the hotel, the cab and",
+      "area": 78
+     }
+    ]
+   },
+   {
+    "y": 480,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "You pay the hotel, the cab and",
+      "area": 45
+     }
+    ]
+   },
+   {
+    "y": 624,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Hotels and partners pay us for",
+      "area": 261
+     }
+    ]
+   },
+   {
+    "y": 648,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Hotels and partners pay us for",
+      "area": 261
+     }
+    ]
+   },
+   {
+    "y": 672,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Hotels and partners pay us for",
+      "area": 73
+     }
+    ]
+   },
+   {
+    "y": 960,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Riverside hostel, a rafting da",
+      "area": 48
+     }
+    ]
+   },
+   {
+    "y": 984,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Riverside hostel, a rafting da",
+      "area": 48
+     }
+    ]
+   },
+   {
+    "y": 1056,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹1,800",
+      "area": 269
+     }
+    ]
+   },
+   {
+    "y": 1080,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹1,800",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 1104,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹1,800",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹2,400",
+      "area": 909
+     }
+    ]
+   },
+   {
+    "y": 1128,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,400",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹1,600",
+      "area": 589
+     }
+    ]
+   },
+   {
+    "y": 1152,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,400",
+      "area": 331
+     },
+     {
+      "kind": "text",
+      "text": "₹1,600",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹2,700",
+      "area": 269
+     }
+    ]
+   },
+   {
+    "y": 1176,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹1,600",
+      "area": 651
+     },
+     {
+      "kind": "text",
+      "text": "₹2,700",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 1200,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,700",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 132
+     }
+    ]
+   },
+   {
+    "y": 1224,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 800
+     }
+    ]
+   },
+   {
+    "y": 1248,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 863
+     },
+     {
+      "kind": "text",
+      "text": "₹632",
+      "area": 552
+     }
+    ]
+   },
+   {
+    "y": 1272,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 286
+     },
+     {
+      "kind": "text",
+      "text": "₹632",
+      "area": 873
+     }
+    ]
+   },
+   {
+    "y": 1296,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹632",
+      "area": 624
+     }
+    ]
+   },
+   {
+    "y": 1320,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Rishikesh b",
+      "area": 942,
+      "pctOfControl": 16
+     }
+    ]
+   },
+   {
+    "y": 1344,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Rishikesh b",
+      "area": 1902,
+      "pctOfControl": 32
+     }
+    ]
+   },
+   {
+    "y": 1368,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Rishikesh b",
+      "area": 1298,
+      "pctOfControl": 22
+     }
+    ]
+   },
+   {
+    "y": 1392,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Rishikesh b",
+      "area": 338,
+      "pctOfControl": 6
+     }
+    ]
+   },
+   {
+    "y": 1464,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Parvati valley cafes, then a n",
+      "area": 334
+     }
+    ]
+   },
+   {
+    "y": 1488,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Parvati valley cafes, then a n",
+      "area": 467
+     }
+    ]
+   },
+   {
+    "y": 1512,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Parvati valley cafes, then a n",
+      "area": 353
+     }
+    ]
+   },
+   {
+    "y": 1584,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹3,200",
+      "area": 726
+     }
+    ]
+   },
+   {
+    "y": 1608,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹3,200",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹3,500",
+      "area": 406
+     }
+    ]
+   },
+   {
+    "y": 1632,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹3,200",
+      "area": 514
+     },
+     {
+      "kind": "text",
+      "text": "₹3,500",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹2,500",
+      "area": 86
+     }
+    ]
+   },
+   {
+    "y": 1656,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹3,500",
+      "area": 834
+     },
+     {
+      "kind": "text",
+      "text": "₹2,500",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 1680,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,500",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹2,000",
+      "area": 726
+     }
+    ]
+   },
+   {
+    "y": 1704,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,500",
+      "area": 194
+     },
+     {
+      "kind": "text",
+      "text": "₹2,000",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 1728,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,000",
+      "area": 514
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 450
+     }
+    ]
+   },
+   {
+    "y": 1752,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 863
+     },
+     {
+      "kind": "text",
+      "text": "₹765",
+      "area": 75
+     }
+    ]
+   },
+   {
+    "y": 1776,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 636
+     },
+     {
+      "kind": "text",
+      "text": "₹765",
+      "area": 873
+     }
+    ]
+   },
+   {
+    "y": 1800,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹765",
+      "area": 873
+     }
+    ]
+   },
+   {
+    "y": 1824,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Kasol and K",
+      "area": 439,
+      "pctOfControl": 7
+     },
+     {
+      "kind": "text",
+      "text": "₹765",
+      "area": 191
+     }
+    ]
+   },
+   {
+    "y": 1848,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Kasol and K",
+      "area": 1399,
+      "pctOfControl": 23
+     }
+    ]
+   },
+   {
+    "y": 1872,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Kasol and K",
+      "area": 1801,
+      "pctOfControl": 30
+     }
+    ]
+   },
+   {
+    "y": 1896,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Kasol and K",
+      "area": 841,
+      "pctOfControl": 14
+     }
+    ]
+   },
+   {
+    "y": 1992,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Kaza, Key monastery and Chandr",
+      "area": 512
+     }
+    ]
+   },
+   {
+    "y": 2016,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Kaza, Key monastery and Chandr",
+      "area": 512
+     }
+    ]
+   },
+   {
+    "y": 2040,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Kaza, Key monastery and Chandr",
+      "area": 43
+     }
+    ]
+   },
+   {
+    "y": 2112,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹7,000",
+      "area": 383
+     }
+    ]
+   },
+   {
+    "y": 2136,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹7,000",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹8,400",
+      "area": 63
+     }
+    ]
+   },
+   {
+    "y": 2160,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹7,000",
+      "area": 857
+     },
+     {
+      "kind": "text",
+      "text": "₹8,400",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 2184,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹8,400",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹4,200",
+      "area": 703
+     }
+    ]
+   },
+   {
+    "y": 2208,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹8,400",
+      "area": 217
+     },
+     {
+      "kind": "text",
+      "text": "₹4,200",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹4,900",
+      "area": 383
+     }
+    ]
+   },
+   {
+    "y": 2232,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,200",
+      "area": 537
+     },
+     {
+      "kind": "text",
+      "text": "₹4,900",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 2256,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,900",
+      "area": 857
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 211
+     }
+    ]
+   },
+   {
+    "y": 2280,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 863
+     }
+    ]
+   },
+   {
+    "y": 2304,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 863
+     },
+     {
+      "kind": "text",
+      "text": "₹1,743",
+      "area": 696
+     }
+    ]
+   },
+   {
+    "y": 2328,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 207
+     },
+     {
+      "kind": "text",
+      "text": "₹1,743",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 2352,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Spiti road ",
+      "area": 96,
+      "pctOfControl": 2
+     },
+     {
+      "kind": "text",
+      "text": "₹1,743",
+      "area": 544
+     }
+    ]
+   },
+   {
+    "y": 2376,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Spiti road ",
+      "area": 1056,
+      "pctOfControl": 18
+     }
+    ]
+   },
+   {
+    "y": 2400,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Spiti road ",
+      "area": 1920,
+      "pctOfControl": 32
+     }
+    ]
+   },
+   {
+    "y": 2424,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Spiti road ",
+      "area": 1184,
+      "pctOfControl": 20
+     }
+    ]
+   },
+   {
+    "y": 2448,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Spiti road ",
+      "area": 224,
+      "pctOfControl": 4
+     }
+    ]
+   },
+   {
+    "y": 2640,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹12,000",
+      "area": 40
+     }
+    ]
+   },
+   {
+    "y": 2664,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹12,000",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 2688,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹12,000",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹18,000",
+      "area": 680
+     }
+    ]
+   },
+   {
+    "y": 2712,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹12,000",
+      "area": 240
+     },
+     {
+      "kind": "text",
+      "text": "₹18,000",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹7,200",
+      "area": 360
+     }
+    ]
+   },
+   {
+    "y": 2736,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹18,000",
+      "area": 560
+     },
+     {
+      "kind": "text",
+      "text": "₹7,200",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹9,000",
+      "area": 40
+     }
+    ]
+   },
+   {
+    "y": 2760,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹7,200",
+      "area": 880
+     },
+     {
+      "kind": "text",
+      "text": "₹9,000",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 2784,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹9,000",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 2808,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹9,000",
+      "area": 240
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 640
+     }
+    ]
+   },
+   {
+    "y": 2832,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 863
+     },
+     {
+      "kind": "text",
+      "text": "₹3,552",
+      "area": 353
+     }
+    ]
+   },
+   {
+    "y": 2856,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 445
+     },
+     {
+      "kind": "text",
+      "text": "₹3,552",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 2880,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹3,552",
+      "area": 888
+     }
+    ]
+   },
+   {
+    "y": 2904,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Leh and Lad",
+      "area": 713,
+      "pctOfControl": 12
+     }
+    ]
+   },
+   {
+    "y": 2928,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Leh and Lad",
+      "area": 1673,
+      "pctOfControl": 28
+     }
+    ]
+   },
+   {
+    "y": 2952,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Leh and Lad",
+      "area": 1528,
+      "pctOfControl": 25
+     }
+    ]
+   },
+   {
+    "y": 2976,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Leh and Lad",
+      "area": 568,
+      "pctOfControl": 9
+     }
+    ]
+   },
+   {
+    "y": 3192,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹6,000",
+      "area": 657
+     }
+    ]
+   },
+   {
+    "y": 3216,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹6,000",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹13,500",
+      "area": 337
+     }
+    ]
+   },
+   {
+    "y": 3240,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹6,000",
+      "area": 583
+     },
+     {
+      "kind": "text",
+      "text": "₹13,500",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3264,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹13,500",
+      "area": 903
+     },
+     {
+      "kind": "text",
+      "text": "₹4,500",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3288,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,500",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹4,000",
+      "area": 657
+     }
+    ]
+   },
+   {
+    "y": 3312,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,500",
+      "area": 263
+     },
+     {
+      "kind": "text",
+      "text": "₹4,000",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3336,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,000",
+      "area": 583
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 401
+     }
+    ]
+   },
+   {
+    "y": 3360,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 863
+     }
+    ]
+   },
+   {
+    "y": 3384,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 684
+     },
+     {
+      "kind": "text",
+      "text": "₹2,105",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3408,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹2,105",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3432,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Udaipur lak",
+      "area": 369,
+      "pctOfControl": 6
+     },
+     {
+      "kind": "text",
+      "text": "₹2,105",
+      "area": 271
+     }
+    ]
+   },
+   {
+    "y": 3456,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Udaipur lak",
+      "area": 1329,
+      "pctOfControl": 22
+     }
+    ]
+   },
+   {
+    "y": 3480,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Udaipur lak",
+      "area": 1871,
+      "pctOfControl": 31
+     }
+    ]
+   },
+   {
+    "y": 3504,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Udaipur lak",
+      "area": 911,
+      "pctOfControl": 15
+     }
+    ]
+   },
+   {
+    "y": 3600,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "A wooden cottage above Old Man",
+      "area": 173
+     }
+    ]
+   },
+   {
+    "y": 3624,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "A wooden cottage above Old Man",
+      "area": 173
+     }
+    ]
+   },
+   {
+    "y": 3648,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "A wooden cottage above Old Man",
+      "area": 32
+     }
+    ]
+   },
+   {
+    "y": 3720,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹5,500",
+      "area": 314
+     }
+    ]
+   },
+   {
+    "y": 3744,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹5,500",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3768,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹5,500",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹12,500",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3792,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹12,500",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹5,000",
+      "area": 634
+     }
+    ]
+   },
+   {
+    "y": 3816,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹12,500",
+      "area": 286
+     },
+     {
+      "kind": "text",
+      "text": "₹5,000",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹4,500",
+      "area": 314
+     }
+    ]
+   },
+   {
+    "y": 3840,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹5,000",
+      "area": 606
+     },
+     {
+      "kind": "text",
+      "text": "₹4,500",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3864,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹4,500",
+      "area": 920
+     },
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 163
+     }
+    ]
+   },
+   {
+    "y": 3888,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 830
+     }
+    ]
+   },
+   {
+    "y": 3912,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 863
+     },
+     {
+      "kind": "text",
+      "text": "₹2,060",
+      "area": 626
+     }
+    ]
+   },
+   {
+    "y": 3936,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "₹0",
+      "area": 255
+     },
+     {
+      "kind": "text",
+      "text": "₹2,060",
+      "area": 920
+     }
+    ]
+   },
+   {
+    "y": 3960,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Manali snow",
+      "area": 26,
+      "pctOfControl": 0
+     },
+     {
+      "kind": "text",
+      "text": "₹2,060",
+      "area": 614
+     }
+    ]
+   },
+   {
+    "y": 3984,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Manali snow",
+      "area": 986,
+      "pctOfControl": 16
+     }
+    ]
+   },
+   {
+    "y": 4008,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Manali snow",
+      "area": 1920,
+      "pctOfControl": 32
+     }
+    ]
+   },
+   {
+    "y": 4032,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Manali snow",
+      "area": 1254,
+      "pctOfControl": 21
+     }
+    ]
+   },
+   {
+    "y": 4056,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Call me back about Manali snow",
+      "area": 294,
+      "pctOfControl": 5
+     },
+     {
+      "kind": "control",
+      "text": "Show all 12 trips",
+      "area": 933,
+      "pctOfControl": 5
+     }
+    ]
+   },
+   {
+    "y": 4080,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Show all 12 trips",
+      "area": 2277,
+      "pctOfControl": 12
+     }
+    ]
+   },
+   {
+    "y": 4104,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Show all 12 trips",
+      "area": 2203,
+      "pctOfControl": 12
+     }
+    ]
+   },
+   {
+    "y": 4128,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Show all 12 trips",
+      "area": 859,
+      "pctOfControl": 5
+     }
+    ]
+   },
+   {
+    "y": 4152,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Meet travellers on your route",
+      "area": 117
+     }
+    ]
+   },
+   {
+    "y": 4176,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Meet travellers on your route",
+      "area": 358
+     }
+    ]
+   },
+   {
+    "y": 4200,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Meet travellers on your route",
+      "area": 345
+     }
+    ]
+   },
+   {
+    "y": 4224,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Meet travellers on your route",
+      "area": 104
+     }
+    ]
+   },
+   {
+    "y": 4392,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Delhi to ",
+      "area": 391,
+      "pctOfControl": 2
+     }
+    ]
+   },
+   {
+    "y": 4416,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Delhi to ",
+      "area": 1735,
+      "pctOfControl": 10
+     }
+    ]
+   },
+   {
+    "y": 4440,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Delhi to ",
+      "area": 2688,
+      "pctOfControl": 15
+     }
+    ]
+   },
+   {
+    "y": 4464,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Delhi to ",
+      "area": 1401,
+      "pctOfControl": 8
+     }
+    ]
+   },
+   {
+    "y": 4488,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Delhi to ",
+      "area": 57,
+      "pctOfControl": 0
+     }
+    ]
+   },
+   {
+    "y": 4584,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Shimla to",
+      "area": 593,
+      "pctOfControl": 3
+     }
+    ]
+   },
+   {
+    "y": 4608,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Shimla to",
+      "area": 1937,
+      "pctOfControl": 11
+     }
+    ]
+   },
+   {
+    "y": 4632,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Shimla to",
+      "area": 2543,
+      "pctOfControl": 14
+     }
+    ]
+   },
+   {
+    "y": 4656,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Shimla to",
+      "area": 1199,
+      "pctOfControl": 7
+     }
+    ]
+   },
+   {
+    "y": 4776,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Leh, Nubr",
+      "area": 795,
+      "pctOfControl": 4
+     }
+    ]
+   },
+   {
+    "y": 4800,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Leh, Nubr",
+      "area": 2139,
+      "pctOfControl": 12
+     }
+    ]
+   },
+   {
+    "y": 4824,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Leh, Nubr",
+      "area": 2341,
+      "pctOfControl": 13
+     }
+    ]
+   },
+   {
+    "y": 4848,
+    "hits": [
+     {
+      "kind": "control",
+      "text": "Ask on WhatsAppabout Leh, Nubr",
+      "area": 997,
+      "pctOfControl": 5
+     }
+    ]
+   },
+   {
+    "y": 5064,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", a company in our own group.",
+      "area": 942
+     }
+    ]
+   },
+   {
+    "y": 5088,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", a company in our own group.",
+      "area": 942
+     }
+    ]
+   },
+   {
+    "y": 5112,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ", a company in our own group.",
+      "area": 336
+     }
+    ]
+   },
+   {
+    "y": 5184,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Aadhaar and phone are checked ",
+      "area": 326
+     }
+    ]
+   },
+   {
+    "y": 5208,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Aadhaar and phone are checked ",
+      "area": 791
+     }
+    ]
+   },
+   {
+    "y": 5232,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "Aadhaar and phone are checked ",
+      "area": 791
+     }
+    ]
+   },
+   {
+    "y": 5352,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "People on our team build every",
+      "area": 998
+     }
+    ]
+   },
+   {
+    "y": 5376,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "People on our team build every",
+      "area": 998
+     }
+    ]
+   },
+   {
+    "y": 5400,
+    "hits": [
+     {
+      "kind": "text",
+      "text": "People on our team build every",
+      "area": 397
+     }
+    ]
+   },
+   {
+    "y": 5520,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ". Prices are the same as booki",
+      "area": 231
+     }
+    ]
+   },
+   {
+    "y": 5544,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ". Prices are the same as booki",
+      "area": 808
+     }
+    ]
+   },
+   {
+    "y": 5568,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ". Prices are the same as booki",
+      "area": 808
+     }
+    ]
+   },
+   {
+    "y": 5592,
+    "hits": [
+     {
+      "kind": "text",
+      "text": ". Prices are the same as booki",
+      "area": 816
+     }
+    ]
+   }
+  ]
+ }
+}

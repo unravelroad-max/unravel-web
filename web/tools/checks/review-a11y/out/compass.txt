@@ -1,0 +1,116 @@
+
+######## 1440
+--- skip link
+first Tab: a "Skip to content" | visible: true
+after Enter: focus main#main "Four trips, four directions. Price on re" | scrollY 57
+next Tab: input[name=hub]=jaipur ""
+--- starting city (radios)
+ArrowRight -> focus input[name=hub]=delhi "" | url /trips/?hub=delhi#main
+  Goa facts before: SOUTH · 189° about 1,290 km in a straight line from Jaipur | after: SOUTH · 194° about 1,500 km in a straight line from Delhi
+  live regions on page: status:""
+--- dial links
+role=link name="GOA" ignored=false focusable=true 
+role=link name="KASHMIR" ignored=false focusable=true 
+role=link name="JAISALMER" ignored=false focusable=true 
+role=link name="MEGHALAYA" ignored=false focusable=true 
+focus Kashmir: aimed row trip-kashmir-couple | halo 1 rgb(31, 100, 163) 4px
+Enter -> hash #trip-kashmir-couple | focus body "Skip to content Menu Trips How it works " | row top 88
+next Tab lands on: a "Get my quote for Kashmir Couple"
+--- who filter
+status: Showing 1 of 3 open trips. | rows hidden: trip-goa-couple-getaway,trip-kashmir-couple
+dial after filter:
+role=link name="GOA" ignored=false focusable=true 
+role=link name="KASHMIR" ignored=false focusable=true 
+role=link name="JAISALMER" ignored=false focusable=true 
+role=link name="MEGHALAYA" ignored=false focusable=true 
+dial link tabindex: goa-couple-getaway:-1 kashmir-couple:-1 jaisalmer-desert-camp:null meghalaya:null
+--- women-first
+expanded true | note hidden false
+next Tab: a "Join the list"
+--- trip page: starting city
+read: SOUTH · 194° about 1,500 km in a straight line from Delhi | url /trips/goa-couple-getaway/?hub=delhi
+dial exposed? role=none name="undefined" ignored=true focusable=undefined 
+--- home filter chips (checkboxes)
+Small groups ticked: visible trips Jaisalmer Desert Camp, Meghalaya
+  any status/live text on the page: 0
+Women-first ticked: note visible true | role=checkbox name="Women-first" ignored=false focusable=true 
+--- /trips/meghalaya/ waitlist form
+hero link -> hash #waitlist focus body "Skip to content Menu Trips How it works "
+tab order from there:
+   input[name=preferred_month]=feb ""
+   input[name=party]=couple ""
+   input#waitlist-form-name[name=name] ""
+   input#waitlist-form-wa[name=whatsapp] ""
+   input[name=consent]=1 ""
+   a "Privacy policy"
+   button "Join the waitlist"
+   a "Chat on WhatsApp"
+   a "Instagram @unraveled.road"
+empty send: focus input[name=preferred_month]=feb "" | alert: 5 things to fix below. What you typed is kept. Or skip the form: chat on WhatsApp
+  errors: waitlist-form-preferred_month-err="Choose a month, or pick Later" ; waitlist-form-party-err="Choose a couple or a group" ; waitlist-form-name-err="Enter your name" ; waitlist-form-whatsapp-err="Enter a 10-digit mobile number" ; waitlist-form-consent-err="Tick the box so we can reply to you on WhatsApp"
+  ring on focused chip: 3px rgb(31, 100, 163) on panel rgb(255, 252, 247)
+  Space then ArrowRight -> checked mar | error cleared true
+  phone typed "+91 90000 00001" -> 9000000001
+sent (mock 1): focus div "Request received" | done text: Got it, Test Person. You’re on the waitlist: UR-2612-TEST We reply on WhatsApp 9 AM–9 PM, usually within the hour. It’s late — expect us by 10 AM. Continue on W
+--- /custom-trip/ form
+empty Next: focus select#custom-month[name=travel_month] "Choose a month February 2027 March 2027 " | errors: Choose a month, or use exact dates ; Choose where you start from
+  focused field in view: true
+  vibe via arrows: beach
+
+######## 390
+--- skip link
+first Tab: a "Skip to content" | visible: true
+after Enter: focus main#main "Four trips, four directions. Price on re" | scrollY 49
+next Tab: input[name=hub]=jaipur ""
+--- starting city (radios)
+ArrowRight -> focus input[name=hub]=delhi "" | url /trips/?hub=delhi#main
+  Goa facts before: SOUTH · 189° about 1,290 km in a straight line from Jaipur | after: SOUTH · 194° about 1,500 km in a straight line from Delhi
+  live regions on page: status:""
+--- dial links
+role=link name="GOA" ignored=false focusable=true 
+role=link name="KASHMIR" ignored=false focusable=true 
+role=link name="JAISALMER" ignored=false focusable=true 
+role=link name="MEGHALAYA" ignored=false focusable=true 
+focus Kashmir: aimed row trip-kashmir-couple | halo 1 rgb(31, 100, 163) 4px
+Enter -> hash #trip-kashmir-couple | focus body "Skip to content Menu Trips How it works " | row top 88
+next Tab lands on: a "Get my quote for Kashmir Couple"
+--- who filter
+status: Showing 1 of 3 open trips. | rows hidden: trip-goa-couple-getaway,trip-kashmir-couple
+dial after filter:
+role=link name="GOA" ignored=false focusable=true 
+role=link name="KASHMIR" ignored=false focusable=true 
+role=link name="JAISALMER" ignored=false focusable=true 
+role=link name="MEGHALAYA" ignored=false focusable=true 
+dial link tabindex: goa-couple-getaway:-1 kashmir-couple:-1 jaisalmer-desert-camp:null meghalaya:null
+--- women-first
+expanded true | note hidden false
+next Tab: a "Join the list"
+--- trip page: starting city
+read: SOUTH · 194° about 1,500 km in a straight line from Delhi | url /trips/goa-couple-getaway/?hub=delhi
+dial exposed? role=none name="undefined" ignored=true focusable=undefined 
+--- home filter chips (checkboxes)
+Small groups ticked: visible trips Jaisalmer Desert Camp, Meghalaya
+  any status/live text on the page: 0
+Women-first ticked: note visible true | role=checkbox name="Women-first" ignored=false focusable=true 
+--- /trips/meghalaya/ waitlist form
+hero link -> hash #waitlist focus body "Skip to content Menu Trips How it works "
+tab order from there:
+   input[name=preferred_month]=feb ""
+   input[name=party]=couple ""
+   input#waitlist-form-name[name=name] ""
+   input#waitlist-form-wa[name=whatsapp] ""
+   input[name=consent]=1 ""
+   a "Privacy policy"
+   button "Join the waitlist"
+   a "Chat on WhatsApp"
+   a "Instagram @unraveled.road"
+empty send: focus input[name=preferred_month]=feb "" | alert: 5 things to fix below. What you typed is kept. Or skip the form: chat on WhatsApp
+  errors: waitlist-form-preferred_month-err="Choose a month, or pick Later" ; waitlist-form-party-err="Choose a couple or a group" ; waitlist-form-name-err="Enter your name" ; waitlist-form-whatsapp-err="Enter a 10-digit mobile number" ; waitlist-form-consent-err="Tick the box so we can reply to you on WhatsApp"
+  ring on focused chip: 3px rgb(31, 100, 163) on panel rgb(255, 252, 247)
+  Space then ArrowRight -> checked mar | error cleared true
+  phone typed "+91 90000 00001" -> 9000000001
+sent (mock 1): focus div "Request received" | done text: Got it, Test Person. You’re on the waitlist: UR-2612-TEST We reply on WhatsApp 9 AM–9 PM, usually within the hour. It’s late — expect us by 10 AM. Continue on W
+--- /custom-trip/ form
+empty Next: focus select#custom-month[name=travel_month] "Choose a month February 2027 March 2027 " | errors: Choose a month, or use exact dates ; Choose where you start from
+  focused field in view: true
+  vibe via arrows: beach

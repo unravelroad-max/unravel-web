@@ -1,0 +1,8 @@
+390x844: sheet 776px of 844; focused fields hidden by the sticky head or out of the sheet: Shift+Tab "destination_idea" 18% under the sticky head (139-191, head ends 149, sheet 68-844) ; Shift+Tab "package_slug" 99% under the sticky head (67-120, head ends 149, sheet 68-844)
+   bottom bar: Enter opens sheet=true; after Esc focus on "Get my quote" in the bar; bar takes 65px of 844
+390x500: sheet 460px of 500; focused fields hidden by the sticky head or out of the sheet: Shift+Tab "One more traveller" 100% under the sticky head (69-117, head ends 121, sheet 40-500) ; Shift+Tab "pax" 100% under the sticky head (69-117, head ends 121, sheet 40-500) ; Shift+Tab "One traveller fewer" 100% under the sticky head (69-117, head ends 121, sheet 40-500) ; Shift+Tab "destination_idea" 83% under the sticky head (77-130, head ends 121, sheet 40-500)
+   bottom bar: Enter opens sheet=true; after Esc focus on "Get my quote" in the bar; bar takes 65px of 500
+844x390: sheet 390px of 390; focused fields hidden by the sticky head or out of the sheet: Shift+Tab "hub" 54% under the sticky head (57-101, head ends 81, sheet 0-390) ; Shift+Tab "One more traveller" 99% under the sticky head (0-48, head ends 81, sheet 0-390) ; Shift+Tab "pax" 99% under the sticky head (0-48, head ends 81, sheet 0-390) ; Shift+Tab "One traveller fewer" 99% under the sticky head (0-48, head ends 81, sheet 0-390) ; Shift+Tab "destination_idea" 100% under the sticky head (2-55, head ends 81, sheet 0-390)
+   bottom bar: Enter opens sheet=true; after Esc focus on "Get my quote" in the bar; bar takes 65px of 390
+forced colours: focus by keyboard on travel_month outline solid 3px rgba(0, 230, 255, 0.8)
+forced colours /trips/: focus on a Kashmir

@@ -1,0 +1,2099 @@
+[
+ {
+  "sel": "span.cp-name.cp-name--soon",
+  "text": "Meghalaya",
+  "fg": "#f3e6d3",
+  "bg": "#f3e6d3",
+  "ratio": 1,
+  "px": 83.8,
+  "w": 800,
+  "large": true,
+  "need": 3,
+  "note": "bg-image on cp-row cp-row--soon is-aim stroke rgb(26, 45, 78)",
+  "where": [
+   "/trips/@390 span.cp-name.cp-name--soon \"Meghalaya\"",
+   "/trips/@390 sheet1err span.cp-name.cp-name--soon \"Meghalaya\"",
+   "/trips/@390 sheet2err span.cp-name.cp-name--soon \"Meghalaya\""
+  ]
+ },
+ {
+  "sel": "span.cp-else__n.cp-name--soon",
+  "text": "Meghalaya",
+  "fg": "#f8efe2",
+  "bg": "#f8efe2",
+  "ratio": 1,
+  "px": 40.5,
+  "w": 800,
+  "large": true,
+  "need": 3,
+  "note": " stroke rgb(26, 45, 78)",
+  "where": [
+   "/trips/goa-couple-getaway/@390 span.cp-else__n.cp-name--soon \"Meghalaya\""
+  ]
+ },
+ {
+  "sel": "span.cp-name.cp-name--soon",
+  "text": "Meghalaya",
+  "fg": "#f3e6d3",
+  "bg": "#f3e6d3",
+  "ratio": 1,
+  "px": 158.4,
+  "w": 800,
+  "large": true,
+  "need": 3,
+  "note": "bg-image on cp-row cp-row--soon stroke rgb(26, 45, 78)",
+  "where": [
+   "/trips/@1440 span.cp-name.cp-name--soon \"Meghalaya\"",
+   "/trips/@1440 sheet1err span.cp-name.cp-name--soon \"Meghalaya\"",
+   "/trips/@1440 sheet2err span.cp-name.cp-name--soon \"Meghalaya\""
+  ]
+ },
+ {
+  "sel": "span.cp-else__n.cp-name--soon",
+  "text": "Meghalaya",
+  "fg": "#f8efe2",
+  "bg": "#f8efe2",
+  "ratio": 1,
+  "px": 64,
+  "w": 800,
+  "large": true,
+  "need": 3,
+  "note": " stroke rgb(26, 45, 78)",
+  "where": [
+   "/trips/goa-couple-getaway/@1440 span.cp-else__n.cp-name--soon \"Meghalaya\""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "90",
+  "fg": "#2c86d2",
+  "bg": "#f3e6d3",
+  "ratio": 3.13,
+  "px": 42.9,
+  "w": 200,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/how-it-works/@390 span \"90\"",
+   "/how-it-works/@390 span.ps-fig \"%\"",
+   "/how-it-works/@390 span \"50\"",
+   "/how-it-works/@390 span.ps-fig \"%\""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "90",
+  "fg": "#2c86d2",
+  "bg": "#f3e6d3",
+  "ratio": 3.13,
+  "px": 52,
+  "w": 200,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/how-it-works/@1440 span \"90\"",
+   "/how-it-works/@1440 span.ps-fig \"%\"",
+   "/how-it-works/@1440 span \"50\"",
+   "/how-it-works/@1440 span.ps-fig \"%\""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "9",
+  "fg": "#2c86d2",
+  "bg": "#f8efe2",
+  "ratio": 3.38,
+  "px": 66.3,
+  "w": 200,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/how-it-works/@390 span \"9\"",
+   "/how-it-works/@390 p.ps-fig \"–\"",
+   "/how-it-works/@390 span \"9\"",
+   "/how-it-works/@390 span \"24\""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "90",
+  "fg": "#2c86d2",
+  "bg": "#f8efe2",
+  "ratio": 3.38,
+  "px": 42.9,
+  "w": 200,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/cancellation-policy/@390 span \"90\"",
+   "/cancellation-policy/@390 span.ps-fig \"%\"",
+   "/cancellation-policy/@390 span \"50\"",
+   "/cancellation-policy/@390 span.ps-fig \"%\""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "9",
+  "fg": "#2c86d2",
+  "bg": "#f8efe2",
+  "ratio": 3.38,
+  "px": 104,
+  "w": 200,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/how-it-works/@1440 span \"9\"",
+   "/how-it-works/@1440 p.ps-fig \"–\"",
+   "/how-it-works/@1440 span \"9\"",
+   "/how-it-works/@1440 span \"24\""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "2",
+  "fg": "#2c86d2",
+  "bg": "#f8efe2",
+  "ratio": 3.38,
+  "px": 89.3,
+  "w": 200,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/about/@1440 span \"2\"",
+   "/about/@1440 span \"8\"",
+   "/about/@1440 p.ps-fig \"–\"",
+   "/about/@1440 span \"10\""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "1",
+  "fg": "#2c86d2",
+  "bg": "#f8efe2",
+  "ratio": 3.38,
+  "px": 72,
+  "w": 200,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/custom-trip/@1440 span \"1\"",
+   "/custom-trip/@1440 span \"24\""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "30",
+  "fg": "#2c86d2",
+  "bg": "#f8efe2",
+  "ratio": 3.38,
+  "px": 44,
+  "w": 200,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/payment-terms/@1440 span \"30\"",
+   "/payment-terms/@1440 p.ps-fig \"–\"",
+   "/payment-terms/@1440 span \"50\"",
+   "/payment-terms/@1440 span \"2\""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "90",
+  "fg": "#2c86d2",
+  "bg": "#f8efe2",
+  "ratio": 3.38,
+  "px": 52,
+  "w": 200,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/cancellation-policy/@1440 span \"90\"",
+   "/cancellation-policy/@1440 span.ps-fig \"%\"",
+   "/cancellation-policy/@1440 span \"50\"",
+   "/cancellation-policy/@1440 span.ps-fig \"%\""
+  ]
+ },
+ {
+  "sel": "p.rd-hours",
+  "text": "We reply 9 AM–9 PM, usually wi",
+  "fg": "#5b6b82",
+  "bg": "#f8efe2",
+  "ratio": 4.76,
+  "px": 17,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 p.rd-hours \"We reply 9 AM–9 PM, usually wi\"",
+   "/?loader=off@390 p.ur-muted \"Price on request — we quote fo\"",
+   "/?loader=off@390 p.rd-meta \"4 nights · 5 days · Couple\"",
+   "/?loader=off@390 p.rd-meta \"5 nights · 6 days · Couple\""
+  ]
+ },
+ {
+  "sel": "p.cp-cap",
+  "text": "Bearings and straight-line dis",
+  "fg": "#5b6b82",
+  "bg": "#f8efe2",
+  "ratio": 4.76,
+  "px": 16,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/trips/@390 p.cp-cap \"Bearings and straight-line dis\"",
+   "/trips/@390 span \"Jaipur\"",
+   "/trips/@390 sheet1err p.cp-cap \"Bearings and straight-line dis\"",
+   "/trips/@390 sheet1err span \"Jaipur\""
+  ]
+ },
+ {
+  "sel": "span.cp-geo",
+  "text": "On the Arabian Sea.",
+  "fg": "#5b6b82",
+  "bg": "#f8efe2",
+  "ratio": 4.76,
+  "px": 19,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/trips/@390 span.cp-geo \"On the Arabian Sea.\"",
+   "/trips/@390 span.cp-geo \"In the Himalaya.\"",
+   "/trips/@390 span.cp-geo \"In the Thar Desert.\"",
+   "/trips/@390 sheet1err span.cp-geo \"On the Arabian Sea.\""
+  ]
+ },
+ {
+  "sel": "dt",
+  "text": "Length",
+  "fg": "#5b6b82",
+  "bg": "#f8efe2",
+  "ratio": 4.76,
+  "px": 17,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/trips/goa-couple-getaway/@390 dt \"Length\"",
+   "/trips/goa-couple-getaway/@390 dt \"Type\"",
+   "/trips/goa-couple-getaway/@390 dt \"Region\"",
+   "/trips/goa-couple-getaway/@390 dt \"Direction from\""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "East",
+  "fg": "#1f64a3",
+  "bg": "#f3e6d3",
+  "ratio": 5.01,
+  "px": 17,
+  "w": 700,
+  "large": false,
+  "need": 4.5,
+  "note": "bg-image on cp-row cp-row--soon is-aim",
+  "where": [
+   "/trips/@390 span \"East\"",
+   "/trips/@390 span.cp-row__dir \"·\"",
+   "/trips/@390 span \"92\"",
+   "/trips/@390 span.cp-fig \"°\""
+  ]
+ },
+ {
+  "sel": "a.ps-more",
+  "text": "Cancellation policy",
+  "fg": "#1f64a3",
+  "bg": "#f3e6d3",
+  "ratio": 5.01,
+  "px": 17,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/how-it-works/@390 a.ps-more \"Cancellation policy\"",
+   "/how-it-works/@390 a.ps-more \"Payment terms\"",
+   "/how-it-works/@1440 a.ps-more \"Cancellation policy\"",
+   "/how-it-works/@1440 a.ps-more \"Payment terms\""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "Step 1 of 2:",
+  "fg": "#5b6b82",
+  "bg": "#fffcf7",
+  "ratio": 5.3,
+  "px": 17,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 sheet1err span \"Step 1 of 2:\"",
+   "/?loader=off@390 sheet1err legend.ur-step__legend \"the trip\"",
+   "/?loader=off@390 sheet2err span \"Step 2 of 2:\"",
+   "/?loader=off@390 sheet2err legend.ur-step__legend \"you\""
+  ]
+ },
+ {
+  "sel": "span.ur-opt",
+  "text": "Optional",
+  "fg": "#5b6b82",
+  "bg": "#fffcf7",
+  "ratio": 5.3,
+  "px": 17,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 sheet1err span.ur-opt \"Optional\"",
+   "/?loader=off@390 sheet2err span.ur-opt \"Optional\"",
+   "/trips/@390 sheet1err span.ur-opt \"Optional\"",
+   "/trips/@390 sheet2err span.ur-opt \"Optional\""
+  ]
+ },
+ {
+  "sel": "p.ur-hint",
+  "text": "If we don’t have checked stays",
+  "fg": "#5b6b82",
+  "bg": "#fffcf7",
+  "ratio": 5.3,
+  "px": 16,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 sheet1err p.ur-hint \"If we don’t have checked stays\"",
+   "/?loader=off@390 sheet2err p#quote-form-wa-hint.ur-hint \"10 digits. We never ask for yo\"",
+   "/?loader=off@390 sheet2err p.ur-hint \"If we don’t have checked stays\"",
+   "/trips/@390 sheet1err p.ur-hint \"If we don’t have checked stays\""
+  ]
+ },
+ {
+  "sel": "a",
+  "text": "Read our story",
+  "fg": "#1f64a3",
+  "bg": "#f8efe2",
+  "ratio": 5.41,
+  "px": 17,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 a \"Read our story\"",
+   "/?loader=off@390 a \"@adityalohia_100 on Instagram\"",
+   "/?loader=off@390 sheet1err a \"Read our story\"",
+   "/?loader=off@390 sheet1err a \"@adityalohia_100 on Instagram\""
+  ]
+ },
+ {
+  "sel": "a",
+  "text": "Cancellation policy",
+  "fg": "#1f64a3",
+  "bg": "#f8efe2",
+  "ratio": 5.41,
+  "px": 17,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/trips/goa-couple-getaway/@390 a \"Cancellation policy\"",
+   "/trips/goa-couple-getaway/@390 a \"Payment terms\"",
+   "/about/@390 a \"@adityalohia_100 on Instagram\"",
+   "/payment-terms/@390 a \"cancellation policy\""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "South",
+  "fg": "#1f64a3",
+  "bg": "#f8efe2",
+  "ratio": 5.41,
+  "px": 17,
+  "w": 700,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/trips/@1440 span \"South\"",
+   "/trips/@1440 span.cp-row__dir \"·\"",
+   "/trips/@1440 span \"189\"",
+   "/trips/@1440 span.cp-fig \"°\""
+  ]
+ },
+ {
+  "sel": "a.ps-more",
+  "text": "Payment terms",
+  "fg": "#1f64a3",
+  "bg": "#f8efe2",
+  "ratio": 5.41,
+  "px": 19,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/how-it-works/@1440 a.ps-more \"Payment terms\""
+  ]
+ },
+ {
+  "sel": "a",
+  "text": "cancellation policy",
+  "fg": "#1f64a3",
+  "bg": "#f8efe2",
+  "ratio": 5.41,
+  "px": 18,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/payment-terms/@1440 a \"cancellation policy\""
+  ]
+ },
+ {
+  "sel": "a",
+  "text": "Cancellation policy",
+  "fg": "#1f64a3",
+  "bg": "#f8efe2",
+  "ratio": 5.41,
+  "px": 18,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/payment-terms/@1440 a \"Cancellation policy\"",
+   "/payment-terms/@1440 a \"How it works\"",
+   "/payment-terms/@1440 a \"Privacy\"",
+   "/cancellation-policy/@1440 a \"Payment terms\""
+  ]
+ },
+ {
+  "sel": "button.ur-textbtn",
+  "text": "Use exact dates instead",
+  "fg": "#1f64a3",
+  "bg": "#fffcf7",
+  "ratio": 6.02,
+  "px": 17,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 sheet1err button.ur-textbtn \"Use exact dates instead\"",
+   "/trips/@390 sheet1err button.ur-textbtn \"Use exact dates instead\"",
+   "/custom-trip/@390 button.ur-textbtn \"Use exact dates instead\"",
+   "/?loader=off@1440 sheet1err button.ur-textbtn \"Use exact dates instead\""
+  ]
+ },
+ {
+  "sel": "a",
+  "text": "Privacy policy",
+  "fg": "#1f64a3",
+  "bg": "#fffcf7",
+  "ratio": 6.02,
+  "px": 17,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 sheet2err a \"Privacy policy\"",
+   "/trips/@390 sheet2err a \"Privacy policy\"",
+   "/?loader=off@1440 sheet2err a \"Privacy policy\"",
+   "/trips/@1440 sheet2err a \"Privacy policy\""
+  ]
+ },
+ {
+  "sel": "span.ur-badge.ur-badge--soon",
+  "text": "Coming Feb–Mar 2027",
+  "fg": "#1a2d4e",
+  "bg": "#e89d24",
+  "ratio": 6.07,
+  "px": 14,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 span.ur-badge.ur-badge--soon \"Coming Feb–Mar 2027\"",
+   "/?loader=off@390 sheet1err span.ur-badge.ur-badge--soon \"Coming Feb–Mar 2027\"",
+   "/?loader=off@390 sheet2err span.ur-badge.ur-badge--soon \"Coming Feb–Mar 2027\"",
+   "/trips/@390 span.ur-badge.ur-badge--soon \"Coming Feb–Mar 2027\""
+  ]
+ },
+ {
+  "sel": "button.ur-btn.ur-btn--primary",
+  "text": "Next: budget and contact",
+  "fg": "#1a2d4e",
+  "bg": "#e89d24",
+  "ratio": 6.07,
+  "px": 17,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 sheet1err button.ur-btn.ur-btn--primary \"Next: budget and contact\"",
+   "/trips/@390 sheet1err button.ur-btn.ur-btn--primary \"Next: budget and contact\""
+  ]
+ },
+ {
+  "sel": "p#quote-form-when-err.ur-error",
+  "text": "Choose a month, or use exact d",
+  "fg": "#a3402a",
+  "bg": "#fffcf7",
+  "ratio": 6.17,
+  "px": 17,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 sheet1err p#quote-form-when-err.ur-error \"Choose a month, or use exact d\"",
+   "/?loader=off@390 sheet1err p#quote-form-hub-err.ur-error \"Choose where you start from\"",
+   "/?loader=off@390 sheet2err p#quote-form-budget_band-err.ur-error \"Choose a budget band\"",
+   "/?loader=off@390 sheet2err p#quote-form-name-err.ur-error \"Enter your name\""
+  ]
+ },
+ {
+  "sel": "a.ur-btn.ur-btn--primary",
+  "text": "Get my quote",
+  "fg": "#1a2d4e",
+  "bg": "#ebcc28",
+  "ratio": 8.63,
+  "px": 17,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 a.ur-btn.ur-btn--primary \"Get my quote\"",
+   "/?loader=off@390 sheet1err a.ur-btn.ur-btn--primary \"Get my quote\"",
+   "/?loader=off@390 sheet2err a.ur-btn.ur-btn--primary \"Get my quote\"",
+   "/?loader=off@390 sheet2err button.ur-btn.ur-btn--primary \"Send — plan my custom trip\""
+  ]
+ },
+ {
+  "sel": "h2#how-h",
+  "text": "How it works",
+  "fg": "#1a2d4e",
+  "bg": "#f3e6d3",
+  "ratio": 11.16,
+  "px": 27.8,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/?loader=off@390 h2#how-h \"How it works\"",
+   "/?loader=off@390 sheet1err h2#how-h \"How it works\"",
+   "/?loader=off@390 sheet2err h2#how-h \"How it works\"",
+   "/how-it-works/@390 h2#wrong-h \"What happens if something goes\""
+  ]
+ },
+ {
+  "sel": "p.rd-key",
+  "text": "Why travel with us",
+  "fg": "#1a2d4e",
+  "bg": "#f3e6d3",
+  "ratio": 11.16,
+  "px": 17,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 p.rd-key \"Why travel with us\"",
+   "/?loader=off@390 sheet1err p.rd-key \"Why travel with us\"",
+   "/?loader=off@390 sheet2err p.rd-key \"Why travel with us\"",
+   "/?loader=off@390 sheet2err span \"+91\""
+  ]
+ },
+ {
+  "sel": "h3",
+  "text": "Enquire",
+  "fg": "#1a2d4e",
+  "bg": "#f3e6d3",
+  "ratio": 11.16,
+  "px": 24,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/?loader=off@390 h3 \"Enquire\"",
+   "/?loader=off@390 h3 \"Quote in 24 hours\"",
+   "/?loader=off@390 h3 \"30–50% advance\"",
+   "/?loader=off@390 h3 \"Voucher in 2 hours, or a full \""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "One person on WhatsApp, reply ",
+  "fg": "#1a2d4e",
+  "bg": "#f3e6d3",
+  "ratio": 11.16,
+  "px": 17,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 span \"One person on WhatsApp, reply \"",
+   "/?loader=off@390 span \"What’s included, what’s not, w\"",
+   "/?loader=off@390 span \"Pay only to our business accou\"",
+   "/?loader=off@390 span \"Stays we’ve checked ourselves\""
+  ]
+ },
+ {
+  "sel": "span.cp-row__km",
+  "text": "about",
+  "fg": "#1a2d4e",
+  "bg": "#f3e6d3",
+  "ratio": 11.16,
+  "px": 17,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "bg-image on cp-row cp-row--soon is-aim",
+  "where": [
+   "/trips/@390 span.cp-row__km \"about\"",
+   "/trips/@390 span.cp-fig \"1,610\"",
+   "/trips/@390 span \"Jaipur\"",
+   "/trips/@390 sheet1err span.cp-row__km \"about\""
+  ]
+ },
+ {
+  "sel": "span.cp-geo",
+  "text": "In the Khasi, Garo and Jaintia",
+  "fg": "#1a2d4e",
+  "bg": "#f3e6d3",
+  "ratio": 11.16,
+  "px": 19,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "bg-image on cp-row cp-row--soon is-aim",
+  "where": [
+   "/trips/@390 span.cp-geo \"In the Khasi, Garo and Jaintia\"",
+   "/trips/@390 sheet1err span.cp-geo \"In the Khasi, Garo and Jaintia\"",
+   "/trips/@390 sheet2err span.cp-geo \"In the Khasi, Garo and Jaintia\""
+  ]
+ },
+ {
+  "sel": "a.ur-btn.ur-btn--ghost",
+  "text": "Join the waitlist",
+  "fg": "#1a2d4e",
+  "bg": "#f3e6d3",
+  "ratio": 11.16,
+  "px": 17,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "bg-image on cp-row cp-row--soon is-aim",
+  "where": [
+   "/trips/@390 a.ur-btn.ur-btn--ghost \"Join the waitlist\"",
+   "/trips/@390 sheet1err a.ur-btn.ur-btn--ghost \"Join the waitlist\"",
+   "/trips/@390 sheet2err a.ur-btn.ur-btn--ghost \"Join the waitlist\""
+  ]
+ },
+ {
+  "sel": "h3",
+  "text": "We can’t confirm your booking",
+  "fg": "#1a2d4e",
+  "bg": "#f3e6d3",
+  "ratio": 11.16,
+  "px": 21,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/how-it-works/@390 h3 \"We can’t confirm your booking\"",
+   "/how-it-works/@390 h3 \"You need to cancel\"",
+   "/how-it-works/@390 h3 \"You need help, before or durin\"",
+   "/how-it-works/@390 h3 \"Someone asks you to pay somewh\""
+  ]
+ },
+ {
+  "sel": "th",
+  "text": "Days before departure",
+  "fg": "#1a2d4e",
+  "bg": "#f3e6d3",
+  "ratio": 11.16,
+  "px": 15,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/how-it-works/@390 th \"Days before departure\"",
+   "/how-it-works/@390 th \"Refund of the amount paid\"",
+   "/how-it-works/@1440 th \"Days before departure\"",
+   "/how-it-works/@1440 th \"Refund of the amount paid\""
+  ]
+ },
+ {
+  "sel": "th",
+  "text": "30 or more",
+  "fg": "#1a2d4e",
+  "bg": "#f3e6d3",
+  "ratio": 11.16,
+  "px": 19,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/how-it-works/@390 th \"30 or more\"",
+   "/how-it-works/@390 th \"15 to 29\"",
+   "/how-it-works/@390 th \"7 to 14\"",
+   "/how-it-works/@390 th \"Fewer than 7, or no-show\""
+  ]
+ },
+ {
+  "sel": "li",
+  "text": "One person on WhatsApp, reply ",
+  "fg": "#1a2d4e",
+  "bg": "#f3e6d3",
+  "ratio": 11.16,
+  "px": 22,
+  "w": 500,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/about/@390 li \"One person on WhatsApp, reply \"",
+   "/about/@390 li \"Stays we’ve checked ourselves\"",
+   "/about/@390 li \"What’s included, what’s not, w\"",
+   "/about/@390 li \"Pay only to our business accou\""
+  ]
+ },
+ {
+  "sel": "h2#how-h",
+  "text": "How it works",
+  "fg": "#1a2d4e",
+  "bg": "#f3e6d3",
+  "ratio": 11.16,
+  "px": 44,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/?loader=off@1440 h2#how-h \"How it works\"",
+   "/?loader=off@1440 sheet1err h2#how-h \"How it works\"",
+   "/?loader=off@1440 sheet2err h2#how-h \"How it works\"",
+   "/how-it-works/@1440 h2#wrong-h \"What happens if something goes\""
+  ]
+ },
+ {
+  "sel": "h3",
+  "text": "Enquire",
+  "fg": "#1a2d4e",
+  "bg": "#f3e6d3",
+  "ratio": 11.16,
+  "px": 28,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/?loader=off@1440 h3 \"Enquire\"",
+   "/?loader=off@1440 h3 \"Quote in 24 hours\"",
+   "/?loader=off@1440 h3 \"30–50% advance\"",
+   "/?loader=off@1440 h3 \"Voucher in 2 hours, or a full \""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "East",
+  "fg": "#1a2d4e",
+  "bg": "#f3e6d3",
+  "ratio": 11.16,
+  "px": 17,
+  "w": 700,
+  "large": false,
+  "need": 4.5,
+  "note": "bg-image on cp-row cp-row--soon",
+  "where": [
+   "/trips/@1440 span \"East\"",
+   "/trips/@1440 span.cp-row__dir \"·\"",
+   "/trips/@1440 span \"92\"",
+   "/trips/@1440 span.cp-fig \"°\""
+  ]
+ },
+ {
+  "sel": "span.cp-row__km",
+  "text": "about",
+  "fg": "#1a2d4e",
+  "bg": "#f3e6d3",
+  "ratio": 11.16,
+  "px": 17,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "bg-image on cp-row cp-row--soon",
+  "where": [
+   "/trips/@1440 span.cp-row__km \"about\"",
+   "/trips/@1440 span.cp-fig \"1,610\"",
+   "/trips/@1440 span \"Jaipur\"",
+   "/trips/@1440 sheet1err span.cp-row__km \"about\""
+  ]
+ },
+ {
+  "sel": "span.cp-geo",
+  "text": "In the Khasi, Garo and Jaintia",
+  "fg": "#1a2d4e",
+  "bg": "#f3e6d3",
+  "ratio": 11.16,
+  "px": 19,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "bg-image on cp-row cp-row--soon",
+  "where": [
+   "/trips/@1440 span.cp-geo \"In the Khasi, Garo and Jaintia\"",
+   "/trips/@1440 sheet1err span.cp-geo \"In the Khasi, Garo and Jaintia\"",
+   "/trips/@1440 sheet2err span.cp-geo \"In the Khasi, Garo and Jaintia\""
+  ]
+ },
+ {
+  "sel": "a.ur-btn.ur-btn--ghost",
+  "text": "Join the waitlist",
+  "fg": "#1a2d4e",
+  "bg": "#f3e6d3",
+  "ratio": 11.16,
+  "px": 17,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "bg-image on cp-row cp-row--soon",
+  "where": [
+   "/trips/@1440 a.ur-btn.ur-btn--ghost \"Join the waitlist\"",
+   "/trips/@1440 sheet1err a.ur-btn.ur-btn--ghost \"Join the waitlist\"",
+   "/trips/@1440 sheet2err a.ur-btn.ur-btn--ghost \"Join the waitlist\""
+  ]
+ },
+ {
+  "sel": "li",
+  "text": "One person on WhatsApp, reply ",
+  "fg": "#1a2d4e",
+  "bg": "#f3e6d3",
+  "ratio": 11.16,
+  "px": 26,
+  "w": 500,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/about/@1440 li \"One person on WhatsApp, reply \"",
+   "/about/@1440 li \"Stays we’ve checked ourselves\"",
+   "/about/@1440 li \"What’s included, what’s not, w\"",
+   "/about/@1440 li \"Pay only to our business accou\""
+  ]
+ },
+ {
+  "sel": "a.ur-skip",
+  "text": "Skip to content",
+  "fg": "#f8efe2",
+  "bg": "#1a2d4e",
+  "ratio": 12.06,
+  "px": 17,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 a.ur-skip \"Skip to content\"",
+   "/?loader=off@390 p.rd-meta \"Not open for booking yet\"",
+   "/?loader=off@390 p \"We reply 9 AM–9 PM, usually wi\"",
+   "/?loader=off@390 a \"Instagram @unraveled.road\""
+  ]
+ },
+ {
+  "sel": "button.ur-header__menu",
+  "text": "Menu",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 17,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 button.ur-header__menu \"Menu\"",
+   "/?loader=off@390 span \"Chat on WhatsApp\"",
+   "/?loader=off@390 a.ur-btn.ur-btn--ghost.ur-btn--sm \"Get a quote\"",
+   "/?loader=off@390 a.ur-btn.ur-btn--ghost.ur-btn--sm \"Get a quote\""
+  ]
+ },
+ {
+  "sel": "a.ur-btn.ur-btn--secondary.ur-btn--sm.ur-header__cta",
+  "text": "Plan my trip",
+  "fg": "#f8efe2",
+  "bg": "#1a2d4e",
+  "ratio": 12.06,
+  "px": 17,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 a.ur-btn.ur-btn--secondary.ur-btn--sm.ur-header__cta \"Plan my trip\"",
+   "/?loader=off@390 a.ur-btn.ur-btn--ghost.ur-btn--sm \"Join the waitlist\"",
+   "/?loader=off@390 a.ur-btn.ur-btn--ghost.rd-narrow \"Plan my custom trip\"",
+   "/?loader=off@390 span \"Chat on WhatsApp\""
+  ]
+ },
+ {
+  "sel": "h1",
+  "text": "Where every road tells a story",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 38.7,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/?loader=off@390 h1 \"Where every road tells a story\"",
+   "/?loader=off@390 sheet1err h1 \"Where every road tells a story\"",
+   "/?loader=off@390 sheet2err h1 \"Where every road tells a story\"",
+   "/how-it-works/@390 h1 \"How it works\""
+  ]
+ },
+ {
+  "sel": "p.ur-lede",
+  "text": "Small-group & couple trips acr",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 19,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 p.ur-lede \"Small-group & couple trips acr\"",
+   "/?loader=off@390 p.ur-lede \"About two years of independent\"",
+   "/?loader=off@390 sheet1err p.ur-lede \"Small-group & couple trips acr\"",
+   "/?loader=off@390 sheet1err p.ur-lede \"About two years of independent\""
+  ]
+ },
+ {
+  "sel": "p.ur-eyebrow",
+  "text": "Trips",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 14,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 p.ur-eyebrow \"Trips\"",
+   "/?loader=off@390 sheet1err p.ur-eyebrow \"Trips\"",
+   "/?loader=off@390 sheet2err p.ur-eyebrow \"Trips\"",
+   "/trips/goa-couple-getaway/@390 span.ur-eyebrow \"Couple · Goa\""
+  ]
+ },
+ {
+  "sel": "h2#trips-h",
+  "text": "Who’s travelling?",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 27.8,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/?loader=off@390 h2#trips-h \"Who’s travelling?\"",
+   "/?loader=off@390 h2#adi-h \"Hi, I’m adi.\"",
+   "/?loader=off@390 sheet1err h2#trips-h \"Who’s travelling?\"",
+   "/?loader=off@390 sheet1err h2#adi-h \"Hi, I’m adi.\""
+  ]
+ },
+ {
+  "sel": "a",
+  "text": "Goa Couple Getaway",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 21,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 a \"Goa Couple Getaway\"",
+   "/?loader=off@390 a \"Kashmir Couple\"",
+   "/?loader=off@390 a \"Jaisalmer Desert Camp\"",
+   "/?loader=off@390 sheet1err a \"Goa Couple Getaway\""
+  ]
+ },
+ {
+  "sel": "a",
+  "text": "Meghalaya",
+  "fg": "#f8efe2",
+  "bg": "#1a2d4e",
+  "ratio": 12.06,
+  "px": 21,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 a \"Meghalaya\"",
+   "/?loader=off@390 sheet1err a \"Meghalaya\"",
+   "/?loader=off@390 sheet2err a \"Meghalaya\"",
+   "/?loader=off@1440 a \"Meghalaya\""
+  ]
+ },
+ {
+  "sel": "span.rd-dot.rd-dot--num.rd-pop",
+  "text": "1",
+  "fg": "#f8efe2",
+  "bg": "#1a2d4e",
+  "ratio": 12.06,
+  "px": 16,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 span.rd-dot.rd-dot--num.rd-pop \"1\"",
+   "/?loader=off@390 span.rd-dot.rd-dot--num.rd-pop \"2\"",
+   "/?loader=off@390 span.rd-dot.rd-dot--num.rd-pop \"3\"",
+   "/?loader=off@390 span.rd-dot.rd-dot--num.rd-pop \"4\""
+  ]
+ },
+ {
+  "sel": "p",
+  "text": "I’m the one person on WhatsApp",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 17,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 p \"I’m the one person on WhatsApp\"",
+   "/?loader=off@390 sheet1err p \"I’m the one person on WhatsApp\"",
+   "/?loader=off@390 sheet2err p \"I’m the one person on WhatsApp\"",
+   "/trips/goa-couple-getaway/@390 p \"How cancellations and refunds \""
+  ]
+ },
+ {
+  "sel": "h2#custom-h",
+  "text": "Not seeing your trip?",
+  "fg": "#f8efe2",
+  "bg": "#1a2d4e",
+  "ratio": 12.06,
+  "px": 27.8,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/?loader=off@390 h2#custom-h \"Not seeing your trip?\"",
+   "/?loader=off@390 sheet1err h2#custom-h \"Not seeing your trip?\"",
+   "/?loader=off@390 sheet2err h2#custom-h \"Not seeing your trip?\"",
+   "/trips/meghalaya/@390 h2#route-h \"The draft route\""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "Not sure",
+  "fg": "#f8efe2",
+  "bg": "#1a2d4e",
+  "ratio": 12.06,
+  "px": 17,
+  "w": 500,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 sheet2err span \"Not sure\"",
+   "/trips/@390 span \"Jaipur\"",
+   "/trips/@390 sheet1err span \"Jaipur\"",
+   "/trips/@390 sheet2err span \"Jaipur\""
+  ]
+ },
+ {
+  "sel": "h1.cp-title",
+  "text": "Four trips, four directions.",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 36.6,
+  "w": 700,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/@390 h1.cp-title \"Four trips, four directions.\"",
+   "/trips/@390 sheet1err h1.cp-title \"Four trips, four directions.\"",
+   "/trips/@390 sheet2err h1.cp-title \"Four trips, four directions.\""
+  ]
+ },
+ {
+  "sel": "span.cp-read__n",
+  "text": "Meghalaya",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 32,
+  "w": 700,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/@390 span.cp-read__n \"Meghalaya\"",
+   "/trips/@390 sheet1err span.cp-read__n \"Meghalaya\"",
+   "/trips/@390 sheet2err span.cp-read__n \"Meghalaya\"",
+   "/trips/@1440 span.cp-read__n \"Goa\""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "East",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 17,
+  "w": 700,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/trips/@390 span \"East\"",
+   "/trips/@390 span.cp-read__dir \"·\"",
+   "/trips/@390 span \"92\"",
+   "/trips/@390 span.cp-fig \"°\""
+  ]
+ },
+ {
+  "sel": "b",
+  "text": "Meghalaya",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 21,
+  "w": 800,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/@390 b \"Meghalaya\"",
+   "/trips/@390 sheet1err b \"Meghalaya\"",
+   "/trips/@390 sheet2err b \"Meghalaya\""
+  ]
+ },
+ {
+  "sel": "span.cp-name",
+  "text": "Goa",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 83.8,
+  "w": 800,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/@390 span.cp-name \"Goa\"",
+   "/trips/@390 span.cp-name \"Kashmir\"",
+   "/trips/@390 span.cp-name \"Jaisalmer\"",
+   "/trips/@390 sheet1err span.cp-name \"Goa\""
+  ]
+ },
+ {
+  "sel": "span.cp-kind",
+  "text": "Couple Getaway",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 24.7,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/@390 span.cp-kind \"Couple Getaway\"",
+   "/trips/@390 span.cp-kind \"Couple\"",
+   "/trips/@390 span.cp-kind \"Desert Camp\"",
+   "/trips/@390 sheet1err span.cp-kind \"Couple Getaway\""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "4 nights · 5 days · Couple",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 19,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/trips/@390 span \"4 nights · 5 days · Couple\"",
+   "/trips/@390 span \"5 nights · 6 days · Couple\"",
+   "/trips/@390 span \"3 nights · 4 days · Small grou\"",
+   "/trips/@390 sheet1err span \"4 nights · 5 days · Couple\""
+  ]
+ },
+ {
+  "sel": "h2",
+  "text": "Not seeing your trip?",
+  "fg": "#f8efe2",
+  "bg": "#1a2d4e",
+  "ratio": 12.06,
+  "px": 29.4,
+  "w": 700,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/@390 h2 \"Not seeing your trip?\"",
+   "/trips/@390 sheet1err h2 \"Not seeing your trip?\"",
+   "/trips/@390 sheet2err h2 \"Not seeing your trip?\"",
+   "/trips/goa-couple-getaway/@390 h2 \"Price on request — we quote fo\""
+  ]
+ },
+ {
+  "sel": "span.cp-name",
+  "text": "Goa",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 160,
+  "w": 800,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/goa-couple-getaway/@390 span.cp-name \"Goa\""
+  ]
+ },
+ {
+  "sel": "h2#cp-facts-h",
+  "text": "The measured facts",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 24.3,
+  "w": 700,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/goa-couple-getaway/@390 h2#cp-facts-h \"The measured facts\"",
+   "/trips/goa-couple-getaway/@390 h2#cp-yet-h \"What we can’t show you yet\"",
+   "/trips/goa-couple-getaway/@390 h2#cp-pay-h \"Cancellation and payment\"",
+   "/trips/goa-couple-getaway/@390 h2#cp-else-h \"The other directions\""
+  ]
+ },
+ {
+  "sel": "dd",
+  "text": "4 nights · 5 days",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 26,
+  "w": 700,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/goa-couple-getaway/@390 dd \"4 nights · 5 days\"",
+   "/trips/goa-couple-getaway/@390 dd \"Couple\"",
+   "/trips/goa-couple-getaway/@390 dd \"Goa\"",
+   "/trips/goa-couple-getaway/@390 span \"South\""
+  ]
+ },
+ {
+  "sel": "h3",
+  "text": "Cancellation",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 21,
+  "w": 700,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/goa-couple-getaway/@390 h3 \"Cancellation\"",
+   "/trips/goa-couple-getaway/@390 h3 \"Payment\"",
+   "/trips/goa-couple-getaway/@1440 h3 \"Cancellation\"",
+   "/trips/goa-couple-getaway/@1440 h3 \"Payment\""
+  ]
+ },
+ {
+  "sel": "span.cp-else__n",
+  "text": "Kashmir",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 40.5,
+  "w": 800,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/goa-couple-getaway/@390 span.cp-else__n \"Kashmir\"",
+   "/trips/goa-couple-getaway/@390 span.cp-else__n \"Jaisalmer\""
+  ]
+ },
+ {
+  "sel": "span.cp-else__n.cp-else__n--any",
+  "text": "Somewhere else",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 40.5,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/goa-couple-getaway/@390 span.cp-else__n.cp-else__n--any \"Somewhere else\""
+  ]
+ },
+ {
+  "sel": "h1",
+  "text": "Meghalaya, slowly.",
+  "fg": "#f8efe2",
+  "bg": "#1a2d4e",
+  "ratio": 12.06,
+  "px": 38.7,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/meghalaya/@390 h1 \"Meghalaya, slowly.\""
+  ]
+ },
+ {
+  "sel": "p.ur-lede",
+  "text": "Not open for booking yet. Join",
+  "fg": "#f8efe2",
+  "bg": "#1a2d4e",
+  "ratio": 12.06,
+  "px": 19,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/trips/meghalaya/@390 p.ur-lede \"Not open for booking yet. Join\"",
+   "/trips/meghalaya/@1440 p.ur-lede \"Not open for booking yet. Join\""
+  ]
+ },
+ {
+  "sel": "li",
+  "text": "Stays",
+  "fg": "#f8efe2",
+  "bg": "#1a2d4e",
+  "ratio": 12.06,
+  "px": 22,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/trips/meghalaya/@390 li \"Stays\"",
+   "/trips/meghalaya/@390 li \"Drive times\"",
+   "/trips/meghalaya/@390 li \"Local cabs\"",
+   "/trips/meghalaya/@390 li \"Root-bridge guides\""
+  ]
+ },
+ {
+  "sel": "p.ps-day__hours",
+  "text": "We reply 9 AM–9 PM, usually wi",
+  "fg": "#f8efe2",
+  "bg": "#1a2d4e",
+  "ratio": 12.06,
+  "px": 19,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/how-it-works/@390 p.ps-day__hours \"We reply 9 AM–9 PM, usually wi\"",
+   "/about/@390 p.ps-day__hours \"We reply 9 AM–9 PM, usually wi\"",
+   "/how-it-works/@1440 p.ps-day__hours \"We reply 9 AM–9 PM, usually wi\"",
+   "/about/@1440 p.ps-day__hours \"We reply 9 AM–9 PM, usually wi\""
+  ]
+ },
+ {
+  "sel": "span.ps-day__t.ps-day__t--am",
+  "text": "9 AM",
+  "fg": "#f8efe2",
+  "bg": "#1a2d4e",
+  "ratio": 12.06,
+  "px": 14,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/how-it-works/@390 span.ps-day__t.ps-day__t--am \"9 AM\"",
+   "/how-it-works/@390 span.ps-day__t.ps-day__t--pm \"9 PM\"",
+   "/about/@390 span.ps-day__t.ps-day__t--am \"9 AM\"",
+   "/about/@390 span.ps-day__t.ps-day__t--pm \"9 PM\""
+  ]
+ },
+ {
+  "sel": "span.ps-step__dot",
+  "text": "1",
+  "fg": "#f8efe2",
+  "bg": "#1a2d4e",
+  "ratio": 12.06,
+  "px": 15,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/how-it-works/@390 span.ps-step__dot \"1\"",
+   "/how-it-works/@390 span.ps-step__dot \"2\"",
+   "/how-it-works/@390 span.ps-step__dot \"3\"",
+   "/how-it-works/@390 span.ps-step__dot \"4\""
+  ]
+ },
+ {
+  "sel": "h2.ps-step__title",
+  "text": "Enquire",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 24,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/how-it-works/@390 h2.ps-step__title \"Enquire\"",
+   "/how-it-works/@390 h2.ps-step__title \"Your quote, in 24 hours\"",
+   "/how-it-works/@390 h2.ps-step__title \"A 30–50% advance\"",
+   "/how-it-works/@390 h2.ps-step__title \"Your voucher in 2 hours, or a \""
+  ]
+ },
+ {
+  "sel": "p.ps-label",
+  "text": "The founder",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 15,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/about/@390 p.ps-label \"The founder\"",
+   "/custom-trip/@390 p.ps-label \"Plan my custom trip\"",
+   "/payment-terms/@390 p.ps-label \"Policy\"",
+   "/cancellation-policy/@390 p.ps-label \"Policy\""
+  ]
+ },
+ {
+  "sel": "h2#one-h.ps-one__txt",
+  "text": "person on WhatsApp, for the wh",
+  "fg": "#f8efe2",
+  "bg": "#1a2d4e",
+  "ratio": 12.06,
+  "px": 25.4,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/about/@390 h2#one-h.ps-one__txt \"person on WhatsApp, for the wh\""
+  ]
+ },
+ {
+  "sel": "h1",
+  "text": "Payment terms",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 34.1,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/payment-terms/@390 h1 \"Payment terms\"",
+   "/cancellation-policy/@390 h1 \"Cancellation policy\"",
+   "/privacy/@390 h1 \"Privacy\""
+  ]
+ },
+ {
+  "sel": "h2#before-h",
+  "text": "Before you pay anything",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 22.3,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/payment-terms/@390 h2#before-h \"Before you pay anything\"",
+   "/payment-terms/@390 h2#advance-h \"The advance\"",
+   "/payment-terms/@390 h2#voucher-h \"Your voucher, or your money ba\"",
+   "/payment-terms/@390 h2#balance-h \"The balance\""
+  ]
+ },
+ {
+  "sel": "h1",
+  "text": "Where every road tells a story",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 72,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/?loader=off@1440 h1 \"Where every road tells a story\"",
+   "/?loader=off@1440 sheet1err h1 \"Where every road tells a story\"",
+   "/?loader=off@1440 sheet2err h1 \"Where every road tells a story\"",
+   "/how-it-works/@1440 h1 \"How it works\""
+  ]
+ },
+ {
+  "sel": "h2#trips-h",
+  "text": "Who’s travelling?",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 44,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/?loader=off@1440 h2#trips-h \"Who’s travelling?\"",
+   "/?loader=off@1440 h2#adi-h \"Hi, I’m adi.\"",
+   "/?loader=off@1440 sheet1err h2#trips-h \"Who’s travelling?\"",
+   "/?loader=off@1440 sheet1err h2#adi-h \"Hi, I’m adi.\""
+  ]
+ },
+ {
+  "sel": "h2#custom-h",
+  "text": "Not seeing your trip?",
+  "fg": "#f8efe2",
+  "bg": "#1a2d4e",
+  "ratio": 12.06,
+  "px": 44,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/?loader=off@1440 h2#custom-h \"Not seeing your trip?\"",
+   "/?loader=off@1440 sheet1err h2#custom-h \"Not seeing your trip?\"",
+   "/?loader=off@1440 sheet2err h2#custom-h \"Not seeing your trip?\"",
+   "/trips/meghalaya/@1440 h2#route-h \"The draft route\""
+  ]
+ },
+ {
+  "sel": "h1.cp-title",
+  "text": "Four trips, four directions.",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 56,
+  "w": 700,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/@1440 h1.cp-title \"Four trips, four directions.\"",
+   "/trips/@1440 sheet1err h1.cp-title \"Four trips, four directions.\"",
+   "/trips/@1440 sheet2err h1.cp-title \"Four trips, four directions.\""
+  ]
+ },
+ {
+  "sel": "span.cp-name",
+  "text": "Goa",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 158.4,
+  "w": 800,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/@1440 span.cp-name \"Goa\"",
+   "/trips/@1440 span.cp-name \"Kashmir\"",
+   "/trips/@1440 span.cp-name \"Jaisalmer\"",
+   "/trips/@1440 sheet1err span.cp-name \"Goa\""
+  ]
+ },
+ {
+  "sel": "span.cp-kind",
+  "text": "Couple Getaway",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 36,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/@1440 span.cp-kind \"Couple Getaway\"",
+   "/trips/@1440 span.cp-kind \"Couple\"",
+   "/trips/@1440 span.cp-kind \"Desert Camp\"",
+   "/trips/@1440 sheet1err span.cp-kind \"Couple Getaway\""
+  ]
+ },
+ {
+  "sel": "h2",
+  "text": "Not seeing your trip?",
+  "fg": "#f8efe2",
+  "bg": "#1a2d4e",
+  "ratio": 12.06,
+  "px": 44,
+  "w": 700,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/@1440 h2 \"Not seeing your trip?\"",
+   "/trips/@1440 sheet1err h2 \"Not seeing your trip?\"",
+   "/trips/@1440 sheet2err h2 \"Not seeing your trip?\"",
+   "/trips/goa-couple-getaway/@1440 h2 \"Price on request — we quote fo\""
+  ]
+ },
+ {
+  "sel": "span.cp-name",
+  "text": "Goa",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 240,
+  "w": 800,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/goa-couple-getaway/@1440 span.cp-name \"Goa\""
+  ]
+ },
+ {
+  "sel": "h2#cp-facts-h",
+  "text": "The measured facts",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 34,
+  "w": 700,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/goa-couple-getaway/@1440 h2#cp-facts-h \"The measured facts\"",
+   "/trips/goa-couple-getaway/@1440 h2#cp-yet-h \"What we can’t show you yet\"",
+   "/trips/goa-couple-getaway/@1440 h2#cp-pay-h \"Cancellation and payment\"",
+   "/trips/goa-couple-getaway/@1440 h2#cp-else-h \"The other directions\""
+  ]
+ },
+ {
+  "sel": "span.cp-else__n",
+  "text": "Kashmir",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 64,
+  "w": 800,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/goa-couple-getaway/@1440 span.cp-else__n \"Kashmir\"",
+   "/trips/goa-couple-getaway/@1440 span.cp-else__n \"Jaisalmer\""
+  ]
+ },
+ {
+  "sel": "span.cp-else__n.cp-else__n--any",
+  "text": "Somewhere else",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 64,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/goa-couple-getaway/@1440 span.cp-else__n.cp-else__n--any \"Somewhere else\""
+  ]
+ },
+ {
+  "sel": "h1",
+  "text": "Meghalaya, slowly.",
+  "fg": "#f8efe2",
+  "bg": "#1a2d4e",
+  "ratio": 12.06,
+  "px": 72,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/meghalaya/@1440 h1 \"Meghalaya, slowly.\""
+  ]
+ },
+ {
+  "sel": "small",
+  "text": "AM",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 17.7,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/how-it-works/@1440 small \"AM\"",
+   "/how-it-works/@1440 small \"PM\"",
+   "/how-it-works/@1440 small \"hours\"",
+   "/how-it-works/@1440 small \"hours\""
+  ]
+ },
+ {
+  "sel": "h2.ps-step__title",
+  "text": "Enquire",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 28,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/how-it-works/@1440 h2.ps-step__title \"Enquire\"",
+   "/how-it-works/@1440 h2.ps-step__title \"Your quote, in 24 hours\"",
+   "/how-it-works/@1440 h2.ps-step__title \"A 30–50% advance\"",
+   "/how-it-works/@1440 h2.ps-step__title \"Your voucher in 2 hours, or a \""
+  ]
+ },
+ {
+  "sel": "small",
+  "text": "years",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 15.2,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/about/@1440 small \"years\""
+  ]
+ },
+ {
+  "sel": "h1",
+  "text": "Payment terms",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 52,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/payment-terms/@1440 h1 \"Payment terms\"",
+   "/cancellation-policy/@1440 h1 \"Cancellation policy\"",
+   "/privacy/@1440 h1 \"Privacy\""
+  ]
+ },
+ {
+  "sel": "p",
+  "text": "The advance: 30–50%.",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 18,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/payment-terms/@1440 p \"The advance: 30–50%.\"",
+   "/payment-terms/@1440 p \"Your voucher, within 2 hours o\"",
+   "/payment-terms/@1440 p \"The balance: 10–15 days before\"",
+   "/payment-terms/@1440 p \"Price on request — we quote fo\""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "Chat on WhatsApp",
+  "fg": "#1a2d4e",
+  "bg": "#f8efe2",
+  "ratio": 12.06,
+  "px": 18,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/payment-terms/@1440 span \"Chat on WhatsApp\"",
+   "/cancellation-policy/@1440 span \"Chat on WhatsApp\"",
+   "/privacy/@1440 span \"WhatsApp +91 95091 55179\""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "Couples",
+  "fg": "#1a2d4e",
+  "bg": "#fffcf7",
+  "ratio": 13.42,
+  "px": 17,
+  "w": 500,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 span \"Couples\"",
+   "/?loader=off@390 span \"Small groups\"",
+   "/?loader=off@390 span \"Women-first\"",
+   "/?loader=off@390 sheet1err span \"Couples\""
+  ]
+ },
+ {
+  "sel": "span.ur-badge",
+  "text": "Price on request",
+  "fg": "#1a2d4e",
+  "bg": "#fffcf7",
+  "ratio": 13.42,
+  "px": 14,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 span.ur-badge \"Price on request\"",
+   "/?loader=off@390 span.ur-badge \"Departures from February 2027\"",
+   "/?loader=off@390 span.ur-badge \"Price on request\"",
+   "/?loader=off@390 span.ur-badge \"Departures from February 2027\""
+  ]
+ },
+ {
+  "sel": "p.rd-sign.rd-pop",
+  "text": "Drawings, not photos. We have ",
+  "fg": "#1a2d4e",
+  "bg": "#fffcf7",
+  "ratio": 13.42,
+  "px": 17,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 p.rd-sign.rd-pop \"Drawings, not photos. We have \"",
+   "/?loader=off@390 p.rd-sign.rd-pop \"Based in Jaipur, Rajasthan\"",
+   "/?loader=off@390 sheet1err p.rd-sign.rd-pop \"Drawings, not photos. We have \"",
+   "/?loader=off@390 sheet1err p.rd-sign.rd-pop \"Based in Jaipur, Rajasthan\""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "Photo of adi",
+  "fg": "#1a2d4e",
+  "bg": "#fffcf7",
+  "ratio": 13.42,
+  "px": 15,
+  "w": 600,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 span \"Photo of adi\"",
+   "/?loader=off@390 sheet1err span \"Photo of adi\"",
+   "/?loader=off@390 sheet2err span \"Photo of adi\"",
+   "/about/@390 span \"Stand-in: no photo yet\""
+  ]
+ },
+ {
+  "sel": "h2#quote-title.ur-sheet__title",
+  "text": "Get my quote",
+  "fg": "#1a2d4e",
+  "bg": "#fffcf7",
+  "ratio": 13.42,
+  "px": 28,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/?loader=off@390 sheet1err h2#quote-title.ur-sheet__title \"Get my quote\"",
+   "/?loader=off@390 sheet2err h2#quote-title.ur-sheet__title \"Get my quote\"",
+   "/?loader=off@1440 sheet1err h2#quote-title.ur-sheet__title \"Get my quote\"",
+   "/?loader=off@1440 sheet2err h2#quote-title.ur-sheet__title \"Get my quote\""
+  ]
+ },
+ {
+  "sel": "p",
+  "text": "2 things to fix below. What yo",
+  "fg": "#1a2d4e",
+  "bg": "#fffcf7",
+  "ratio": 13.42,
+  "px": 17,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 sheet1err p \"2 things to fix below. What yo\"",
+   "/?loader=off@390 sheet1err p.ur-form__alt \"Rather talk?\"",
+   "/?loader=off@390 sheet1err span \"We reply 9 AM–9 PM.\"",
+   "/?loader=off@390 sheet2err p \"4 things to fix below. What yo\""
+  ]
+ },
+ {
+  "sel": "button",
+  "text": "−",
+  "fg": "#1a2d4e",
+  "bg": "#fffcf7",
+  "ratio": 13.42,
+  "px": 22,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/?loader=off@390 sheet1err button \"−\"",
+   "/?loader=off@390 sheet1err button \"+\"",
+   "/trips/@390 sheet1err button \"−\"",
+   "/trips/@390 sheet1err button \"+\""
+  ]
+ },
+ {
+  "sel": "h2#quote-title.ur-sheet__title",
+  "text": "Get my quote",
+  "fg": "#1a2d4e",
+  "bg": "#fffcf7",
+  "ratio": 13.42,
+  "px": 28,
+  "w": 800,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/@390 sheet1err h2#quote-title.ur-sheet__title \"Get my quote\"",
+   "/trips/@390 sheet2err h2#quote-title.ur-sheet__title \"Get my quote\"",
+   "/trips/@1440 sheet1err h2#quote-title.ur-sheet__title \"Get my quote\"",
+   "/trips/@1440 sheet2err h2#quote-title.ur-sheet__title \"Get my quote\""
+  ]
+ },
+ {
+  "sel": "h2#join-h",
+  "text": "Join the waitlist",
+  "fg": "#1a2d4e",
+  "bg": "#fffcf7",
+  "ratio": 13.42,
+  "px": 30,
+  "w": 600,
+  "large": true,
+  "need": 3,
+  "note": "",
+  "where": [
+   "/trips/meghalaya/@390 h2#join-h \"Join the waitlist\"",
+   "/trips/meghalaya/@1440 h2#join-h \"Join the waitlist\""
+  ]
+ },
+ {
+  "sel": "strong",
+  "text": "Draft, being confirmed.",
+  "fg": "#1a2d4e",
+  "bg": "#fffcf7",
+  "ratio": 13.42,
+  "px": 15,
+  "w": 700,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/how-it-works/@390 strong \"Draft, being confirmed.\"",
+   "/payment-terms/@390 strong \"Draft, being confirmed.\"",
+   "/cancellation-policy/@390 strong \"Draft, being confirmed.\"",
+   "/privacy/@390 strong \"Draft, waiting for a lawyer’s \""
+  ]
+ },
+ {
+  "sel": "span",
+  "text": "The founder is checking these ",
+  "fg": "#1a2d4e",
+  "bg": "#fffcf7",
+  "ratio": 13.42,
+  "px": 15,
+  "w": 400,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/how-it-works/@390 span \"The founder is checking these \"",
+   "/payment-terms/@390 span \"The founder has not confirmed \"",
+   "/cancellation-policy/@390 span \"The founder is checking these \"",
+   "/privacy/@390 span \"This page says in plain words \""
+  ]
+ },
+ {
+  "sel": "p.ps-never",
+  "text": "Never pay to a personal accoun",
+  "fg": "#1a2d4e",
+  "bg": "#fffcf7",
+  "ratio": 13.42,
+  "px": 18,
+  "w": 500,
+  "large": false,
+  "need": 4.5,
+  "note": "",
+  "where": [
+   "/payment-terms/@1440 p.ps-never \"Never pay to a personal accoun\""
+  ]
+ }
+]

@@ -1,0 +1,632 @@
+
+==== /?loader=off
+ lang=en-IN | title="Unraveled Road: small-group and couple trips across India" | h1 count=1 | skip: Skip to content -> MAIN#main tabindex=-1
+ exposed svgs: none
+ imgs: horizontal-colour.svg alt="Unraveled Road, home" ; car.svg alt="" ; horizontal-colour-on-dark.svg alt="Unraveled Road"
+ duplicate ids: none
+link "Skip to content" -> /?loader=off#main
+banner "" 
+  link "Unraveled Road, home" -> /
+    image "Unraveled Road, home" 
+  navigation "Main" 
+    link "Trips" -> /trips/
+    link "How it works" -> /how-it-works/
+    link "About" -> /about/
+    link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+  link "Plan my trip" -> /?loader=off#quote
+main "" 
+  heading "Where every road tells a story." h1
+  link "Get my quote" -> /?loader=off#quote
+  link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+  region "Who’s travelling?" 
+    heading "Who’s travelling?" h2
+    group "Who’s travelling?" 
+      checkbox "Couples" checked=false
+      checkbox "Small groups" checked=false
+      checkbox "Women-first" checked=false
+      heading "Goa Couple Getaway" h3
+        link "Goa Couple Getaway" -> /trips/goa-couple-getaway/
+      link "Get a quote for Goa Couple Getaway" -> /?loader=off#quote
+      heading "Kashmir Couple" h3
+        link "Kashmir Couple" -> /trips/kashmir-couple/
+      link "Get a quote for Kashmir Couple" -> /?loader=off#quote
+      heading "Jaisalmer Desert Camp" h3
+        link "Jaisalmer Desert Camp" -> /trips/jaisalmer-desert-camp/
+      link "Get a quote for Jaisalmer Desert Camp" -> /?loader=off#quote
+      heading "Meghalaya" h3
+        link "Meghalaya" -> /trips/meghalaya/
+      link "Join the waitlist for Meghalaya" -> /trips/meghalaya/#waitlist
+  region "How it works" 
+    heading "How it works" h2
+      heading "Enquire" h3
+      heading "Quote in 24 hours" h3
+      heading "30–50% advance" h3
+      heading "Voucher in 2 hours, or a full refund" h3
+  region "Hi, I’m adi." 
+    image "Stand-in for a photo of adi. There is no photo yet." 
+    heading "Hi, I’m adi." h2
+    link "Read our story" -> /about/
+    link "@adityalohia_100 on Instagram" -> https://www.instagram.com/adityalohia_100/
+  region "Not seeing your trip?" 
+    heading "Not seeing your trip?" h2
+    link "Plan my custom trip" -> /custom-trip/
+    link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+contentinfo "" 
+  image "Unraveled Road" 
+  list "Contact" 
+    link "Instagram @unraveled.road" -> https://www.instagram.com/unraveled.road/
+    link "Founder @adityalohia_100" -> https://www.instagram.com/adityalohia_100/
+    link "WhatsApp +91 95091 55179" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+    link "adi@unraveledroad.com" -> mailto:adi@unraveledroad.com
+  list "Policies" 
+    link "Cancellation policy" -> /cancellation-policy/
+    link "Payment terms" -> /payment-terms/
+    link "Privacy" -> /privacy/
+ SAME NAME, DIFFERENT TARGET: none
+ EMPTY NAMES: 0
+
+==== /trips/
+ lang=en-IN | title="Trips | Unraveled Road" | h1 count=1 | skip: Skip to content -> MAIN#main tabindex=-1
+ exposed svgs: cp-dial__svg role=group label=Compass: each trip at its direction
+ imgs: horizontal-colour.svg alt="Unraveled Road, home" ; horizontal-colour-on-dark.svg alt="Unraveled Road"
+ duplicate ids: none
+link "Skip to content" -> /trips/#main
+banner "" 
+  link "Unraveled Road, home" -> /
+    image "Unraveled Road, home" 
+  navigation "Main" 
+    link "Trips" -> /trips/
+    link "How it works" -> /how-it-works/
+    link "About" -> /about/
+    link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+  link "Plan my trip" -> /trips/#quote
+main "" 
+  heading "Four trips, four directions." h1
+  group "Starting from" 
+    radio "Jaipur" checked=true
+    radio "Delhi" checked=false
+  group "Compass: each trip at its direction" 
+    link "GOA" -> /trips/#trip-goa-couple-getaway
+    link "KASHMIR" -> /trips/#trip-kashmir-couple
+    link "JAISALMER" -> /trips/#trip-jaisalmer-desert-camp
+    link "MEGHALAYA" -> /trips/#trip-meghalaya
+  link "Get my quote" -> /trips/#quote
+  link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+  group "Who’s travelling?" 
+    checkbox "Couples" checked=false
+    checkbox "Small groups" checked=false
+    button "Women-first" expanded=false
+  status "" 
+    heading "Goa Couple Getaway" h2
+    link "Get my quote for Goa Couple Getaway" -> /trips/#quote
+    link "See this trip : Goa Couple Getaway" -> /trips/goa-couple-getaway/
+    heading "Kashmir Couple" h2
+    link "Get my quote for Kashmir Couple" -> /trips/#quote
+    link "See this trip : Kashmir Couple" -> /trips/kashmir-couple/
+    heading "Jaisalmer Desert Camp" h2
+    link "Get my quote for Jaisalmer Desert Camp" -> /trips/#quote
+    link "See this trip : Jaisalmer Desert Camp" -> /trips/jaisalmer-desert-camp/
+    heading "Meghalaya" h2
+    link "Join the waitlist for Meghalaya" -> /trips/meghalaya/
+  heading "Not seeing your trip?" h2
+  link "Plan my custom trip" -> /custom-trip/
+contentinfo "" 
+  image "Unraveled Road" 
+  list "Contact" 
+    link "Instagram @unraveled.road" -> https://www.instagram.com/unraveled.road/
+    link "Founder @adityalohia_100" -> https://www.instagram.com/adityalohia_100/
+    link "WhatsApp +91 95091 55179" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+    link "adi@unraveledroad.com" -> mailto:adi@unraveledroad.com
+  list "Policies" 
+    link "Cancellation policy" -> /cancellation-policy/
+    link "Payment terms" -> /payment-terms/
+    link "Privacy" -> /privacy/
+ SAME NAME, DIFFERENT TARGET: none
+ EMPTY NAMES: 0
+
+==== /trips/goa-couple-getaway/
+ lang=en-IN | title="Goa Couple Getaway · 4 nights, 5 days | Unraveled Road" | h1 count=1 | skip: Skip to content -> MAIN#main tabindex=-1
+ exposed svgs: none
+ imgs: horizontal-colour.svg alt="Unraveled Road, home" ; horizontal-colour-on-dark.svg alt="Unraveled Road"
+ duplicate ids: none
+link "Skip to content" -> /trips/goa-couple-getaway/#main
+banner "" 
+  link "Unraveled Road, home" -> /
+    image "Unraveled Road, home" 
+  navigation "Main" 
+    link "Trips" -> /trips/
+    link "How it works" -> /how-it-works/
+    link "About" -> /about/
+    link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+  link "Plan my trip" -> /trips/goa-couple-getaway/#quote
+main "" 
+  link "‹ Trips" -> /trips/
+  heading "Goa Couple Getaway" h1
+  group "Starting from" 
+    radio "Jaipur" checked=true
+    radio "Delhi" checked=false
+  link "Get my quote" -> /trips/goa-couple-getaway/#quote
+  link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+  region "The measured facts" 
+    heading "The measured facts" h2
+    term "Length" 
+    definition "" 
+    term "Type" 
+    definition "" 
+    term "Region" 
+    definition "" 
+    term "Direction from Jaipur" 
+    definition "" 
+    term "Straight line from Jaipur" 
+    definition "" 
+    term "Departures" 
+    definition "" 
+    term "Price" 
+    definition "" 
+  region "What we can’t show you yet" 
+    heading "What we can’t show you yet" h2
+    link "Ask with my quote" -> /trips/goa-couple-getaway/#quote
+  region "Cancellation and payment" 
+    heading "Cancellation and payment" h2
+    heading "Cancellation" h3
+    link "Cancellation policy" -> /cancellation-policy/
+    heading "Payment" h3
+    link "Payment terms" -> /payment-terms/
+  region "The other directions" 
+    heading "The other directions" h2
+      link "Kashmir North · 353°" -> /trips/kashmir-couple/
+      link "Jaisalmer West · 271°" -> /trips/jaisalmer-desert-camp/
+      link "Meghalaya East · 92° · Coming Feb–Mar 2027" -> /trips/meghalaya/
+      link "Somewhere else Not seeing your trip? Plan my custom trip" -> /custom-trip/
+  heading "Price on request — we quote for your exact dates in 24 hours." h2
+  link "Get my quote" -> /trips/goa-couple-getaway/#quote
+  link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+contentinfo "" 
+  image "Unraveled Road" 
+  list "Contact" 
+    link "Instagram @unraveled.road" -> https://www.instagram.com/unraveled.road/
+    link "Founder @adityalohia_100" -> https://www.instagram.com/adityalohia_100/
+    link "WhatsApp +91 95091 55179" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+    link "adi@unraveledroad.com" -> mailto:adi@unraveledroad.com
+  list "Policies" 
+    link "Cancellation policy" -> /cancellation-policy/
+    link "Payment terms" -> /payment-terms/
+    link "Privacy" -> /privacy/
+ SAME NAME, DIFFERENT TARGET: none
+ EMPTY NAMES: 0
+
+==== /trips/meghalaya/
+ lang=en-IN | title="Meghalaya · join the waitlist | Unraveled Road" | h1 count=1 | skip: Skip to content -> MAIN#main tabindex=-1
+ exposed svgs: none
+ imgs: horizontal-colour.svg alt="Unraveled Road, home" ; car.svg alt="" ; horizontal-colour-on-dark.svg alt="Unraveled Road"
+ duplicate ids: none
+link "Skip to content" -> /trips/meghalaya/#main
+banner "" 
+  link "Unraveled Road, home" -> /
+    image "Unraveled Road, home" 
+  navigation "Main" 
+    link "Trips" -> /trips/
+    link "How it works" -> /how-it-works/
+    link "About" -> /about/
+    link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+  link "Plan my trip" -> /trips/meghalaya/#quote
+main "" 
+  link "‹ Trips" -> /trips/
+  heading "Meghalaya, slowly." h1
+  link "Join the waitlist" -> /trips/meghalaya/#waitlist
+  region "The draft route" 
+    heading "The draft route" h2
+    list "Draft route, in order" 
+  region "What we’re checking on the ground before we sell this" 
+    heading "What we’re checking on the ground before we sell this" h2
+  region "Join the waitlist" 
+    heading "Join the waitlist" h2
+    form "" 
+      group "Your details" 
+          group "Which month suits you?" 
+            radio "February" checked=false
+            radio "March" checked=false
+            radio "April" checked=false
+            radio "Later" checked=false
+          group "Who’s travelling?" 
+            radio "A couple" checked=false
+            radio "A group" checked=false
+        textbox "Your name" required
+        textbox "WhatsApp number" required desc="10 digits. We never ask for your email."
+        checkbox "I agree that Unraveled Road may contact me on WhatsApp about this trip. Privacy policy" checked=false
+        link "Privacy policy" -> /privacy/
+      button "Join the waitlist" 
+      link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+contentinfo "" 
+  image "Unraveled Road" 
+  list "Contact" 
+    link "Instagram @unraveled.road" -> https://www.instagram.com/unraveled.road/
+    link "Founder @adityalohia_100" -> https://www.instagram.com/adityalohia_100/
+    link "WhatsApp +91 95091 55179" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+    link "adi@unraveledroad.com" -> mailto:adi@unraveledroad.com
+  list "Policies" 
+    link "Cancellation policy" -> /cancellation-policy/
+    link "Payment terms" -> /payment-terms/
+    link "Privacy" -> /privacy/
+ SAME NAME, DIFFERENT TARGET: none
+ EMPTY NAMES: 0
+
+==== /how-it-works/
+ lang=en-IN | title="How it works | Unraveled Road" | h1 count=1 | skip: Skip to content -> MAIN#main tabindex=-1
+ exposed svgs: none
+ imgs: horizontal-colour.svg alt="Unraveled Road, home" ; horizontal-colour-on-dark.svg alt="Unraveled Road"
+ duplicate ids: none
+link "Skip to content" -> /how-it-works/#main
+banner "" 
+  link "Unraveled Road, home" -> /
+    image "Unraveled Road, home" 
+  navigation "Main" 
+    link "Trips" -> /trips/
+    link "How it works" -> /how-it-works/
+    link "About" -> /about/
+    link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+  link "Plan my trip" -> /how-it-works/#quote
+main "" 
+  heading "How it works" h1
+  link "Get my quote" -> /how-it-works/#quote
+  link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+  complementary "Reply hours" 
+  region "The four steps" 
+      heading "Enquire" h2
+      heading "Your quote, in 24 hours" h2
+      heading "A 30–50% advance" h2
+      link "Payment terms" -> /payment-terms/
+      heading "Your voucher in 2 hours, or a full refund" h2
+  region "What happens if something goes wrong" 
+    heading "What happens if something goes wrong" h2
+      heading "We can’t confirm your booking" h3
+      heading "You need to cancel" h3
+      table "Refund if you cancel, by days before departure" 
+        columnheader "DAYS BEFORE DEPARTURE" 
+        columnheader "REFUND OF THE AMOUNT PAID" 
+        rowheader "30 or more" 
+        rowheader "15 to 29" 
+        rowheader "7 to 14" 
+        rowheader "Fewer than 7, or no-show" 
+      link "Cancellation policy" -> /cancellation-policy/
+      heading "You need help, before or during the trip" h3
+      link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+      heading "Someone asks you to pay somewhere else" h3
+      link "Payment terms" -> /payment-terms/
+  region "Not seeing your trip?" 
+    heading "Not seeing your trip?" h2
+    link "Plan my custom trip" -> /custom-trip/
+contentinfo "" 
+  image "Unraveled Road" 
+  list "Contact" 
+    link "Instagram @unraveled.road" -> https://www.instagram.com/unraveled.road/
+    link "Founder @adityalohia_100" -> https://www.instagram.com/adityalohia_100/
+    link "WhatsApp +91 95091 55179" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+    link "adi@unraveledroad.com" -> mailto:adi@unraveledroad.com
+  list "Policies" 
+    link "Cancellation policy" -> /cancellation-policy/
+    link "Payment terms" -> /payment-terms/
+    link "Privacy" -> /privacy/
+ SAME NAME, DIFFERENT TARGET: none
+ EMPTY NAMES: 0
+
+==== /about/
+ lang=en-IN | title="About | Unraveled Road" | h1 count=1 | skip: Skip to content -> MAIN#main tabindex=-1
+ exposed svgs: none
+ imgs: horizontal-colour.svg alt="Unraveled Road, home" ; horizontal-colour-on-dark.svg alt="Unraveled Road"
+ duplicate ids: none
+link "Skip to content" -> /about/#main
+banner "" 
+  link "Unraveled Road, home" -> /
+    image "Unraveled Road, home" 
+  navigation "Main" 
+    link "Trips" -> /trips/
+    link "How it works" -> /how-it-works/
+    link "About" -> /about/
+    link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+  link "Plan my trip" -> /about/#quote
+main "" 
+  heading "Hi, I’m adi." h1
+  link "@adityalohia_100 on Instagram" -> https://www.instagram.com/adityalohia_100/
+  link "Get my quote" -> /about/#quote
+  link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+  image "Stand-in. No photo of the founder exists yet." 
+  region "One person on WhatsApp, for the whole trip." 
+    heading "One person on WhatsApp, for the whole trip." h2
+    link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+  region "What Unraveled Road is" 
+    heading "What Unraveled Road is" h2
+  region "Why travel with us" 
+    heading "Why travel with us" h2
+  region "Not seeing your trip?" 
+    heading "Not seeing your trip?" h2
+    link "Plan my custom trip" -> /custom-trip/
+    link "How it works" -> /how-it-works/
+contentinfo "" 
+  image "Unraveled Road" 
+  list "Contact" 
+    link "Instagram @unraveled.road" -> https://www.instagram.com/unraveled.road/
+    link "Founder @adityalohia_100" -> https://www.instagram.com/adityalohia_100/
+    link "WhatsApp +91 95091 55179" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+    link "adi@unraveledroad.com" -> mailto:adi@unraveledroad.com
+  list "Policies" 
+    link "Cancellation policy" -> /cancellation-policy/
+    link "Payment terms" -> /payment-terms/
+    link "Privacy" -> /privacy/
+ SAME NAME, DIFFERENT TARGET: none
+ EMPTY NAMES: 0
+
+==== /custom-trip/
+ lang=en-IN | title="Plan my custom trip | Unraveled Road" | h1 count=1 | skip: Skip to content -> MAIN#main tabindex=-1
+ exposed svgs: none
+ imgs: horizontal-colour.svg alt="Unraveled Road, home" ; horizontal-colour-on-dark.svg alt="Unraveled Road"
+ duplicate ids: none
+link "Skip to content" -> /custom-trip/#main
+banner "" 
+  link "Unraveled Road, home" -> /
+    image "Unraveled Road, home" 
+  navigation "Main" 
+    link "Trips" -> /trips/
+    link "How it works" -> /how-it-works/
+    link "About" -> /about/
+    link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+  link "Plan my trip" -> /custom-trip/#quote
+main "" 
+  heading "Not seeing your trip?" h1
+  form "" 
+    group "Step 1 of 2: the trip" 
+      combobox "Which trip?" expanded=false
+        textbox "Where to? Optional" 
+        group "What kind of place? Optional" 
+          radio "Snow" checked=false
+          radio "Desert" checked=false
+          radio "Beach" checked=false
+          radio "Hills" checked=false
+          radio "Culture" checked=false
+      combobox "When?" expanded=false
+      button "Use exact dates instead" 
+      button "One traveller fewer" 
+      spinbutton "How many travellers?" required desc="We run groups of 8–10. Tell us more and we’ll suggest a spli"
+      button "One more traveller" 
+      group "Starting from" 
+        radio "Jaipur" checked=false
+        radio "Delhi" checked=false
+        radio "I’ll reach on my own" checked=false
+    button "Next: budget and contact" 
+    link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+  list "What happens next" 
+contentinfo "" 
+  image "Unraveled Road" 
+  list "Contact" 
+    link "Instagram @unraveled.road" -> https://www.instagram.com/unraveled.road/
+    link "Founder @adityalohia_100" -> https://www.instagram.com/adityalohia_100/
+    link "WhatsApp +91 95091 55179" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+    link "adi@unraveledroad.com" -> mailto:adi@unraveledroad.com
+  list "Policies" 
+    link "Cancellation policy" -> /cancellation-policy/
+    link "Payment terms" -> /payment-terms/
+    link "Privacy" -> /privacy/
+ SAME NAME, DIFFERENT TARGET: none
+ EMPTY NAMES: 0
+
+==== /payment-terms/
+ lang=en-IN | title="Payment terms | Unraveled Road" | h1 count=1 | skip: Skip to content -> MAIN#main tabindex=-1
+ exposed svgs: none
+ imgs: horizontal-colour.svg alt="Unraveled Road, home" ; horizontal-colour-on-dark.svg alt="Unraveled Road"
+ duplicate ids: none
+link "Skip to content" -> /payment-terms/#main
+banner "" 
+  link "Unraveled Road, home" -> /
+    image "Unraveled Road, home" 
+  navigation "Main" 
+    link "Trips" -> /trips/
+    link "How it works" -> /how-it-works/
+    link "About" -> /about/
+    link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+  link "Plan my trip" -> /payment-terms/#quote
+main "" 
+  article "" 
+    heading "Payment terms" h1
+    list "The three figures" 
+    region "Before you pay anything" 
+      heading "Before you pay anything" h2
+    region "The advance" 
+      heading "The advance" h2
+    region "Your voucher, or your money back" 
+      heading "Your voucher, or your money back" h2
+    region "The balance" 
+      heading "The balance" h2
+    region "Where you pay" 
+      heading "Where you pay" h2
+    region "If you cancel" 
+      heading "If you cancel" h2
+      link "cancellation policy" -> /cancellation-policy/
+    region "Questions about this" 
+      heading "Questions about this" h2
+      link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+      list "Also read" 
+        link "Cancellation policy" -> /cancellation-policy/
+        link "How it works" -> /how-it-works/
+        link "Privacy" -> /privacy/
+contentinfo "" 
+  image "Unraveled Road" 
+  list "Contact" 
+    link "Instagram @unraveled.road" -> https://www.instagram.com/unraveled.road/
+    link "Founder @adityalohia_100" -> https://www.instagram.com/adityalohia_100/
+    link "WhatsApp +91 95091 55179" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+    link "adi@unraveledroad.com" -> mailto:adi@unraveledroad.com
+  list "Policies" 
+    link "Cancellation policy" -> /cancellation-policy/
+    link "Payment terms" -> /payment-terms/
+    link "Privacy" -> /privacy/
+ SAME NAME, DIFFERENT TARGET: none
+ EMPTY NAMES: 0
+
+==== /cancellation-policy/
+ lang=en-IN | title="Cancellation policy | Unraveled Road" | h1 count=1 | skip: Skip to content -> MAIN#main tabindex=-1
+ exposed svgs: none
+ imgs: horizontal-colour.svg alt="Unraveled Road, home" ; horizontal-colour-on-dark.svg alt="Unraveled Road"
+ duplicate ids: none
+link "Skip to content" -> /cancellation-policy/#main
+banner "" 
+  link "Unraveled Road, home" -> /
+    image "Unraveled Road, home" 
+  navigation "Main" 
+    link "Trips" -> /trips/
+    link "How it works" -> /how-it-works/
+    link "About" -> /about/
+    link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+  link "Plan my trip" -> /cancellation-policy/#quote
+main "" 
+  article "" 
+    heading "Cancellation policy" h1
+    region "If you cancel" 
+      heading "If you cancel" h2
+      table "Refund if you cancel, by days before departure" 
+        columnheader "DAYS BEFORE DEPARTURE" 
+        columnheader "REFUND OF THE AMOUNT PAID" 
+        rowheader "30 or more" 
+        rowheader "15 to 29" 
+        rowheader "7 to 14" 
+        rowheader "Fewer than 7, or no-show" 
+    region "If you need to change your dates" 
+      heading "If you need to change your dates" h2
+    region "If we can’t confirm your booking" 
+      heading "If we can’t confirm your booking" h2
+    region "Questions about this" 
+      heading "Questions about this" h2
+      link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+      list "Also read" 
+        link "Payment terms" -> /payment-terms/
+        link "How it works" -> /how-it-works/
+        link "Privacy" -> /privacy/
+contentinfo "" 
+  image "Unraveled Road" 
+  list "Contact" 
+    link "Instagram @unraveled.road" -> https://www.instagram.com/unraveled.road/
+    link "Founder @adityalohia_100" -> https://www.instagram.com/adityalohia_100/
+    link "WhatsApp +91 95091 55179" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+    link "adi@unraveledroad.com" -> mailto:adi@unraveledroad.com
+  list "Policies" 
+    link "Cancellation policy" -> /cancellation-policy/
+    link "Payment terms" -> /payment-terms/
+    link "Privacy" -> /privacy/
+ SAME NAME, DIFFERENT TARGET: none
+ EMPTY NAMES: 0
+
+==== /privacy/
+ lang=en-IN | title="Privacy | Unraveled Road" | h1 count=1 | skip: Skip to content -> MAIN#main tabindex=-1
+ exposed svgs: none
+ imgs: horizontal-colour.svg alt="Unraveled Road, home" ; horizontal-colour-on-dark.svg alt="Unraveled Road"
+ duplicate ids: none
+link "Skip to content" -> /privacy/#main
+banner "" 
+  link "Unraveled Road, home" -> /
+    image "Unraveled Road, home" 
+  navigation "Main" 
+    link "Trips" -> /trips/
+    link "How it works" -> /how-it-works/
+    link "About" -> /about/
+    link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+  link "Plan my trip" -> /privacy/#quote
+main "" 
+  article "" 
+    heading "Privacy" h1
+    list "The three figures" 
+    region "What the form collects" 
+      heading "What the form collects" h2
+    region "Why" 
+      heading "Why" h2
+    region "What we don’t collect here" 
+      heading "What we don’t collect here" h2
+    region "How long we keep it" 
+      heading "How long we keep it" h2
+    region "How to have it deleted" 
+      heading "How to have it deleted" h2
+    region "Who to contact" 
+      heading "Who to contact" h2
+      link "WhatsApp +91 95091 55179" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+      link "adi@unraveledroad.com" -> mailto:adi@unraveledroad.com
+      list "Also read" 
+        link "Cancellation policy" -> /cancellation-policy/
+        link "Payment terms" -> /payment-terms/
+        link "How it works" -> /how-it-works/
+contentinfo "" 
+  image "Unraveled Road" 
+  list "Contact" 
+    link "Instagram @unraveled.road" -> https://www.instagram.com/unraveled.road/
+    link "Founder @adityalohia_100" -> https://www.instagram.com/adityalohia_100/
+    link "WhatsApp +91 95091 55179" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+    link "adi@unraveledroad.com" -> mailto:adi@unraveledroad.com
+  list "Policies" 
+    link "Cancellation policy" -> /cancellation-policy/
+    link "Payment terms" -> /payment-terms/
+    link "Privacy" -> /privacy/
+ SAME NAME, DIFFERENT TARGET: none
+ EMPTY NAMES: 0
+
+==== /thank-you/
+ lang=en-IN | title="Request received | Unraveled Road" | h1 count=1 | skip: Skip to content -> MAIN#main tabindex=-1
+ exposed svgs: none
+ imgs: horizontal-colour.svg alt="Unraveled Road, home" ; horizontal-colour-on-dark.svg alt="Unraveled Road"
+ duplicate ids: none
+link "Skip to content" -> /thank-you/#main
+banner "" 
+  link "Unraveled Road, home" -> /
+    image "Unraveled Road, home" 
+  navigation "Main" 
+    link "Trips" -> /trips/
+    link "How it works" -> /how-it-works/
+    link "About" -> /about/
+    link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+  link "Plan my trip" -> /thank-you/#quote
+main "" 
+  heading "Nothing was sent from this page." h1
+  link "Get my quote" -> /thank-you/#quote
+  link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+contentinfo "" 
+  image "Unraveled Road" 
+  list "Contact" 
+    link "Instagram @unraveled.road" -> https://www.instagram.com/unraveled.road/
+    link "Founder @adityalohia_100" -> https://www.instagram.com/adityalohia_100/
+    link "WhatsApp +91 95091 55179" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+    link "adi@unraveledroad.com" -> mailto:adi@unraveledroad.com
+  list "Policies" 
+    link "Cancellation policy" -> /cancellation-policy/
+    link "Payment terms" -> /payment-terms/
+    link "Privacy" -> /privacy/
+ SAME NAME, DIFFERENT TARGET: none
+ EMPTY NAMES: 0
+
+==== /no-such-page/
+ lang=en-IN | title="Page not found | Unraveled Road" | h1 count=1 | skip: Skip to content -> MAIN#main tabindex=-1
+ exposed svgs: none
+ imgs: horizontal-colour.svg alt="Unraveled Road, home" ; horizontal-colour-on-dark.svg alt="Unraveled Road"
+ duplicate ids: none
+link "Skip to content" -> /no-such-page/#main
+banner "" 
+  link "Unraveled Road, home" -> /
+    image "Unraveled Road, home" 
+  navigation "Main" 
+    link "Trips" -> /trips/
+    link "How it works" -> /how-it-works/
+    link "About" -> /about/
+    link "Chat on WhatsApp" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+  link "Plan my trip" -> /no-such-page/#quote
+main "" 
+  heading "This road isn’t on our map." h1
+  link "Back to the start" -> /
+  link "See the trips" -> /trips/
+contentinfo "" 
+  image "Unraveled Road" 
+  list "Contact" 
+    link "Instagram @unraveled.road" -> https://www.instagram.com/unraveled.road/
+    link "Founder @adityalohia_100" -> https://www.instagram.com/adityalohia_100/
+    link "WhatsApp +91 95091 55179" -> https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I
+    link "adi@unraveledroad.com" -> mailto:adi@unraveledroad.com
+  list "Policies" 
+    link "Cancellation policy" -> /cancellation-policy/
+    link "Payment terms" -> /payment-terms/
+    link "Privacy" -> /privacy/
+ SAME NAME, DIFFERENT TARGET: none
+ EMPTY NAMES: 0

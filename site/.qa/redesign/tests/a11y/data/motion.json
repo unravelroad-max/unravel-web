@@ -1,0 +1,300 @@
+{
+  "reduced-390": {
+    "firstVisit": {
+      "introElement": false,
+      "introPlaying": false,
+      "popupOpen": true,
+      "matches": true,
+      "scrollBehavior": "auto"
+    },
+    "popupStillPixelsChanged": 0,
+    "runningAnimationsAtRest": [],
+    "pixelsChangedIn1200msAtRest": 0,
+    "switchToSolo": {
+      "frames": 48,
+      "pillPositions": 2,
+      "cardStates": 16,
+      "scrollPositions": 1,
+      "dialogStates": 1,
+      "transforms": [
+        "matrix(1, 0, 0, 1, 0, 0)",
+        "matrix(0.97, 0, 0, 0.97, 0, 0)"
+      ],
+      "opacities": [
+        "1",
+        "0.904208",
+        "0.77673",
+        "0.656409",
+        "0.54369",
+        "0.43875",
+        "0.342615",
+        "0.254847"
+      ]
+    },
+    "switchToAll": {
+      "frames": 71,
+      "pillPositions": 1,
+      "cardStates": 14,
+      "scrollPositions": 1,
+      "dialogStates": 1,
+      "transforms": [],
+      "opacities": [
+        "1",
+        "0.001",
+        "0.119559",
+        "0.24547",
+        "0.365036",
+        "0.475626",
+        "0.57907",
+        "0.673621"
+      ]
+    },
+    "anchorJump": {
+      "frames": 75,
+      "pillPositions": 1,
+      "cardStates": 2,
+      "scrollPositions": 2,
+      "dialogStates": 1,
+      "transforms": [],
+      "opacities": [
+        "1"
+      ]
+    },
+    "openCallback": {
+      "frames": 72,
+      "pillPositions": 1,
+      "cardStates": 1,
+      "scrollPositions": 1,
+      "dialogStates": 2,
+      "transforms": [],
+      "opacities": [
+        "1"
+      ]
+    },
+    "pillTransition": "1e-05s"
+  },
+  "reduced-1440": {
+    "firstVisit": {
+      "introElement": false,
+      "introPlaying": false,
+      "popupOpen": true,
+      "matches": true,
+      "scrollBehavior": "auto"
+    },
+    "popupStillPixelsChanged": 0,
+    "runningAnimationsAtRest": [],
+    "pixelsChangedIn1200msAtRest": 0,
+    "switchToSolo": {
+      "frames": 49,
+      "pillPositions": 2,
+      "cardStates": 16,
+      "scrollPositions": 1,
+      "dialogStates": 1,
+      "transforms": [
+        "matrix(1, 0, 0, 1, 0, 0)",
+        "matrix(0.97, 0, 0, 0.97, 0, 0)"
+      ],
+      "opacities": [
+        "1",
+        "0.905002",
+        "0.777474",
+        "0.657107",
+        "0.544994",
+        "0.439355",
+        "0.343169",
+        "0.255842"
+      ]
+    },
+    "switchToAll": {
+      "frames": 71,
+      "pillPositions": 2,
+      "cardStates": 14,
+      "scrollPositions": 1,
+      "dialogStates": 1,
+      "transforms": [],
+      "opacities": [
+        "1",
+        "0.0815607",
+        "0.210631",
+        "0.331657",
+        "0.444428",
+        "0.550166",
+        "0.647727",
+        "0.735913"
+      ]
+    },
+    "anchorJump": {
+      "frames": 73,
+      "pillPositions": 1,
+      "cardStates": 1,
+      "scrollPositions": 2,
+      "dialogStates": 1,
+      "transforms": [],
+      "opacities": [
+        "1"
+      ]
+    },
+    "openCallback": {
+      "frames": 74,
+      "pillPositions": 2,
+      "cardStates": 1,
+      "scrollPositions": 1,
+      "dialogStates": 2,
+      "transforms": [],
+      "opacities": [
+        "1"
+      ]
+    },
+    "pillTransition": "1e-05s"
+  },
+  "normal-390": {
+    "runningAnimationsAtRest": [],
+    "pixelsChangedIn1200msAtRest": 0,
+    "pixelsChangedMidPage": 0,
+    "cssAnimationsDeclared": [],
+    "autoplayMedia": 0,
+    "popupPixelsChanged": 0
+  },
+  "normal-1440": {
+    "runningAnimationsAtRest": [],
+    "pixelsChangedIn1200msAtRest": 0,
+    "pixelsChangedMidPage": 0,
+    "cssAnimationsDeclared": [],
+    "autoplayMedia": 0,
+    "popupPixelsChanged": 0
+  },
+  "intro-390": {
+    "timeline": {
+      "overlayShown": 30,
+      "pageInert": 112,
+      "slideStarts": 4927,
+      "overlayGone": 5730,
+      "popupOpen": 5740
+    },
+    "motionMs": 5700,
+    "flash": {
+      "frames": 324,
+      "seconds": 5.65,
+      "fps": 57,
+      "meanLuminance": [
+        0,
+        0.01,
+        0.04,
+        0.05,
+        0.04,
+        0.04,
+        0.06,
+        0.05,
+        0.05,
+        0.07,
+        0.06,
+        0.08,
+        0.29,
+        0.67,
+        0.47,
+        0.34,
+        0.26,
+        0.27,
+        0.27,
+        0.28,
+        0.28,
+        0.33,
+        0.5,
+        0.54
+      ],
+      "screenSwings": [],
+      "mostScreenSwingsInOneSecond": 0,
+      "flashesPerSecondWholeScreen": 0,
+      "mostSwingsInOneSecondAnySingleCell": 0,
+      "grid": "16x35"
+    }
+  },
+  "intro-1440": {
+    "timeline": {
+      "overlayShown": 29,
+      "pageInert": 113,
+      "slideStarts": 4912,
+      "overlayGone": 5716,
+      "popupOpen": 5728
+    },
+    "motionMs": 5687,
+    "flash": {
+      "frames": 323,
+      "seconds": 5.65,
+      "fps": 57,
+      "meanLuminance": [
+        0,
+        0.01,
+        0.02,
+        0.03,
+        0.03,
+        0.03,
+        0.05,
+        0.03,
+        0.04,
+        0.06,
+        0.06,
+        0.09,
+        0.36,
+        0.71,
+        0.49,
+        0.37,
+        0.27,
+        0.29,
+        0.27,
+        0.29,
+        0.31,
+        0.38,
+        0.56,
+        0.26
+      ],
+      "screenSwings": [],
+      "mostScreenSwingsInOneSecond": 0,
+      "flashesPerSecondWholeScreen": 0,
+      "mostSwingsInOneSecondAnySingleCell": 0,
+      "grid": "16x10"
+    }
+  },
+  "slowPhone": {
+    "4x CPU, slow 4G (1.6 Mbps, 150 ms)": {
+      "early": {
+        "msSinceNavigation": 836,
+        "hydratedYet": false,
+        "skipDidSomething": false,
+        "focusAfter3Tabs": "input \"\" insideIntro=false"
+      },
+      "timeline": {
+        "sceneDrawn": 186,
+        "overlayShown": 736,
+        "pageInert_skipWorks": 1914,
+        "overlayGone": 7536,
+        "popupOpen": 7585
+      },
+      "deadSkipWindowMs": 1178
+    },
+    "6x CPU, 3G (400 kbps, 400 ms)": {
+      "early": {
+        "msSinceNavigation": 2356,
+        "hydratedYet": false,
+        "skipDidSomething": false,
+        "focusAfter3Tabs": "input \"\" insideIntro=false"
+      },
+      "timeline": {
+        "sceneDrawn": 487,
+        "overlayShown": 2354,
+        "pageInert_skipWorks": 6792,
+        "overlayGone": 12420,
+        "popupOpen": 12529
+      },
+      "deadSkipWindowMs": 4438
+    },
+    "scriptsNeverLoad": {
+      "overlayStillCovering": true,
+      "overlayHasScene": true,
+      "skipButtonVisible": true,
+      "pageBehindInert": false,
+      "overlayAfterTappingSkip": true
+    },
+    "noJavaScript": "see shots/no-javascript-360.png"
+  }
+}

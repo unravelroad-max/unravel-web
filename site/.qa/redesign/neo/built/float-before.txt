@@ -1,0 +1,29 @@
+360x740: 261 positions, button shown at 261; a control under it at 52, an amount under it at 78
+   first screen: {"thumbOnScreen":true,"thumb":[312,628],"floatShown":true,"floatBox":[288,668],"thumbCovered":false,"hitAtThumb":"input#hero-budget","tabbable":true,"tapOpenedNewPage":false}
+   under it: amount: ₹0 (25); amount: ₹4,500 (6); control: Call me back (5); control: Call me back about Rishikesh (5); control: Call me back about Manali sn (5); control: Ask on WhatsAppabout Delhi t (5); control: Ask on WhatsAppabout Shimla  (5); control: Plan on WhatsApp (4)
+390x844: 245 positions, button shown at 245; a control under it at 46, an amount under it at 78
+   first screen: {"thumbOnScreen":true,"thumb":[342,611],"floatShown":true,"floatBox":[318,772],"thumbCovered":false,"hitAtThumb":"input#hero-budget","tabbable":true,"tapOpenedNewPage":false}
+   under it: amount: ₹0 (26); amount: ₹4,500 (6); control: Call me back about Leh and L (5); control: Show all 12 trips (5); control: Ask on WhatsAppabout Leh, Nu (5); control: Call me back (4); amount: ₹ = ₹ (4); amount: 5–10% (4)
+412x915: 242 positions, button shown at 242; a control under it at 42, an amount under it at 78
+   first screen: {"thumbOnScreen":true,"thumb":[364,618],"floatShown":true,"floatBox":[340,843],"thumbCovered":false,"hitAtThumb":"input#hero-budget","tabbable":true,"tapOpenedNewPage":false}
+   under it: amount: ₹0 (26); amount: ₹4,500 (6); control: Call me back about Spiti roa (5); control: Ask on WhatsAppabout Delhi t (5); amount: ₹ = ₹ (4); amount: 5–10% (4); amount: ₹1,800 (4); amount: ₹2,700 (4)
+360x680: 263 positions, button shown at 263; a control under it at 51, an amount under it at 78
+   first screen: {"thumbOnScreen":true,"thumb":[312,628],"floatShown":true,"floatBox":[288,608],"thumbCovered":true,"hitAtThumb":"svg","tabbable":true,"tapOpenedNewPage":false}
+   under it: amount: ₹0 (26); amount: ₹4,500 (6); amount: 5–10% (5); control: Call me back about Leh and L (5); control: 12 trips fitSee them (4); control: Plan on WhatsApp (4); control: Call me back (4); amount: ₹ = ₹ (4)
+390x660: 253 positions, button shown at 253; a control under it at 54, an amount under it at 80
+   first screen: {"thumbOnScreen":true,"thumb":[342,611],"floatShown":true,"floatBox":[318,588],"thumbCovered":true,"hitAtThumb":"path","tabbable":true,"tapOpenedNewPage":false}
+   under it: amount: ₹0 (27); amount: ₹4,500 (7); control: Plan on WhatsApp (5); amount: ₹ = ₹ (5); control: Call me back about Kasol and (5); control: Call me back about Udaipur l (5); control: Ask on WhatsAppabout Delhi t (5); control: Ask on WhatsAppabout Shimla  (5)
+412x660: 252 positions, button shown at 252; a control under it at 53, an amount under it at 78
+   first screen: {"thumbOnScreen":true,"thumb":[364,618],"floatShown":true,"floatBox":[340,588],"thumbCovered":true,"hitAtThumb":"svg","tabbable":true,"tapOpenedNewPage":false}
+   under it: amount: ₹0 (25); amount: ₹4,500 (6); control: Plan on WhatsApp (5); control: Call me back (5); amount: 5–10% (5); control: Call me back about Leh and L (5); control: Show all 12 trips (5); control: 12 trips fitSee them (4)
+768x1024: 229 positions, button shown at 229; a control under it at 33, an amount under it at 65
+   first screen: {"thumbOnScreen":true,"thumb":[712,660],"floatShown":true,"floatBox":[696,952],"thumbCovered":false,"hitAtThumb":"input#hero-budget","tabbable":true,"tapOpenedNewPage":false}
+   under it: amount: ₹0 (21); amount: ₹7,000 (6); control: Call me back about Leh and L (5); control: Call me back about Lonavala  (5); amount: ₹3,200 (4); amount: ₹2,000 (4); control: Call me back about Kasol and (4); control: Call me back about Manali sn (4)
+1024x768: 185 positions, button shown at 185; a control under it at 47, an amount under it at 44
+   first screen: {"thumbOnScreen":true,"thumb":[948,434],"floatShown":true,"floatBox":[952,696],"thumbCovered":false,"hitAtThumb":"input#hero-budget","tabbable":true}
+   under it: amount: ₹0 (12); amount: ₹3,000 (6); control: Call me back about Spiti roa (5); control: Call me back about Manali sn (5); control: Call me back about Jim Corbe (5); control: Call me back about Goa team  (5); control: Ask on WhatsAppabout Shimla  (5); control: How we earn (5)
+1280x800: 171 positions, button shown at 171; a control under it at 0, an amount under it at 0
+   first screen: {"thumbOnScreen":true,"thumb":[1140,452],"floatShown":true,"floatBox":[1208,728],"thumbCovered":false,"hitAtThumb":"input#hero-budget","tabbable":true}
+1440x900: 170 positions, button shown at 170; a control under it at 0, an amount under it at 0
+   first screen: {"thumbOnScreen":true,"thumb":[1220,497],"floatShown":true,"floatBox":[1368,828],"thumbCovered":false,"hitAtThumb":"input#hero-budget","tabbable":true}
+total positions with a control under the button: 378; with an amount: 579

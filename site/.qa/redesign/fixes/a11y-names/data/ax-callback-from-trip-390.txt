@@ -1,0 +1,37 @@
+RootWebArea "Unraveled Road: door to door trips. You pay us ₹0." [focused=true]
+  dialog "Call me back" [modal=true]
+    button "Close"
+      image "Close"
+    heading "Call me back" [level=2]
+      StaticText "Call me back"
+    paragraph
+      StaticText "About: Rishikesh backpacking"
+    form
+      LabelText
+        StaticText "Your name"
+      textbox "Your name" [required=true focused=true]
+      LabelText
+        StaticText "Mobile number"
+      textbox "Mobile number" description="Indian mobile, 10 digits." [required=true describedby=:r0:-phone-help]
+      paragraph
+        StaticText "Indian mobile, 10 digits."
+      group "Best time to call"
+        Legend
+          StaticText "Best time to call"
+        LabelText
+          radio "Morning"
+          StaticText "Morning"
+        LabelText
+          radio "Afternoon"
+          StaticText "Afternoon"
+        LabelText
+          radio "Evening"
+          StaticText "Evening"
+        LabelText
+          radio "Any time" [checked=true]
+          StaticText "Any time"
+      button "Call me back"
+        StaticText "Call me back"
+      paragraph
+        StaticText "By sending this, you ask us to call you on this number."
+      status [live=polite]

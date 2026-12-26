@@ -1,0 +1,115 @@
+[
+    {
+        "slug": "goa-couple-getaway",
+        "title": "Goa Couple Getaway",
+        "nights": 4,
+        "days": 5,
+        "type": "couple",
+        "region": "Goa",
+        "status": "enquiry_only",
+        "departures_from": "2027-02",
+        "hubs": [
+            "jaipur",
+            "delhi"
+        ],
+        "summary": "",
+        "highlights": [],
+        "itinerary": [],
+        "included": [],
+        "not_included": [],
+        "likely_extras": [],
+        "stay_category": "",
+        "best_season": "",
+        "cancellation_policy_id": "",
+        "faq": [],
+        "images": [],
+        "seo": {
+            "title": "Goa Couple Getaway · 4 nights, 5 days | Unraveled Road",
+            "description": "Goa Couple Getaway: a private couple trip, 4 nights · 5 days. Price on request. Departures from February 2027."
+        }
+    },
+    {
+        "slug": "kashmir-couple",
+        "title": "Kashmir Couple",
+        "nights": 5,
+        "days": 6,
+        "type": "couple",
+        "region": "Kashmir",
+        "status": "enquiry_only",
+        "departures_from": "2027-02",
+        "hubs": [
+            "jaipur",
+            "delhi"
+        ],
+        "summary": "",
+        "highlights": [],
+        "itinerary": [],
+        "included": [],
+        "not_included": [],
+        "likely_extras": [],
+        "stay_category": "",
+        "best_season": "",
+        "cancellation_policy_id": "",
+        "faq": [],
+        "images": [],
+        "seo": {
+            "title": "Kashmir Couple · 5 nights, 6 days | Unraveled Road",
+            "description": "Kashmir Couple: a private couple trip, 5 nights · 6 days. Price on request. Departures from February 2027."
+        }
+    },
+    {
+        "slug": "jaisalmer-desert-camp",
+        "title": "Jaisalmer Desert Camp",
+        "nights": 3,
+        "days": 4,
+        "type": "group",
+        "region": "Jaisalmer",
+        "status": "enquiry_only",
+        "departures_from": "2027-02",
+        "hubs": [
+            "jaipur",
+            "delhi"
+        ],
+        "summary": "",
+        "highlights": [],
+        "itinerary": [],
+        "included": [],
+        "not_included": [],
+        "likely_extras": [],
+        "stay_category": "",
+        "best_season": "",
+        "cancellation_policy_id": "",
+        "faq": [],
+        "images": [],
+        "seo": {
+            "title": "Jaisalmer Desert Camp · 3 nights, 4 days | Unraveled Road",
+            "description": "Jaisalmer Desert Camp: a small-group trip, 3 nights · 4 days. Price on request. Departures from February 2027."
+        }
+    },
+    {
+        "slug": "meghalaya",
+        "title": "Meghalaya",
+        "nights": null,
+        "days": null,
+        "type": "",
+        "region": "Meghalaya",
+        "status": "waitlist",
+        "departures_from": "",
+        "hubs": [],
+        "summary": "Coming Feb–Mar 2027",
+        "highlights": [],
+        "itinerary": [],
+        "included": [],
+        "not_included": [],
+        "likely_extras": [],
+        "stay_category": "",
+        "best_season": "",
+        "cancellation_policy_id": "",
+        "faq": [],
+        "images": [],
+        "seo": {
+            "title": "Meghalaya · join the waitlist | Unraveled Road",
+            "description": "Meghalaya is coming Feb–Mar 2027. It is not open for booking yet. Join the waitlist and we will message you on WhatsApp."
+        }
+    }
+]

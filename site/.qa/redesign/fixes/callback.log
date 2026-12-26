@@ -1,0 +1,36 @@
+ok   390: empty form shows the send button and the "By sending this" line
+ok   390: a bad name and number, submitted: both fields are marked wrong
+ok   390: nothing was sent for a form with errors (0 requests)
+ok   390: a name that is still wrong keeps its error while it is typed
+ok   390: name corrected: its error is gone, the number keeps its own
+ok   390: number corrected: its error is gone and the hint is back ("Indian mobile, 10 digits.")
+ok   390: chip focus ring is 3px at 3px offset (tokens --ring-width 3px, --ring-offset 3px)
+ok   390: the API answered 503 and the form says "Your request was not sent.Call-backs are not switched on yet"; it does not say sent
+ok   390: with no send button, the "By sending this" line is gone too (button absent, line absent)
+ok   390: 0 page errors
+ok   1440: empty form shows the send button and the "By sending this" line
+ok   1440: a bad name and number, submitted: both fields are marked wrong
+ok   1440: nothing was sent for a form with errors (0 requests)
+ok   1440: a name that is still wrong keeps its error while it is typed
+ok   1440: name corrected: its error is gone, the number keeps its own
+ok   1440: number corrected: its error is gone and the hint is back ("Indian mobile, 10 digits.")
+ok   1440: chip focus ring is 3px at 3px offset (tokens --ring-width 3px, --ring-offset 3px)
+ok   1440: the API answered 503 and the form says "Your request was not sent.Call-backs are not switched on yet"; it does not say sent
+ok   1440: with no send button, the "By sending this" line is gone too (button absent, line absent)
+ok   1440: 0 page errors
+     body sent from the top bar: {"name":"(8 letters)","phone":"xxxxxxxx10","time":"evening","context":{"travellerType":"corporate","cityId":"mumbai","budget":20000}}
+ok   top bar: the body carries name, phone, time and context { corporate, mumbai, 20000 }, and no trip
+     body sent from the card "Lonavala strategy weekend": {"name":"(8 letters)","phone":"xxxxxxxx10","time":"anytime","tripId":"corporate-lonavala","context":{"travellerType":"corporate","cityId":"mumbai","budget":20000}}
+ok   trip card: the body carries tripId "corporate-lonavala" and the same context
+ok   390 valley: "Sending…" label and icon #384357 on #f88b45 = 4.16:1 (the same pixels at the old 55%: #73777d on #f7a972 = 2.33:1)
+ok   390: the status element holds "" before and "Sending your request" while sending (drawn 1x1, button aria-disabled=true)
+ok   390: the status element is empty again when the answer has come ("")
+ok   390 mist: "Sending…" label and icon #384357 on #f88b46 = 4.16:1 (the same pixels at the old 55%: #73787e on #f8aa73 = 2.33:1)
+ok   390 dusk: "Sending…" label and icon #313b4f on #f48941 = 4.55:1 (the same pixels at the old 55%: #606265 on #e6975b = 2.61:1)
+ok   1440 valley: "Sending…" label and icon #384357 on #f88b46 = 4.16:1 (the same pixels at the old 55%: #73777e on #f8a972 = 2.34:1)
+ok   1440: the status element holds "" before and "Sending your request" while sending (drawn 1x1, button aria-disabled=true)
+ok   1440: the status element is empty again when the answer has come ("")
+ok   1440 mist: "Sending…" label and icon #394457 on #f98c46 = 4.15:1 (the same pixels at the old 55%: #73787f on #f8aa73 = 2.33:1)
+ok   1440 dusk: "Sending…" label and icon #313c51 on #f48942 = 4.49:1 (the same pixels at the old 55%: #606166 on #e6975b = 2.63:1)
+
+All passed.

@@ -1,0 +1,522 @@
+{
+ "320": {
+  "overflow": 0,
+  "cards": [
+   {
+    "title": "Leh, Nubra valley, Pangong lake and Tso Moriri high-altitude circuit by road",
+    "x": 16,
+    "y": 1932,
+    "w": 288,
+    "h": 649.4,
+    "titleLines": 3,
+    "priceBottom": 2158,
+    "priceRight": 215,
+    "perTop": 2158,
+    "perLeft": 32,
+    "perWrapped": true,
+    "ddRights": [
+     288,
+     288,
+     288,
+     288
+    ],
+    "tagRight": 288,
+    "earnRight": 288,
+    "btns": [
+     {
+      "w": 256,
+      "h": 48,
+      "y": 2462
+     },
+     {
+      "w": 256,
+      "h": 48,
+      "y": 2518
+     }
+    ]
+   },
+   {
+    "title": "Kasol and Kheerganga trek",
+    "x": 16,
+    "y": 2598,
+    "w": 288,
+    "h": 596.6,
+    "titleLines": 1,
+    "priceBottom": 2770,
+    "priceRight": 238,
+    "perTop": 2770,
+    "perLeft": 32,
+    "perWrapped": true,
+    "ddRights": [
+     288,
+     288,
+     288,
+     288
+    ],
+    "tagRight": 288,
+    "earnRight": 288,
+    "btns": [
+     {
+      "w": 256,
+      "h": 48,
+      "y": 3074
+     },
+     {
+      "w": 256,
+      "h": 48,
+      "y": 3130
+     }
+    ]
+   },
+   {
+    "title": "Spiti road trip",
+    "x": 16,
+    "y": 3210,
+    "w": 288,
+    "h": 596.6,
+    "titleLines": 1,
+    "priceBottom": 3383,
+    "priceRight": 183,
+    "perTop": 3383,
+    "perLeft": 32,
+    "perWrapped": true,
+    "ddRights": [
+     288,
+     288,
+     288,
+     288
+    ],
+    "tagRight": 288,
+    "earnRight": 288,
+    "btns": [
+     {
+      "w": 256,
+      "h": 48,
+      "y": 3687
+     },
+     {
+      "w": 256,
+      "h": 48,
+      "y": 3743
+     }
+    ]
+   }
+  ]
+ },
+ "360": {
+  "overflow": 0,
+  "cards": [
+   {
+    "title": "Leh, Nubra valley, Pangong lake and Tso Moriri high-altitude circuit by road",
+    "x": 16,
+    "y": 1871,
+    "w": 328,
+    "h": 593.4,
+    "titleLines": 3,
+    "priceBottom": 2096,
+    "priceRight": 215,
+    "perTop": 2096,
+    "perLeft": 32,
+    "perWrapped": true,
+    "ddRights": [
+     328,
+     328,
+     328,
+     328
+    ],
+    "tagRight": 328,
+    "earnRight": 328,
+    "btns": [
+     {
+      "w": 176,
+      "h": 48,
+      "y": 2400
+     },
+     {
+      "w": 112,
+      "h": 48,
+      "y": 2400
+     }
+    ]
+   },
+   {
+    "title": "Kasol and Kheerganga trek",
+    "x": 16,
+    "y": 2480,
+    "w": 328,
+    "h": 540.6,
+    "titleLines": 1,
+    "priceBottom": 2653,
+    "priceRight": 238,
+    "perTop": 2653,
+    "perLeft": 32,
+    "perWrapped": true,
+    "ddRights": [
+     328,
+     328,
+     328,
+     328
+    ],
+    "tagRight": 328,
+    "earnRight": 328,
+    "btns": [
+     {
+      "w": 176,
+      "h": 48,
+      "y": 2957
+     },
+     {
+      "w": 112,
+      "h": 48,
+      "y": 2957
+     }
+    ]
+   },
+   {
+    "title": "Spiti road trip",
+    "x": 16,
+    "y": 3037,
+    "w": 328,
+    "h": 540.6,
+    "titleLines": 1,
+    "priceBottom": 3209,
+    "priceRight": 183,
+    "perTop": 3209,
+    "perLeft": 32,
+    "perWrapped": true,
+    "ddRights": [
+     328,
+     328,
+     328,
+     328
+    ],
+    "tagRight": 328,
+    "earnRight": 328,
+    "btns": [
+     {
+      "w": 176,
+      "h": 48,
+      "y": 3514
+     },
+     {
+      "w": 112,
+      "h": 48,
+      "y": 3514
+     }
+    ]
+   }
+  ]
+ },
+ "390": {
+  "overflow": 0,
+  "cards": [
+   {
+    "title": "Leh, Nubra valley, Pangong lake and Tso Moriri high-altitude circuit by road",
+    "x": 16,
+    "y": 1752,
+    "w": 358,
+    "h": 573.4,
+    "titleLines": 3,
+    "priceBottom": 1958,
+    "priceRight": 215,
+    "perTop": 1958,
+    "perLeft": 32,
+    "perWrapped": true,
+    "ddRights": [
+     358,
+     358,
+     358,
+     358
+    ],
+    "tagRight": 358,
+    "earnRight": 358,
+    "btns": [
+     {
+      "w": 198,
+      "h": 48,
+      "y": 2262
+     },
+     {
+      "w": 120,
+      "h": 48,
+      "y": 2262
+     }
+    ]
+   },
+   {
+    "title": "Kasol and Kheerganga trek",
+    "x": 16,
+    "y": 2342,
+    "w": 358,
+    "h": 540.6,
+    "titleLines": 1,
+    "priceBottom": 2514,
+    "priceRight": 238,
+    "perTop": 2514,
+    "perLeft": 32,
+    "perWrapped": true,
+    "ddRights": [
+     358,
+     358,
+     358,
+     358
+    ],
+    "tagRight": 358,
+    "earnRight": 358,
+    "btns": [
+     {
+      "w": 198,
+      "h": 48,
+      "y": 2818
+     },
+     {
+      "w": 120,
+      "h": 48,
+      "y": 2818
+     }
+    ]
+   },
+   {
+    "title": "Spiti road trip",
+    "x": 16,
+    "y": 2898,
+    "w": 358,
+    "h": 520.6,
+    "titleLines": 1,
+    "priceBottom": 3071,
+    "priceRight": 183,
+    "perTop": 3051,
+    "perLeft": 191,
+    "perWrapped": false,
+    "ddRights": [
+     358,
+     358,
+     358,
+     358
+    ],
+    "tagRight": 358,
+    "earnRight": 358,
+    "btns": [
+     {
+      "w": 198,
+      "h": 48,
+      "y": 3355
+     },
+     {
+      "w": 120,
+      "h": 48,
+      "y": 3355
+     }
+    ]
+   }
+  ]
+ },
+ "1024": {
+  "overflow": 0,
+  "cards": [
+   {
+    "title": "Leh, Nubra valley, Pangong lake and Tso Moriri high-altitude circuit by road",
+    "x": 32,
+    "y": 1388,
+    "w": 304,
+    "h": 653.4,
+    "titleLines": 3,
+    "priceBottom": 1613,
+    "priceRight": 235,
+    "perTop": 1613,
+    "perLeft": 52,
+    "perWrapped": true,
+    "ddRights": [
+     316,
+     316,
+     316,
+     316
+    ],
+    "tagRight": 316,
+    "earnRight": 316,
+    "btns": [
+     {
+      "w": 264,
+      "h": 48,
+      "y": 1922
+     },
+     {
+      "w": 264,
+      "h": 48,
+      "y": 1978
+     }
+    ]
+   },
+   {
+    "title": "Kasol and Kheerganga trek",
+    "x": 360,
+    "y": 1388,
+    "w": 304,
+    "h": 653.4,
+    "titleLines": 1,
+    "priceBottom": 1613,
+    "priceRight": 586,
+    "perTop": 1613,
+    "perLeft": 380,
+    "perWrapped": true,
+    "ddRights": [
+     644,
+     644,
+     644,
+     644
+    ],
+    "tagRight": 644,
+    "earnRight": 644,
+    "btns": [
+     {
+      "w": 264,
+      "h": 48,
+      "y": 1922
+     },
+     {
+      "w": 264,
+      "h": 48,
+      "y": 1978
+     }
+    ]
+   },
+   {
+    "title": "Spiti road trip",
+    "x": 688,
+    "y": 1388,
+    "w": 304,
+    "h": 653.4,
+    "titleLines": 1,
+    "priceBottom": 1613,
+    "priceRight": 859,
+    "perTop": 1613,
+    "perLeft": 708,
+    "perWrapped": true,
+    "ddRights": [
+     972,
+     972,
+     972,
+     972
+    ],
+    "tagRight": 972,
+    "earnRight": 972,
+    "btns": [
+     {
+      "w": 264,
+      "h": 48,
+      "y": 1922
+     },
+     {
+      "w": 264,
+      "h": 48,
+      "y": 1978
+     }
+    ]
+   }
+  ]
+ },
+ "1440": {
+  "overflow": 0,
+  "cards": [
+   {
+    "title": "Leh, Nubra valley, Pangong lake and Tso Moriri high-altitude circuit by road",
+    "x": 176,
+    "y": 1484,
+    "w": 346.7,
+    "h": 597.4,
+    "titleLines": 3,
+    "priceBottom": 1709,
+    "priceRight": 379,
+    "perTop": 1709,
+    "perLeft": 196,
+    "perWrapped": true,
+    "ddRights": [
+     502.7,
+     502.7,
+     502.7,
+     502.7
+    ],
+    "tagRight": 502.7,
+    "earnRight": 502.7,
+    "btns": [
+     {
+      "w": 184,
+      "h": 48,
+      "y": 2018
+     },
+     {
+      "w": 115,
+      "h": 48,
+      "y": 2018
+     }
+    ]
+   },
+   {
+    "title": "Kasol and Kheerganga trek",
+    "x": 546.7,
+    "y": 1484,
+    "w": 346.7,
+    "h": 597.4,
+    "titleLines": 1,
+    "priceBottom": 1709,
+    "priceRight": 773,
+    "perTop": 1709,
+    "perLeft": 567,
+    "perWrapped": true,
+    "ddRights": [
+     873.3,
+     873.3,
+     873.3,
+     873.3
+    ],
+    "tagRight": 873.3,
+    "earnRight": 873.3,
+    "btns": [
+     {
+      "w": 184,
+      "h": 48,
+      "y": 2018
+     },
+     {
+      "w": 115,
+      "h": 48,
+      "y": 2018
+     }
+    ]
+   },
+   {
+    "title": "Spiti road trip",
+    "x": 917.3,
+    "y": 1484,
+    "w": 346.7,
+    "h": 597.4,
+    "titleLines": 1,
+    "priceBottom": 1729,
+    "priceRight": 1088,
+    "perTop": 1709,
+    "perLeft": 1096,
+    "perWrapped": false,
+    "ddRights": [
+     1244,
+     1244,
+     1244,
+     1244
+    ],
+    "tagRight": 1244,
+    "earnRight": 1244,
+    "btns": [
+     {
+      "w": 184,
+      "h": 48,
+      "y": 2018
+     },
+     {
+      "w": 115,
+      "h": 48,
+      "y": 2018
+     }
+    ]
+   }
+  ]
+ }
+}

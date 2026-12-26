@@ -1,0 +1,167 @@
+/* Unraveled Road: "One person, on Jaipur time". How it works, About, Cancellation policy,
+   Payment terms, Privacy, Custom trip. Builds on base.css: tokens only, no colour values,
+   shared components are laid out here and never repainted. Classes are prefixed ps-.
+   Hidden starting states exist only under html.motion, on elements person.js marks .ps-wait. */
+
+/* ---------- the big figures: thin and wide. Deep blue: the brand blue is too faint at this weight.
+   They may wrap (after a dash) when a visitor enlarges or spaces out the text. ---------- */
+.ps-fig{margin:0;color:var(--ur-road-deep);font-size:var(--ps-fig,clamp(3.5rem,17vw,6rem));font-weight:200;font-stretch:125%;line-height:.9;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.ps-fig small{margin-inline:.4rem .5rem;color:var(--ur-navy);font-size:max(.875rem,.17em);font-weight:600;font-stretch:75%;letter-spacing:.08em;line-height:1;text-transform:uppercase}
+.ps-fig .ps-fig__pre{margin-left:0}
+.ps-fig small:last-child{margin-right:0}
+.ur-band--navy .ps-fig{color:var(--ur-mist)}
+.ur-band--navy .ps-fig small{color:inherit}
+
+/* ---------- first screen (How it works, About) ---------- */
+.ps-hero__in{display:grid;gap:var(--ur-s5)}
+.ps-flush{padding-top:0}
+.ps-hero h1{margin-bottom:var(--ur-s4)}
+.ps-hero .ur-actions{margin-bottom:0}
+.ps-hero__more{max-width:34em}
+
+/* A navy card. .ur-band--navy on the same element gives the cream text and focus ring. */
+.ps-card{padding:var(--ur-s5);border-radius:var(--ur-r-card)}
+.ps-card>:last-child{margin-bottom:0}
+
+/* ---------- the day in Jaipur: midnight to midnight, reply hours as the wide band ---------- */
+.ps-day__bar{position:relative;height:48px}
+.ps-day__bar span{position:absolute;display:block}
+.ps-day__track{inset:9px 0 auto;height:2px;border-radius:1px;background:var(--ur-ridge)}
+.ps-day__open{left:37.5%;top:3px;width:50%;height:14px;border-radius:7px;background:var(--ur-ridge);box-shadow:inset 0 0 0 1.5px var(--ur-mist)}
+.ps-day__fill{left:0;top:8px;width:var(--now);height:4px;border-radius:2px;background:var(--ur-mist);transform-origin:0 50%}
+.ps-day__now{left:var(--now);top:10px;width:0;height:0}
+.ps-day__dot,.ps-day__ring{left:-11px;top:-11px;width:22px;height:22px;border-radius:50%}
+.ps-day__dot{border:3px solid var(--ur-navy);background:var(--ur-mist)}
+.ps-day__ring{border:2px solid var(--ur-sun);opacity:0}
+.ps-day.is-open .ps-day__dot{background:var(--ur-sun)}
+.ps-day__t{top:26px;transform:translateX(-50%);font-size:.875rem;font-weight:600;font-stretch:75%;letter-spacing:.08em;line-height:1.4;white-space:nowrap}
+.ps-day__t--am{left:37.5%}
+.ps-day__t--pm{left:87.5%}
+.ps-day__say{margin:var(--ur-s2) 0 0;line-height:1.4;text-wrap:pretty}
+.ps-day__say strong{font-weight:600}
+.ps-day__hours{margin-bottom:var(--ur-s5);font-size:1.1875rem;font-weight:600;font-stretch:112%;line-height:1.3}
+
+/* ---------- the four steps, on one line that connects them ---------- */
+.ps-steps{--ps-fig:clamp(3rem,14vw,6rem);margin:0;padding:0;list-style:none}
+.ps-step{display:grid;grid-template-columns:28px minmax(0,1fr);column-gap:var(--ur-s4)}
+.ps-step__rail{position:relative}
+.ps-step__dot{position:absolute;left:0;top:calc(var(--ps-fig)*.45 - 14px);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--ur-navy);color:var(--ur-cream);font-size:.9375rem;font-weight:600;line-height:1}
+.ps-step__line{position:absolute;left:13px;top:calc(var(--ps-fig)*.45 + 20px);bottom:calc(var(--ps-fig)*-.45 + 20px);width:2px;border-radius:1px;background:var(--ur-navy);transform-origin:50% 0}
+.ps-step:last-child .ps-step__line{display:none}
+.ps-step__body{padding-bottom:var(--ur-s7)}
+.ps-step:last-child .ps-step__body{padding-bottom:0}
+.ps-step__title{margin:var(--ur-s3) 0 var(--ur-s2)}
+.ps-step__text{max-width:32em}
+.ps-step__text p{margin-bottom:var(--ur-s2)}
+.ps-step__text>:last-child{margin-bottom:0}
+
+/* ---------- ruled lists: "Why travel with us", "If something goes wrong" ---------- */
+.ps-rules{margin:var(--ur-s5) 0 0;padding:0;border-top:1.5px solid var(--ur-navy);list-style:none}
+.ps-rules>li{padding:var(--ur-s4) 0;border-bottom:1px solid var(--ur-line)}
+.ur-band--sand .ps-rules>li{border-bottom-color:var(--ur-ridge)}
+.ps-why>li{font-size:1.375rem;font-weight:500;font-stretch:112%;line-height:1.22;text-wrap:balance}
+.ps-if{display:grid;gap:var(--ur-s2)}
+.ps-if h3{margin:0}
+.ps-if__then>:last-child{margin-bottom:0}
+.ps-if__then p{max-width:34em}
+
+/* ---------- the refund table ---------- */
+.ps-table{width:100%;margin:var(--ur-s5) 0 var(--ur-s4);border-collapse:collapse;border-top:1.5px solid var(--ur-navy)}
+.ps-table th,.ps-table td{padding:var(--ur-s4) 0;border-bottom:1px solid var(--ur-line);text-align:left;vertical-align:top}
+.ur-band--sand .ps-table th,.ur-band--sand .ps-table td{border-bottom-color:var(--ur-ridge)}
+.ps-doc .ps-table tbody tr:last-child>*{border-bottom:0}
+.ps-table thead th{padding-block:var(--ur-s3);font-size:.9375rem;font-weight:600;font-stretch:75%;letter-spacing:.08em;line-height:1.3;text-transform:uppercase}
+.ps-table th:first-child{width:46%;padding-right:var(--ur-s4)}
+.ps-table tbody th{padding-top:calc(var(--ur-s4) + .35rem);font-size:1.1875rem;font-weight:600;line-height:1.25}
+.ps-table .ps-fig{--ps-fig:clamp(2.5rem,11vw,3.25rem)}
+.ps-meter{display:block;height:4px;margin-top:var(--ur-s3);border-radius:2px;background:var(--ur-line);overflow:hidden}
+.ur-band--sand .ps-meter{background:var(--ur-paper)}
+.ps-meter i{display:block;width:100%;height:100%;border-radius:2px;background:var(--ur-navy);transform:scaleX(var(--v));transform-origin:0 50%}
+.ps-table__note{display:block;margin-top:var(--ur-s2);line-height:1.35}
+
+/* ---------- figures in a row (About, the policy pages) ---------- */
+.ps-facts{display:grid;margin:0;padding:0;border-top:1.5px solid var(--ur-navy);list-style:none}
+.ps-facts>li{padding:var(--ur-s5) 0 var(--ur-s4);border-bottom:1px solid var(--ur-line)}
+.ps-facts p:last-child{margin:var(--ur-s3) 0 0;max-width:22em;line-height:1.4}
+
+/* ---------- About ---------- */
+.ps-face{margin:0}
+.ps-one{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:var(--ur-s4)}
+.ps-one__fig{width:auto;height:clamp(9rem,44vw,21rem);overflow:visible}
+.ps-one__fig path{fill:none;stroke:var(--ur-mist);stroke-width:5;stroke-linejoin:bevel}
+/* The words beside the giant 1 are a heading like any other (shared h2); only the 1 is this family's own. */
+.ps-one__txt{margin:0;padding-top:.25em}
+.ps-one__side{grid-column:1 / -1;margin-top:var(--ur-s6);padding-top:var(--ur-s5);border-top:1px solid var(--ur-ridge)}
+.ps-one__side .ur-wa-link{margin-top:var(--ur-s3)}
+.ps-what{max-width:40em;margin-bottom:var(--ur-s6)}
+
+/* ---------- reading pages: 720 px, one column ---------- */
+.ps-doc p,.ps-doc li{max-width:34em;text-wrap:pretty}
+.ps-doc .ur-lede,.ps-doc .ps-draft{max-width:none}
+.ps-doc__head{margin-bottom:var(--ur-s7)}
+.ps-doc__head .ur-lede{margin-bottom:var(--ur-s5)}
+.ps-draft{place-items:start stretch;margin:0;text-align:left;font-weight:400}
+.ps-draft span{padding:var(--ur-s2) var(--ur-s3);line-height:1.45}
+.ps-sec{margin-top:var(--ur-s6);padding-top:var(--ur-s6);border-top:1px solid var(--ur-line)}
+.ps-sec>:last-child{margin-bottom:0}
+.ps-facts+.ps-sec{padding-top:0;border-top:0}
+.ps-sec ul{padding-left:1.2em}
+.ps-sec li+li{margin-top:var(--ur-s2)}
+.ps-sec li::marker{color:var(--ur-ridge)}
+.ps-never{margin-top:var(--ur-s5);padding:var(--ur-s4) var(--ur-s5);border:1.5px solid var(--ur-navy);border-radius:var(--ur-r-card);background:var(--ur-paper);font-weight:500}
+.ps-sec .ps-also{display:flex;flex-wrap:wrap;gap:0 var(--ur-s5);margin:var(--ur-s3) 0 0;padding:0;list-style:none}
+.ps-sec .ps-also li+li{margin-top:0}
+.ps-more,.ps-also a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+
+/* ---------- Custom trip: the form is the page ---------- */
+.ps-custom__in{display:grid;gap:var(--ur-s6)}
+.ps-custom h1{margin-bottom:var(--ur-s4)}
+/* Room for two date fields side by side at 360 px (they show together when JavaScript is off). */
+.ps-custom__form{order:0;padding:var(--ur-s5) var(--ur-s4)}
+.ps-custom .ur-dates{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.ps-custom .ur-dates .ur-input{min-width:0;padding-inline:var(--ur-s2)}
+.ps-custom__held{order:1}
+
+/* ---------- motion: starting states, only while html.motion is set and person.js has marked the element ---------- */
+html.motion .ps-wait .ps-step__body,html.motion tr.ps-wait>*,html.motion .ps-wait .ps-day__say,html.motion .ps-wait.ps-one__txt,html.motion .ps-facts>.ps-wait{opacity:0}
+html.motion .ps-wait .ps-step__dot,html.motion .ps-wait .ps-day__dot{transform:scale(0)}
+html.motion .ps-wait .ps-step__line{transform:scaleY(0)}
+html.motion .ps-wait .ps-day__fill,html.motion tr.ps-wait .ps-meter i{transform:scaleX(0)}
+html.motion .ps-wait.ps-one__fig path{stroke-opacity:0}
+
+/* ---------- wider screens ---------- */
+@media (min-width:640px){
+  .ps-card{padding:var(--ur-s6)}
+  .ps-custom__form{padding:var(--ur-s6)}
+  .ps-facts{grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);column-gap:var(--ur-s5);border-bottom:1px solid var(--ur-line)}
+  .ps-facts>li{border-bottom:0}
+  .ps-facts{--ps-fig:2.75rem}
+  .ps-doc{font-size:1.125rem;line-height:1.6}
+  .ps-about{grid-template-columns:minmax(0,1fr) 200px;align-items:center}
+  .ps-face{aspect-ratio:4/5}
+  .ps-one{column-gap:var(--ur-s6);grid-template-rows:auto 1fr}
+  .ps-one__fig{grid-row:1 / span 2}
+  .ps-one__side{grid-column:2;align-self:end;max-width:32rem;margin:0;padding-top:var(--ur-s5)}
+  .ps-if{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--ur-s5)}
+  .ps-table th:first-child{width:50%}
+}
+@media (min-width:1024px){
+  .ps-hero__in{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--ur-s8);align-items:center}
+  .ps-step__text{font-size:1.1875rem}
+  .ps-steps{--ps-fig:6.5rem}
+  .ps-step__body{display:grid;grid-template-columns:minmax(0,31rem) minmax(0,1fr);column-gap:var(--ur-s7);align-items:start;padding-bottom:var(--ur-s8)}
+  .ps-step__title{margin-top:calc(var(--ps-fig)*.45 - .54em)}
+  .ps-step__title,.ps-step__text{grid-column:2}
+  .ps-step .ps-fig{grid-row:1 / span 2}
+  .ps-why>li{font-size:1.625rem;padding-block:var(--ur-s5)}
+  .ps-split{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:var(--ur-s8);align-items:start}
+  .ps-split .ps-rules{margin-top:0}
+  .ps-split>h2{position:sticky;top:calc(var(--ur-header-h) + var(--ur-s6))}
+  .ps-facts--wide{--ps-fig:clamp(4rem,6.2vw,6rem)}
+  .ps-about{grid-template-columns:minmax(0,1fr) 320px}
+  .ps-one{column-gap:var(--ur-s8)}
+  .ps-custom__in{grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:auto 1fr;column-gap:var(--ur-s8);align-items:start}
+  .ps-custom__form{grid-column:2;grid-row:1 / span 2}
+  .ps-custom .ps-facts{--ps-fig:4.5rem;grid-auto-flow:row;border-bottom:0}
+  .ps-custom .ps-facts>li{border-bottom:1px solid var(--ur-line)}
+}

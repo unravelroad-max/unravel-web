@@ -1,0 +1,14 @@
+# Secrets: DB password and keys. config.sample.php is the copy to share.
+web/private_config/config.php*
+.env
+.env.*
+!.env.example
+# Visitors' enquiries, emails and login sessions
+web/private_leads/*
+!web/private_leads/.htaccess
+!web/private_leads/.gitignore
+# Rebuilt or downloaded by tools
+node_modules/
+.next/
+.superpowers/
+.hallmark/

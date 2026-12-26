@@ -1,0 +1,515 @@
+{
+  "home": {
+    "controls": 31,
+    "unnamed": [],
+    "visibleTextNotInName": [],
+    "headings": [
+      "h1 Door to door trips. You pay us ₹0 .",
+      "h2 Partners pay us. You never do.",
+      "h3 You pay us ₹0",
+      "h3 Same price as booking direct",
+      "h3 We earn 5–10% from partners",
+      "h2 Trips",
+      "h3 Rishikesh backpacking",
+      "h3 Kasol and Kheerganga trek",
+      "h3 Spiti road trip",
+      "h3 Leh and Ladakh circuit",
+      "h3 Udaipur lakeside",
+      "h3 Manali snow cottage",
+      "h2 Meet travellers on your route",
+      "h3 Delhi to Rishikesh",
+      "h3 Shimla to Kaza, Spiti Valley",
+      "h3 Leh, Nubra and Pangong circuit",
+      "h2 Why trust us",
+      "h3 Our group’s own cabs",
+      "h3 Every traveller ID-verified",
+      "h3 Plans built by our team"
+    ],
+    "landmarks": [
+      "banner",
+      "radiogroup \"Show trips for\"",
+      "main",
+      "region \"Door to door trips. You pay us ₹0 .\"",
+      "group \"Your city and budget\"",
+      "region \"Partners pay us. You never do.\"",
+      "region \"Trips\"",
+      "status",
+      "region \"Meet travellers on your route\"",
+      "region \"Why trust us\"",
+      "contentinfo",
+      "navigation \"Footer\"",
+      "complementary \"WhatsApp\"",
+      "alert"
+    ],
+    "list": [
+      "link \"Skip to content\" ",
+      "radio \"All\" checked=true",
+      "radio \"Solo\" ",
+      "radio \"Couple\" ",
+      "radio \"Corporate\" ",
+      "button \"Personalise\" ",
+      "button \"Call me back\" ",
+      "combobox \"Leaving from\" value=Delhi ",
+      "slider \"Budget per person, door to door\" value=100000 valuetext=100000",
+      "link \"12 trips fit See them\" ",
+      "link \"Plan on WhatsApp\" ",
+      "button \"Call me back\" ",
+      "link \"Plan on WhatsApp : Rishikesh backpacking\" ",
+      "button \"Call me back about Rishikesh backpacking\" ",
+      "link \"Plan on WhatsApp : Kasol and Kheerganga trek\" ",
+      "button \"Call me back about Kasol and Kheerganga trek\" ",
+      "link \"Plan on WhatsApp : Spiti road trip\" ",
+      "button \"Call me back about Spiti road trip\" ",
+      "link \"Plan on WhatsApp : Leh and Ladakh circuit\" ",
+      "button \"Call me back about Leh and Ladakh circuit\" ",
+      "link \"Plan on WhatsApp : Udaipur lakeside\" ",
+      "button \"Call me back about Udaipur lakeside\" ",
+      "link \"Plan on WhatsApp : Manali snow cottage\" ",
+      "button \"Call me back about Manali snow cottage\" ",
+      "button \"Show all 12 trips\" ",
+      "link \"Ask on WhatsApp about Delhi to Rishikesh\" ",
+      "link \"Ask on WhatsApp about Shimla to Kaza, Spiti Valley\" ",
+      "link \"Ask on WhatsApp about Leh, Nubra and Pangong circuit\" ",
+      "link \"How we earn\" ",
+      "link \"Trips\" ",
+      "link \"Why trust us\" "
+    ]
+  },
+  "solo-5000-empty": {
+    "controls": 19,
+    "unnamed": [],
+    "visibleTextNotInName": [],
+    "headings": [
+      "h1 Door to door trips. You pay us ₹0 .",
+      "h2 Partners pay us. You never do.",
+      "h3 You pay us ₹0",
+      "h3 Same price as booking direct",
+      "h3 We earn 5–10% from partners",
+      "h2 Trips",
+      "h2 Meet travellers on your route",
+      "h3 Delhi to Rishikesh",
+      "h3 Shimla to Kaza, Spiti Valley",
+      "h3 Leh, Nubra and Pangong circuit",
+      "h2 Why trust us",
+      "h3 Our group’s own cabs",
+      "h3 Every traveller ID-verified",
+      "h3 Plans built by our team"
+    ],
+    "landmarks": [
+      "banner",
+      "radiogroup \"Show trips for\"",
+      "main",
+      "region \"Door to door trips. You pay us ₹0 .\"",
+      "group \"Your city and budget\"",
+      "region \"Partners pay us. You never do.\"",
+      "region \"Trips\"",
+      "status",
+      "region \"Meet travellers on your route\"",
+      "region \"Why trust us\"",
+      "contentinfo",
+      "navigation \"Footer\"",
+      "complementary \"WhatsApp\"",
+      "alert"
+    ],
+    "list": [
+      "link \"Skip to content\" ",
+      "radio \"All\" ",
+      "radio \"Solo\" checked=true",
+      "radio \"Couple\" ",
+      "radio \"Corporate\" ",
+      "button \"Personalise\" ",
+      "button \"Call me back\" ",
+      "combobox \"Leaving from\" value=Delhi ",
+      "slider \"Budget per person, door to door\" value=5000 valuetext=5000",
+      "link \"No trips fit. Cheapest is ₹8,500 See them\" ",
+      "link \"Plan on WhatsApp\" ",
+      "button \"Call me back\" ",
+      "button \"Raise budget to ₹9,000\" ",
+      "link \"Ask on WhatsApp about Delhi to Rishikesh\" ",
+      "link \"Ask on WhatsApp about Shimla to Kaza, Spiti Valley\" ",
+      "link \"Ask on WhatsApp about Leh, Nubra and Pangong circuit\" ",
+      "link \"How we earn\" ",
+      "link \"Trips\" ",
+      "link \"Why trust us\" "
+    ]
+  },
+  "corporate": {
+    "controls": 23,
+    "unnamed": [],
+    "visibleTextNotInName": [],
+    "headings": [
+      "h1 Door to door trips. You pay us ₹0 .",
+      "h2 Partners pay us. You never do.",
+      "h3 You pay us ₹0",
+      "h3 Same price as booking direct",
+      "h3 We earn 5–10% from partners",
+      "h2 Trips",
+      "h3 Jim Corbett offsite",
+      "h3 Lonavala strategy weekend",
+      "h3 Jaisalmer desert camp offsite",
+      "h3 Goa team retreat",
+      "h2 Why trust us",
+      "h3 Our group’s own cabs",
+      "h3 Every traveller ID-verified",
+      "h3 Plans built by our team"
+    ],
+    "landmarks": [
+      "banner",
+      "radiogroup \"Show trips for\"",
+      "main",
+      "region \"Door to door trips. You pay us ₹0 .\"",
+      "group \"Your city and budget\"",
+      "region \"Partners pay us. You never do.\"",
+      "region \"Trips\"",
+      "status",
+      "region \"Why trust us\"",
+      "contentinfo",
+      "navigation \"Footer\"",
+      "complementary \"WhatsApp\"",
+      "alert"
+    ],
+    "list": [
+      "link \"Skip to content\" ",
+      "radio \"All\" ",
+      "radio \"Solo\" ",
+      "radio \"Couple\" ",
+      "radio \"Corporate\" checked=true",
+      "button \"Personalise\" ",
+      "button \"Call me back\" ",
+      "combobox \"Leaving from\" value=Delhi ",
+      "slider \"Budget per head, door to door\" value=100000 valuetext=100000",
+      "link \"4 trips fit See them\" ",
+      "link \"Plan on WhatsApp\" ",
+      "button \"Call me back\" ",
+      "link \"Plan on WhatsApp : Jim Corbett offsite\" ",
+      "button \"Call me back about Jim Corbett offsite\" ",
+      "link \"Plan on WhatsApp : Lonavala strategy weekend\" ",
+      "button \"Call me back about Lonavala strategy weekend\" ",
+      "link \"Plan on WhatsApp : Jaisalmer desert camp offsite\" ",
+      "button \"Call me back about Jaisalmer desert camp offsite\" ",
+      "link \"Plan on WhatsApp : Goa team retreat\" ",
+      "button \"Call me back about Goa team retreat\" ",
+      "link \"How we earn\" ",
+      "link \"Trips\" ",
+      "link \"Why trust us\" "
+    ]
+  },
+  "popup-1-who": {
+    "controls": 4,
+    "unnamed": [],
+    "visibleTextNotInName": [],
+    "headings": [
+      "h2 Who is travelling?"
+    ],
+    "landmarks": [
+      "dialog \"Personalise your trips\"",
+      "group \"Who is travelling?\""
+    ],
+    "list": [
+      "button \"Close\" ",
+      "button \"Solo Just me\" ",
+      "button \"Couple Two of us\" ",
+      "button \"Corporate team An office offsite\" "
+    ]
+  },
+  "popup-2-city": {
+    "controls": 4,
+    "unnamed": [],
+    "visibleTextNotInName": [],
+    "headings": [
+      "h2 Which city are you leaving from?"
+    ],
+    "landmarks": [
+      "dialog \"Personalise your trips\""
+    ],
+    "list": [
+      "button \"Close\" ",
+      "combobox \"Which city are you leaving from?\" value=Delhi ",
+      "button \"Back\" ",
+      "button \"Next\" "
+    ]
+  },
+  "popup-3-budget": {
+    "controls": 4,
+    "unnamed": [],
+    "visibleTextNotInName": [],
+    "headings": [
+      "h2 What is your budget?"
+    ],
+    "landmarks": [
+      "dialog \"Personalise your trips\""
+    ],
+    "list": [
+      "button \"Close\" ",
+      "slider \"Budget per person, door to door\" value=100000 valuetext=100000",
+      "button \"Back\" ",
+      "button \"Show my trips\" "
+    ]
+  },
+  "callback-empty": {
+    "controls": 8,
+    "unnamed": [],
+    "visibleTextNotInName": [],
+    "headings": [
+      "h2 Call me back"
+    ],
+    "landmarks": [
+      "dialog \"Call me back\"",
+      "form",
+      "group \"Best time to call\"",
+      "status"
+    ],
+    "list": [
+      "button \"Close\" ",
+      "textbox \"Your name\" required=true",
+      "textbox \"Mobile number\" desc=\"Indian mobile, 10 digits.\" required=true",
+      "radio \"Morning\" ",
+      "radio \"Afternoon\" ",
+      "radio \"Evening\" ",
+      "radio \"Any time\" checked=true",
+      "button \"Call me back\" "
+    ]
+  },
+  "callback-invalid": {
+    "controls": 8,
+    "unnamed": [],
+    "visibleTextNotInName": [],
+    "headings": [
+      "h2 Call me back"
+    ],
+    "landmarks": [
+      "dialog \"Call me back\"",
+      "form",
+      "group \"Best time to call\"",
+      "status"
+    ],
+    "list": [
+      "button \"Close\" ",
+      "textbox \"Your name\" desc=\"Enter your name, in letters only.\" invalid=true required=true",
+      "textbox \"Mobile number\" value=12345 desc=\"Enter a 10-digit Indian mobile number.\" invalid=true required=true",
+      "radio \"Morning\" ",
+      "radio \"Afternoon\" ",
+      "radio \"Evening\" ",
+      "radio \"Any time\" checked=true",
+      "button \"Call me back\" "
+    ]
+  },
+  "callback-sending": {
+    "controls": 8,
+    "unnamed": [],
+    "visibleTextNotInName": [],
+    "headings": [
+      "h2 Call me back"
+    ],
+    "landmarks": [
+      "dialog \"Call me back\"",
+      "form",
+      "group \"Best time to call\"",
+      "status"
+    ],
+    "list": [
+      "button \"Close\" ",
+      "textbox \"Your name\" value=Asha Rao required=true",
+      "textbox \"Mobile number\" value=9876543210 desc=\"Indian mobile, 10 digits.\" required=true",
+      "radio \"Morning\" ",
+      "radio \"Afternoon\" ",
+      "radio \"Evening\" ",
+      "radio \"Any time\" checked=true",
+      "button \"Sending…\" disabled=true"
+    ]
+  },
+  "callback-not-sent": {
+    "controls": 8,
+    "unnamed": [],
+    "visibleTextNotInName": [],
+    "headings": [
+      "h2 Call me back"
+    ],
+    "landmarks": [
+      "dialog \"Call me back\"",
+      "form",
+      "group \"Best time to call\"",
+      "alert",
+      "status"
+    ],
+    "list": [
+      "button \"Close\" ",
+      "textbox \"Your name\" value=Asha Rao required=true",
+      "textbox \"Mobile number\" value=9876543210 desc=\"Indian mobile, 10 digits.\" required=true",
+      "radio \"Morning\" ",
+      "radio \"Afternoon\" ",
+      "radio \"Evening\" ",
+      "radio \"Any time\" checked=true",
+      "link \"Plan on WhatsApp\" "
+    ]
+  },
+  "callback-from-trip": {
+    "controls": 8,
+    "unnamed": [],
+    "visibleTextNotInName": [],
+    "headings": [
+      "h2 Call me back"
+    ],
+    "landmarks": [
+      "dialog \"Call me back\"",
+      "form",
+      "group \"Best time to call\"",
+      "status"
+    ],
+    "list": [
+      "button \"Close\" ",
+      "textbox \"Your name\" required=true",
+      "textbox \"Mobile number\" desc=\"Indian mobile, 10 digits.\" required=true",
+      "radio \"Morning\" ",
+      "radio \"Afternoon\" ",
+      "radio \"Evening\" ",
+      "radio \"Any time\" checked=true",
+      "button \"Call me back\" "
+    ]
+  },
+  "intro": {
+    "controls": 1,
+    "unnamed": [],
+    "visibleTextNotInName": [],
+    "headings": [],
+    "landmarks": [
+      "alert"
+    ],
+    "list": [
+      "button \"Skip intro\" "
+    ]
+  },
+  "document": {
+    "lang": "en-IN",
+    "title": "Unraveled Road: door to door trips. You pay us ₹0.",
+    "viewport": "width=device-width, initial-scale=1",
+    "skipLinkTarget": true,
+    "form": [
+      {
+        "name": "name",
+        "type": "text",
+        "autocomplete": "name",
+        "inputmode": "",
+        "required": true,
+        "maxLength": 60,
+        "label": "Your name",
+        "placeholder": "",
+        "fontSize": "16px",
+        "pattern": ""
+      },
+      {
+        "name": "phone",
+        "type": "tel",
+        "autocomplete": "tel-national",
+        "inputmode": "numeric",
+        "required": true,
+        "maxLength": -1,
+        "label": "Mobile number",
+        "placeholder": "",
+        "fontSize": "18px",
+        "pattern": ""
+      },
+      {
+        "name": "time",
+        "type": "radio",
+        "autocomplete": "",
+        "inputmode": "",
+        "required": false,
+        "maxLength": -1,
+        "label": "Morning",
+        "placeholder": "",
+        "fontSize": "16px",
+        "pattern": ""
+      },
+      {
+        "name": "time",
+        "type": "radio",
+        "autocomplete": "",
+        "inputmode": "",
+        "required": false,
+        "maxLength": -1,
+        "label": "Afternoon",
+        "placeholder": "",
+        "fontSize": "16px",
+        "pattern": ""
+      },
+      {
+        "name": "time",
+        "type": "radio",
+        "autocomplete": "",
+        "inputmode": "",
+        "required": false,
+        "maxLength": -1,
+        "label": "Evening",
+        "placeholder": "",
+        "fontSize": "16px",
+        "pattern": ""
+      },
+      {
+        "name": "time",
+        "type": "radio",
+        "autocomplete": "",
+        "inputmode": "",
+        "required": false,
+        "maxLength": -1,
+        "label": "Any time",
+        "placeholder": "",
+        "fontSize": "16px",
+        "pattern": ""
+      }
+    ],
+    "sameNameDifferentTarget": [],
+    "linkNames": [
+      "Skip to content",
+      "12 trips fit See them",
+      "Plan on WhatsApp",
+      "Plan on WhatsApp : Rishikesh backpacking",
+      "Plan on WhatsApp : Kasol and Kheerganga trek",
+      "Plan on WhatsApp : Spiti road trip",
+      "Plan on WhatsApp : Leh and Ladakh circuit",
+      "Plan on WhatsApp : Udaipur lakeside",
+      "Plan on WhatsApp : Manali snow cottage",
+      "Plan on WhatsApp: Coorg coffee estate stay",
+      "Plan on WhatsApp: Andaman island hop",
+      "Plan on WhatsApp: Jim Corbett offsite",
+      "Plan on WhatsApp: Lonavala strategy weekend",
+      "Plan on WhatsApp: Jaisalmer desert camp offsite",
+      "Plan on WhatsApp: Goa team retreat",
+      "Ask on WhatsApp about Delhi to Rishikesh",
+      "Ask on WhatsApp about Shimla to Kaza, Spiti Valley",
+      "Ask on WhatsApp about Leh, Nubra and Pangong circuit",
+      "How we earn",
+      "Trips",
+      "Why trust us",
+      "Plan on WhatsApp (placeholder number)"
+    ]
+  },
+  "live": {
+    "region": {
+      "role": "status",
+      "ariaLive": null,
+      "ariaAtomic": null,
+      "tabindex": "-1"
+    },
+    "dragFullRange": {
+      "announcements": 1,
+      "withinMs": 0,
+      "texts": [
+        "No trips fit your budget . All travellers, from Delhi."
+      ]
+    },
+    "keyboard20Steps": {
+      "announcements": 0,
+      "texts": []
+    },
+    "switch": [
+      "solo: 4 trips fit your budget . Solo, from Delhi.",
+      "couple: 4 trips fit your budget . Couple, from Delhi.",
+      "corporate: 4 trips fit your budget . Corporate, from Delhi.",
+      "all: 12 trips fit your budget . All travellers, from Delhi."
+    ],
+    "city": [
+      "12 trips fit your budget . All travellers, from Jaipur."
+    ]
+  }
+}

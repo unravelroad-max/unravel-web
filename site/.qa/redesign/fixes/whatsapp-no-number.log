@@ -1,0 +1,13 @@
+ok   390 page, all 12 trips: 17 WhatsApp links, 0 not starting "https://wa.me/?text=" with the prefilled text
+     where they are: {"hero-title":1,"trip cards":12,"meet-ups":3,"floating button":1}
+     first href: https://wa.me/?text=Hi%20Unraveled%20Road%2C%20I%20want%20to%20plan%20a%20trip.%0AFrom%3A%20Delhi%0ABudget%3A%…
+     its text: "Hi Unraveled Road, I want to plan a trip.\nFrom: Delhi\nBudget: ₹1,00,000 per person, door to door"
+ok   390 corporate from Mumbai at 20000: 3 WhatsApp links, 0 not starting "https://wa.me/?text=" with the prefilled text
+ok   390 call-back dialog, not sent: 1 WhatsApp links, 0 not starting "https://wa.me/?text=" with the prefilled text
+ok   390 placeholder marker: floating button "Plan on WhatsApp (placeholder number)", dashed ring shown, hero note "Placeholder WhatsApp number. The real one is not set yet."
+ok   1440 page, all 12 trips: 17 WhatsApp links, 0 not starting "https://wa.me/?text=" with the prefilled text
+ok   1440 corporate from Mumbai at 20000: 3 WhatsApp links, 0 not starting "https://wa.me/?text=" with the prefilled text
+ok   1440 call-back dialog, not sent: 1 WhatsApp links, 0 not starting "https://wa.me/?text=" with the prefilled text
+ok   1440 placeholder marker: floating button "Plan on WhatsApp (placeholder number)", dashed ring shown, hero note "Placeholder WhatsApp number. The real one is not set yet."
+
+All passed.

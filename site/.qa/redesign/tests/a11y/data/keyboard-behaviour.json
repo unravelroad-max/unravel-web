@@ -1,0 +1,456 @@
+{
+  "390": {
+    "forward": [
+      "a \"Skip to content\"",
+      "button \"Personalise\"",
+      "button \"Call me back\"",
+      "input[radio=all] \"all\"",
+      "select#hero-city \"Delhi Chandigarh Mumbai Bengaluru Jaipur\"",
+      "input#hero-budget[range] \"100000\"",
+      "a \"12 trips fit See them\"",
+      "a \"Plan on WhatsApp\"",
+      "button \"Call me back\"",
+      "a \"Plan on WhatsApp : Rishikesh backpacking\"",
+      "button \"Call me back about Rishikesh backpacking\"",
+      "a \"Plan on WhatsApp : Kasol and Kheerganga trek\"",
+      "button \"Call me back about Kasol and Kheerganga trek\"",
+      "a \"Plan on WhatsApp : Spiti road trip\"",
+      "button \"Call me back about Spiti road trip\"",
+      "a \"Plan on WhatsApp : Leh and Ladakh circuit\"",
+      "button \"Call me back about Leh and Ladakh circuit\"",
+      "a \"Plan on WhatsApp : Udaipur lakeside\"",
+      "button \"Call me back about Udaipur lakeside\"",
+      "a \"Plan on WhatsApp : Manali snow cottage\"",
+      "button \"Call me back about Manali snow cottage\"",
+      "button \"Show all 12 trips\"",
+      "a \"Ask on WhatsApp about Delhi to Rishikesh\"",
+      "a \"Ask on WhatsApp about Shimla to Kaza, Spiti Valley\"",
+      "a \"Ask on WhatsApp about Leh, Nubra and Pangong circu\"",
+      "a \"How we earn\"",
+      "a \"Trips\"",
+      "a \"Why trust us\"",
+      "a \"Plan on WhatsApp (placeholder number)\"",
+      "(nothing: focus left the document or is on body)"
+    ],
+    "backwardStops": 29,
+    "backwardUnderHeader": [
+      "a \"Skip to content\" 100% rect 16,16,139,48 headerBottom 120"
+    ],
+    "backwardOffscreen": [],
+    "backwardUnderFloat": [],
+    "switchArrows": [
+      "ArrowRight -> solo checked=true count=\"4 trips fit your budget\" url=?loader=off&for=solo&from=delhi&budget=100000",
+      "ArrowRight -> couple checked=true count=\"4 trips fit your budget\" url=?loader=off&for=couple&from=delhi&budget=100000",
+      "ArrowDown -> corporate checked=true count=\"4 trips fit your budget\" url=?loader=off&for=corporate&from=delhi&budget=100000",
+      "ArrowRight -> all checked=true count=\"12 trips fit your budget\" url=?loader=off",
+      "ArrowLeft -> corporate checked=true count=\"4 trips fit your budget\" url=?loader=off&for=corporate&from=delhi&budget=100000",
+      "ArrowUp -> couple checked=true count=\"4 trips fit your budget\" url=?loader=off&for=couple&from=delhi&budget=100000"
+    ],
+    "sliderArrows": [
+      "ArrowLeft -> 99000 \"₹99,000 per person\"",
+      "ArrowLeft -> 98000 \"₹98,000 per person\"",
+      "ArrowRight -> 99000 \"₹99,000 per person\"",
+      "ArrowDown -> 98000 \"₹98,000 per person\"",
+      "ArrowUp -> 99000 \"₹99,000 per person\"",
+      "PageDown -> 90000 \"₹90,000 per person\"",
+      "PageUp -> 100000 \"₹1,00,000 per person\"",
+      "Home -> 5000 \"₹5,000 per person\"",
+      "End -> 100000 \"₹1,00,000 per person\""
+    ],
+    "popup": {
+      "focusOnOpen": "h2#onboarding-question \"Who is travelling?\"",
+      "step1": [
+        "button \"Solo Just me\"",
+        "button \"Couple Two of us\"",
+        "button \"Corporate team An office offsite\"",
+        "(nothing: focus left the document or is on body)  <-- OUTSIDE THE DIALOG",
+        "button"
+      ],
+      "afterEscapeFirstVisit": {
+        "open": false,
+        "focus": "body \"Skip to content Unraveled Road Personalise Call me\"",
+        "scrollY": 0
+      },
+      "reopenedFocus": "h2#onboarding-question \"Who is travelling?\"",
+      "afterEscapeReopened": "button \"Personalise\"",
+      "secondTab": "button \"Couple Two of us\"",
+      "step2Focus": "h2#onboarding-question \"Which city are you leaving from?\"",
+      "step2": [
+        "select#onboarding-city \"Delhi Chandigarh Mumbai Bengaluru Jaipur\"",
+        "button \"Back\"",
+        "button \"Next\"",
+        "(nothing: focus left the document or is on body)  <-- OUTSIDE THE DIALOG",
+        "button"
+      ],
+      "cityAfterArrowDown": "chandigarh",
+      "step3Focus": "h2#onboarding-question \"What is your budget?\"",
+      "step3": [
+        "input#onboarding-budget[range] \"100000\"",
+        "button \"Back\"",
+        "button \"Show my trips\"",
+        "(nothing: focus left the document or is on body)  <-- OUTSIDE THE DIALOG",
+        "button"
+      ],
+      "sliderAfterHomeRightRight": "₹7,000 per person",
+      "afterShowMyTrips": {
+        "open": false,
+        "activeId": "trips-count",
+        "headingTop": 108,
+        "barBottom": 64,
+        "headingInView": true,
+        "url": "?loader=off&for=couple&from=chandigarh&budget=7000"
+      }
+    },
+    "callback": {
+      "focusOnOpen": "input#:r0:-name[text]",
+      "order": [
+        "input#:r0:-phone[tel]",
+        "input[radio=anytime] \"anytime\"",
+        "button \"Call me back\"",
+        "(nothing: focus left the document or is on body)  <-- OUTSIDE THE DIALOG",
+        "button",
+        "input#:r0:-name[text]"
+      ],
+      "timeAfterArrowLeft": "evening checked=true",
+      "afterEscape": {
+        "open": false,
+        "focus": "button \"Call me back\""
+      },
+      "fromCard": {
+        "opener": "button \"Call me back about Kasol and Kheerganga trek\"",
+        "about": "About: Kasol and Kheerganga trek",
+        "focusAfterEscape": "button \"Call me back about Kasol and Kheerganga trek\"",
+        "returned": true
+      },
+      "invalid": {
+        "focus": "input#:r2:-name[text]",
+        "name": {
+          "invalid": "true",
+          "describedby": ":r2:-name-error",
+          "describedText": "Enter your name, in letters only.",
+          "required": true
+        },
+        "phone": {
+          "invalid": "true",
+          "describedby": ":r2:-phone-help",
+          "describedText": "Enter a 10-digit Indian mobile number.",
+          "required": true
+        },
+        "liveRegions": []
+      },
+      "sending": {
+        "focus": "input#:r2:-phone[tel] \"98765 43210\"",
+        "button": "Sending…",
+        "ariaDisabled": "true",
+        "ariaBusy": null,
+        "live": 0
+      },
+      "notSent": {
+        "focus": "div \"Your request was not sent. Call-backs are not swit\"",
+        "focusIsBox": true,
+        "boxInViewport": true,
+        "text": "Your request was not sent. Call-backs are not switched on yet. Message us on WhatsApp instead. Plan on WhatsApp",
+        "submitStillThere": false
+      },
+      "notSentOrder": [
+        "a \"Plan on WhatsApp\"",
+        "(nothing: focus left the document or is on body)  <-- OUTSIDE THE DIALOG",
+        "button",
+        "input#:r2:-name[text] \"Asha Rao\"",
+        "input#:r2:-phone[tel] \"98765 43210\"",
+        "input[radio=anytime] \"anytime\""
+      ],
+      "afterEscapeNotSent": "button \"Call me back\""
+    },
+    "shortPhoneNotSent": {
+      "focusIsBox": true,
+      "top": 240,
+      "bottom": 404,
+      "viewport": 420,
+      "whollyVisible": true
+    },
+    "showAll": {
+      "focus": "LI Coorg coffee estate stay",
+      "role": null,
+      "name": null,
+      "top": 478,
+      "bottom": 978,
+      "scrollY": 4474,
+      "inViewport": true,
+      "focusVisible": true,
+      "cards": 12,
+      "visibleCards": 12,
+      "scrollYBefore": 4474,
+      "nextTab": "a \"Plan on WhatsApp : Coorg coffee estate stay\""
+    },
+    "empty": {
+      "button": "button \"Raise budget to ₹9,000\"",
+      "after": {
+        "activeId": "trips-count",
+        "text": "1 trip fits your budget",
+        "focusVisible": true,
+        "url": "?loader=off&for=solo&budget=9000&from=delhi"
+      }
+    },
+    "intro": {
+      "playing": true,
+      "inertSiblings": [
+        "a.on-deep inert=true",
+        "div.on-ground inert=true",
+        "a.fixed inert=true",
+        "dialog.ur-dialog inert=true",
+        "dialog.ur-dialog inert=true",
+        "next-route-announcer inert=false"
+      ],
+      "tabStops": [
+        "button \"Skip intro\"",
+        "(nothing: browser UI)",
+        "button \"Skip intro\"",
+        "(nothing: browser UI)"
+      ],
+      "focusBeforeEnter": "button \"Skip intro\"",
+      "msFromEnterToPopup": 1303,
+      "focusAfterSkip": "h2#onboarding-question \"Who is travelling?\"",
+      "skipRingFocus": "button \"Skip intro\"",
+      "skipRing": {
+        "changed": 2132,
+        "strong": 2071,
+        "median": 16.44,
+        "ring": "#f9efdb",
+        "behind": "#0e1013",
+        "ringVsBehind": 16.69,
+        "w": 192,
+        "h": 124,
+        "refocused": true
+      },
+      "skipSize": [
+        79,
+        44
+      ],
+      "escapeSkips": true,
+      "msUntilPopupIfLeftAlone": 5850
+    }
+  },
+  "1440": {
+    "forward": [
+      "a \"Skip to content\"",
+      "button \"Personalise\"",
+      "button \"Call me back\"",
+      "input[radio=all] \"all\"",
+      "select#hero-city \"Delhi Chandigarh Mumbai Bengaluru Jaipur\"",
+      "input#hero-budget[range] \"100000\"",
+      "a \"12 trips fit See them\"",
+      "a \"Plan on WhatsApp\"",
+      "button \"Call me back\"",
+      "a \"Plan on WhatsApp : Rishikesh backpacking\"",
+      "button \"Call me back about Rishikesh backpacking\"",
+      "a \"Plan on WhatsApp : Kasol and Kheerganga trek\"",
+      "button \"Call me back about Kasol and Kheerganga trek\"",
+      "a \"Plan on WhatsApp : Spiti road trip\"",
+      "button \"Call me back about Spiti road trip\"",
+      "a \"Plan on WhatsApp : Leh and Ladakh circuit\"",
+      "button \"Call me back about Leh and Ladakh circuit\"",
+      "a \"Plan on WhatsApp : Udaipur lakeside\"",
+      "button \"Call me back about Udaipur lakeside\"",
+      "a \"Plan on WhatsApp : Manali snow cottage\"",
+      "button \"Call me back about Manali snow cottage\"",
+      "a \"Plan on WhatsApp : Coorg coffee estate stay\"",
+      "button \"Call me back about Coorg coffee estate stay\"",
+      "a \"Plan on WhatsApp : Andaman island hop\"",
+      "button \"Call me back about Andaman island hop\"",
+      "a \"Plan on WhatsApp : Jim Corbett offsite\"",
+      "button \"Call me back about Jim Corbett offsite\"",
+      "a \"Plan on WhatsApp : Lonavala strategy weekend\"",
+      "button \"Call me back about Lonavala strategy weekend\"",
+      "a \"Plan on WhatsApp : Jaisalmer desert camp offsite\"",
+      "button \"Call me back about Jaisalmer desert camp offsite\"",
+      "a \"Plan on WhatsApp : Goa team retreat\"",
+      "button \"Call me back about Goa team retreat\"",
+      "a \"Ask on WhatsApp about Delhi to Rishikesh\"",
+      "a \"Ask on WhatsApp about Shimla to Kaza, Spiti Valley\"",
+      "a \"Ask on WhatsApp about Leh, Nubra and Pangong circu\"",
+      "a \"How we earn\"",
+      "a \"Trips\"",
+      "a \"Why trust us\"",
+      "a \"Plan on WhatsApp (placeholder number)\"",
+      "(nothing: focus left the document or is on body)"
+    ],
+    "backwardStops": 40,
+    "backwardUnderHeader": [
+      "a \"Skip to content\" 100% rect 16,16,139,48 headerBottom 68"
+    ],
+    "backwardOffscreen": [],
+    "backwardUnderFloat": [],
+    "switchArrows": [
+      "ArrowRight -> solo checked=true count=\"4 trips fit your budget\" url=?loader=off&for=solo&from=delhi&budget=100000",
+      "ArrowRight -> couple checked=true count=\"4 trips fit your budget\" url=?loader=off&for=couple&from=delhi&budget=100000",
+      "ArrowDown -> corporate checked=true count=\"4 trips fit your budget\" url=?loader=off&for=corporate&from=delhi&budget=100000",
+      "ArrowRight -> all checked=true count=\"12 trips fit your budget\" url=?loader=off",
+      "ArrowLeft -> corporate checked=true count=\"4 trips fit your budget\" url=?loader=off&for=corporate&from=delhi&budget=100000",
+      "ArrowUp -> couple checked=true count=\"4 trips fit your budget\" url=?loader=off&for=couple&from=delhi&budget=100000"
+    ],
+    "sliderArrows": [
+      "ArrowLeft -> 99000 \"₹99,000 per person\"",
+      "ArrowLeft -> 98000 \"₹98,000 per person\"",
+      "ArrowRight -> 99000 \"₹99,000 per person\"",
+      "ArrowDown -> 98000 \"₹98,000 per person\"",
+      "ArrowUp -> 99000 \"₹99,000 per person\"",
+      "PageDown -> 90000 \"₹90,000 per person\"",
+      "PageUp -> 100000 \"₹1,00,000 per person\"",
+      "Home -> 5000 \"₹5,000 per person\"",
+      "End -> 100000 \"₹1,00,000 per person\""
+    ],
+    "popup": {
+      "focusOnOpen": "h2#onboarding-question \"Who is travelling?\"",
+      "step1": [
+        "button \"Solo Just me\"",
+        "button \"Couple Two of us\"",
+        "button \"Corporate team An office offsite\"",
+        "(nothing: focus left the document or is on body)  <-- OUTSIDE THE DIALOG",
+        "button"
+      ],
+      "afterEscapeFirstVisit": {
+        "open": false,
+        "focus": "body \"Skip to content Unraveled Road Personalise Call me\"",
+        "scrollY": 0
+      },
+      "reopenedFocus": "h2#onboarding-question \"Who is travelling?\"",
+      "afterEscapeReopened": "button \"Personalise\"",
+      "secondTab": "button \"Couple Two of us\"",
+      "step2Focus": "h2#onboarding-question \"Which city are you leaving from?\"",
+      "step2": [
+        "select#onboarding-city \"Delhi Chandigarh Mumbai Bengaluru Jaipur\"",
+        "button \"Back\"",
+        "button \"Next\"",
+        "(nothing: focus left the document or is on body)  <-- OUTSIDE THE DIALOG",
+        "button"
+      ],
+      "cityAfterArrowDown": "chandigarh",
+      "step3Focus": "h2#onboarding-question \"What is your budget?\"",
+      "step3": [
+        "input#onboarding-budget[range] \"100000\"",
+        "button \"Back\"",
+        "button \"Show my trips\"",
+        "(nothing: focus left the document or is on body)  <-- OUTSIDE THE DIALOG",
+        "button"
+      ],
+      "sliderAfterHomeRightRight": "₹7,000 per person",
+      "afterShowMyTrips": {
+        "open": false,
+        "activeId": "trips-count",
+        "headingTop": 163,
+        "barBottom": 68,
+        "headingInView": true,
+        "url": "?loader=off&for=couple&from=chandigarh&budget=7000"
+      }
+    },
+    "callback": {
+      "focusOnOpen": "input#:r0:-name[text]",
+      "order": [
+        "input#:r0:-phone[tel]",
+        "input[radio=anytime] \"anytime\"",
+        "button \"Call me back\"",
+        "(nothing: focus left the document or is on body)  <-- OUTSIDE THE DIALOG",
+        "button",
+        "input#:r0:-name[text]"
+      ],
+      "timeAfterArrowLeft": "evening checked=true",
+      "afterEscape": {
+        "open": false,
+        "focus": "button \"Call me back\""
+      },
+      "fromCard": {
+        "opener": "button \"Call me back about Kasol and Kheerganga trek\"",
+        "about": "About: Kasol and Kheerganga trek",
+        "focusAfterEscape": "button \"Call me back about Kasol and Kheerganga trek\"",
+        "returned": true
+      },
+      "invalid": {
+        "focus": "input#:r2:-name[text]",
+        "name": {
+          "invalid": "true",
+          "describedby": ":r2:-name-error",
+          "describedText": "Enter your name, in letters only.",
+          "required": true
+        },
+        "phone": {
+          "invalid": "true",
+          "describedby": ":r2:-phone-help",
+          "describedText": "Enter a 10-digit Indian mobile number.",
+          "required": true
+        },
+        "liveRegions": []
+      },
+      "sending": {
+        "focus": "input#:r2:-phone[tel] \"98765 43210\"",
+        "button": "Sending…",
+        "ariaDisabled": "true",
+        "ariaBusy": null,
+        "live": 0
+      },
+      "notSent": {
+        "focus": "div \"Your request was not sent. Call-backs are not swit\"",
+        "focusIsBox": true,
+        "boxInViewport": true,
+        "text": "Your request was not sent. Call-backs are not switched on yet. Message us on WhatsApp instead. Plan on WhatsApp",
+        "submitStillThere": false
+      },
+      "notSentOrder": [
+        "a \"Plan on WhatsApp\"",
+        "(nothing: focus left the document or is on body)  <-- OUTSIDE THE DIALOG",
+        "button",
+        "input#:r2:-name[text] \"Asha Rao\"",
+        "input#:r2:-phone[tel] \"98765 43210\"",
+        "input[radio=anytime] \"anytime\""
+      ],
+      "afterEscapeNotSent": "button \"Call me back\""
+    },
+    "empty": {
+      "button": "button \"Raise budget to ₹9,000\"",
+      "after": {
+        "activeId": "trips-count",
+        "text": "1 trip fits your budget",
+        "focusVisible": true,
+        "url": "?loader=off&for=solo&budget=9000&from=delhi"
+      }
+    },
+    "intro": {
+      "playing": true,
+      "inertSiblings": [
+        "a.on-deep inert=true",
+        "div.on-ground inert=true",
+        "a.fixed inert=true",
+        "dialog.ur-dialog inert=true",
+        "dialog.ur-dialog inert=true",
+        "next-route-announcer inert=false"
+      ],
+      "tabStops": [
+        "button \"Skip intro\"",
+        "(nothing: browser UI)",
+        "button \"Skip intro\"",
+        "(nothing: browser UI)"
+      ],
+      "focusBeforeEnter": "button \"Skip intro\"",
+      "msFromEnterToPopup": 1312,
+      "focusAfterSkip": "h2#onboarding-question \"Who is travelling?\"",
+      "skipRingFocus": "button \"Skip intro\"",
+      "skipRing": {
+        "changed": 554,
+        "strong": 520,
+        "median": 14.62,
+        "ring": "#f9efdb",
+        "behind": "#1b1e21",
+        "ringVsBehind": 14.67,
+        "w": 96,
+        "h": 62,
+        "refocused": true
+      },
+      "skipSize": [
+        79,
+        44
+      ],
+      "escapeSkips": true,
+      "msUntilPopupIfLeftAlone": 5849
+    }
+  }
+}

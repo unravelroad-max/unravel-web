@@ -1,0 +1,484 @@
+/* Hallmark · shape: kept · genre: editorial · theme: brand · redesign: full
+ * paper: oklch(87.5% 0.045 250) · accent: oklch(70.5% 0.185 46) · display: Barlow Condensed · body: Barlow · hero: counter · nav: kept · footer: kept · signature: the zero bill, an orange rupee-zero tag on a ticket-shaped trip card, outlined in the ink with a hard shadow
+ * axes: light/display-condensed/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V3 · weakest: V, the faces stay Barlow because the frozen loader is set in them; the variety went into colour, the ticket and sentence case instead */
+/* Hallmark · waive 38iii · the tag is in the hero head once, tilted three degrees · the rupee-zero tag is the page's named signature and repeats on every trip */
+/* Hallmark · waive 69 · the bill on every trip repeats the value by nature · the founder wants "You pay us" and the earning on every trip */
+/* Hallmark · waive 8 · a kept sequence in a new composition · the founder set the order; inside it every trip is now a ticket with a bill */
+/* Hallmark · dropped "How we earn", "Meet-ups", "Trust", "Cabs", "ID check", "Team" · 54 and 67 name a label above a heading; section 10 of docs/REDESIGN.md lists each */
+/* Hallmark · dropped cab, users · these are icon names, not form fields: the bill's row icons and the meet-up people icon go (docs/REDESIGN.md 4.5, 4.7) */
+/* Hallmark · dropped onClick={finish} · "Show my trips" now calls showMyTrips, which sets the choices and then finish (docs/REDESIGN.md section 7, F3) */
+/* Hallmark · dropped onChange={(event) => setName(event.target.value)}, onChange={(event) => setPhone(event.target.value)} · both fields still set their value; each handler now also clears that field's error once it is corrected (design review I1) */
+/* Neo-brutalist layer, "a little" (docs/REDESIGN.md section 15): 2px outlines and hard shadows in the ink, 6px and 4px corners, one tilted tag.
+   The founder asked for it with a reference picture. The theme stays brand: Hallmark's Brutal theme (no shadow at all, zero radius, a yellow fill) is not this page. */
+
+/* Tokens ("Valley bill", docs/REDESIGN.md section 3). They sit above the Tailwind layers on purpose:
+   a utility such as text-ink-muted on the same element must win over an .on-* class's colour. */
+:root {
+  /* ---- colour roles: A. Valley (recommended) ---- */
+  --ground: #c0d9f3;                /* oklch(0.875 0.045 250) */
+  --ground-alt: #e7f1fc;            /* oklch(0.955 0.018 250) */
+  --ground-ink: #203b6e;            /* oklch(0.36 0.095 262) */
+  --ground-ink-muted: #3f597f;      /* oklch(0.46 0.07 258) */
+  --ground-line: #94adca;           /* oklch(0.74 0.05 252) */
+  --ground-edge: #5776a0;           /* oklch(0.56 0.075 256) */
+  --surface: #f6ecd5;               /* oklch(0.945 0.032 86) */
+  --surface-sunken: #ecdec2;        /* oklch(0.905 0.04 84) */
+  --surface-ink: #203b6e;           /* oklch(0.36 0.095 262) */
+  --surface-ink-muted: #485b7d;     /* oklch(0.47 0.06 262) */
+  --surface-line: #d6c5a7;          /* oklch(0.83 0.045 82) */
+  --surface-edge: #8c7755;          /* oklch(0.58 0.055 78) */
+  --deep: #214375;                  /* oklch(0.385 0.095 258) */
+  --deep-alt: #345684;              /* oklch(0.45 0.085 256) */
+  --deep-ink: #f9efdb;              /* oklch(0.955 0.028 86) */
+  --deep-ink-muted: #bed4eb;        /* oklch(0.86 0.04 250) */
+  --deep-line: #4a6a97;             /* oklch(0.52 0.08 256) */
+  --deep-edge: #8aa8ca;             /* oklch(0.72 0.06 252) */
+  --accent: #f97322;                /* oklch(0.705 0.185 46) */
+  --accent-hover: #ea630c;          /* oklch(0.66 0.185 45) */
+  --accent-pressed: #db5d16;        /* oklch(0.63 0.175 44) */
+  --accent-ink: #091938;            /* oklch(0.22 0.065 262) */
+  --danger: #a0163e;                /* oklch(0.46 0.17 12) */
+  --success: #006548;               /* oklch(0.45 0.095 165) */
+  --scrim: #21437566;                /* the deep blue at 40%: the page stays readable behind a dialog */
+
+  /* ---- context aliases. Components use these; the .on-* classes below repoint them. ---- */
+  --ink: var(--ground-ink);
+  --ink-muted: var(--ground-ink-muted);
+  --line: var(--ground-line);
+  --edge: var(--ground-ink);
+  --hover: var(--ground-alt);
+  --ring: var(--ground-ink);
+  --lane: var(--ground-line);
+  --lane-alpha: 1;
+
+  /* ---- type ---- */
+  --text-display: clamp(2.875rem, 13.5vw + 0.25rem, 4.5rem);  /* h1 second line: 47 px at 320, 53 px at 360, 57 px at 390. The outlined, tilted tag is 10 px wider than the old one. */
+  --text-section: clamp(2rem, 2.5vw + 1.25rem, 3.25rem);    /* h2: 32 px on a phone, 52 px at 1440 */
+  --text-title: 1.5rem;                                     /* h3, trip title: 24 px */
+  --text-figure: clamp(2.875rem, 1.5vw + 2.5rem, 3.75rem);  /* the live budget: 46 px to 60 px */
+  --text-price: 2.875rem;                                   /* a trip total: 46 px */
+  --text-amount: 1.1875rem;                                 /* a ledger amount: 19 px */
+  --text-lead: clamp(1.0625rem, 0.3vw + 1rem, 1.25rem);     /* hero sentence: 17 px to 20 px */
+  --text-body: 1rem;                                        /* 16 px. Never smaller for body text. */
+  --text-small: 0.875rem;                                   /* 14 px: labels, notes. The smallest size on the site. */
+
+  /* ---- space. Everything else uses Tailwind's 4 px scale: 1, 2, 3, 4, 5, 6, 8, 10, 12, 16. ---- */
+  --gutter: 1rem;          /* page side padding */
+  --section-gap: 3.5rem;   /* between two sections; each section pads by half of it */
+  --split-gap: 4rem;       /* between the two columns of a split section (hero, how we earn, trust) */
+  --grid-gap: 1.5rem;      /* between cards and between list columns */
+  --bar-h: 4rem;           /* height of what stays stuck at the top: the switch row on a phone */
+
+  /* ---- shape ---- */
+  --radius-control: 4px;   /* buttons, inputs, chips, option rows, the switch block, the tag in a bill row */
+  --radius-card: 6px;      /* tickets, panels, dialogs, the switch track */
+  --radius-pill: 999px;    /* the floating button only */
+  --border-hair: 1px;      /* decorative rules, with a *-line colour */
+  --border-control: 2px;   /* THE outline: every control and every container, in the context's ink */
+  --border-strong: 2px;    /* error field, lane dashes. Same width as the outline, so a border never changes width between states. */
+  --ring-width: 3px;       /* the focus ring is thicker than any outline... */
+  --ring-offset: 3px;      /* ...and stands clear of it */
+  --hard: var(--ground-ink);                 /* the one colour of hard shadows */
+  --shadow-card: 4px 4px 0 var(--hard);      /* tickets, panels */
+  --shadow-float: 6px 6px 0 var(--hard);     /* dialogs */
+  --shadow-control: 3px 3px 0 var(--hard);   /* the primary button, option rows, the floating button, the headline tag */
+  --press: 3px;            /* how far a pressed block moves: all the way into its shadow */
+
+  /* ---- motion ---- */
+  --dur-micro: 120ms;      /* hover and press */
+  --dur-short: 200ms;      /* the switch block, cards entering and leaving */
+  --dur-long: 300ms;       /* a dialog opening */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (min-width: 640px) {
+  :root { --gutter: 1.5rem; --section-gap: 5rem; }
+}
+@media (min-width: 1024px) {
+  :root {
+    --gutter: 2rem;
+    --section-gap: 7.5rem;   /* 120 px, the least Hallmark gate 59 accepts at 1440 */
+    --text-display: clamp(4.5rem, 6vw + 0.75rem, 6.5rem);  /* 73 px at 1024, 98 px at 1440 */
+    --bar-h: 4.25rem;
+  }
+}
+
+/* The two alternates. Not applied: set data-theme="mist" or data-theme="dusk" on <html> to try one. */
+
+/* B. Mist: the quietest. Almost-white blue page. */
+[data-theme="mist"] {
+  --ground: #dceaf8;                /* oklch(0.93 0.024 248) */
+  --ground-alt: #f1f7fc;            /* oklch(0.972 0.01 248) */
+  --ground-ink: #263e6c;            /* oklch(0.37 0.085 262) */
+  --ground-ink-muted: #485f80;      /* oklch(0.48 0.06 258) */
+  --ground-line: #b0c3d7;           /* oklch(0.81 0.035 250) */
+  --ground-edge: #637c9e;           /* oklch(0.58 0.06 256) */
+  --surface: #f7eed8;               /* oklch(0.95 0.03 86) */
+  --surface-sunken: #eee0c6;        /* oklch(0.912 0.038 84) */
+  --surface-ink: #263e6c;           /* oklch(0.37 0.085 262) */
+  --surface-ink-muted: #4d5e7d;     /* oklch(0.48 0.055 262) */
+  --surface-line: #d8c9ae;          /* oklch(0.84 0.04 82) */
+  --surface-edge: #8c785a;          /* oklch(0.585 0.05 78) */
+  --deep: #294875;                  /* oklch(0.4 0.085 258) */
+  --deep-alt: #3b5981;              /* oklch(0.46 0.075 256) */
+  --deep-ink: #f9f1df;              /* oklch(0.96 0.025 86) */
+  --deep-ink-muted: #c4d7eb;        /* oklch(0.87 0.035 250) */
+  --deep-line: #516d94;             /* oklch(0.53 0.07 256) */
+  --deep-edge: #8fabca;             /* oklch(0.73 0.055 252) */
+  --accent: #f97322;                /* oklch(0.705 0.185 46) */
+  --accent-hover: #ea630c;          /* oklch(0.66 0.185 45) */
+  --accent-pressed: #db5d16;        /* oklch(0.63 0.175 44) */
+  --accent-ink: #091938;            /* oklch(0.22 0.065 262) */
+  --danger: #a0163e;                /* oklch(0.46 0.17 12) */
+  --success: #006548;               /* oklch(0.45 0.095 165) */
+  --scrim: #29487599;
+}
+
+/* C. Dusk: the deepest. Dusty mid-blue page with light text. */
+[data-theme="dusk"] {
+  --ground: #46658e;                /* oklch(0.5 0.075 256) */
+  --ground-alt: #3e5b87;            /* oklch(0.47 0.08 258) */
+  --ground-ink: #faf3e3;            /* oklch(0.965 0.022 86) */
+  --ground-ink-muted: #d4e5f7;      /* oklch(0.915 0.03 250) */
+  --ground-line: #6383aa;           /* oklch(0.6 0.07 254) */
+  --ground-edge: #a6c1dd;           /* oklch(0.8 0.05 250) */
+  --surface: #c8b795;               /* oklch(0.785 0.05 84) */
+  --surface-sunken: #beaa85;        /* oklch(0.745 0.055 82) */
+  --surface-ink: #11254b;           /* oklch(0.27 0.075 262) */
+  --surface-ink-muted: #2e3f60;     /* oklch(0.37 0.06 262) */
+  --surface-line: #a99470;          /* oklch(0.675 0.055 80) */
+  --surface-edge: #675131;          /* oklch(0.45 0.055 76) */
+  --deep: #233c67;                  /* oklch(0.36 0.08 260) */
+  --deep-alt: #38537c;              /* oklch(0.44 0.075 258) */
+  --deep-ink: #faf3e3;              /* oklch(0.965 0.022 86) */
+  --deep-ink-muted: #c0d3e8;        /* oklch(0.86 0.035 250) */
+  --deep-line: #48658b;             /* oklch(0.5 0.07 256) */
+  --deep-edge: #8ca7c7;             /* oklch(0.72 0.055 252) */
+  --accent: #ff7e2d;                /* oklch(0.73 0.18 48) */
+  --accent-hover: #f1701e;          /* oklch(0.69 0.18 47) */
+  --accent-pressed: #e26516;        /* oklch(0.65 0.175 46) */
+  --accent-ink: #0c1d40;            /* oklch(0.24 0.07 262) */
+  --danger: #7f002c;                /* oklch(0.38 0.153 12) */
+  --success: #004c35;               /* oklch(0.37 0.078 165) */
+  --scrim: #233c6799;
+}
+
+/* Where a component sits decides its ink, outline, hover fill and focus ring. --edge is the context's ink:
+   the *-edge colours stay in the palette for the dashed lines on beige (--lane).
+   .panel and .ur-dialog are beige surfaces, so they carry the .on-surface context themselves. */
+.on-ground     { --ink: var(--ground-ink);  --ink-muted: var(--ground-ink-muted);  --line: var(--ground-line);  --edge: var(--ground-ink);   --hover: var(--ground-alt);      --ring: var(--ground-ink);  --lane: var(--ground-line);  --lane-alpha: 1;   color: var(--ink); }
+.on-ground-alt { --ink: var(--ground-ink);  --ink-muted: var(--ground-ink-muted);  --line: var(--ground-line);  --edge: var(--ground-ink);   --hover: var(--ground);          --ring: var(--ground-ink);  --lane: var(--ground-line);  --lane-alpha: 1;   color: var(--ink); }
+.on-surface,
+.panel,
+.ur-dialog     { --ink: var(--surface-ink); --ink-muted: var(--surface-ink-muted); --line: var(--surface-line); --edge: var(--surface-ink);  --hover: var(--surface-sunken);  --ring: var(--surface-ink); --lane: var(--surface-edge); --lane-alpha: 0.6; color: var(--ink); }
+.on-deep       { --ink: var(--deep-ink);    --ink-muted: var(--deep-ink-muted);    --line: var(--deep-line);    --edge: var(--deep-ink);     --hover: var(--deep-alt);        --ring: var(--deep-ink);    --lane: var(--deep-line);    --lane-alpha: 1;   color: var(--ink); }
+
+/* The loader keeps its own dark scene and is not inside an .on-* wrapper: its Skip button needs a light ring. */
+#ur-intro { --ring: var(--deep-ink); }
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: light;
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: clip;
+    /* Room for the sticky top bar, for anchor jumps and for focus moved by Tab or Shift+Tab. */
+    scroll-padding-top: calc(var(--bar-h) + 1rem);
+  }
+
+  body {
+    @apply font-sans antialiased;
+    overflow-x: clip;
+    background: var(--ground);
+    color: var(--ground-ink);
+  }
+
+  /* One focus style everywhere. The ring colour follows the nearest .on-* class. */
+  :focus-visible {
+    outline: var(--ring-width) solid var(--ring);
+    outline-offset: var(--ring-offset);
+  }
+
+  /* Going backwards with Shift+Tab, a focused control must not land under the sticky bar. */
+  :where(a, button, input, select, textarea, [tabindex]) {
+    scroll-margin-top: calc(var(--bar-h) + 1rem);
+  }
+
+  ::selection {
+    background: var(--deep);
+    color: var(--deep-ink);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Page width and side padding. Every section's content sits in one of these. */
+  .container-road {
+    @apply mx-auto w-full max-w-6xl;
+    padding-inline: var(--gutter);
+  }
+
+  /* Vertical rhythm between sections. */
+  .section {
+    position: relative;
+    padding-block: calc(var(--section-gap) / 2);
+  }
+  /* A lane line on each section boundary, as wide as the container's content. */
+  .section + .section::before {
+    content: "";
+    position: absolute;
+    top: -1px;
+    height: 2px;
+    inset-inline: max(var(--gutter), calc((100% - 72rem) / 2 + var(--gutter)));
+    background: repeating-linear-gradient(90deg, var(--lane) 0 8px, transparent 8px 14px);
+    pointer-events: none;
+  }
+
+  /* The one divider: the loader's road, lying down. Softer on beige. */
+  .lane {
+    height: 2px;
+    background: repeating-linear-gradient(90deg, var(--lane) 0 8px, transparent 8px 14px);
+    opacity: var(--lane-alpha);
+  }
+
+  /* The beige surface, for wherever a number is worked out or typed in. Outlined.
+     Never inside another panel or a ticket. Its ink and ring are set with .on-surface above. */
+  .panel {
+    background: var(--surface);
+    border: var(--border-control) solid var(--ink);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+  }
+
+  /* Headings: condensed, sentence case. */
+  .h-display {
+    @apply text-balance font-display text-display font-bold;
+    min-width: 0;
+    overflow-wrap: break-word;
+  }
+  .h-section {
+    @apply text-balance font-display text-section font-bold;
+  }
+  .h-title {
+    @apply text-balance font-display text-title font-bold;
+  }
+  /* A field label or a short note above a value. Sentence case, no letter-spacing. */
+  .label {
+    @apply font-sans font-semibold;
+    font-size: var(--text-small);
+    line-height: 1.25rem;
+    color: var(--ink-muted);
+  }
+
+  /* Rupee amounts: display face, digits that line up in columns. */
+  .price {
+    @apply font-display font-bold tabular-nums;
+  }
+
+  /* Secondary copy. */
+  .muted {
+    color: var(--ink-muted);
+  }
+
+  /* The signature: the orange rupee-zero tag. It takes the size of the text it sits in. */
+  .tag-zero {
+    @apply font-display font-bold tabular-nums;
+    display: inline-block;
+    background: var(--accent);
+    color: var(--accent-ink);
+    line-height: 1;
+    border: var(--border-control) solid var(--ink);
+    border-radius: 0.1em;
+    padding: 0.1em 0.24em 0.12em;
+  }
+  /* The same tag at the end of a ledger row: add this class next to tag-zero. */
+  .tag-zero-row {
+    font-size: 1.625rem;
+    line-height: 1.2;
+    padding: 0 8px;
+    border-radius: var(--radius-control);
+  }
+  /* The one sticker on the site: the tag in the hero headline. Add next to tag-zero. */
+  .tag-zero-sticker {
+    transform: rotate(-3deg);
+    box-shadow: var(--shadow-control);
+    margin-inline: 0.06em 0.1em;
+  }
+
+  /* Text inputs and selects. 16px text stops iOS zooming in on focus. */
+  .field {
+    min-height: 48px;
+    width: 100%;
+    padding-inline: 12px;
+    background: transparent;
+    color: var(--ink);
+    border: var(--border-control) solid var(--edge);
+    border-radius: var(--radius-control);
+    font-size: 1rem;
+    caret-color: var(--ink);
+    transition: background-color var(--dur-micro) var(--ease-out);
+  }
+  /* The select's arrow, drawn to match the outline: a chevron with a 2px stroke in the context's ink.
+     Two diagonal bands with hard stops, side by side. No image file, and background-color stays free for hover. */
+  select.field {
+    -webkit-appearance: none;
+    appearance: none;
+    padding-inline-end: 40px;
+    background-image:
+      linear-gradient(to top right, transparent calc(50% - 1px), var(--ink) calc(50% - 1px) calc(50% + 1px), transparent calc(50% + 1px)),
+      linear-gradient(to top left, transparent calc(50% - 1px), var(--ink) calc(50% - 1px) calc(50% + 1px), transparent calc(50% + 1px));
+    background-repeat: no-repeat;
+    background-position: right 20px center, right 14px center;
+    background-size: 6px 6px;
+  }
+  .field::placeholder {
+    color: var(--ink-muted);
+  }
+  @media (hover: hover) {
+    .field:hover {
+      background-color: var(--hover);
+    }
+  }
+  .field:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+  }
+  .field[aria-invalid="true"] {
+    border: var(--border-strong) solid var(--danger);
+  }
+
+  /*
+   * Budget slider. A native range input restyled for a 32px thumb in a 44px tall hit area.
+   * It only ever sits on the beige surface (the hero panel and the pop-up), so it uses the surface tokens.
+   * --frac (0 to 1) is set inline by BudgetSlider. These rules live here, not in a CSS module, so the page
+   * has one render-blocking stylesheet.
+   */
+  .budget-range {
+    -webkit-appearance: none;
+    appearance: none;
+    display: block;
+    width: 100%;
+    height: 2.75rem;
+    /* 16px clear of the figure above, so the thumb's focus ring never touches the digits. */
+    margin: 1rem 0 0;
+    border-radius: var(--radius-control);
+    background: transparent;
+    cursor: pointer;
+    /* A sideways drag moves the thumb; an up-down drag still scrolls the page. */
+    touch-action: pan-y;
+  }
+  /* Not used today: nothing disables the slider. Here so a disabled one never looks live. */
+  .budget-range:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+  }
+  .budget-range::-webkit-slider-runnable-track {
+    box-sizing: content-box;
+    height: 0.5rem;
+    border: var(--border-control) solid var(--surface-ink);
+    border-radius: var(--radius-control);
+    /* A hard stop, not a fade: filled up to the thumb's centre, empty beige after it. */
+    background: linear-gradient(
+      to right,
+      var(--surface-ink) calc(1rem + (100% - 2rem) * var(--frac)),
+      var(--surface) calc(1rem + (100% - 2rem) * var(--frac))
+    );
+  }
+  /* The thumb: an orange square block with the outline and a 2px hard shadow. */
+  .budget-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    box-sizing: border-box;
+    width: 2rem;
+    height: 2rem;
+    margin-top: -0.75rem;
+    border: var(--border-control) solid var(--surface-ink);
+    border-radius: var(--radius-control);
+    background: var(--accent);
+    box-shadow: 2px 2px 0 var(--surface-ink);
+    transition: background-color var(--dur-micro) var(--ease-out);
+  }
+  .budget-range::-moz-range-track {
+    box-sizing: content-box;
+    height: 0.5rem;
+    border: var(--border-control) solid var(--surface-ink);
+    border-radius: var(--radius-control);
+    background: var(--surface);
+  }
+  .budget-range::-moz-range-progress {
+    height: 0.5rem;
+    background: var(--surface-ink);
+  }
+  .budget-range::-moz-range-thumb {
+    box-sizing: border-box;
+    width: 2rem;
+    height: 2rem;
+    border: var(--border-control) solid var(--surface-ink);
+    border-radius: var(--radius-control);
+    background: var(--accent);
+    box-shadow: 2px 2px 0 var(--surface-ink);
+    transition: background-color var(--dur-micro) var(--ease-out);
+  }
+  @media (hover: hover) {
+    .budget-range:hover::-webkit-slider-thumb {
+      background: var(--accent-hover);
+    }
+    .budget-range:hover::-moz-range-thumb {
+      background: var(--accent-hover);
+    }
+  }
+  .budget-range:active::-webkit-slider-thumb {
+    background: var(--accent-pressed);
+  }
+  .budget-range:active::-moz-range-thumb {
+    background: var(--accent-pressed);
+  }
+  /* Keyboard focus: the ring goes on the thumb, not round the whole 44px hit area, so it stays clear of the
+     rupee value above and the range labels below. The focused thumb lies flat, like every focused block. */
+  .budget-range:focus-visible {
+    outline: none;
+  }
+  .budget-range:focus-visible::-webkit-slider-thumb {
+    box-shadow: 0 0 0 3px var(--surface), 0 0 0 6px var(--surface-ink);
+  }
+  .budget-range:focus-visible::-moz-range-thumb {
+    box-shadow: 0 0 0 3px var(--surface), 0 0 0 6px var(--surface-ink);
+  }
+
+  /* Look for native <dialog> elements opened with showModal(). It scrolls inside itself,
+     so nothing in it can end up off-screen. Its ink and ring are set with .on-surface above. */
+  .ur-dialog {
+    @apply m-auto w-[calc(100%-2rem)] max-w-md p-5 sm:p-6;
+    background: var(--surface);
+    border: var(--border-control) solid var(--ink);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-float);
+    max-height: calc(100vh - 2rem);
+    max-height: calc(100dvh - 2rem);
+    overflow-y: auto;
+  }
+  .ur-dialog::backdrop {
+    background: var(--scrim);
+  }
+  /* The sticky bar is not above a dialog, so nothing in one needs to keep clear of it. */
+  .ur-dialog * {
+    scroll-margin-top: 0;
+  }
+}

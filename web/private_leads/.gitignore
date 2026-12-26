@@ -1,0 +1,4 @@
+# Personal data: nothing in this folder is ever committed.
+*
+!.gitignore
+!.htaccess

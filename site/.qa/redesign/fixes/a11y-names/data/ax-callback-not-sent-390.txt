@@ -1,0 +1,41 @@
+RootWebArea "Unraveled Road: door to door trips. You pay us ₹0." [focused=true]
+  dialog "Call me back" [modal=true]
+    button "Close"
+      image "Close"
+    heading "Call me back" [level=2]
+      StaticText "Call me back"
+    paragraph
+      StaticText "Leave your number. Our team calls you to plan the trip."
+    form
+      LabelText
+        StaticText "Your name"
+      textbox "Your name" value="Asha Rao" [required=true]
+        StaticText "Asha Rao"
+      LabelText
+        StaticText "Mobile number"
+      textbox "Mobile number" value="9876543210" description="Indian mobile, 10 digits." [required=true describedby=:r0:-phone-help]
+        StaticText "9876543210"
+      paragraph
+        StaticText "Indian mobile, 10 digits."
+      group "Best time to call"
+        Legend
+          StaticText "Best time to call"
+        LabelText
+          radio "Morning"
+          StaticText "Morning"
+        LabelText
+          radio "Afternoon"
+          StaticText "Afternoon"
+        LabelText
+          radio "Evening"
+          StaticText "Evening"
+        LabelText
+          radio "Any time" [checked=true]
+          StaticText "Any time"
+      alert [focused=true live=assertive]
+        StaticText "Your request was not sent."
+        paragraph
+          StaticText "Call-backs are not switched on yet. Message us on WhatsApp instead."
+        link "Plan on WhatsApp"
+          StaticText "Plan on WhatsApp"
+      status [live=polite]

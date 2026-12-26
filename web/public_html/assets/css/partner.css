@@ -1,0 +1,83 @@
+/* Unraveled Road: the partner pages (/partners/ and the owner dashboard under /partner/).
+   Builds on base.css: tokens only, no colour values, shared components are laid out here and never
+   repainted. Classes are prefixed pt-. Phone first; tables turn into stacked rows under 640 px. */
+
+.pt-page{padding-block:var(--ur-s6) var(--ur-s8)}
+.pt-h1{font-size:clamp(2rem,1.4rem + 2.6vw,3rem)}
+.pt-h2{display:flex;flex-wrap:wrap;align-items:center;gap:var(--ur-s2) var(--ur-s3);font-size:1.5rem}
+.pt-h2:focus{outline:none}
+.pt-h3{margin-top:var(--ur-s5);font-size:1.1875rem}
+.pt-block{margin-top:var(--ur-s6);padding-top:var(--ur-s6);border-top:1px solid var(--ur-line)}
+.pt-block>:last-child{margin-bottom:0}
+.pt-list{padding-left:1.2em}
+.pt-list li+li{margin-top:var(--ur-s2)}
+.pt-steps{padding-left:1.4em}
+.ur-standin+.pt-steps{margin-top:var(--ur-s4)}
+.pt-steps li{padding-left:var(--ur-s1)}
+.pt-steps li+li{margin-top:var(--ur-s3)}
+.pt-steps li::marker{font-weight:600}
+
+/* the header: links only, no "Plan my trip". Log out is a form, drawn as the links are. */
+.pt-logout{display:inline-flex;margin:0}
+.pt-logout .ur-textbtn{min-height:48px;color:var(--ur-navy);text-decoration:none}
+.pt-logout .ur-textbtn:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}
+
+/* a line that says what just happened, or why something is closed */
+.pt-note{margin:var(--ur-s5) 0;padding:var(--ur-s3) var(--ur-s4);border:1px solid var(--ur-line);border-left:4px solid var(--ur-ridge);border-radius:var(--ur-r-control);background:var(--ur-paper)}
+.pt-note--ok{border-left-color:var(--ur-success);font-weight:600}
+
+/* status chips: the word carries the meaning, the colour only repeats it */
+.pt-chip{display:inline-flex;align-items:center;min-height:28px;padding:2px var(--ur-s3);border:1.5px solid var(--ur-ridge);border-radius:var(--ur-r-pill);background:var(--ur-paper);color:var(--ur-navy);font-size:.875rem;font-weight:600;line-height:1.2;letter-spacing:0;white-space:nowrap}
+.pt-chip--ok{border-color:var(--ur-success);color:var(--ur-success)}
+.pt-chip--wait{border-color:var(--ur-sun);background:var(--ur-sun)}
+.pt-chip--bad{border-color:var(--ur-error);color:var(--ur-error)}
+.pt-chip--off{color:var(--ur-muted)}
+
+/* forms */
+.pt-form{max-width:34rem}
+.pt-form.ur-panel{max-width:none;padding:var(--ur-s5) var(--ur-s4)}
+.pt-form .ur-group{margin:0;padding:0;border:0}
+.pt-form .ur-step__legend{padding:0;font-size:1.1875rem;color:var(--ur-navy)}
+.pt-weekend{padding:var(--ur-s4)!important;border:1px solid var(--ur-line)!important;border-radius:var(--ur-r-control);gap:var(--ur-s4)}
+.pt-weekend legend{padding:0 var(--ur-s2);margin:0}
+.pt-inline{display:inline;margin:0}
+.pt-act{display:inline-flex;align-items:center;min-height:44px;margin-right:var(--ur-s4);font-weight:600}
+.pt-pick{margin:var(--ur-s5) 0}
+.pt-pick__row{display:flex;gap:var(--ur-s2);max-width:34rem}
+.pt-pick__row .ur-input{flex:1;min-width:0}
+
+/* label and value pairs: the profile, and the price being confirmed */
+.pt-facts{margin:var(--ur-s5) 0;border-top:1.5px solid var(--ur-navy)}
+.pt-facts>div{display:grid;gap:var(--ur-s1);padding:var(--ur-s3) 0;border-bottom:1px solid var(--ur-line)}
+.pt-facts dt{color:var(--ur-muted);font-weight:600}
+.pt-facts dd{margin:0;overflow-wrap:anywhere}
+
+/* step 2 of a price: what travellers will pay, before the owner confirms */
+.pt-confirm{padding:var(--ur-s5) var(--ur-s4);border:2px solid var(--ur-navy);border-radius:var(--ur-r-card);background:var(--ur-paper)}
+.pt-confirm__say{font-size:1.1875rem;line-height:1.4}
+.pt-confirm__price{font-size:1.75rem;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pt-confirm .ur-form__actions{margin-top:var(--ur-s4)}
+
+/* tables: stacked rows on a phone, each cell under its column name */
+.pt-table{width:100%;margin:var(--ur-s4) 0;border-collapse:collapse;border-top:1.5px solid var(--ur-navy)}
+.pt-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.pt-table tr{display:block;padding:var(--ur-s3) 0;border-bottom:1px solid var(--ur-line)}
+.pt-table td{display:grid;grid-template-columns:minmax(0,9.5rem) minmax(0,1fr);gap:var(--ur-s3);padding:var(--ur-s1) 0;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.pt-table td::before{content:attr(data-label);color:var(--ur-muted);font-size:.9375rem;font-weight:600}
+.pt-table td:empty{display:none}
+.pt-cell{min-width:0}
+
+@media (min-width:640px){
+  .pt-form.ur-panel{padding:var(--ur-s6)}
+  .pt-confirm{padding:var(--ur-s6)}
+  .pt-facts>div{grid-template-columns:14rem minmax(0,1fr);gap:var(--ur-s4)}
+  .pt-table thead{position:static;width:auto;height:auto;clip-path:none}
+  .pt-table tr{display:table-row;padding:0;border:0}
+  .pt-table th,.pt-table td{display:table-cell;padding:var(--ur-s3) var(--ur-s4) var(--ur-s3) 0;border-bottom:1px solid var(--ur-line);text-align:left}
+  .pt-table th{font-size:.9375rem;color:var(--ur-muted);vertical-align:bottom}
+  .pt-table td::before{content:none}
+  .pt-table td:empty{display:table-cell}
+}
+@media (min-width:1024px){
+  .pt-logout .ur-textbtn{min-height:44px}
+}

@@ -1,0 +1,57 @@
+== /?loader=off @390
+  11 Get a quote for Goa Couple Getaway             op=1 after 250ms .ur-bar.is-on 100%  rect 781-825/844
+  15 Get a quote for Jaisalmer Desert Camp          op=1 after 250ms .ur-bar.is-on 99%  rect 800-844/844
+  22 Instagram @unraveled.road                      op=1 after 250ms .ur-bar.is-on 23%  rect 745-789/844
+  23 Founder @adityalohia_100                       op=1 after 250ms .ur-bar.is-on 100%  rect 789-833/844
+  24 WhatsApp +91 95091 55179                       op=1 after 250ms .ur-bar.is-on 100%  rect 800-844/844
+== /trips/ @390
+== /trips/goa-couple-getaway/ @390
+  11 Jaisalmer West · 271°                          op=1 after 250ms .ur-bar.is-on 10%  rect 685-789/844
+  12 Meghalaya East · 92° · Coming Feb–Mar 2027     op=1 after 250ms .ur-bar.is-on 63%  rect 740-844/844
+  13 Somewhere elseNot seeing your trip? Plan my c  op=1 after 250ms .ur-bar.is-on 62%  rect 740-844/844
+== /trips/meghalaya/ @390
+== /how-it-works/ @390
+   7 Payment terms                                  op=1 after 1500ms   rect 408-452/844
+  10 Payment terms                                  op=1 after 250ms .ur-bar.is-on 100%  rect 800-844/844
+  15 adi@unraveledroad.com                          op=1 after 250ms .ur-bar.is-on 45%  rect 755-799/844
+  16 Cancellation policy                            op=1 after 250ms .ur-bar.is-on 100%  rect 800-844/844
+  17 Payment terms                                  op=1 after 250ms .ur-bar.is-on 100%  rect 800-844/844
+  18 Privacy                                        op=1 after 250ms .ur-bar.is-on 100%  rect 800-844/844
+== /about/ @390
+  14 adi@unraveledroad.com                          op=1 after 250ms .ur-bar.is-on 45%  rect 755-799/844
+  15 Cancellation policy                            op=1 after 250ms .ur-bar.is-on 100%  rect 800-844/844
+  16 Payment terms                                  op=1 after 250ms .ur-bar.is-on 100%  rect 800-844/844
+  17 Privacy                                        op=1 after 250ms .ur-bar.is-on 100%  rect 800-844/844
+  33 adi@unraveledroad.com                          op=1 after 250ms .ur-bar.is-on 45%  rect 755-799/844
+  34 Cancellation policy                            op=1 after 250ms .ur-bar.is-on 100%  rect 800-844/844
+  35 Payment terms                                  op=1 after 250ms .ur-bar.is-on 100%  rect 800-844/844
+  36 Privacy                                        op=1 after 250ms .ur-bar.is-on 100%  rect 800-844/844
+== /custom-trip/ @390
+== /payment-terms/ @390
+== /cancellation-policy/ @390
+  11 WhatsApp +91 95091 55179                       op=1 after 250ms .ur-bar.is-on 77%  rect 769-813/844
+  12 adi@unraveledroad.com                          op=1 after 250ms .ur-bar.is-on 100%  rect 800-844/844
+== /privacy/ @390
+  10 Instagram @unraveled.road                      op=1 after 250ms .ur-bar.is-on 100%  rect 785-829/844
+  11 Founder @adityalohia_100                       op=1 after 250ms .ur-bar.is-on 100%  rect 800-844/844
+  12 WhatsApp +91 95091 55179                       op=1 after 250ms .ur-bar.is-on 100%  rect 800-844/844
+  13 adi@unraveledroad.com                          op=1 after 250ms .ur-bar.is-on 100%  rect 800-844/844
+  28 Instagram @unraveled.road                      op=1 after 250ms .ur-bar.is-on 100%  rect 785-829/844
+  29 Founder @adityalohia_100                       op=1 after 250ms .ur-bar.is-on 100%  rect 800-844/844
+  30 WhatsApp +91 95091 55179                       op=1 after 250ms .ur-bar.is-on 100%  rect 800-844/844
+  31 adi@unraveledroad.com                          op=1 after 250ms .ur-bar.is-on 100%  rect 800-844/844
+== /thank-you/ @390
+== /no-such-page/ @390
+== /?loader=off @1440
+== /trips/ @1440
+== /trips/goa-couple-getaway/ @1440
+== /trips/meghalaya/ @1440
+== /how-it-works/ @1440
+  10 Payment terms                                  op=1 after 1500ms   rect 436-480/900
+== /about/ @1440
+== /custom-trip/ @1440
+== /payment-terms/ @1440
+== /cancellation-policy/ @1440
+== /privacy/ @1440
+== /thank-you/ @1440
+== /no-such-page/ @1440

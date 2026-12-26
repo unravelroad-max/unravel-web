@@ -1,0 +1,11 @@
+     webhook received (top bar): {"name":"(8 letters)","phone":"+xxxxxxxxxx10","preferredTime":"anytime","tripId":null,"tripTitle":null,"travellerType":"corporate","cityId":"mumbai","budget":20000,"source":"unraveledroad.com","receivedAt":"2026-12-19T11:39:13.297Z"}
+ok   top bar: the stub accepted, the API answered 200, the form says "Request sent"
+ok   top bar: the webhook payload carries the cleaned lead, travellerType corporate, cityId mumbai, budget 20000, and no trip
+     webhook received (trip card): {"name":"(8 letters)","phone":"+xxxxxxxxxx10","preferredTime":"anytime","tripId":"corporate-lonavala","tripTitle":"Lonavala strategy weekend","travellerType":"corporate","cityId":"mumbai","budget":20000,"source":"unraveledroad.com","receivedAt":"2026-12-19T11:39:14.071Z"}
+ok   trip card: the payload carries tripId "corporate-lonavala", its title, and the same three choices
+     webhook received (posted by hand, unknown choices): {"name":"(8 letters)","phone":"+xxxxxxxxxx10","preferredTime":"morning","tripId":null,"tripTitle":null,"travellerType":null,"cityId":null,"budget":null,"source":"unraveledroad.com","receivedAt":"2026-12-19T11:39:14.692Z"}
+ok   posted by hand with unknown choices: delivered, with travellerType, cityId and budget all null
+ok   webhook answers 500: the API answered 502, the form says "Your request was not sent.Try again, or message us on WhatsA", offers "Try again" and keeps the "By sending this" line
+ok   0 page errors
+
+All passed.

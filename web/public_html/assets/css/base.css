@@ -1,0 +1,303 @@
+/* Unraveled Road: shared styles. Phone first (360–390 px); breakpoints 640, 1024, 1280.
+   Every colour on the site is a token defined here. Page families (road.css, person.css,
+   compass.css) build on these and must not add colour values or restyle shared components. */
+
+@font-face{font-family:"Anek Latin";src:url(/assets/fonts/anek-latin-var.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%;font-display:swap}
+@font-face{font-family:"Besley";src:url(/assets/fonts/besley-latin-var.woff2) format("woff2");font-weight:400 900;font-display:swap}
+
+@view-transition{navigation:auto}
+
+:root{
+  --ur-navy:#1A2D4E;--ur-road:#2C86D2;--ur-road-deep:#1F64A3;--ur-yellow:#EBCC28;--ur-sun:#E89D24;
+  --ur-cream:#F8EFE2;--ur-paper:#FFFCF7;--ur-sand:#F3E6D3;--ur-mist:#8FAFC9;--ur-ridge:#4F7398;
+  --ur-muted:#5B6B82;--ur-success:#2F6B4F;--ur-error:#A3402A;--ur-wa:#25D366;--ur-line:#D9CBB5;
+
+  --ur-s1:4px;--ur-s2:8px;--ur-s3:12px;--ur-s4:16px;--ur-s5:24px;--ur-s6:32px;--ur-s7:48px;--ur-s8:64px;--ur-s9:96px;
+  --ur-r-control:10px;--ur-r-card:16px;--ur-r-pill:999px;
+  --ur-w:1200px;--ur-w-read:720px;--ur-pad:16px;
+  --ur-header-h:0px; /* height of the sticky header: 0 on phones (not sticky), 73px from 1024px. Add it to your own sticky "top" */
+
+  --font-text:"Anek Latin",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-display:"Besley",Georgia,"Times New Roman",serif;
+  --display-weight:600;--display-stretch:100%;--display-tracking:-.01em;
+
+  --ur-focus:var(--ur-road-deep);
+  --ur-ease:cubic-bezier(.2,.7,.2,1);
+}
+/* Display type follows the page family. */
+body[data-family=person]{--font-display:var(--font-text);--display-stretch:125%;--display-weight:600;--display-tracking:-.02em}
+body[data-family=compass]{--font-display:var(--font-text);--display-stretch:75%;--display-weight:800;--display-tracking:0}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:calc(var(--ur-header-h) + var(--ur-s4))}
+body{margin:0;background:var(--ur-cream);color:var(--ur-navy);font:400 1.0625rem/1.55 var(--font-text);font-stretch:100%;overflow-wrap:break-word}
+img,svg{max-width:100%;height:auto}
+h1,h2,h3{margin:0 0 var(--ur-s4);line-height:1.08;text-wrap:balance;overflow-wrap:break-word}
+/* Only h1 (and each family's signature object) uses the family's display face. h2, h3 and .ur-eyebrow are
+   the same on every page: family CSS must not change their face, size, weight or width. */
+h1{font-family:var(--font-display);font-weight:var(--display-weight);font-stretch:var(--display-stretch);letter-spacing:var(--display-tracking);font-size:clamp(2.25rem,1.3rem + 4.6vw,4.5rem)}
+h2,h3{font-family:var(--font-text);font-weight:700;font-stretch:100%;letter-spacing:-.01em}
+h2{font-size:clamp(1.625rem,1.2rem + 2.2vw,2.75rem)}
+h3{font-size:1.3125rem;line-height:1.2}
+p,ul,ol{margin:0 0 var(--ur-s4)}
+a{color:var(--ur-road-deep);text-underline-offset:.16em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+button,input,select,textarea{font:inherit;color:inherit}
+fieldset{margin:0;padding:0;border:0;min-width:0}
+legend{padding:0}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--ur-focus);outline-offset:2px}
+main:focus{outline:0}
+
+/* Shown only with, or only without, JavaScript. The class is set by the one inline script in <head>. */
+html:not(.js) [data-js],html.js [data-nojs]{display:none!important}
+
+.ur-vh{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.ur-skip{position:absolute;left:var(--ur-s2);top:-100px;z-index:50;padding:var(--ur-s3) var(--ur-s4);background:var(--ur-navy);color:var(--ur-cream);border-radius:var(--ur-r-control)}
+.ur-skip:focus{top:var(--ur-s2)}
+.ur-icon{width:1.25em;height:1.25em;flex:none}
+
+/* ---------- layout ---------- */
+.ur-wrap{width:100%;max-width:calc(var(--ur-w) + 2*var(--ur-pad));margin-inline:auto;padding-inline:var(--ur-pad)}
+.ur-read{max-width:calc(var(--ur-w-read) + 2*var(--ur-pad))}
+.ur-section{padding-block:var(--ur-s7)}
+.ur-band--sand{background:var(--ur-sand)}
+.ur-band--paper{background:var(--ur-paper)}
+.ur-band--navy,.ur-footer{background:var(--ur-navy);color:var(--ur-cream);--ur-focus:var(--ur-cream)}
+.ur-band--navy a:not(.ur-btn),.ur-footer a{color:inherit}
+.ur-lede{font-size:1.1875rem;line-height:1.45;max-width:36em}
+.ur-eyebrow{margin-bottom:var(--ur-s2);font-family:var(--font-text);font-size:.875rem;font-weight:600;font-stretch:100%;letter-spacing:.08em;text-transform:uppercase}
+.ur-muted{color:var(--ur-muted)}
+.ur-actions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--ur-s3) var(--ur-s5);margin-block:var(--ur-s5)}
+
+/* ---------- buttons ---------- */
+.ur-btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--ur-s2);min-height:48px;padding:0 var(--ur-s5);border:1.5px solid transparent;border-radius:var(--ur-r-control);font-weight:600;line-height:1.2;text-align:center;text-decoration:none;cursor:pointer;transition:background-color .15s,transform .15s var(--ur-ease);-webkit-tap-highlight-color:transparent}
+.ur-btn:active{transform:translateY(1px)}
+.ur-btn[disabled]{opacity:.6;cursor:progress}
+.ur-btn--primary{background:var(--ur-yellow);color:var(--ur-navy)}
+.ur-btn--primary:hover{background:var(--ur-sun)}
+.ur-btn--secondary,.ur-btn--wa{background:var(--ur-navy);color:var(--ur-cream)}
+.ur-btn--secondary:hover,.ur-btn--wa:hover{background:var(--ur-road-deep)}
+.ur-btn--ghost{background:transparent;color:inherit;border-color:currentColor}
+.ur-btn--ghost:hover{background:var(--ur-paper);color:var(--ur-navy)}
+.ur-btn--wa .ur-icon{color:var(--ur-wa)}
+.ur-band--navy .ur-btn--secondary,.ur-band--navy .ur-btn--wa{border-color:var(--ur-ridge)}
+.ur-btn--sm{min-height:44px;padding-inline:var(--ur-s4)}
+/* The outline button has one size everywhere, whatever else is on it. */
+.ur-btn.ur-btn--ghost{min-height:48px;padding-inline:var(--ur-s5)}
+.ur-btn--block{display:flex;width:100%}
+.ur-textbtn{min-height:44px;padding:0;border:0;background:none;color:var(--ur-road-deep);font-weight:600;text-decoration:underline;text-underline-offset:.16em;cursor:pointer}
+
+/* WhatsApp text link: the green glyph sits on a navy disc, never on a light ground. */
+.ur-wa-link{display:inline-flex;align-items:center;gap:var(--ur-s2);min-height:44px;font-weight:600;color:var(--ur-navy)}
+.ur-wa-link__disc{display:grid;place-items:center;width:30px;height:30px;flex:none;border-radius:50%;background:var(--ur-navy);color:var(--ur-wa)}
+.ur-wa-link__disc .ur-icon{width:17px;height:17px}
+.ur-band--navy .ur-wa-link__disc,.ur-footer .ur-wa-link__disc{box-shadow:0 0 0 1.5px var(--ur-ridge)}
+
+/* ---------- chips (real radios and checkboxes), badges ---------- */
+.ur-chips{display:flex;flex-wrap:wrap;gap:var(--ur-s2)}
+.ur-chip{position:relative;display:inline-flex}
+.ur-chip input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.ur-chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 var(--ur-s4);border:1.5px solid var(--ur-ridge);border-radius:var(--ur-r-pill);background:var(--ur-paper);font-weight:500;transition:background-color .15s,color .15s,border-color .15s}
+.ur-chip input:hover+span{border-color:var(--ur-navy)}
+.ur-chip input:checked+span{background:var(--ur-navy);border-color:var(--ur-navy);color:var(--ur-cream)}
+.ur-chip input:focus-visible+span{outline:3px solid var(--ur-focus);outline-offset:2px}
+@media (forced-colors:active){.ur-chip input:checked+span{forced-color-adjust:none;background:Highlight;color:HighlightText;border-color:Highlight}}
+
+.ur-badges{display:flex;flex-wrap:wrap;gap:var(--ur-s2)}
+.ur-badge{display:inline-flex;align-items:center;min-height:28px;padding:2px var(--ur-s3);border:1px solid var(--ur-line);border-radius:var(--ur-r-pill);background:var(--ur-paper);color:var(--ur-navy);font-size:.875rem;font-weight:600;line-height:1.2}
+.ur-badge--soon{background:var(--ur-sun);border-color:var(--ur-sun)}
+
+/* ---------- cards and small parts ---------- */
+.ur-cards{display:grid;gap:var(--ur-s4);margin:var(--ur-s5) 0;padding:0;list-style:none}
+.ur-card,.ur-panel{padding:var(--ur-s5);border:1px solid var(--ur-line);border-radius:var(--ur-r-card);background:var(--ur-paper);color:var(--ur-navy)}
+.ur-card>:last-child,.ur-panel>:last-child{margin-bottom:0}
+.ur-ticks{padding:0;list-style:none}
+.ur-ticks li{position:relative;padding:var(--ur-s2) 0 var(--ur-s2) var(--ur-s6)}
+.ur-ticks li::before{content:"";position:absolute;left:var(--ur-s1);top:.8em;width:14px;height:8px;border:solid var(--ur-success);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
+/* A marked stand-in: something that does not exist yet (a photo, a final policy). */
+.ur-standin{display:grid;place-items:center;min-height:64px;margin-bottom:var(--ur-s4);padding:var(--ur-s3) var(--ur-s4);border:1.5px dashed var(--ur-ridge);border-radius:var(--ur-r-card);background:repeating-linear-gradient(135deg,var(--ur-sand) 0 10px,var(--ur-paper) 10px 20px);color:var(--ur-navy);font-size:.9375rem;font-weight:600;text-align:center}
+.ur-standin span{padding:2px var(--ur-s2);border-radius:var(--ur-s1);background:var(--ur-paper)}
+
+.ur-prose>*+*{margin-top:var(--ur-s4)}
+.ur-prose li+li{margin-top:var(--ur-s2)}
+.ur-prose table{width:100%;border-collapse:collapse;background:var(--ur-paper)}
+.ur-prose th,.ur-prose td{padding:var(--ur-s3);border:1px solid var(--ur-line);text-align:left;vertical-align:top}
+
+/* ---------- closing band (ur_closing) ---------- */
+.ur-closing h2{max-width:20em;font-family:var(--font-display);font-weight:var(--display-weight);font-stretch:var(--display-stretch);letter-spacing:var(--display-tracking)}
+.ur-closing__text{max-width:34em;font-size:1.1875rem;line-height:1.45}
+.ur-closing .ur-actions{margin-block:var(--ur-s5) var(--ur-s3)}
+.ur-closing__hours{margin:0}
+/* Phones with the bottom bar: the bar holds the yellow button, so this one is the outline style. */
+@media (max-width:1023.98px) and (min-height:480px){
+  html.js .ur-closing--bar .ur-btn--primary{background:transparent;color:inherit;border-color:currentColor}
+  html.js .ur-closing--bar .ur-btn--primary:hover{background:var(--ur-paper);color:var(--ur-navy)}
+}
+
+/* ---------- header ---------- */
+.ur-header{background:var(--ur-cream);border-bottom:1px solid var(--ur-line)}
+.ur-header__in{display:flex;flex-wrap:wrap;align-items:center;gap:0 var(--ur-s2);max-width:calc(var(--ur-w) + 2*var(--ur-pad));min-height:64px;margin-inline:auto;padding:var(--ur-s2) var(--ur-pad)}
+.ur-header__logo{display:flex;align-items:center;min-height:44px;margin-right:auto}
+.ur-header__logo img{display:block;width:120px}
+.ur-header__plan{padding-inline:var(--ur-s3)}
+.ur-header__cta{display:none}
+.ur-header__menu{min-height:44px;padding:0 var(--ur-s3);border:1.5px solid var(--ur-navy);border-radius:var(--ur-r-control);background:none;font-weight:600;cursor:pointer}
+.ur-header__nav{display:flex;flex-basis:100%;flex-wrap:wrap;gap:0 var(--ur-s5);padding-top:var(--ur-s2)}
+.ur-header__nav a{display:inline-flex;align-items:center;min-height:48px;color:var(--ur-navy);font-weight:600;text-decoration:none}
+.ur-header__nav a:hover,.ur-header__nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}
+html.js .ur-header__nav{flex-direction:column}
+html.js .ur-header__nav:not(.is-open){display:none}
+
+/* ---------- footer ---------- */
+.ur-footer__in{display:grid;gap:var(--ur-s5);max-width:calc(var(--ur-w) + 2*var(--ur-pad));margin-inline:auto;padding:var(--ur-s7) var(--ur-pad)}
+.ur-footer__logo{display:block;width:161px}
+.ur-footer__list{margin:0;padding:0;list-style:none}
+.ur-footer__list a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+.ur-footer{border-top:1px solid var(--ur-ridge)}
+.ur-footer__end{margin:0;padding-top:9px}
+/* The picture that ends the page. Its sky fades into the navy above; the fade is over before the lettering starts. */
+.ur-footer__art{display:block;width:100%;-webkit-mask-image:linear-gradient(transparent,rgb(0 0 0/.3) 4%,rgb(0 0 0/.75) 8%,#000 12%);mask-image:linear-gradient(transparent,rgb(0 0 0/.3) 4%,rgb(0 0 0/.75) 8%,#000 12%)}
+.ur-footer .ur-footer__in{padding-bottom:var(--ur-s5)}
+html.js body:has(.ur-bar) .ur-footer{padding-bottom:calc(65px + env(safe-area-inset-bottom))}
+
+/* ---------- form ---------- */
+.ur-form{display:grid;gap:var(--ur-s5)}
+.ur-step,.ur-group{display:grid;gap:var(--ur-s5)}
+.ur-step__legend{margin-bottom:var(--ur-s4);font-weight:600;color:var(--ur-muted)}
+.ur-step__legend::first-letter{text-transform:uppercase}
+.ur-field{display:grid;gap:var(--ur-s2);justify-items:start}
+.ur-field>.ur-input,.ur-field>div,.ur-field>.ur-check{width:100%}
+.ur-label{display:block;margin-bottom:var(--ur-s2);font-weight:600}
+.ur-field>.ur-label,.ur-dates .ur-label{margin-bottom:0}
+.ur-dates .ur-label{margin-bottom:var(--ur-s1)}
+.ur-opt{font-weight:400;color:var(--ur-muted)}
+.ur-input{display:block;width:100%;min-height:48px;padding:var(--ur-s3) var(--ur-s3);border:1.5px solid var(--ur-ridge);border-radius:var(--ur-r-control);background:var(--ur-paper);font-size:1.0625rem}
+select.ur-input{appearance:none;padding-right:var(--ur-s7);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6' fill='none' stroke='%231A2D4E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:20px}
+textarea.ur-input{resize:vertical;min-height:96px}
+.ur-hint{margin:0;color:var(--ur-muted);font-size:1rem}
+.ur-error{margin:0;color:var(--ur-error);font-weight:600}
+.ur-field.is-bad .ur-input,.ur-field.is-bad .ur-chip span,.ur-field.is-bad .ur-stepper input{border-color:var(--ur-error);border-width:2px}
+.ur-dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:var(--ur-s3)}
+.ur-dates .ur-input{min-width:0}
+.ur-stepper{display:inline-flex;align-items:stretch;width:auto!important}
+.ur-stepper button{width:48px;min-height:48px;border:1.5px solid var(--ur-ridge);background:var(--ur-paper);font-size:1.375rem;line-height:1;cursor:pointer}
+.ur-stepper button:first-child{border-radius:var(--ur-r-control) 0 0 var(--ur-r-control)}
+.ur-stepper button:last-child{border-radius:0 var(--ur-r-control) var(--ur-r-control) 0}
+.ur-stepper input{width:72px;min-height:48px;padding:0;border:1.5px solid var(--ur-ridge);border-radius:var(--ur-r-control);background:var(--ur-paper);text-align:center;font-weight:600;appearance:textfield;-moz-appearance:textfield}
+html.js .ur-stepper input{border-inline-width:0;border-radius:0}
+.ur-stepper input::-webkit-inner-spin-button,.ur-stepper input::-webkit-outer-spin-button{appearance:none;margin:0}
+.ur-stepper :focus-visible{position:relative;z-index:1}
+/* The travellers note is empty until it applies (site.js). It stays rendered so that it is announced; out of the flow so that it leaves no gap. */
+html.js .ur-pax-note:empty{position:absolute}
+.ur-tel{display:flex}
+.ur-tel>span{display:grid;place-items:center;padding:0 var(--ur-s3);border:1.5px solid var(--ur-ridge);border-right:0;border-radius:var(--ur-r-control) 0 0 var(--ur-r-control);background:var(--ur-sand);font-weight:600}
+.ur-tel .ur-input{border-radius:0 var(--ur-r-control) var(--ur-r-control) 0}
+.ur-check{display:flex;gap:var(--ur-s3);align-items:flex-start;min-height:44px;cursor:pointer}
+.ur-check input{flex:none;width:24px;height:24px;margin:2px 0 0;accent-color:var(--ur-navy)}
+/* Honeypot: off screen for people, present for bots. */
+.ur-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ur-alert{padding:var(--ur-s4);border:2px solid var(--ur-error);border-radius:var(--ur-r-control);background:var(--ur-paper)}
+.ur-alert p{margin:0 0 var(--ur-s2)}
+.ur-alert>:last-child{margin-bottom:0}
+.ur-alert .ur-actions{margin-block:var(--ur-s3) 0}
+.ur-form__actions{display:flex;flex-wrap:wrap;gap:var(--ur-s2)}
+.ur-form__actions .ur-btn--primary{flex:1 1 220px;padding-inline:var(--ur-s2)}
+/* Back is an arrow in a 48 px outline square, so that the send label fits on one line beside it at 360 px. */
+.ur-form__back{display:grid;place-items:center;width:48px;height:48px;flex:none;padding:0;border:1.5px solid currentColor;border-radius:var(--ur-r-control);background:none;cursor:pointer}
+.ur-form__back:hover{background:var(--ur-sand)}
+.ur-form__back .ur-icon{transform:scaleX(-1)}
+.ur-form__alt{display:flex;flex-wrap:wrap;align-items:center;gap:0 var(--ur-s3);margin:0;padding-top:var(--ur-s4);border-top:1px solid var(--ur-line)}
+
+.ur-done{display:grid;gap:var(--ur-s3);justify-items:start}
+.ur-done:focus{outline:0}
+.ur-done p{margin:0}
+.ur-done__tick{width:56px;height:56px;fill:none;stroke:var(--ur-success);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.ur-done__title{font-weight:700;font-size:1.875rem;line-height:1.1;letter-spacing:-.01em}
+.ur-done__ref{font-size:1.1875rem}
+.ur-done__ref strong{white-space:nowrap}
+.ur-done .ur-btn{margin-block:var(--ur-s2)}
+
+/* ---------- quote sheet ---------- */
+.ur-sheet{width:auto;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--ur-paper);color:var(--ur-navy)}
+.ur-sheet__head{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--ur-s3);padding:var(--ur-s5) var(--ur-pad) var(--ur-s3)}
+.ur-sheet__title{margin:0;font-size:1.75rem}
+.ur-sheet__title:focus{outline:0}
+.ur-sheet__sub{margin:var(--ur-s1) 0 0;font-weight:600;color:var(--ur-muted)}
+.ur-sheet__sub:empty{display:none}
+.ur-sheet__close{display:grid;place-items:center;width:44px;height:44px;flex:none;border:1.5px solid var(--ur-ridge);border-radius:50%;background:var(--ur-paper);cursor:pointer}
+.ur-sheet__body{padding:var(--ur-s3) var(--ur-pad) var(--ur-s6)}
+/* Without JavaScript: an ordinary section at the foot of the page. */
+html:not(.js) .ur-sheet{position:static;max-width:var(--ur-w-read);margin:var(--ur-s7) auto;border-block:1px solid var(--ur-line)}
+/* With JavaScript: a bottom sheet on phones. Hidden until site.js opens it as a modal dialog. */
+html.js .ur-sheet:not(:modal){display:none}
+html.js .ur-sheet{position:fixed;inset:auto 0 0;width:100%;max-height:92dvh;overflow-y:auto;overscroll-behavior:contain;border-radius:var(--ur-r-card) var(--ur-r-card) 0 0}
+html.js .ur-sheet__head{position:sticky;top:0;z-index:2;background:var(--ur-paper);border-bottom:1px solid var(--ur-line)}
+html.js .ur-sheet__head::before{content:"";position:absolute;top:var(--ur-s2);left:50%;width:40px;height:4px;margin-left:-20px;border-radius:2px;background:var(--ur-line)}
+/* A field brought into view by the keyboard must not end up under the sticky head. */
+html.js .ur-sheet{scroll-padding-top:6.5rem}
+/* Phones: Back / Next / Send stay at the foot of the sheet, so the action is always in view. */
+@media (max-width:639.98px){
+  html.js .ur-sheet{scroll-padding-bottom:5.5rem}
+  html.js .ur-sheet .ur-form__actions{position:sticky;bottom:0;z-index:1;margin-inline:calc(-1*var(--ur-pad));padding:var(--ur-s3) var(--ur-pad) calc(var(--ur-s3) + env(safe-area-inset-bottom));border-top:1px solid var(--ur-line);background:var(--ur-paper)}
+}
+.ur-sheet::backdrop{background:var(--ur-navy);opacity:.55}
+html.motion .ur-sheet::backdrop{animation:ur-fade .3s ease-out}
+.ur-sheet.is-closing::backdrop{opacity:0;transition:opacity .25s}
+@keyframes ur-fade{from{opacity:0}}
+html.js:has(.ur-sheet:modal){overflow:hidden}
+
+/* ---------- phone bottom bar ---------- */
+.ur-bar{position:fixed;inset:auto 0 0;z-index:20;display:flex;gap:var(--ur-s2);padding:var(--ur-s2) var(--ur-pad) calc(var(--ur-s2) + env(safe-area-inset-bottom));border-top:1px solid var(--ur-line);background:var(--ur-paper);transform:translateY(110%);visibility:hidden;transition:transform .35s var(--ur-ease),visibility 0s .35s}
+.ur-bar.is-on{transform:none;visibility:visible;transition-delay:0s}
+.ur-bar .ur-btn--primary{flex:1}
+.ur-bar__wa{width:48px;padding:0}
+.ur-bar__wa .ur-icon{width:24px;height:24px}
+
+/* ---------- motion: starting states exist only while html.motion is set by site.js ---------- */
+html.motion [data-reveal]:not([data-revealed]),html.motion [data-rise]:not([data-revealed]){opacity:0}
+html.motion [data-rise] .ur-word{display:inline-block;max-width:100%;overflow-wrap:anywhere;will-change:transform}
+
+/* ---------- wider screens ---------- */
+@media (min-width:640px){
+  :root{--ur-pad:24px}
+  .ur-header__logo img{width:134px}
+  .ur-cards{grid-template-columns:repeat(2,1fr)}
+  .ur-footer__in{grid-template-columns:1fr 1fr}
+  html.js .ur-sheet{inset:0 0 0 auto;width:440px;height:100dvh;max-height:none;border-radius:var(--ur-r-card) 0 0 var(--ur-r-card)}
+  html.js .ur-sheet__head::before{display:none}
+  .ur-sheet__head,.ur-sheet__body{padding-inline:var(--ur-s6)}
+}
+@media (min-width:1024px){
+  :root{--ur-pad:32px;--ur-header-h:73px}
+  .ur-section{padding-block:var(--ur-s9)}
+  .ur-header{position:sticky;top:0;z-index:30}
+  .ur-header__in{flex-wrap:nowrap;gap:var(--ur-s5);min-height:72px}
+  .ur-header__menu,.ur-header__plan{display:none}
+  .ur-header__nav,html.js .ur-header__nav,html.js .ur-header__nav:not(.is-open){display:flex;flex:none;flex-direction:row;flex-wrap:nowrap;gap:var(--ur-s5);padding:0}
+  .ur-header__cta{display:inline-flex}
+  .ur-cards{grid-template-columns:repeat(4,1fr)}
+  .ur-footer__in{grid-template-columns:1.4fr 1fr 1fr 1fr;align-items:start}
+  .ur-bar{display:none}
+  html.js body:has(.ur-bar) .ur-footer{padding-bottom:0}
+}
+
+/* Phones: a link brought into view by the keyboard must not end up under the bottom bar. */
+@media (max-width:1023.98px){html{scroll-padding-bottom:calc(65px + var(--ur-s4) + env(safe-area-inset-bottom))}}
+/* Short screens (a phone on its side): no room for things that stay on screen. */
+@media (max-height:479.98px){
+  html{scroll-padding-bottom:0}
+  html.js .ur-sheet{scroll-padding-top:0}
+  html.js .ur-sheet__head{position:static}
+  .ur-bar{display:none}
+  html.js body:has(.ur-bar) .ur-footer{padding-bottom:0}
+}
+
+@media (prefers-reduced-motion:reduce){
+  @view-transition{navigation:none}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
+}
+@media print{
+  .ur-header__menu,.ur-bar,.ur-sheet,.ur-skip{display:none!important}
+  html.motion [data-reveal],html.motion [data-rise]{opacity:1!important}
+}

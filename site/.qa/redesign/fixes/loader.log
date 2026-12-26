@@ -1,0 +1,27 @@
+ok   frozen frame t=1.6: 0 of 1316640 pixels differ from .qa/final/390-loader-1.6.png
+ok   frozen frame t=1.6: still the same frame 5.2 s after load (0 pixels changed)
+ok   frozen frame t=3.75: 0 of 1316640 pixels differ from .qa/final/390-loader-3.75.png
+ok   frozen frame t=3.75: still the same frame 5.2 s after load (0 pixels changed)
+ok   normal run: scene drawn at 130 ms, still playing 2 s later
+ok   normal run: the drive lasts 4783 ms before the slide starts (T_END is 4800)
+ok   normal run: the slide takes 815 ms (800 ms timer)
+ok   normal run: pop-up open at 6522 ms, 0 inert elements left, session marked "1"
+ok   normal run: 0 page errors 
+ok   Skip while the scene plays: the overlay slides away as before (shown true, sliding true)
+ok   slow 4G, 4x, 0 ms after first paint: three Tab presses before the app has loaded land on Skip (Skip intro) | Skip (Skip intro) | Skip (Skip intro)
+ok   slow 4G, 4x, Skip 0 ms after first paint: before the tap (1680 ms) the dark screen is up and the app has not started
+ok   slow 4G, 4x, Skip 0 ms after first paint: straight after the tap (1759 ms) the overlay is gone; the centre of the screen is label
+ok   slow 4G, 4x, Skip 0 ms after first paint: the app then loads and the pop-up opens at 3806 ms with no intro played; session marked "1"
+ok   slow 4G, 4x, 900 ms after first paint: three Tab presses before the app has loaded land on Skip (Skip intro) | Skip (Skip intro) | Skip (Skip intro)
+ok   slow 4G, 4x, Skip 900 ms after first paint: before the tap (2594 ms) the dark screen is up and the app has not started
+ok   slow 4G, 4x, Skip 900 ms after first paint: straight after the tap (2650 ms) the overlay is gone; the centre of the screen is label
+ok   slow 4G, 4x, Skip 900 ms after first paint: the app then loads and the pop-up opens at 4013 ms with no intro played; session marked "1"
+ok   scripts blocked: a tap in the middle of the dark screen ends the intro (overlay shown: false)
+ok   scripts blocked, first visit /: after 8 s the overlay is gone (it ended at 4036 ms), the headline is visible, centre is label, Tab goes to "Skip to content" (loader-no-js-first-visit-.png)
+ok   scripts blocked, first visit / at 360x740: after 9 s the overlay is gone (it ended at 4034 ms), the headline is visible, centre is div, Tab goes to "Skip to content" (loader-no-js-first-visit-at-360x740.png)
+ok   scripts blocked, first visit /?loader=off: after 8 s the overlay is gone, the headline is visible, centre is label, Tab goes to "Skip to content" (loader-no-js-first-visit-loader-off.png)
+ok   slow 4G, 4x CPU, nothing tapped: dark screen from 1523 ms, scene started at 3337 ms (2186 ms before the wait would have ended it), page uncovered at 8946 ms, pop-up at 9387 ms
+ok   slow 4G, 6x CPU, nothing tapped: dark screen from 1630 ms, scene started at 3341 ms (2289 ms before the wait would have ended it), page uncovered at 8933 ms, pop-up at 9418 ms
+info 3G (400 kbps, 400 ms), 6x CPU, nothing tapped: dark screen from 2007 ms, the scene never started: the wait ended the intro, page uncovered at 6088 ms, pop-up at 7120 ms
+
+All passed.

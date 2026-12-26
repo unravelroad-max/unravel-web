@@ -1,0 +1,469 @@
+RootWebArea "Unraveled Road: door to door trips. You pay us ₹0." [focused=true]
+  link "Skip to content"
+    StaticText "Skip to content"
+  banner
+    StaticText "Unraveled Road"
+    button "Personalise"
+      StaticText "Personalise"
+    button "Call me back"
+      StaticText "Call me back"
+    radiogroup "Show trips for"
+      LabelText
+        radio "All" [checked=true]
+        StaticText "All"
+      LabelText
+        radio "Solo"
+        StaticText "Solo"
+      LabelText
+        radio "Couple"
+        StaticText "Couple"
+      LabelText
+        radio "Corporate"
+        StaticText "Corporate"
+  main
+    region "Door to door trips. You pay us ₹0 ."
+      heading "Door to door trips. You pay us ₹0 ." [level=1]
+        StaticText "Door to door trips."
+        StaticText "You pay us "
+        StaticText "₹0"
+        StaticText "."
+      paragraph
+        StaticText "Travel, stay, food and activities from your door and back, in one total per person. You pay the partners their normal price. They pay us."
+      group "Your city and budget"
+        LabelText
+          StaticText "Leaving from"
+        combobox "Leaving from" value="Delhi"
+          MenuListPopup
+            option "Delhi" [selected=true]
+            option "Chandigarh"
+            option "Mumbai"
+            option "Bengaluru"
+            option "Jaipur"
+        LabelText
+          StaticText "Budget "
+          StaticText "per person"
+          StaticText ", door to door"
+        paragraph
+          StaticText "₹1,00,000"
+        slider "Budget per person, door to door" value="100000" [valuetext=100000]
+        link "12trips fit See them"
+          StaticText "12"
+          StaticText "trips fit"
+          StaticText "See them"
+      link "Plan on WhatsApp"
+        StaticText "Plan on WhatsApp"
+      button "Call me back"
+        StaticText "Call me back"
+      paragraph
+        StaticText "Placeholder WhatsApp number. The real one is not set yet."
+    region "Partners pay us. You never do."
+      heading "Partners pay us. You never do." [level=2]
+        StaticText "Partners pay us. You never do."
+      list
+        listitem [level=1]
+          heading "You pay us ₹0" [level=3]
+            StaticText "You pay us ₹0"
+          paragraph
+            StaticText "No booking fee. No service fee. Nothing is added to your bill."
+        listitem [level=1]
+          heading "Same price as booking direct" [level=3]
+            StaticText "Same price as booking direct"
+          paragraph
+            StaticText "You pay the hotel, the cab and the guide their normal price. Check any of them yourself."
+        listitem [level=1]
+          heading "We earn 5–10% from partners" [level=3]
+            StaticText "We earn 5–10% from partners"
+          paragraph
+            StaticText "Hotels and partners pay us for sending guests. Every trip shows the exact rupee amount."
+    region "Trips"
+      heading "Trips" [level=2]
+        StaticText "Trips"
+      status [live=polite]
+        StaticText "12"
+        StaticText "trips fit"
+        StaticText " your budget"
+      paragraph
+        StaticText "All travellers"
+        StaticText ", from "
+        StaticText "Delhi"
+        StaticText ", up to"
+        StaticText "₹1,00,000"
+        StaticText "per person"
+      paragraph
+        StaticText "Sample trips and prices. Not real offers yet."
+      list
+        listitem [level=1]
+          article "Rishikesh backpacking"
+            StaticText "Solo"
+            StaticText ", "
+            StaticText "4"
+            StaticText " days, from "
+            StaticText "Delhi"
+            heading "Rishikesh backpacking" [level=3]
+              StaticText "Rishikesh backpacking"
+            paragraph
+              StaticText "Riverside hostel, a rafting day and the evening aarti."
+            StaticText "₹8,500"
+            StaticText "per person"
+            StaticText ", door to door"
+            DescriptionList
+              term "TravelCab"
+                StaticText "Travel"
+                StaticText "Cab"
+              definition
+                StaticText "₹1,800"
+              term "Stay"
+                StaticText "Stay"
+              definition
+                StaticText "₹2,400"
+              term "Food"
+                StaticText "Food"
+              definition
+                StaticText "₹1,600"
+              term "Activities"
+                StaticText "Activities"
+              definition
+                StaticText "₹2,700"
+            StaticText "You pay us"
+            StaticText "₹0"
+            StaticText "We earn"
+            StaticText "₹632"
+            StaticText "from partners"
+            link "Plan on WhatsApp : Rishikesh backpacking"
+              StaticText "Plan on WhatsApp"
+              StaticText ": "
+              StaticText "Rishikesh backpacking"
+            button "Call me back about Rishikesh backpacking"
+              StaticText "Call me back"
+              StaticText "about "
+              StaticText "Rishikesh backpacking"
+        listitem [level=1]
+          article "Kasol and Kheerganga trek"
+            StaticText "Solo"
+            StaticText ", "
+            StaticText "5"
+            StaticText " days, from "
+            StaticText "Delhi"
+            heading "Kasol and Kheerganga trek" [level=3]
+              StaticText "Kasol and Kheerganga trek"
+            paragraph
+              StaticText "Parvati valley cafes, then a night camp at the hot spring."
+            StaticText "₹11,200"
+            StaticText "per person"
+            StaticText ", door to door"
+            DescriptionList
+              term "TravelCab"
+                StaticText "Travel"
+                StaticText "Cab"
+              definition
+                StaticText "₹3,200"
+              term "Stay"
+                StaticText "Stay"
+              definition
+                StaticText "₹3,500"
+              term "Food"
+                StaticText "Food"
+              definition
+                StaticText "₹2,500"
+              term "Activities"
+                StaticText "Activities"
+              definition
+                StaticText "₹2,000"
+            StaticText "You pay us"
+            StaticText "₹0"
+            StaticText "We earn"
+            StaticText "₹765"
+            StaticText "from partners"
+            link "Plan on WhatsApp : Kasol and Kheerganga trek"
+              StaticText "Plan on WhatsApp"
+              StaticText ": "
+              StaticText "Kasol and Kheerganga trek"
+            button "Call me back about Kasol and Kheerganga trek"
+              StaticText "Call me back"
+              StaticText "about "
+              StaticText "Kasol and Kheerganga trek"
+        listitem [level=1]
+          article "Spiti road trip"
+            StaticText "Solo"
+            StaticText ", "
+            StaticText "7"
+            StaticText " days, from "
+            StaticText "Delhi"
+            heading "Spiti road trip" [level=3]
+              StaticText "Spiti road trip"
+            paragraph
+              StaticText "Kaza, Key monastery and Chandratal by road, homestays all the way."
+            StaticText "₹24,500"
+            StaticText "per person"
+            StaticText ", door to door"
+            DescriptionList
+              term "TravelCab"
+                StaticText "Travel"
+                StaticText "Cab"
+              definition
+                StaticText "₹7,000"
+              term "Stay"
+                StaticText "Stay"
+              definition
+                StaticText "₹8,400"
+              term "Food"
+                StaticText "Food"
+              definition
+                StaticText "₹4,200"
+              term "Activities"
+                StaticText "Activities"
+              definition
+                StaticText "₹4,900"
+            StaticText "You pay us"
+            StaticText "₹0"
+            StaticText "We earn"
+            StaticText "₹1,743"
+            StaticText "from partners"
+            link "Plan on WhatsApp : Spiti road trip"
+              StaticText "Plan on WhatsApp"
+              StaticText ": "
+              StaticText "Spiti road trip"
+            button "Call me back about Spiti road trip"
+              StaticText "Call me back"
+              StaticText "about "
+              StaticText "Spiti road trip"
+        listitem [level=1]
+          article "Leh and Ladakh circuit"
+            StaticText "Solo"
+            StaticText ", "
+            StaticText "9"
+            StaticText " days, from "
+            StaticText "Delhi"
+            heading "Leh and Ladakh circuit" [level=3]
+              StaticText "Leh and Ladakh circuit"
+            paragraph
+              StaticText "Nubra, Pangong and Khardung La with a good hotel in Leh."
+            StaticText "₹46,200"
+            StaticText "per person"
+            StaticText ", door to door"
+            DescriptionList
+              term "TravelFlight"
+                StaticText "Travel"
+                StaticText "Flight"
+              definition
+                StaticText "₹12,000"
+              term "Stay"
+                StaticText "Stay"
+              definition
+                StaticText "₹18,000"
+              term "Food"
+                StaticText "Food"
+              definition
+                StaticText "₹7,200"
+              term "Activities"
+                StaticText "Activities"
+              definition
+                StaticText "₹9,000"
+            StaticText "You pay us"
+            StaticText "₹0"
+            StaticText "We earn"
+            StaticText "₹3,552"
+            StaticText "from partners"
+            link "Plan on WhatsApp : Leh and Ladakh circuit"
+              StaticText "Plan on WhatsApp"
+              StaticText ": "
+              StaticText "Leh and Ladakh circuit"
+            button "Call me back about Leh and Ladakh circuit"
+              StaticText "Call me back"
+              StaticText "about "
+              StaticText "Leh and Ladakh circuit"
+        listitem [level=1]
+          article "Udaipur lakeside"
+            StaticText "Couple"
+            StaticText ", "
+            StaticText "3"
+            StaticText " days, from "
+            StaticText "Delhi"
+            heading "Udaipur lakeside" [level=3]
+              StaticText "Udaipur lakeside"
+            paragraph
+              StaticText "A haveli room on Lake Pichola, boat ride and a rooftop dinner."
+            StaticText "₹28,000"
+            StaticText "per person"
+            StaticText ", door to door"
+            DescriptionList
+              term "TravelCab"
+                StaticText "Travel"
+                StaticText "Cab"
+              definition
+                StaticText "₹6,000"
+              term "Stay"
+                StaticText "Stay"
+              definition
+                StaticText "₹13,500"
+              term "Food"
+                StaticText "Food"
+              definition
+                StaticText "₹4,500"
+              term "Activities"
+                StaticText "Activities"
+              definition
+                StaticText "₹4,000"
+            StaticText "You pay us"
+            StaticText "₹0"
+            StaticText "We earn"
+            StaticText "₹2,105"
+            StaticText "from partners"
+            link "Plan on WhatsApp : Udaipur lakeside"
+              StaticText "Plan on WhatsApp"
+              StaticText ": "
+              StaticText "Udaipur lakeside"
+            button "Call me back about Udaipur lakeside"
+              StaticText "Call me back"
+              StaticText "about "
+              StaticText "Udaipur lakeside"
+        listitem [level=1]
+          article "Manali snow cottage"
+            StaticText "Couple"
+            StaticText ", "
+            StaticText "5"
+            StaticText " days, from "
+            StaticText "Delhi"
+            heading "Manali snow cottage" [level=3]
+              StaticText "Manali snow cottage"
+            paragraph
+              StaticText "A wooden cottage above Old Manali, Solang and a day at Sissu."
+            StaticText "₹27,500"
+            StaticText "per person"
+            StaticText ", door to door"
+            DescriptionList
+              term "TravelCab"
+                StaticText "Travel"
+                StaticText "Cab"
+              definition
+                StaticText "₹5,500"
+              term "Stay"
+                StaticText "Stay"
+              definition
+                StaticText "₹12,500"
+              term "Food"
+                StaticText "Food"
+              definition
+                StaticText "₹5,000"
+              term "Activities"
+                StaticText "Activities"
+              definition
+                StaticText "₹4,500"
+            StaticText "You pay us"
+            StaticText "₹0"
+            StaticText "We earn"
+            StaticText "₹2,060"
+            StaticText "from partners"
+            link "Plan on WhatsApp : Manali snow cottage"
+              StaticText "Plan on WhatsApp"
+              StaticText ": "
+              StaticText "Manali snow cottage"
+            button "Call me back about Manali snow cottage"
+              StaticText "Call me back"
+              StaticText "about "
+              StaticText "Manali snow cottage"
+      button "Show all 12 trips"
+        StaticText "Show all "
+        StaticText "12"
+        StaticText " trips"
+    region "Meet travellers on your route"
+      heading "Meet travellers on your route" [level=2]
+        StaticText "Meet travellers on your route"
+      paragraph
+        strong
+          StaticText "Own room always."
+        StaticText " Sharing a stay only if you choose."
+      list
+        listitem [level=1]
+          paragraph
+            time
+              StaticText "12 Feb"
+            StaticText " to"
+            time
+              StaticText "15 Feb 2027"
+          heading "Delhi to Rishikesh" [level=3]
+            StaticText "Delhi to Rishikesh"
+          StaticText "3"
+          StaticText "travellers"
+          StaticText "ID verified"
+          link "Ask on WhatsApp about Delhi to Rishikesh"
+            StaticText "Ask on WhatsApp"
+            StaticText "about "
+            StaticText "Delhi to Rishikesh"
+        listitem [level=1]
+          paragraph
+            time
+              StaticText "12 Jun"
+            StaticText " to"
+            time
+              StaticText "18 Jun 2027"
+          heading "Shimla to Kaza, Spiti Valley" [level=3]
+            StaticText "Shimla to Kaza, Spiti Valley"
+          StaticText "2"
+          StaticText "travellers"
+          StaticText "ID verified"
+          link "Ask on WhatsApp about Shimla to Kaza, Spiti Valley"
+            StaticText "Ask on WhatsApp"
+            StaticText "about "
+            StaticText "Shimla to Kaza, Spiti Valley"
+        listitem [level=1]
+          paragraph
+            time
+              StaticText "3 Jul"
+            StaticText " to"
+            time
+              StaticText "11 Jul 2027"
+          heading "Leh, Nubra and Pangong circuit" [level=3]
+            StaticText "Leh, Nubra and Pangong circuit"
+          StaticText "4"
+          StaticText "travellers"
+          StaticText "ID verified"
+          link "Ask on WhatsApp about Leh, Nubra and Pangong circuit"
+            StaticText "Ask on WhatsApp"
+            StaticText "about "
+            StaticText "Leh, Nubra and Pangong circuit"
+      paragraph
+        StaticText "Sample routes for now. Ask us which routes are open."
+    region "Why trust us"
+      heading "Why trust us" [level=2]
+        StaticText "Why trust us"
+      list
+        listitem [level=1]
+          heading "Our group’s own cabs" [level=3]
+            StaticText "Our group’s own cabs"
+          paragraph
+            StaticText "Road travel is by"
+            StaticText "[Cab company name]"
+            StaticText ", a company in our own group."
+        listitem [level=1]
+          heading "Every traveller ID-verified" [level=3]
+            StaticText "Every traveller ID-verified"
+          paragraph
+            StaticText "Aadhaar and phone are checked before anyone books or joins a meet-up. Nobody is asked for ID while browsing."
+        listitem [level=1]
+          heading "Plans built by our team" [level=3]
+            StaticText "Plans built by our team"
+          paragraph
+            StaticText "People on our team build every trip, from your door and back to it."
+  contentinfo
+    paragraph
+      StaticText "Unraveled Road"
+    paragraph
+      StaticText "Door to door trips. You pay us "
+      StaticText "₹0"
+      StaticText ". Prices are the same as booking direct, and every trip shows what partners pay us."
+    paragraph
+      StaticText "unraveledroad.com"
+    navigation "Footer"
+      list
+        listitem [level=1]
+          link "How we earn"
+            StaticText "How we earn"
+        listitem [level=1]
+          link "Trips"
+            StaticText "Trips"
+        listitem [level=1]
+          link "Why trust us"
+            StaticText "Why trust us"
+  link "Plan on WhatsApp (placeholder number)"
+  alert [live=assertive]

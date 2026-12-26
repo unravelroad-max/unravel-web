@@ -1,0 +1,50 @@
+/* Bunny, the AI guide: /plan-my-trip/ and its section on the home page. Prefix bn-. */
+.bn__in{display:grid;gap:var(--ur-s5)}
+.bn-fig{display:none}
+/* what the full figure says: beside his face, with a tail towards it */
+.bn-line{position:relative;margin:0;padding:var(--ur-s3) var(--ur-s4);border:1.5px solid var(--ur-navy);border-radius:var(--ur-r-card);background:var(--ur-paper);font-weight:600;line-height:1.35}
+.bn-line::before{content:"";position:absolute;left:-8px;top:28px;width:13px;height:13px;border:solid var(--ur-navy);border-width:0 0 1.5px 1.5px;background:inherit;transform:rotate(45deg)}
+.bn-home{display:flex;align-items:flex-start;gap:var(--ur-s4)}
+.bn-home .bn-line{flex:1;min-width:0;max-width:20em}
+.bn__chat{display:flex;flex-direction:column;gap:var(--ur-s4);min-width:0}
+.bn-log{display:grid;gap:var(--ur-s3);align-content:start}
+.bn-log:empty{display:none}
+.bn-msg{display:flex;align-items:flex-end;gap:var(--ur-s2)}
+.bn-msg img{flex:none;width:72px;height:72px}
+.bn-msg p,.bn-you{margin:0;padding:var(--ur-s3) var(--ur-s4);border-radius:var(--ur-r-card);white-space:pre-line;overflow-wrap:anywhere}
+.bn-msg p{border:1px solid var(--ur-line);border-bottom-left-radius:var(--ur-s1);background:var(--ur-cream)}
+.bn-you{justify-self:end;max-width:85%;border-bottom-right-radius:var(--ur-s1);background:var(--ur-navy);color:var(--ur-cream)}
+.bn-cards{display:grid;gap:var(--ur-s2);margin-left:80px}
+.bn-card{display:flex;gap:var(--ur-s3);align-items:center;padding:var(--ur-s2);border:1.5px solid var(--ur-line);border-radius:var(--ur-r-control);background:var(--ur-paper);color:var(--ur-navy);text-decoration:none}
+.bn-card:hover{border-color:var(--ur-navy)}
+.bn-card img{flex:none;width:72px;height:72px;border-radius:var(--ur-s2);object-fit:cover}
+.bn-card span{display:block}
+.bn-card b{display:block;line-height:1.2}
+.bn-wa{margin-left:80px;justify-self:start}
+.bn-ask fieldset{display:grid;gap:var(--ur-s4)}
+.bn-ask{display:grid;gap:var(--ur-s4)}
+.bn-ask .ur-error:empty{display:none}
+.bn-quick{display:flex;flex-wrap:wrap;gap:var(--ur-s2)}
+.bn-quick:not(:empty){margin-bottom:var(--ur-s3)}
+.bn-quick button{min-height:44px;padding:var(--ur-s1) var(--ur-s4);border:1.5px solid var(--ur-ridge);border-radius:var(--ur-r-pill);background:var(--ur-paper);font-weight:500;cursor:pointer}
+.bn-quick button:hover{border-color:var(--ur-navy)}
+.bn-say__row{display:flex;gap:var(--ur-s2);align-items:flex-end;margin-bottom:var(--ur-s2)}
+.bn-say textarea.ur-input{flex:1;min-width:0;min-height:48px;max-height:140px;field-sizing:content;resize:none}
+html.motion .bn-log>.bn-msg img{animation:bn-pop .35s var(--ur-ease)}
+@keyframes bn-pop{from{transform:scale(.6);opacity:0}}
+
+/* home */
+.bn-home img{display:block;flex:none;width:min(150px,38vw)}
+.bn-home__say{padding:var(--ur-s5);border:1px solid var(--ur-line);border-radius:var(--ur-r-card);background:var(--ur-paper)}
+.bn-home__say>:last-child{margin-bottom:0}
+@media (min-width:1024px){
+  #bunny{padding-block:var(--ur-s6)}
+  .bn-home{flex-direction:column-reverse;align-items:center}
+  .bn-home img{width:180px}
+  .bn-home .bn-line::before{left:50%;top:auto;bottom:-8px;margin-left:-7px;border-width:0 1.5px 1.5px 0}
+  .bn-fig{display:flex;align-items:flex-start;gap:var(--ur-s4)}
+  .bn-home__say{align-self:center}
+  .bn__in{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--ur-s7);align-items:start}
+  .bn__body{flex:none;width:auto;height:min(52vh,520px)}
+  .bn-log{max-height:56vh;overflow-y:auto;overscroll-behavior:contain}
+}

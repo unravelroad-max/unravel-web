@@ -1,0 +1,384 @@
+[
+ {
+  "cpu": 4,
+  "net": "slow4g",
+  "marks": {
+   "overlayInDom": 1988,
+   "sceneStart": 3381,
+   "slideStart": 8185,
+   "overlayGone": 8987,
+   "dialogOpen": 9038
+  },
+  "paints": [
+   {
+    "name": "first-paint",
+    "t": 1996
+   },
+   {
+    "name": "first-contentful-paint",
+    "t": 2076
+   }
+  ],
+  "lcp": [
+   {
+    "t": 2076,
+    "size": 28512,
+    "node": "p.mt-3.max-w-[36ch].text-pretty \"Travel, stay, food and activities from y\""
+   }
+  ],
+  "drive": {
+   "frames": 287,
+   "seconds": 4.8,
+   "fps": 59.7,
+   "worstMs": 50,
+   "over50": 0,
+   "over33": 1,
+   "over20": 2,
+   "n": 287,
+   "avg": 16.8,
+   "p50": 16.7,
+   "p95": 16.8,
+   "max": 50
+  },
+  "longtasksBeforeScene": [
+   {
+    "t": 2004,
+    "dur": 59
+   },
+   {
+    "t": 2733,
+    "dur": 50
+   }
+  ],
+  "resources": [
+   {
+    "url": "",
+    "type": "navigation",
+    "start": 0,
+    "end": 634,
+    "bytes": 11911
+   },
+   {
+    "url": "0be08cad6fae8421-s.p.woff2",
+    "type": "link",
+    "start": 591,
+    "end": 1420,
+    "bytes": 9932
+   },
+   {
+    "url": "3352fdb488e19d84-s.p.woff2",
+    "type": "link",
+    "start": 591,
+    "end": 1445,
+    "bytes": 9628
+   },
+   {
+    "url": "55b35d87b6156eea-s.p.woff2",
+    "type": "link",
+    "start": 591,
+    "end": 1460,
+    "bytes": 9536
+   },
+   {
+    "url": "437e5f23c97e320c-s.p.woff2",
+    "type": "link",
+    "start": 591,
+    "end": 1531,
+    "bytes": 15188
+   },
+   {
+    "url": "5fb5c05ff73c0616-s.p.woff2",
+    "type": "link",
+    "start": 592,
+    "end": 1539,
+    "bytes": 15144
+   },
+   {
+    "url": "60c9b95e8d9e49be-s.p.woff2",
+    "type": "link",
+    "start": 592,
+    "end": 2255,
+    "bytes": 16132
+   },
+   {
+    "url": "61d96c4884191721-s.p.woff2",
+    "type": "link",
+    "start": 592,
+    "end": 2303,
+    "bytes": 15956
+   },
+   {
+    "url": "cbca2eb276720d78.css",
+    "type": "link",
+    "start": 593,
+    "end": 1469,
+    "bytes": 8216
+   },
+   {
+    "url": "ea06843a6d8e9ab3-s.p.woff2",
+    "type": "link",
+    "start": 593,
+    "end": 2231,
+    "bytes": 10188
+   },
+   {
+    "url": "692ee5e89d208922.css",
+    "type": "link",
+    "start": 593,
+    "end": 1985,
+    "bytes": 846
+   },
+   {
+    "url": "webpack-69439a05956ad1c5.js",
+    "type": "link",
+    "start": 593,
+    "end": 2160,
+    "bytes": 2045
+   },
+   {
+    "url": "fd9d1056-877671e9694123b2.js",
+    "type": "script",
+    "start": 593,
+    "end": 2541,
+    "bytes": 54042
+   },
+   {
+    "url": "117-b9f321b1eca24000.js",
+    "type": "script",
+    "start": 593,
+    "end": 2723,
+    "bytes": 32142
+   },
+   {
+    "url": "main-app-39f5d2fb84725d31.js",
+    "type": "script",
+    "start": 593,
+    "end": 2732,
+    "bytes": 761
+   },
+   {
+    "url": "870-3c14758a4ff15f5b.js",
+    "type": "script",
+    "start": 593,
+    "end": 3224,
+    "bytes": 54212
+   },
+   {
+    "url": "page-f0209b1971dab606.js",
+    "type": "script",
+    "start": 594,
+    "end": 3065,
+    "bytes": 21672
+   },
+   {
+    "url": "layout-ded39cc9237ce78c.js",
+    "type": "script",
+    "start": 594,
+    "end": 2906,
+    "bytes": 2469
+   },
+   {
+    "url": "icon.svg?bcfcdd27ddc602b5",
+    "type": "other",
+    "start": 3289,
+    "end": 3861,
+    "bytes": 583
+   }
+  ]
+ },
+ {
+  "cpu": 6,
+  "net": "slow4g",
+  "marks": {
+   "overlayInDom": 1572,
+   "sceneStart": 3455,
+   "slideStart": 8249,
+   "overlayGone": 9126,
+   "dialogOpen": 9180
+  },
+  "paints": [
+   {
+    "name": "first-paint",
+    "t": 1600
+   },
+   {
+    "name": "first-contentful-paint",
+    "t": 1600
+   }
+  ],
+  "lcp": [
+   {
+    "t": 1600,
+    "size": 28512,
+    "node": "p.mt-3.max-w-[36ch].text-pretty \"Travel, stay, food and activities from y\""
+   }
+  ],
+  "drive": {
+   "frames": 272,
+   "seconds": 4.79,
+   "fps": 56.7,
+   "worstMs": 100,
+   "over50": 3,
+   "over33": 3,
+   "over20": 12,
+   "n": 272,
+   "avg": 17.9,
+   "p50": 16.7,
+   "p95": 16.8,
+   "max": 100
+  },
+  "longtasksBeforeScene": [
+   {
+    "t": 1433,
+    "dur": 100
+   },
+   {
+    "t": 2703,
+    "dur": 86
+   },
+   {
+    "t": 3196,
+    "dur": 72
+   },
+   {
+    "t": 3389,
+    "dur": 66
+   }
+  ],
+  "resources": [
+   {
+    "url": "",
+    "type": "navigation",
+    "start": 0,
+    "end": 634,
+    "bytes": 11911
+   },
+   {
+    "url": "0be08cad6fae8421-s.p.woff2",
+    "type": "link",
+    "start": 600,
+    "end": 1422,
+    "bytes": 9932
+   },
+   {
+    "url": "3352fdb488e19d84-s.p.woff2",
+    "type": "link",
+    "start": 602,
+    "end": 1430,
+    "bytes": 9628
+   },
+   {
+    "url": "55b35d87b6156eea-s.p.woff2",
+    "type": "link",
+    "start": 602,
+    "end": 1446,
+    "bytes": 9536
+   },
+   {
+    "url": "437e5f23c97e320c-s.p.woff2",
+    "type": "link",
+    "start": 602,
+    "end": 1477,
+    "bytes": 15188
+   },
+   {
+    "url": "5fb5c05ff73c0616-s.p.woff2",
+    "type": "link",
+    "start": 602,
+    "end": 1890,
+    "bytes": 15144
+   },
+   {
+    "url": "cbca2eb276720d78.css",
+    "type": "link",
+    "start": 602,
+    "end": 1414,
+    "bytes": 8216
+   },
+   {
+    "url": "ea06843a6d8e9ab3-s.p.woff2",
+    "type": "link",
+    "start": 602,
+    "end": 2208,
+    "bytes": 10188
+   },
+   {
+    "url": "60c9b95e8d9e49be-s.p.woff2",
+    "type": "link",
+    "start": 602,
+    "end": 2272,
+    "bytes": 16132
+   },
+   {
+    "url": "61d96c4884191721-s.p.woff2",
+    "type": "link",
+    "start": 602,
+    "end": 2288,
+    "bytes": 15956
+   },
+   {
+    "url": "692ee5e89d208922.css",
+    "type": "link",
+    "start": 604,
+    "end": 1239,
+    "bytes": 846
+   },
+   {
+    "url": "webpack-69439a05956ad1c5.js",
+    "type": "link",
+    "start": 604,
+    "end": 2066,
+    "bytes": 2045
+   },
+   {
+    "url": "fd9d1056-877671e9694123b2.js",
+    "type": "script",
+    "start": 604,
+    "end": 2582,
+    "bytes": 54042
+   },
+   {
+    "url": "main-app-39f5d2fb84725d31.js",
+    "type": "script",
+    "start": 604,
+    "end": 2638,
+    "bytes": 761
+   },
+   {
+    "url": "117-b9f321b1eca24000.js",
+    "type": "script",
+    "start": 604,
+    "end": 2701,
+    "bytes": 32142
+   },
+   {
+    "url": "layout-ded39cc9237ce78c.js",
+    "type": "script",
+    "start": 604,
+    "end": 2891,
+    "bytes": 2469
+   },
+   {
+    "url": "page-f0209b1971dab606.js",
+    "type": "script",
+    "start": 604,
+    "end": 3082,
+    "bytes": 21672
+   },
+   {
+    "url": "870-3c14758a4ff15f5b.js",
+    "type": "script",
+    "start": 604,
+    "end": 3193,
+    "bytes": 54212
+   },
+   {
+    "url": "icon.svg?bcfcdd27ddc602b5",
+    "type": "other",
+    "start": 3294,
+    "end": 3861,
+    "bytes": 583
+   }
+  ]
+ }
+]

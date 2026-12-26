@@ -1,0 +1,197 @@
+/* Unraveled Road: the road pages (home, Meghalaya waitlist, thank-you, 404).
+   Loaded after base.css and only on pages of the road family; every class is prefixed rd-.
+   The road is whole and still in this file and in the page. road.js only adds the motion:
+   anything hidden to start with is hidden under html.motion.rd-on, which road.js sets. */
+
+/* ---------- drawing colours for inline SVG ---------- */
+.rd-f-navy{fill:var(--ur-navy)}.rd-f-road{fill:var(--ur-road)}.rd-f-sun{fill:var(--ur-sun)}.rd-f-cream{fill:var(--ur-cream)}.rd-f-paper{fill:var(--ur-paper)}.rd-f-sand{fill:var(--ur-sand)}.rd-f-mist{fill:var(--ur-mist)}.rd-f-ridge{fill:var(--ur-ridge)}.rd-f-line{fill:var(--ur-line)}
+.rd-s-navy,.rd-s-mist,.rd-s-paper,.rd-s-line,.rd-s-cream{fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.rd-s-navy{stroke:var(--ur-navy)}.rd-s-mist{stroke:var(--ur-mist)}.rd-s-paper{stroke:var(--ur-paper)}.rd-s-line{stroke:var(--ur-line)}.rd-s-cream{stroke:var(--ur-cream)}
+
+/* ---------- the road ---------- */
+.rd-journey,.rd-wl,.rd-moment{--rd-x:24px;--rd-gap:24px;--rd-w:8px;--rd-d:min(72vw,300px);--rd-r:var(--ur-pad);--rd-t:0px;--rd-car:.84}
+.rd-journey{position:relative;isolation:isolate;overflow-x:clip}
+/* a straight stretch: one lane per section */
+.rd-lane{position:absolute;left:var(--rd-x);top:0;bottom:0;width:var(--rd-w);margin-left:calc(var(--rd-w)/-2);background:repeating-linear-gradient(var(--ur-paper) 0 7px,transparent 7px 16px) 50%/1.5px 100% no-repeat var(--ur-road)}
+/* a bend: an SVG stretched to its box; the stroke keeps its width */
+.rd-bend{position:absolute;max-width:none;overflow:visible}
+.rd-bed,.rd-mid,.rd-ghost,.rd-drawn{fill:none}
+.rd-bed,.rd-mid{vector-effect:non-scaling-stroke}
+.rd-bed,.rd-drawn{stroke:var(--ur-road);stroke-width:var(--rd-w)}
+.rd-drawn{stroke-linecap:round}
+.rd-mid{stroke:var(--ur-paper);stroke-width:1.5px;stroke-dasharray:7 9}
+.rd-ghost{stroke:var(--ur-mist);stroke-width:var(--rd-w);opacity:.38}
+/* the moving road and vehicle that road.js lays over the journey */
+.rd-live{position:absolute;left:0;top:0;z-index:1;max-width:none;overflow:visible;pointer-events:none}
+.rd-live--car{z-index:3}
+.rd-span{position:absolute;left:0;width:1px;pointer-events:none}
+.rd-size{transform:scale(var(--rd-car))}
+html:not(.motion) .rd-live,html:not(.rd-on) .rd-live{display:none}
+html.motion.rd-on :is(.rd-journey [data-rd],.rd-journey [data-rd]+.rd-mid,.rd-parked){visibility:hidden}
+html.motion.rd-on .rd-pop:not(.is-on){opacity:0}
+html.motion.rd-intro :is(.rd-ridge,.rd-sun,.rd-stars circle,.rd-scene .rd-bed:not([data-rd])+.rd-mid,.rd-live--car image){opacity:0}
+
+/* ---------- home: hero ---------- */
+.rd-hero{position:relative;padding-top:var(--ur-s5)}
+.rd-hero h1{max-width:11em}
+.rd-hero .ur-actions{margin-block:var(--ur-s5) var(--ur-s2)}
+.rd-hero .ur-btn--primary{flex:1 1 100%}
+.rd-hours{margin:0;color:var(--ur-muted)}
+.rd-hero__art{position:relative;height:calc(var(--rd-d) + 104px);margin-top:var(--ur-s5)}
+.rd-scene{position:absolute;right:var(--rd-r);top:var(--rd-t);width:var(--rd-d);height:var(--rd-d)}
+.rd-scene svg{display:block;width:100%;height:100%;overflow:visible}
+.rd-sun,.rd-stars circle{transform-box:fill-box;transform-origin:50% 50%}
+.rd-parked{position:absolute;left:44%;top:82.5%;width:calc(48px*var(--rd-car));max-width:none;margin:calc(-14px*var(--rd-car)) 0 0 calc(-24px*var(--rd-car));transform:rotate(124deg)}
+.rd-hero__road{left:var(--rd-x);top:calc(var(--rd-t) + var(--rd-d)*.98);width:calc(100% - var(--rd-x) - var(--rd-r) - var(--rd-d)*.64);height:calc(100% - var(--rd-t) - var(--rd-d)*.98)}
+
+/* ---------- home: a section on the road ---------- */
+.rd-leg{position:relative;padding-block:var(--ur-s7)}
+.rd-leg>.ur-wrap{padding-left:calc(var(--rd-x) + var(--rd-gap))}
+.rd-head{margin-bottom:var(--ur-s5)}
+.rd-head>:last-child{margin-bottom:0}
+.rd-who{margin-bottom:var(--ur-s4)}
+.rd-note{padding:var(--ur-s3) var(--ur-s4);border:1px solid var(--ur-line);border-radius:var(--ur-r-control);background:var(--ur-paper)}
+.rd-note a{display:inline-block;padding-block:var(--ur-s2);font-weight:600}
+/* Women-first is not a filter: a button that opens the note (the same control as on /trips/) */
+.rd-wf{padding:0;border:0;border-radius:var(--ur-r-pill);background:none;cursor:pointer}
+.rd-wf i{position:relative;width:12px;height:12px;margin-left:var(--ur-s2);transition:transform .25s var(--ur-ease)}
+.rd-wf i::before,.rd-wf i::after{content:"";position:absolute;inset:5px 0;background:currentColor}
+.rd-wf i::after{inset:0 5px}
+.rd-wf[aria-expanded=true] i{transform:rotate(45deg)}
+.rd-status:empty{display:none}
+/* "Who's travelling?" shows the trips for the kinds ticked. Women-first filters nothing. */
+.rd-trips:has(#who-couple:checked):not(:has(#who-group:checked)) [data-who=group],
+.rd-trips:has(#who-group:checked):not(:has(#who-couple:checked)) [data-who=couple]{display:none}
+
+.rd-stops{margin:0;padding:0;list-style:none}
+.rd-stop{position:relative}
+/* the mark a stop leaves on the road */
+.rd-dot{position:absolute;z-index:2;left:calc(var(--rd-gap)*-1 - 9px);top:var(--rd-dot-y,12px);width:18px;height:18px;border:2.5px solid var(--ur-navy);border-radius:50%;background:var(--ur-paper)}
+.rd-dot--num{left:calc(var(--rd-gap)*-1 - 16px);display:grid;place-items:center;width:32px;height:32px;border:0;background:var(--ur-navy);color:var(--ur-cream);font:600 1rem/1 var(--font-display)}
+
+.rd-trip{display:grid;grid-template:"d t" auto "d m" auto "b b" auto "a a" auto/64px minmax(0,1fr);column-gap:var(--ur-s4);padding-block:var(--ur-s5);border-top:1px solid var(--ur-line);--rd-dot-y:47px}
+.rd-disc{grid-area:d;display:block;width:64px;height:64px;overflow:visible}
+.rd-trip h3{grid-area:t;align-self:end;margin:0;overflow-wrap:anywhere}
+.rd-trip h3 a{display:inline-block;margin-block:-10px;padding-block:10px;color:inherit;text-decoration-color:var(--ur-mist)}
+.rd-meta{grid-area:m;margin:2px 0 0;color:var(--ur-muted)}
+.rd-meta span{display:block}
+.rd-trip .ur-badges{grid-area:b;margin:var(--ur-s4) 0 0}
+.rd-trip .ur-btn{grid-area:a;justify-self:start;margin-top:var(--ur-s4)}
+.rd-journey .ur-btn{max-width:100%;padding-block:var(--ur-s2);overflow-wrap:anywhere}
+/* Meghalaya: off the road on a dotted spur, on navy, not open yet */
+.rd-stop--soon{padding-top:var(--ur-s5);border-top:1px solid var(--ur-line)}
+.rd-soon{position:relative;margin-left:28px;padding:var(--ur-s5);border:0;border-radius:var(--ur-r-card)}
+.rd-soon::after{content:"";position:absolute;inset:6px;border:1.5px dashed var(--ur-ridge);border-radius:11px;pointer-events:none}
+.rd-soon .rd-meta{color:inherit}
+.rd-spur{position:absolute;left:calc(var(--rd-gap)*-1);top:0;width:calc(var(--rd-gap) + 28px);height:76px;max-width:none;overflow:visible}
+.rd-spur path,.rd-dots{fill:none;stroke:var(--ur-navy);stroke-width:3px;stroke-linecap:round;stroke-dasharray:.1 9;vector-effect:non-scaling-stroke}
+.rd-dot--soon{left:19px;top:67px;border-style:dashed;background:var(--ur-cream)}
+
+/* steps stand far enough apart for the vehicle to wait between two numbers */
+.rd-step{padding-block:var(--ur-s6);border-top:1px solid var(--ur-line);--rd-dot-y:29px}
+.rd-step h3{margin:0}
+/* the four reasons: their own list after the steps */
+.rd-whys{padding-top:var(--ur-s6);border-top:1px solid var(--ur-line);--rd-dot-y:35px}
+.rd-whys h3{margin-bottom:var(--ur-s2)}
+.rd-whys ul{margin:0}
+
+.rd-photo{width:160px;aspect-ratio:4/5;margin:0}
+.rd-founder h2{margin-bottom:var(--ur-s3)}
+.rd-new{max-width:38em;margin-top:var(--ur-s5);padding-top:var(--ur-s5);border-top:1px solid var(--ur-line);--rd-dot-y:27px}
+.rd-new p{margin:0}
+.rd-links{display:flex;flex-wrap:wrap;gap:0 var(--ur-s5);margin:0}
+.rd-links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+
+/* between sections the road swings out round a sign and comes back */
+.rd-turn{position:relative;display:flex;align-items:center;height:200px}
+.rd-turn .rd-bend{left:var(--rd-x);top:0;width:calc((100% - var(--rd-x))*.82);height:100%}
+.rd-sign{position:relative;z-index:2;max-width:176px;margin:0 0 0 calc(var(--rd-x) + var(--ur-s5));padding:var(--ur-s3) var(--ur-s4);border:1.5px solid var(--ur-navy);border-top-width:9px;border-radius:14px 14px 6px 6px;background:var(--ur-paper);font-weight:600;line-height:1.3;transform-origin:50% 100%}
+.rd-sign::after{content:"";position:absolute;left:50%;top:100%;width:5px;height:18px;margin-left:-2.5px;border-radius:0 0 2px 2px;background:var(--ur-navy)}
+
+/* where the road ends, in the navy of the closing band: an empty circle, yours to fill */
+.rd-end{position:relative;height:calc(var(--rd-end-h) + 40px);--rd-end-h:88px;--rd-end-w:40px}
+.rd-end__road{left:var(--rd-x);top:0;width:var(--rd-end-w);height:var(--rd-end-h)}
+.rd-ring{position:absolute;left:calc(var(--rd-x) + var(--rd-end-w));top:var(--rd-end-h);width:80px;height:80px;margin:-40px 0 0 -40px;border:2px dashed var(--ur-mist);border-radius:50%}
+.rd-ring::after{content:"";position:absolute;inset:50%;width:16px;height:16px;margin:-8px;border:2.5px solid var(--ur-cream);border-radius:50%;background:var(--ur-navy)}
+
+/* ---------- Meghalaya waitlist: the road that is not open yet ---------- */
+/* clip, not hidden: hidden would make this a scroll box and the route could not stay beside the form */
+.rd-wl{position:relative;isolation:isolate;overflow:hidden;overflow:clip;border-bottom:1px solid var(--ur-ridge)}
+.rd-wl .ur-panel{--ur-focus:var(--ur-road-deep)}
+/* the hero fills the first screen, so the route and its vehicle start below it */
+.rd-wl__hero{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:calc(100svh - 65px);padding-top:var(--ur-s5)}
+.rd-wl__hero .ur-wrap{position:relative;z-index:1;width:100%}
+.rd-coming{display:inline-flex;align-items:center;min-height:28px;padding:2px var(--ur-s3);border:1px solid var(--ur-mist);border-radius:var(--ur-r-pill);font-size:.875rem;font-weight:600;line-height:1.2}
+.rd-crumb{margin-bottom:var(--ur-s4)}
+.rd-crumb a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.rd-wl h1{margin-top:var(--ur-s4)}
+.rd-mist{display:block;flex:1 1 220px;width:100%;min-height:220px;max-width:none;margin-top:calc(var(--ur-s6)*-1)}
+.rd-wl__grid,.rd-wl__side{display:grid;gap:var(--ur-s7)}
+.rd-wl__grid{padding-block:var(--ur-s7) var(--ur-s8)}
+.rd-tag{display:flex;flex-wrap:wrap;align-items:center;gap:var(--ur-s3)}
+.rd-tag h2{margin:0}
+.rd-map{position:relative;max-width:400px;aspect-ratio:4/5;margin:var(--ur-s5) 0 var(--ur-s4)}
+.rd-map svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.rd-map .rd-dots{stroke:var(--ur-mist);stroke-width:3.5px;stroke-dasharray:.1 11}
+.rd-map ol{margin:0;padding:0;list-style:none}
+.rd-map li{position:absolute;left:var(--x);top:var(--y);display:flex;align-items:center;gap:var(--ur-s4);height:0;font:600 1.375rem/1.1 var(--font-display);white-space:nowrap}
+.rd-map li:nth-child(even){flex-direction:row-reverse;left:auto;right:calc(100% - var(--x))}
+.rd-pin{flex:none;width:20px;height:20px;margin-inline:-10px;border:2.5px dashed var(--ur-cream);border-radius:50%;background:var(--ur-navy)}
+.rd-map__car{position:absolute;left:18.75%;top:3%;width:calc(48px*var(--rd-car));max-width:none;margin:calc(-14px*var(--rd-car)) 0 0 calc(-24px*var(--rd-car));transform:rotate(90deg)}
+.rd-checks{margin:var(--ur-s5) 0 0;padding:0;list-style:none}
+.rd-checks li{display:flex;align-items:center;gap:var(--ur-s4);padding-block:var(--ur-s4);border-top:1px solid var(--ur-ridge);font-size:1.25rem;font-weight:600;line-height:1.2}
+.rd-checks li::before{content:"";flex:none;width:22px;height:22px;border:2px dashed var(--ur-mist);border-radius:50%}
+.rd-join{scroll-margin-top:calc(var(--ur-header-h) + var(--ur-s4))}
+
+/* ---------- thank-you and 404: a small road moment ---------- */
+.rd-moment{display:grid;gap:var(--ur-s5);align-items:center}
+.rd-art{display:block;width:100%;max-width:440px;overflow:visible}
+.rd-art .rd-bed{vector-effect:none;stroke-width:9px}
+.rd-art .rd-mid{vector-effect:none}
+.rd-art .rd-pop{transform-box:fill-box;transform-origin:50% 50%}
+.rd-ref{font-size:1.1875rem}
+
+@media (max-width:359.98px){.rd-map li{font-size:1.125rem}}
+/* ---------- wider screens ---------- */
+@media (min-width:640px){
+  .rd-journey,.rd-wl,.rd-moment{--rd-x:30px;--rd-gap:34px;--rd-d:340px;--rd-car:1}
+  .rd-hero .ur-btn--primary{flex:0 0 auto}
+  .rd-trip{grid-template:"d t a" auto "d m a" auto "d b a" auto/80px 1fr auto;--rd-dot-y:55px}
+  .rd-disc{width:80px;height:80px}
+  .rd-trip .ur-btn{align-self:center;margin:0}
+  .rd-trip .ur-badges{margin-top:var(--ur-s3)}
+  .rd-soon{margin-left:40px}
+  .rd-spur{width:calc(var(--rd-gap) + 40px)}
+  .rd-dot--soon{left:31px}
+  .rd-sign{max-width:15em}
+  .rd-turn .rd-bend{width:calc((100% - var(--rd-x))*.6)}
+  .rd-moment{grid-template-columns:1fr 1fr}
+  .rd-map li{font-size:1.625rem}
+}
+@media (min-width:1024px){
+  .rd-journey{--rd-x:calc(max(var(--ur-pad),(100% - var(--ur-w))/2) + 300px);--rd-gap:56px;--rd-w:10px;--rd-d:clamp(400px,31vw,480px);--rd-r:max(var(--ur-pad),(100% - var(--ur-w))/2);--rd-t:var(--ur-s7)}
+  .rd-hero{min-height:calc(var(--rd-d) + 290px);padding-top:var(--ur-s8)}
+  .rd-hero__text{position:relative;z-index:2}
+  .rd-hero h1{max-width:min(700px,calc(100% - var(--rd-d) - var(--ur-s6)))}
+  .rd-hero .ur-lede{max-width:min(600px,calc(100% - var(--rd-d) - var(--ur-s7)))}
+  .rd-hero__art{position:absolute;inset:0;height:auto;margin:0}
+  .rd-leg{padding-block:var(--ur-s8)}
+  /* less empty road between the sections */
+  .rd-trips{padding-bottom:var(--ur-s4)}
+  .rd-how,.rd-founder{padding-top:var(--ur-s6)}
+  .rd-how{padding-bottom:var(--ur-s6)}
+  .rd-leg>.ur-wrap{display:grid;grid-template-columns:244px 1fr;column-gap:112px;align-items:start;padding-left:var(--ur-pad)}
+  .rd-head{position:sticky;top:calc(var(--ur-header-h) + var(--ur-s6));margin:0}
+  .rd-trip:first-child,.rd-step:first-child{border-top:0;padding-top:0}
+  .rd-trip:first-child{--rd-dot-y:31px}
+  .rd-step:first-child{--rd-dot-y:-3px}
+  .rd-photo{width:200px}
+  .rd-turn{height:150px}
+  .rd-turn .rd-bend{width:calc((100% - var(--rd-x))*.6)}
+  .rd-end{--rd-end-h:120px;--rd-end-w:1px;height:calc(var(--rd-end-h) + 16px)}
+  .rd-ring{width:112px;height:112px;margin:-56px 0 0 -56px}
+  .rd-wl__grid{grid-template-columns:1fr 1fr;column-gap:var(--ur-s9);align-items:start;padding-bottom:var(--ur-s9)}
+  .rd-wl__grid>section{position:sticky;top:calc(var(--ur-header-h) + var(--ur-s6))}
+  .rd-wl__hero{min-height:calc(100svh - 73px)}
+}
+@media (min-width:1280px){.rd-line{white-space:nowrap}}

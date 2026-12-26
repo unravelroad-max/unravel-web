@@ -1,0 +1,38 @@
+
+######## 390
+/?loader=off                 scrollWidth 390/390 | outside the viewport: none
+/trips/                      scrollWidth 390/390 | outside the viewport: none
+/trips/goa-couple-getaway/   scrollWidth 390/390 | outside the viewport: none
+/trips/meghalaya/            scrollWidth 390/390 | outside the viewport: none
+/how-it-works/               scrollWidth 390/390 | outside the viewport: none
+/about/                      scrollWidth 390/390 | outside the viewport: none
+/custom-trip/                scrollWidth 390/390 | outside the viewport: none
+sheet, month mode: scrollWidth 390/390 | none outside
+sheet, exact dates: scrollWidth 390/390 | none outside
+custom-trip form, exact dates: nothing outside the panel
+
+######## spacing390
+/?loader=off                 scrollWidth 390/390 | outside the viewport: none
+/trips/                      scrollWidth 390/390 | outside the viewport: none
+/trips/goa-couple-getaway/   scrollWidth 390/390 | outside the viewport: none
+/trips/meghalaya/            scrollWidth 390/390 | outside the viewport: none
+/how-it-works/               scrollWidth 404/390 | outside the viewport: none
+/about/                      scrollWidth 390/390 | outside the viewport: none
+/custom-trip/                scrollWidth 390/390 | outside the viewport: none
+sheet, month mode: scrollWidth 390/390 | none outside
+sheet, exact dates: scrollWidth 406/390 | select.ur-input "Not sure yet, or somew" 16..406 (limit 390) ; input.ur-input "" 16..406 (limit 390) ; label.ur-label "To" 217..406 (limit 390) ; input.ur-input "" 217..406 (limit 390) ; div.ur-field "How many travellers?
+ " 16..406 (limit 390) ; div.ur-chips "JaipurDelhiI’ll reach " 16..406 (limit 390)
+custom-trip form, exact dates: nothing outside the panel
+
+######## text200-390
+/?loader=off                 scrollWidth 390/390 | outside the viewport: a. "Meghalaya" 174..408 (limit 390) ; p.rd-meta "Not open for booking y" 174..408 (limit 390) ; p.ur-badges "Coming Feb–Mar 2027" 94..408 (limit 390)
+/trips/                      scrollWidth 390/390 | outside the viewport: none
+/trips/goa-couple-getaway/   scrollWidth 450/390 | outside the viewport: span. "South" 336..419 (limit 390) ; span.cp-fig "189°" 336..400 (limit 390) ; span.cp-fig "1,290" 336..416 (limit 390) ; span. "Jaipur" 336..423 (limit 390)
+/trips/meghalaya/            scrollWidth 390/390 | outside the viewport: none
+/how-it-works/               scrollWidth 547/390 | outside the viewport: small. "PM" 372..403 (limit 390) ; span. "50" 294..450 (limit 390)
+/about/                      scrollWidth 406/390 | outside the viewport: p.ps-fig "2years" 16..406 (limit 390) ; p. "About two years of ind" 16..406 (limit 390) ; p.ps-fig "8–10" 16..406 (limit 390) ; p. "Travellers in a small " 16..406 (limit 390) ; span. "35" 250..406 (limit 390) ; p. "The ages our small-gro" 16..406 (limit 390)
+/custom-trip/                scrollWidth 390/390 | outside the viewport: none
+sheet, month mode: scrollWidth 390/390 | none outside
+sheet, exact dates: scrollWidth 612/390 | select.ur-input "Not sure yet, or somew" 16..612 (limit 390) ; input.ur-input "" 16..612 (limit 390) ; label.ur-label "To" 320..612 (limit 390) ; input.ur-input "" 320..612 (limit 390) ; div.ur-field "How many travellers?
+ " 16..612 (limit 390) ; input. "" 259..574 (limit 390) ; span. "I’ll reach on my own" 259..574 (limit 390)
+custom-trip form, exact dates: nothing outside the panel

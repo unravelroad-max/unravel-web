@@ -1,0 +1,81 @@
+# Unraveled Road: clean URLs, HTTPS, security headers, caching.
+# router.php does the same job for the local preview server. Keep the two in step.
+
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+ErrorDocument 404 /404.php
+AddDefaultCharset utf-8
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# One host, always HTTPS. Only on the real domains, so a local copy is not redirected.
+# First the other names (www, .in), then plain http on the right name. Behind a proxy that ends
+# TLS itself (a CDN), HTTPS is never "on" here: X-Forwarded-Proto stops that redirect from looping.
+RewriteCond %{HTTP_HOST} ^(www\.unraveledroad\.com|(www\.)?unraveledroad\.in)$ [NC]
+RewriteRule ^ https://unraveledroad.com%{REQUEST_URI} [R=301,L]
+RewriteCond %{HTTP_HOST} ^unraveledroad\.com$ [NC]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^ https://unraveledroad.com%{REQUEST_URI} [R=301,L]
+
+# Not for the public: the local router and any dotfile.
+RewriteRule ^router\.php$ - [R=404,L]
+RewriteRule (^|/)\.(?!well-known/) - [R=404,L]
+
+# A page has one address, the clean one: /about.php is a 404, as it is on the local server.
+# THE_REQUEST is what the browser asked for, so the clean URLs rewritten below are not caught.
+# /404.php is left out because the 404 page itself is fetched that way.
+RewriteCond %{THE_REQUEST} ^\S+\s+[^?\s]*\.php[/?\s] [NC]
+RewriteCond %{REQUEST_URI} !^/(api/lead|api/bunny|404)\.php$
+RewriteRule ^ - [R=404,L]
+
+# Add the closing slash to a clean URL.
+RewriteRule ^(trips|custom-trip|how-it-works|about|cancellation-policy|payment-terms|privacy|thank-you|stays|partners|plan-my-trip|partner|ops)$ /$1/ [R=301,L]
+RewriteRule ^(trips|stays)/([a-z0-9-]+)$ /$1/$2/ [R=301,L]
+RewriteRule ^(partner|ops)/([a-z-]+)$ /$1/$2/ [R=301,L]
+
+# Clean URLs.
+RewriteRule ^trips/$ trips.php [L]
+# The slug from the path goes last so that it wins over a ?slug= in the query.
+RewriteRule ^trips/([a-z0-9-]+)/$ trip.php?%{QUERY_STRING}&slug=$1 [L]
+RewriteRule ^(custom-trip|how-it-works|about|cancellation-policy|payment-terms|privacy|thank-you|stays|partners|plan-my-trip)/$ $1.php [L]
+RewriteRule ^stays/([a-z0-9-]+)/$ stay.php?%{QUERY_STRING}&code=$1 [L]
+# The owner dashboard and the founder's panel: one file each, the page name in ?p=.
+RewriteRule ^(partner|ops)/$ $1.php [L]
+RewriteRule ^(partner|ops)/([a-z-]+)/$ $1.php?%{QUERY_STRING}&p=$2 [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+Header always set X-Frame-Options "DENY"
+# The sha256 below is the hash of UR_INLINE_JS in private_lib/site.php. Check it with: php tools/checks/csp-hash.php
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'sha256-LX49VrcWQTW5ocifje7pk67IoSOhihOFMtDQPMUOzHw='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'"
+# Turn this on only after HTTPS is confirmed on unraveledroad.com and unraveledroad.in (TRD section 9):
+# Header always set Strict-Transport-Security "max-age=31536000"
+
+# Pages are always checked with the server, unless PHP already said more (no-store on a page that
+# shows a visitor's own details). Files under assets/ carry a ?v= stamp and keep for 30 days.
+Header setifempty Cache-Control "no-cache"
+<FilesMatch "\.(css|js|woff2|svg|png|jpg|webp|avif)$">
+Header set Cache-Control "public, max-age=2592000"
+</FilesMatch>
+<FilesMatch "^(favicon.*|apple-touch-icon\.png|icon-.*\.png|maskable-.*\.png|site\.webmanifest|robots\.txt|sitemap\.xml)$">
+Header set Cache-Control "public, max-age=86400"
+</FilesMatch>
+<Files "lead.php">
+Header set Cache-Control "no-store"
+</Files>
+</IfModule>
+
+<IfModule mod_mime.c>
+AddType font/woff2 .woff2
+AddType application/manifest+json .webmanifest
+AddType image/svg+xml .svg
+</IfModule>
+
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json application/manifest+json image/svg+xml text/plain application/xml
+</IfModule>

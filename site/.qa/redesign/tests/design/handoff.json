@@ -1,0 +1,264 @@
+{
+ "390": {
+  "sinceGoto": 111,
+  "times": [
+   {
+    "i": 0,
+    "ms": 4305,
+    "overlay": true,
+    "transform": "none",
+    "dialog": false
+   },
+   {
+    "i": 1,
+    "ms": 4401,
+    "overlay": true,
+    "transform": "none",
+    "dialog": false
+   },
+   {
+    "i": 2,
+    "ms": 4499,
+    "overlay": true,
+    "transform": "none",
+    "dialog": false
+   },
+   {
+    "i": 3,
+    "ms": 4603,
+    "overlay": true,
+    "transform": "none",
+    "dialog": false
+   },
+   {
+    "i": 4,
+    "ms": 4695,
+    "overlay": true,
+    "transform": "none",
+    "dialog": false
+   },
+   {
+    "i": 5,
+    "ms": 4798,
+    "overlay": true,
+    "transform": "none",
+    "dialog": false
+   },
+   {
+    "i": 6,
+    "ms": 4895,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 4.31759)",
+    "dialog": false
+   },
+   {
+    "i": 7,
+    "ms": 4994,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 33.3324)",
+    "dialog": false
+   },
+   {
+    "i": 8,
+    "ms": 5083,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 116.433)",
+    "dialog": false
+   },
+   {
+    "i": 9,
+    "ms": 5187,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 383.428)",
+    "dialog": false
+   },
+   {
+    "i": 10,
+    "ms": 5271,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 673.274)",
+    "dialog": false
+   },
+   {
+    "i": 11,
+    "ms": 5334,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 764.843)",
+    "dialog": false
+   },
+   {
+    "i": 12,
+    "ms": 5404,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 810.628)",
+    "dialog": false
+   },
+   {
+    "i": 13,
+    "ms": 5466,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 833.656)",
+    "dialog": false
+   },
+   {
+    "i": 14,
+    "ms": 5534,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 842.98)",
+    "dialog": false
+   },
+   {
+    "i": 15,
+    "ms": 5597,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 844)",
+    "dialog": false
+   },
+   {
+    "i": 16,
+    "ms": 5669,
+    "overlay": false,
+    "transform": null,
+    "dialog": true
+   }
+  ]
+ },
+ "1440": {
+  "sinceGoto": 137,
+  "times": [
+   {
+    "i": 0,
+    "ms": 4306,
+    "overlay": true,
+    "transform": "none",
+    "dialog": false
+   },
+   {
+    "i": 1,
+    "ms": 4407,
+    "overlay": true,
+    "transform": "none",
+    "dialog": false
+   },
+   {
+    "i": 2,
+    "ms": 4506,
+    "overlay": true,
+    "transform": "none",
+    "dialog": false
+   },
+   {
+    "i": 3,
+    "ms": 4590,
+    "overlay": true,
+    "transform": "none",
+    "dialog": false
+   },
+   {
+    "i": 4,
+    "ms": 4683,
+    "overlay": true,
+    "transform": "none",
+    "dialog": false
+   },
+   {
+    "i": 5,
+    "ms": 4780,
+    "overlay": true,
+    "transform": "none",
+    "dialog": false
+   },
+   {
+    "i": 6,
+    "ms": 4865,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "dialog": false
+   },
+   {
+    "i": 7,
+    "ms": 4956,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 11.0356)",
+    "dialog": false
+   },
+   {
+    "i": 8,
+    "ms": 5037,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 44.9182)",
+    "dialog": false
+   },
+   {
+    "i": 9,
+    "ms": 5130,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 124.167)",
+    "dialog": false
+   },
+   {
+    "i": 10,
+    "ms": 5219,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 408.41)",
+    "dialog": false
+   },
+   {
+    "i": 11,
+    "ms": 5298,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 678.649)",
+    "dialog": false
+   },
+   {
+    "i": 12,
+    "ms": 5361,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 797.467)",
+    "dialog": false
+   },
+   {
+    "i": 13,
+    "ms": 5408,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 844.04)",
+    "dialog": false
+   },
+   {
+    "i": 14,
+    "ms": 5462,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 872.332)",
+    "dialog": false
+   },
+   {
+    "i": 15,
+    "ms": 5508,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 888.947)",
+    "dialog": false
+   },
+   {
+    "i": 16,
+    "ms": 5562,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 897.492)",
+    "dialog": false
+   },
+   {
+    "i": 17,
+    "ms": 5607,
+    "overlay": true,
+    "transform": "matrix(1, 0, 0, 1, 0, 900)",
+    "dialog": false
+   },
+   {
+    "i": 18,
+    "ms": 5664,
+    "overlay": false,
+    "transform": null,
+    "dialog": true
+   }
+  ]
+ }
+}

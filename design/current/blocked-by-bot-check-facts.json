@@ -1,0 +1,35 @@
+{
+  "phone": {
+    "title": "Checking your browser before accessing. Just a moment...",
+    "h1": [
+      "Checking your browser before accessingunraveledroad.com"
+    ],
+    "h1Font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+    "bodyFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+    "bodyBg": "rgb(255, 255, 255)",
+    "links": [],
+    "forms": [],
+    "text": "Checking your browser before accessing\nunraveledroad.com\n\nPlease wait for up to 5 seconds...",
+    "sidewaysScroll": 0,
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 403 ()",
+      "Failed to load resource: the server responded with a status of 404 ()"
+    ]
+  },
+  "desktop": {
+    "title": "Checking your browser before accessing. Just a moment...",
+    "h1": [
+      "Checking your browser before accessingunraveledroad.com"
+    ],
+    "h1Font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+    "bodyFont": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif",
+    "bodyBg": "rgb(255, 255, 255)",
+    "links": [],
+    "forms": [],
+    "text": "Checking your browser before accessing\nunraveledroad.com\n\nPlease wait for up to 5 seconds...",
+    "sidewaysScroll": 0,
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 403 ()"
+    ]
+  }
+}

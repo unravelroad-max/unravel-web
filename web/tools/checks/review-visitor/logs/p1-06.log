@@ -1,0 +1,57 @@
+GOTO / 1643ms -> http://127.0.0.1:8034/
+TAP "Menu" href= null
+  now at http://127.0.0.1:8034/ 953ms
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-06-proof-menu.png
+LINKS: [["","/"],["Trips","/trips/"],["How it works","/how-it-works/"],["About","/about/"],["Chat on WhatsApp","https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I%E2%80%99d%20like%20to%20plan%20a%20trip."],["Plan my trip","#quote"],["Get my quote","#quote"],["Chat on WhatsApp","https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I%E2%80%99d%20like%20to%20plan%20a%20trip."]]
+TAP "About" href= http://127.0.0.1:8034/about/
+  now at http://127.0.0.1:8034/about/ 1548ms
+PAGE HEIGHT 3277 folds 5
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-06-proof-about-f01.png
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-06-proof-about-f02.png
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-06-proof-about-f03.png
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-06-proof-about-f04.png
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-06-proof-about-f05.png
+PAGE TEXT: Skip to content
+Menu
+Plan my trip
+THE FOUNDER
+Hi, I’m adi.
+About two years of independent travel across India. Based in Jaipur.
+Unraveled Road is a travel company in Jaipur, run by one founder. @adityalohia_100 on Instagram
+Get my quote
+Chat on WhatsApp
+Stand-in: no photo yet
+One
+person on WhatsApp, for the whole trip.
+We reply 9 AM–9 PM, usually within the hour.
+9 AM
+9 PM
+12:16 AM in Jaipur now. Outside reply hours. We reply from 9 AM.
+Chat on WhatsApp
+What Unraveled Road is
+Offbeat small-group trips and private couple trips across India, with local stays we’ve checked ourselves.
+It is not a booking engine, not a discount brand and not a party-trip brand.
+2YEARS
+About two years of independent travel across India.
+8–10
+Travellers in a small group: 8 to 10.
+18–35
+The ages our small-group trips are for: 18 to 35.
+Why travel with us
+One person on WhatsApp, reply within 1 hour
+Stays we’ve checked ourselves
+What’s included, what’s not, what extras cost — before you pay
+Pay only to our business account, with a numbered invoice
+Not seeing your trip?
+Plan my custom trip
+How it works
+Instagram @unraveled.road
+Founder @adityalohia_100
+WhatsApp +91 95091 55179
+adi@unraveledroad.com
+Cancellation policy
+Payment terms
+Privacy
+Based in Jaipur, Rajasthan
+© 2027 Unraveled Road
+Get my quote

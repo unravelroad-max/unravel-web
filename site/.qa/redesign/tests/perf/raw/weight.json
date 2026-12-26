@@ -1,0 +1,1930 @@
+{
+ "firstVisit": {
+  "url": "/",
+  "requests": [
+   {
+    "url": "/",
+    "type": "Document",
+    "priority": "VeryHigh",
+    "initiator": "other",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "s-maxage=31536000, stale-while-revalidate",
+    "etag": true,
+    "mime": "text/html",
+    "decoded": 97269,
+    "transferred": 12024
+   },
+   {
+    "url": "/_next/static/media/0be08cad6fae8421-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 9632,
+    "transferred": 9931
+   },
+   {
+    "url": "/_next/static/media/3352fdb488e19d84-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 9328,
+    "transferred": 9627
+   },
+   {
+    "url": "/_next/static/media/437e5f23c97e320c-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 14888,
+    "transferred": 15188
+   },
+   {
+    "url": "/_next/static/media/55b35d87b6156eea-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 9236,
+    "transferred": 9535
+   },
+   {
+    "url": "/_next/static/media/5fb5c05ff73c0616-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 14844,
+    "transferred": 15144
+   },
+   {
+    "url": "/_next/static/media/60c9b95e8d9e49be-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 15832,
+    "transferred": 16132
+   },
+   {
+    "url": "/_next/static/media/61d96c4884191721-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 15656,
+    "transferred": 15956
+   },
+   {
+    "url": "/_next/static/media/ea06843a6d8e9ab3-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 9888,
+    "transferred": 10187
+   },
+   {
+    "url": "/_next/static/css/cbca2eb276720d78.css",
+    "type": "Stylesheet",
+    "priority": "VeryHigh",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "text/css",
+    "decoded": 33595,
+    "transferred": 8299
+   },
+   {
+    "url": "/_next/static/css/692ee5e89d208922.css",
+    "type": "Stylesheet",
+    "priority": "VeryHigh",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "text/css",
+    "decoded": 2061,
+    "transferred": 927
+   },
+   {
+    "url": "/_next/static/chunks/webpack-69439a05956ad1c5.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 3728,
+    "transferred": 2140
+   },
+   {
+    "url": "/_next/static/chunks/fd9d1056-877671e9694123b2.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 172834,
+    "transferred": 54179
+   },
+   {
+    "url": "/_next/static/chunks/117-b9f321b1eca24000.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 124364,
+    "transferred": 32256
+   },
+   {
+    "url": "/_next/static/chunks/main-app-39f5d2fb84725d31.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 461,
+    "transferred": 808
+   },
+   {
+    "url": "/_next/static/chunks/870-3c14758a4ff15f5b.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 155717,
+    "transferred": 54344
+   },
+   {
+    "url": "/_next/static/chunks/app/page-f0209b1971dab606.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 70902,
+    "transferred": 21778
+   },
+   {
+    "url": "/_next/static/chunks/app/layout-ded39cc9237ce78c.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 5822,
+    "transferred": 2565
+   },
+   {
+    "url": "/icon.svg?bcfcdd27ddc602b5",
+    "type": "Other",
+    "priority": "High",
+    "initiator": "other",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, immutable, no-transform, max-age=31536000",
+    "etag": false,
+    "mime": "image/svg+xml",
+    "decoded": 283,
+    "transferred": 599
+   }
+  ],
+  "totals": {
+   "all": {
+    "requests": 19,
+    "transferred": 291619,
+    "decoded": 766340
+   },
+   "html": {
+    "requests": 1,
+    "transferred": 12024,
+    "decoded": 97269
+   },
+   "css": {
+    "requests": 2,
+    "transferred": 9226,
+    "decoded": 35656
+   },
+   "js": {
+    "requests": 7,
+    "transferred": 168070,
+    "decoded": 533828
+   },
+   "fonts": {
+    "requests": 8,
+    "transferred": 101700,
+    "decoded": 99304
+   },
+   "other": {
+    "requests": 1,
+    "transferred": 599,
+    "decoded": 283
+   }
+  },
+  "fonts": [
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "600",
+    "status": "unloaded",
+    "range": "U+102-103, U+110-111, U+"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "600",
+    "status": "loaded",
+    "range": "U+100-2BA, U+2BD-2C5, U+"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "600",
+    "status": "loaded",
+    "range": "U+0-FF, U+131, U+152-153"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "700",
+    "status": "unloaded",
+    "range": "U+102-103, U+110-111, U+"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "700",
+    "status": "loaded",
+    "range": "U+100-2BA, U+2BD-2C5, U+"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "700",
+    "status": "loaded",
+    "range": "U+0-FF, U+131, U+152-153"
+   },
+   {
+    "family": "__Barlow_Condensed_Fallback_991bea",
+    "weight": "normal",
+    "status": "error",
+    "range": "U+0-10FFFF"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "400",
+    "status": "unloaded",
+    "range": "U+102-103, U+110-111, U+"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "400",
+    "status": "loaded",
+    "range": "U+100-2BA, U+2BD-2C5, U+"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "400",
+    "status": "loaded",
+    "range": "U+0-FF, U+131, U+152-153"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "600",
+    "status": "unloaded",
+    "range": "U+102-103, U+110-111, U+"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "600",
+    "status": "loaded",
+    "range": "U+100-2BA, U+2BD-2C5, U+"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "600",
+    "status": "loaded",
+    "range": "U+0-FF, U+131, U+152-153"
+   },
+   {
+    "family": "__Barlow_Fallback_5b9c5d",
+    "weight": "normal",
+    "status": "error",
+    "range": "U+0-10FFFF"
+   }
+  ],
+  "dom": {
+   "elements": 832,
+   "htmlChars": 98954,
+   "inlineScriptChars": 13772
+  },
+  "js": [
+   {
+    "file": "main-app-39f5d2fb84725d31.js",
+    "bytes": 461,
+    "used": 461,
+    "unused": 0,
+    "unusedPct": 0
+   },
+   {
+    "file": "webpack-69439a05956ad1c5.js",
+    "bytes": 3728,
+    "used": 2807,
+    "unused": 921,
+    "unusedPct": 25
+   },
+   {
+    "file": "117-b9f321b1eca24000.js",
+    "bytes": 124364,
+    "used": 54183,
+    "unused": 70181,
+    "unusedPct": 56
+   },
+   {
+    "file": "layout-ded39cc9237ce78c.js",
+    "bytes": 5822,
+    "used": 1852,
+    "unused": 3970,
+    "unusedPct": 68
+   },
+   {
+    "file": "page-f0209b1971dab606.js",
+    "bytes": 70898,
+    "used": 59420,
+    "unused": 11478,
+    "unusedPct": 16
+   },
+   {
+    "file": "fd9d1056-877671e9694123b2.js",
+    "bytes": 172834,
+    "used": 66959,
+    "unused": 105875,
+    "unusedPct": 61
+   },
+   {
+    "file": "870-3c14758a4ff15f5b.js",
+    "bytes": 155717,
+    "used": 44338,
+    "unused": 111379,
+    "unusedPct": 72
+   }
+  ],
+  "css": [
+   {
+    "file": "692ee5e89d208922.css",
+    "bytes": 2061,
+    "used": 816,
+    "unused": 1245,
+    "unusedPct": 60
+   },
+   {
+    "file": "cbca2eb276720d78.css",
+    "bytes": 33595,
+    "used": 17766,
+    "unused": 15829,
+    "unusedPct": 47
+   }
+  ]
+ },
+ "loaderOff": {
+  "url": "/?loader=off",
+  "requests": [
+   {
+    "url": "/?loader=off",
+    "type": "Document",
+    "priority": "VeryHigh",
+    "initiator": "other",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "s-maxage=31536000, stale-while-revalidate",
+    "etag": true,
+    "mime": "text/html",
+    "decoded": 97269,
+    "transferred": 12024
+   },
+   {
+    "url": "/_next/static/media/0be08cad6fae8421-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 9632,
+    "transferred": 9931
+   },
+   {
+    "url": "/_next/static/media/3352fdb488e19d84-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 9328,
+    "transferred": 9627
+   },
+   {
+    "url": "/_next/static/media/437e5f23c97e320c-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 14888,
+    "transferred": 15188
+   },
+   {
+    "url": "/_next/static/media/55b35d87b6156eea-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 9236,
+    "transferred": 9535
+   },
+   {
+    "url": "/_next/static/media/5fb5c05ff73c0616-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 14844,
+    "transferred": 15144
+   },
+   {
+    "url": "/_next/static/media/60c9b95e8d9e49be-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 15832,
+    "transferred": 16132
+   },
+   {
+    "url": "/_next/static/media/61d96c4884191721-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 15656,
+    "transferred": 15956
+   },
+   {
+    "url": "/_next/static/media/ea06843a6d8e9ab3-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 9888,
+    "transferred": 10187
+   },
+   {
+    "url": "/_next/static/css/cbca2eb276720d78.css",
+    "type": "Stylesheet",
+    "priority": "VeryHigh",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "text/css",
+    "decoded": 33595,
+    "transferred": 8299
+   },
+   {
+    "url": "/_next/static/css/692ee5e89d208922.css",
+    "type": "Stylesheet",
+    "priority": "VeryHigh",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "text/css",
+    "decoded": 2061,
+    "transferred": 927
+   },
+   {
+    "url": "/_next/static/chunks/webpack-69439a05956ad1c5.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 3728,
+    "transferred": 2140
+   },
+   {
+    "url": "/_next/static/chunks/fd9d1056-877671e9694123b2.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 172834,
+    "transferred": 54179
+   },
+   {
+    "url": "/_next/static/chunks/117-b9f321b1eca24000.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 124364,
+    "transferred": 32256
+   },
+   {
+    "url": "/_next/static/chunks/main-app-39f5d2fb84725d31.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 461,
+    "transferred": 808
+   },
+   {
+    "url": "/_next/static/chunks/870-3c14758a4ff15f5b.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 155717,
+    "transferred": 54344
+   },
+   {
+    "url": "/_next/static/chunks/app/page-f0209b1971dab606.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 70902,
+    "transferred": 21778
+   },
+   {
+    "url": "/_next/static/chunks/app/layout-ded39cc9237ce78c.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 5822,
+    "transferred": 2565
+   },
+   {
+    "url": "/icon.svg?bcfcdd27ddc602b5",
+    "type": "Other",
+    "priority": "High",
+    "initiator": "other",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, immutable, no-transform, max-age=31536000",
+    "etag": false,
+    "mime": "image/svg+xml",
+    "decoded": 283,
+    "transferred": 599
+   }
+  ],
+  "totals": {
+   "all": {
+    "requests": 19,
+    "transferred": 291619,
+    "decoded": 766340
+   },
+   "html": {
+    "requests": 1,
+    "transferred": 12024,
+    "decoded": 97269
+   },
+   "css": {
+    "requests": 2,
+    "transferred": 9226,
+    "decoded": 35656
+   },
+   "js": {
+    "requests": 7,
+    "transferred": 168070,
+    "decoded": 533828
+   },
+   "fonts": {
+    "requests": 8,
+    "transferred": 101700,
+    "decoded": 99304
+   },
+   "other": {
+    "requests": 1,
+    "transferred": 599,
+    "decoded": 283
+   }
+  },
+  "fonts": [
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "600",
+    "status": "unloaded",
+    "range": "U+102-103, U+110-111, U+"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "600",
+    "status": "loaded",
+    "range": "U+100-2BA, U+2BD-2C5, U+"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "600",
+    "status": "loaded",
+    "range": "U+0-FF, U+131, U+152-153"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "700",
+    "status": "unloaded",
+    "range": "U+102-103, U+110-111, U+"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "700",
+    "status": "loaded",
+    "range": "U+100-2BA, U+2BD-2C5, U+"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "700",
+    "status": "loaded",
+    "range": "U+0-FF, U+131, U+152-153"
+   },
+   {
+    "family": "__Barlow_Condensed_Fallback_991bea",
+    "weight": "normal",
+    "status": "error",
+    "range": "U+0-10FFFF"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "400",
+    "status": "unloaded",
+    "range": "U+102-103, U+110-111, U+"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "400",
+    "status": "loaded",
+    "range": "U+100-2BA, U+2BD-2C5, U+"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "400",
+    "status": "loaded",
+    "range": "U+0-FF, U+131, U+152-153"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "600",
+    "status": "unloaded",
+    "range": "U+102-103, U+110-111, U+"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "600",
+    "status": "loaded",
+    "range": "U+100-2BA, U+2BD-2C5, U+"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "600",
+    "status": "loaded",
+    "range": "U+0-FF, U+131, U+152-153"
+   },
+   {
+    "family": "__Barlow_Fallback_5b9c5d",
+    "weight": "normal",
+    "status": "error",
+    "range": "U+0-10FFFF"
+   }
+  ],
+  "dom": {
+   "elements": 832,
+   "htmlChars": 98954,
+   "inlineScriptChars": 13772
+  },
+  "js": [
+   {
+    "file": "webpack-69439a05956ad1c5.js",
+    "bytes": 3728,
+    "used": 2811,
+    "unused": 917,
+    "unusedPct": 25
+   },
+   {
+    "file": "main-app-39f5d2fb84725d31.js",
+    "bytes": 461,
+    "used": 457,
+    "unused": 4,
+    "unusedPct": 1
+   },
+   {
+    "file": "page-f0209b1971dab606.js",
+    "bytes": 70898,
+    "used": 33856,
+    "unused": 37042,
+    "unusedPct": 52
+   },
+   {
+    "file": "layout-ded39cc9237ce78c.js",
+    "bytes": 5822,
+    "used": 4818,
+    "unused": 1004,
+    "unusedPct": 17
+   },
+   {
+    "file": "117-b9f321b1eca24000.js",
+    "bytes": 124364,
+    "used": 54183,
+    "unused": 70181,
+    "unusedPct": 56
+   },
+   {
+    "file": "fd9d1056-877671e9694123b2.js",
+    "bytes": 172834,
+    "used": 66862,
+    "unused": 105972,
+    "unusedPct": 61
+   },
+   {
+    "file": "870-3c14758a4ff15f5b.js",
+    "bytes": 155717,
+    "used": 44336,
+    "unused": 111381,
+    "unusedPct": 72
+   }
+  ],
+  "css": [
+   {
+    "file": "692ee5e89d208922.css",
+    "bytes": 2061,
+    "used": 816,
+    "unused": 1245,
+    "unusedPct": 60
+   },
+   {
+    "file": "cbca2eb276720d78.css",
+    "bytes": 33595,
+    "used": 16749,
+    "unused": 16846,
+    "unusedPct": 50
+   }
+  ]
+ },
+ "returning": {
+  "url": "/",
+  "requests": [
+   {
+    "url": "/",
+    "type": "Document",
+    "priority": "VeryHigh",
+    "initiator": "other",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "s-maxage=31536000, stale-while-revalidate",
+    "etag": true,
+    "mime": "text/html",
+    "decoded": 97269,
+    "transferred": 12024
+   },
+   {
+    "url": "/_next/static/media/0be08cad6fae8421-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 9632,
+    "transferred": 9931
+   },
+   {
+    "url": "/_next/static/media/3352fdb488e19d84-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 9328,
+    "transferred": 9627
+   },
+   {
+    "url": "/_next/static/media/437e5f23c97e320c-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 14888,
+    "transferred": 15188
+   },
+   {
+    "url": "/_next/static/media/55b35d87b6156eea-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 9236,
+    "transferred": 9535
+   },
+   {
+    "url": "/_next/static/media/5fb5c05ff73c0616-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 14844,
+    "transferred": 15144
+   },
+   {
+    "url": "/_next/static/media/60c9b95e8d9e49be-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 15832,
+    "transferred": 16132
+   },
+   {
+    "url": "/_next/static/media/61d96c4884191721-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 15656,
+    "transferred": 15956
+   },
+   {
+    "url": "/_next/static/media/ea06843a6d8e9ab3-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 9888,
+    "transferred": 10187
+   },
+   {
+    "url": "/_next/static/css/cbca2eb276720d78.css",
+    "type": "Stylesheet",
+    "priority": "VeryHigh",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "text/css",
+    "decoded": 33595,
+    "transferred": 8299
+   },
+   {
+    "url": "/_next/static/css/692ee5e89d208922.css",
+    "type": "Stylesheet",
+    "priority": "VeryHigh",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "text/css",
+    "decoded": 2061,
+    "transferred": 927
+   },
+   {
+    "url": "/_next/static/chunks/webpack-69439a05956ad1c5.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 3728,
+    "transferred": 2140
+   },
+   {
+    "url": "/_next/static/chunks/fd9d1056-877671e9694123b2.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 172834,
+    "transferred": 54179
+   },
+   {
+    "url": "/_next/static/chunks/117-b9f321b1eca24000.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 124364,
+    "transferred": 32256
+   },
+   {
+    "url": "/_next/static/chunks/main-app-39f5d2fb84725d31.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 461,
+    "transferred": 808
+   },
+   {
+    "url": "/_next/static/chunks/870-3c14758a4ff15f5b.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 155717,
+    "transferred": 54344
+   },
+   {
+    "url": "/_next/static/chunks/app/page-f0209b1971dab606.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 70902,
+    "transferred": 21778
+   },
+   {
+    "url": "/_next/static/chunks/app/layout-ded39cc9237ce78c.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 5822,
+    "transferred": 2565
+   },
+   {
+    "url": "/icon.svg?bcfcdd27ddc602b5",
+    "type": "Other",
+    "priority": "High",
+    "initiator": "other",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, immutable, no-transform, max-age=31536000",
+    "etag": false,
+    "mime": "image/svg+xml",
+    "decoded": 283,
+    "transferred": 599
+   }
+  ],
+  "totals": {
+   "all": {
+    "requests": 19,
+    "transferred": 291619,
+    "decoded": 766340
+   },
+   "html": {
+    "requests": 1,
+    "transferred": 12024,
+    "decoded": 97269
+   },
+   "css": {
+    "requests": 2,
+    "transferred": 9226,
+    "decoded": 35656
+   },
+   "js": {
+    "requests": 7,
+    "transferred": 168070,
+    "decoded": 533828
+   },
+   "fonts": {
+    "requests": 8,
+    "transferred": 101700,
+    "decoded": 99304
+   },
+   "other": {
+    "requests": 1,
+    "transferred": 599,
+    "decoded": 283
+   }
+  },
+  "fonts": [
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "600",
+    "status": "unloaded",
+    "range": "U+102-103, U+110-111, U+"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "600",
+    "status": "loaded",
+    "range": "U+100-2BA, U+2BD-2C5, U+"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "600",
+    "status": "loaded",
+    "range": "U+0-FF, U+131, U+152-153"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "700",
+    "status": "unloaded",
+    "range": "U+102-103, U+110-111, U+"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "700",
+    "status": "loaded",
+    "range": "U+100-2BA, U+2BD-2C5, U+"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "700",
+    "status": "loaded",
+    "range": "U+0-FF, U+131, U+152-153"
+   },
+   {
+    "family": "__Barlow_Condensed_Fallback_991bea",
+    "weight": "normal",
+    "status": "error",
+    "range": "U+0-10FFFF"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "400",
+    "status": "unloaded",
+    "range": "U+102-103, U+110-111, U+"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "400",
+    "status": "loaded",
+    "range": "U+100-2BA, U+2BD-2C5, U+"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "400",
+    "status": "loaded",
+    "range": "U+0-FF, U+131, U+152-153"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "600",
+    "status": "unloaded",
+    "range": "U+102-103, U+110-111, U+"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "600",
+    "status": "loaded",
+    "range": "U+100-2BA, U+2BD-2C5, U+"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "600",
+    "status": "loaded",
+    "range": "U+0-FF, U+131, U+152-153"
+   },
+   {
+    "family": "__Barlow_Fallback_5b9c5d",
+    "weight": "normal",
+    "status": "error",
+    "range": "U+0-10FFFF"
+   }
+  ],
+  "dom": {
+   "elements": 797,
+   "htmlChars": 95577,
+   "inlineScriptChars": 13772
+  },
+  "js": [
+   {
+    "file": "main-app-39f5d2fb84725d31.js",
+    "bytes": 461,
+    "used": 461,
+    "unused": 0,
+    "unusedPct": 0
+   },
+   {
+    "file": "webpack-69439a05956ad1c5.js",
+    "bytes": 3728,
+    "used": 2807,
+    "unused": 921,
+    "unusedPct": 25
+   },
+   {
+    "file": "layout-ded39cc9237ce78c.js",
+    "bytes": 5822,
+    "used": 1852,
+    "unused": 3970,
+    "unusedPct": 68
+   },
+   {
+    "file": "117-b9f321b1eca24000.js",
+    "bytes": 124364,
+    "used": 54183,
+    "unused": 70181,
+    "unusedPct": 56
+   },
+   {
+    "file": "page-f0209b1971dab606.js",
+    "bytes": 70898,
+    "used": 34710,
+    "unused": 36188,
+    "unusedPct": 51
+   },
+   {
+    "file": "fd9d1056-877671e9694123b2.js",
+    "bytes": 172834,
+    "used": 63805,
+    "unused": 109029,
+    "unusedPct": 63
+   },
+   {
+    "file": "870-3c14758a4ff15f5b.js",
+    "bytes": 155717,
+    "used": 44336,
+    "unused": 111381,
+    "unusedPct": 72
+   }
+  ],
+  "css": [
+   {
+    "file": "cbca2eb276720d78.css",
+    "bytes": 33595,
+    "used": 15054,
+    "unused": 18541,
+    "unusedPct": 55
+   },
+   {
+    "file": "692ee5e89d208922.css",
+    "bytes": 2061,
+    "used": 816,
+    "unused": 1245,
+    "unusedPct": 60
+   }
+  ]
+ },
+ "fullVisit": {
+  "url": "/?loader=off",
+  "requests": [
+   {
+    "url": "/?loader=off",
+    "type": "Document",
+    "priority": "VeryHigh",
+    "initiator": "other",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "s-maxage=31536000, stale-while-revalidate",
+    "etag": true,
+    "mime": "text/html",
+    "decoded": 97269,
+    "transferred": 12024
+   },
+   {
+    "url": "/_next/static/media/0be08cad6fae8421-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 9632,
+    "transferred": 9931
+   },
+   {
+    "url": "/_next/static/media/3352fdb488e19d84-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 9328,
+    "transferred": 9627
+   },
+   {
+    "url": "/_next/static/media/437e5f23c97e320c-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 14888,
+    "transferred": 15188
+   },
+   {
+    "url": "/_next/static/media/55b35d87b6156eea-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 9236,
+    "transferred": 9535
+   },
+   {
+    "url": "/_next/static/media/5fb5c05ff73c0616-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 14844,
+    "transferred": 15144
+   },
+   {
+    "url": "/_next/static/media/60c9b95e8d9e49be-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 15832,
+    "transferred": 16132
+   },
+   {
+    "url": "/_next/static/media/61d96c4884191721-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 15656,
+    "transferred": 15956
+   },
+   {
+    "url": "/_next/static/media/ea06843a6d8e9ab3-s.p.woff2",
+    "type": "Font",
+    "priority": "High",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "font/woff2",
+    "decoded": 9888,
+    "transferred": 10187
+   },
+   {
+    "url": "/_next/static/css/cbca2eb276720d78.css",
+    "type": "Stylesheet",
+    "priority": "VeryHigh",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "text/css",
+    "decoded": 33595,
+    "transferred": 8299
+   },
+   {
+    "url": "/_next/static/css/692ee5e89d208922.css",
+    "type": "Stylesheet",
+    "priority": "VeryHigh",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "text/css",
+    "decoded": 2061,
+    "transferred": 927
+   },
+   {
+    "url": "/_next/static/chunks/webpack-69439a05956ad1c5.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 3728,
+    "transferred": 2140
+   },
+   {
+    "url": "/_next/static/chunks/fd9d1056-877671e9694123b2.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 172834,
+    "transferred": 54179
+   },
+   {
+    "url": "/_next/static/chunks/117-b9f321b1eca24000.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 124364,
+    "transferred": 32256
+   },
+   {
+    "url": "/_next/static/chunks/main-app-39f5d2fb84725d31.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 461,
+    "transferred": 808
+   },
+   {
+    "url": "/_next/static/chunks/870-3c14758a4ff15f5b.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 155717,
+    "transferred": 54344
+   },
+   {
+    "url": "/_next/static/chunks/app/page-f0209b1971dab606.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 70902,
+    "transferred": 21778
+   },
+   {
+    "url": "/_next/static/chunks/app/layout-ded39cc9237ce78c.js",
+    "type": "Script",
+    "priority": "Low",
+    "initiator": "parser",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "gzip",
+    "cache": "public, max-age=31536000, immutable",
+    "etag": true,
+    "mime": "application/javascript",
+    "decoded": 5822,
+    "transferred": 2565
+   },
+   {
+    "url": "/icon.svg?bcfcdd27ddc602b5",
+    "type": "Other",
+    "priority": "High",
+    "initiator": "other",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, immutable, no-transform, max-age=31536000",
+    "etag": false,
+    "mime": "image/svg+xml",
+    "decoded": 283,
+    "transferred": 599
+   },
+   {
+    "url": "/icon.svg?bcfcdd27ddc602b5",
+    "type": "Other",
+    "priority": "High",
+    "initiator": "other",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, immutable, no-transform, max-age=31536000",
+    "etag": false,
+    "mime": "image/svg+xml",
+    "decoded": 283,
+    "transferred": 0
+   },
+   {
+    "url": "/icon.svg?bcfcdd27ddc602b5",
+    "type": "Other",
+    "priority": "High",
+    "initiator": "other",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, immutable, no-transform, max-age=31536000",
+    "etag": false,
+    "mime": "image/svg+xml",
+    "decoded": 283,
+    "transferred": 0
+   },
+   {
+    "url": "/icon.svg?bcfcdd27ddc602b5",
+    "type": "Other",
+    "priority": "High",
+    "initiator": "other",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, immutable, no-transform, max-age=31536000",
+    "etag": false,
+    "mime": "image/svg+xml",
+    "decoded": 283,
+    "transferred": 0
+   },
+   {
+    "url": "/icon.svg?bcfcdd27ddc602b5",
+    "type": "Other",
+    "priority": "High",
+    "initiator": "other",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, immutable, no-transform, max-age=31536000",
+    "etag": false,
+    "mime": "image/svg+xml",
+    "decoded": 283,
+    "transferred": 0
+   },
+   {
+    "url": "/icon.svg?bcfcdd27ddc602b5",
+    "type": "Other",
+    "priority": "High",
+    "initiator": "other",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, immutable, no-transform, max-age=31536000",
+    "etag": false,
+    "mime": "image/svg+xml",
+    "decoded": 283,
+    "transferred": 0
+   },
+   {
+    "url": "/icon.svg?bcfcdd27ddc602b5",
+    "type": "Other",
+    "priority": "High",
+    "initiator": "other",
+    "status": 200,
+    "protocol": "http/1.1",
+    "encoding": "none",
+    "cache": "public, immutable, no-transform, max-age=31536000",
+    "etag": false,
+    "mime": "image/svg+xml",
+    "decoded": 283,
+    "transferred": 0
+   }
+  ],
+  "totals": {
+   "all": {
+    "requests": 25,
+    "transferred": 291619,
+    "decoded": 768038
+   },
+   "html": {
+    "requests": 1,
+    "transferred": 12024,
+    "decoded": 97269
+   },
+   "css": {
+    "requests": 2,
+    "transferred": 9226,
+    "decoded": 35656
+   },
+   "js": {
+    "requests": 7,
+    "transferred": 168070,
+    "decoded": 533828
+   },
+   "fonts": {
+    "requests": 8,
+    "transferred": 101700,
+    "decoded": 99304
+   },
+   "other": {
+    "requests": 7,
+    "transferred": 599,
+    "decoded": 1981
+   }
+  },
+  "fonts": [
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "600",
+    "status": "unloaded",
+    "range": "U+102-103, U+110-111, U+"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "600",
+    "status": "loaded",
+    "range": "U+100-2BA, U+2BD-2C5, U+"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "600",
+    "status": "loaded",
+    "range": "U+0-FF, U+131, U+152-153"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "700",
+    "status": "unloaded",
+    "range": "U+102-103, U+110-111, U+"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "700",
+    "status": "loaded",
+    "range": "U+100-2BA, U+2BD-2C5, U+"
+   },
+   {
+    "family": "__Barlow_Condensed_991bea",
+    "weight": "700",
+    "status": "loaded",
+    "range": "U+0-FF, U+131, U+152-153"
+   },
+   {
+    "family": "__Barlow_Condensed_Fallback_991bea",
+    "weight": "normal",
+    "status": "error",
+    "range": "U+0-10FFFF"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "400",
+    "status": "unloaded",
+    "range": "U+102-103, U+110-111, U+"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "400",
+    "status": "loaded",
+    "range": "U+100-2BA, U+2BD-2C5, U+"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "400",
+    "status": "loaded",
+    "range": "U+0-FF, U+131, U+152-153"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "600",
+    "status": "unloaded",
+    "range": "U+102-103, U+110-111, U+"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "600",
+    "status": "loaded",
+    "range": "U+100-2BA, U+2BD-2C5, U+"
+   },
+   {
+    "family": "__Barlow_5b9c5d",
+    "weight": "600",
+    "status": "loaded",
+    "range": "U+0-FF, U+131, U+152-153"
+   },
+   {
+    "family": "__Barlow_Fallback_5b9c5d",
+    "weight": "normal",
+    "status": "error",
+    "range": "U+0-10FFFF"
+   }
+  ],
+  "dom": {
+   "elements": 796,
+   "htmlChars": 94349,
+   "inlineScriptChars": 13772
+  },
+  "js": [
+   {
+    "file": "webpack-69439a05956ad1c5.js",
+    "bytes": 3728,
+    "used": 2811,
+    "unused": 917,
+    "unusedPct": 25
+   },
+   {
+    "file": "main-app-39f5d2fb84725d31.js",
+    "bytes": 461,
+    "used": 457,
+    "unused": 4,
+    "unusedPct": 1
+   },
+   {
+    "file": "layout-ded39cc9237ce78c.js",
+    "bytes": 5822,
+    "used": 1852,
+    "unused": 3970,
+    "unusedPct": 68
+   },
+   {
+    "file": "117-b9f321b1eca24000.js",
+    "bytes": 124364,
+    "used": 55881,
+    "unused": 68483,
+    "unusedPct": 55
+   },
+   {
+    "file": "page-f0209b1971dab606.js",
+    "bytes": 70898,
+    "used": 43005,
+    "unused": 27893,
+    "unusedPct": 39
+   },
+   {
+    "file": "fd9d1056-877671e9694123b2.js",
+    "bytes": 172834,
+    "used": 76678,
+    "unused": 96156,
+    "unusedPct": 56
+   },
+   {
+    "file": "870-3c14758a4ff15f5b.js",
+    "bytes": 155717,
+    "used": 75361,
+    "unused": 80356,
+    "unusedPct": 52
+   }
+  ],
+  "css": [
+   {
+    "file": "cbca2eb276720d78.css",
+    "bytes": 33595,
+    "used": 17961,
+    "unused": 15634,
+    "unusedPct": 47
+   },
+   {
+    "file": "692ee5e89d208922.css",
+    "bytes": 2061,
+    "used": 816,
+    "unused": 1245,
+    "unusedPct": 60
+   }
+  ]
+ }
+}

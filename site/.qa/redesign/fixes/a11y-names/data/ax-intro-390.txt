@@ -1,0 +1,4 @@
+RootWebArea "Unraveled Road: door to door trips. You pay us ₹0." [focused=true]
+  button "Skip intro"
+    StaticText "SKIP"
+  alert [live=assertive]

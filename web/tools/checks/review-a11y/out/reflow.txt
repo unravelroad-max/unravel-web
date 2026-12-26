@@ -1,0 +1,104 @@
+
+######## 320 reflow
+/?loader=off                                   scrollWidth 320/320 ok
+/trips/                                        scrollWidth 320/320 ok | OVERLAP: span "4 nights · 5 days " x span.cp-geo "On the Arabian Sea" ; span "5 nights · 6 days " x span.cp-geo "In the Himalaya." ; span "3 nights · 4 days " x span.cp-geo "In the Thar Desert"
+/trips/ menu open                              scrollWidth 320/320 ok | OVERLAP: span "4 nights · 5 days " x span.cp-geo "On the Arabian Sea" ; span "5 nights · 6 days " x span.cp-geo "In the Himalaya." ; span "3 nights · 4 days " x span.cp-geo "In the Thar Desert"
+   sheet step 1 + errors + dates: scrollWidth 360/320 SIDEWAYS SCROLL; sheet 589px of 640px viewport, sticky head 81px; beyond: ur-input,ur-input,ur-label,ur-input,ur-error
+/trips/goa-couple-getaway/                     scrollWidth 320/320 ok | OVERLAP: span.cp-name "Goa" x span.cp-kind "Couple Getaway" ; span "4 nights · 5 days" x span.cp-geo "On the Arabian Sea"
+/trips/meghalaya/                              scrollWidth 320/320 ok | beyond viewport: li "Shnongpat / Dawki" -4..242 | CLIPPED: li "Shnongpat / Dawki" cut by div.rd-wl.ur-band--navy
+/how-it-works/                                 scrollWidth 320/320 ok | OVERLAP: span "12:38 AM" x span "Outside reply hour" ; strong "12:38 AM in Jaipur" x span "Outside reply hour" ; span "now" x span "Outside reply hour"
+/about/                                        scrollWidth 320/320 ok | OVERLAP: span "12:38 AM" x span "Outside reply hour" ; strong "12:38 AM in Jaipur" x span "Outside reply hour" ; span "now" x span "Outside reply hour"
+/custom-trip/                                  scrollWidth 320/320 ok
+/custom-trip/ menu open                        scrollWidth 320/320 ok
+/payment-terms/                                scrollWidth 320/320 ok
+/cancellation-policy/                          scrollWidth 320/320 ok
+/privacy/                                      scrollWidth 320/320 ok
+/thank-you/                                    scrollWidth 320/320 ok
+/no-such-page/                                 scrollWidth 320/320 ok
+
+######## 640 (=200% zoom of 1280)
+/?loader=off                                   scrollWidth 640/640 ok | beyond viewport: a.ur-btn.ur-btn--ghost "Get a quote" 514..731 ; a.ur-btn.ur-btn--ghost "Get a quote" 514..695 ; a.ur-btn.ur-btn--ghost "Get a quote" 514..749 | CLIPPED: a.ur-btn.ur-btn--ghost "Get a quote" cut by div.rd-journey
+/trips/                                        scrollWidth 640/640 ok | OVERLAP: span.cp-name "Goa" x span.cp-kind "Couple Getaway" ; a.ur-btn.ur-btn--ghost "Get my quote for G" x a.cp-more "See this trip: Goa" ; span.cp-name "Kashmir" x span.cp-kind "Couple" ; a.ur-btn.ur-btn--ghost "Get my quote for K" x a.cp-more "See this trip: Kas" ; span.cp-name "Jaisalmer" x span.cp-kind "Desert Camp" ; a.ur-btn.ur-btn--ghost "Get my quote for J" x a.cp-more "See this trip: Jai"
+/trips/ menu open                              scrollWidth 640/640 ok | OVERLAP: span.cp-name "Goa" x span.cp-kind "Couple Getaway" ; a.ur-btn.ur-btn--ghost "Get my quote for G" x a.cp-more "See this trip: Goa" ; span.cp-name "Kashmir" x span.cp-kind "Couple" ; a.ur-btn.ur-btn--ghost "Get my quote for K" x a.cp-more "See this trip: Kas" ; span.cp-name "Jaisalmer" x span.cp-kind "Desert Camp" ; a.ur-btn.ur-btn--ghost "Get my quote for J" x a.cp-more "See this trip: Jai"
+   sheet step 1 + errors + dates: scrollWidth 440/440 ok; sheet 450px of 450px viewport, sticky head 81px; beyond: none
+/trips/goa-couple-getaway/                     scrollWidth 640/640 ok | OVERLAP: span.cp-name "Goa" x span.cp-kind "Couple Getaway" ; span.cp-geo "On the Arabian Sea" x a.ur-btn.ur-btn--primary "Get my quote"
+/trips/meghalaya/                              scrollWidth 640/640 ok
+/how-it-works/                                 scrollWidth 640/640 ok
+/about/                                        scrollWidth 640/640 ok
+/custom-trip/                                  scrollWidth 640/640 ok
+/custom-trip/ menu open                        scrollWidth 640/640 ok
+/payment-terms/                                scrollWidth 640/640 ok
+/cancellation-policy/                          scrollWidth 640/640 ok
+/privacy/                                      scrollWidth 640/640 ok
+/thank-you/                                    scrollWidth 640/640 ok
+/no-such-page/                                 scrollWidth 640/640 ok
+
+######## text 200% @390
+/?loader=off                                   scrollWidth 390/390 ok | beyond viewport: a.ur-btn.ur-btn--ghost "Get a quote" 59..494 ; a.ur-btn.ur-btn--ghost "Get a quote" 59..422 ; a.ur-btn.ur-btn--ghost "Get a quote" 59..530 ; a "Meghalaya" 174..408 ; a.ur-btn.ur-btn--ghost "Join the waitlist" 111..436 | CLIPPED: a.ur-btn.ur-btn--ghost "Get a quote" cut by div.rd-journey ; a "Meghalaya" cut by div.rd-journey ; a.ur-btn.ur-btn--ghost "Join the waitlist" cut by div.rd-journey
+/trips/                                        scrollWidth 390/390 ok | beyond viewport: a.ur-btn.ur-btn--ghost "Get my quote" 41..490 ; a.ur-btn.ur-btn--ghost "Get my quote" 41..418 ; a.ur-btn.ur-btn--ghost "Get my quote" 41..526 | OVERLAP: span "4 nights · 5 days " x span.cp-geo "On the Arabian Sea" ; span "5 nights · 6 days " x span.cp-geo "In the Himalaya." ; span "3 nights · 4 days " x span.cp-geo "In the Thar Desert"
+/trips/ menu open                              scrollWidth 390/390 ok | beyond viewport: a.ur-btn.ur-btn--ghost "Get my quote" 41..490 ; a.ur-btn.ur-btn--ghost "Get my quote" 41..418 ; a.ur-btn.ur-btn--ghost "Get my quote" 41..526 | OVERLAP: span "4 nights · 5 days " x span.cp-geo "On the Arabian Sea" ; span "5 nights · 6 days " x span.cp-geo "In the Himalaya." ; span "3 nights · 4 days " x span.cp-geo "In the Thar Desert"
+   sheet step 1 + errors + dates: scrollWidth 616/390 SIDEWAYS SCROLL; sheet 776px of 844px viewport, sticky head 97px; beyond: ur-input,ur-input,ur-label,ur-input,ur-error
+/trips/goa-couple-getaway/                     scrollWidth 450/390 SIDEWAYS SCROLL | beyond viewport: span "South" 336..419 ; span.cp-read__dir "·" 336..435 ; span.cp-fig "°" 336..400 ; span.cp-read__km "about" 336..450 ; span.cp-fig "1,290" 336..416 ; span "Jaipur" 336..423 | OVERLAP: a "‹ Trips" x span.cp-name "Goa" ; span.ur-eyebrow "Couple · Goa" x span.cp-name "Goa" ; span.cp-name "Goa" x span.cp-kind "Couple Getaway" ; span "4 nights · 5 days" x span.cp-geo "On the Arabian Sea"
+/trips/meghalaya/                              scrollWidth 390/390 ok | beyond viewport: li "Shnongpat / Dawki" -172..295 | CLIPPED: li "Shnongpat / Dawki" cut by div.rd-wl.ur-band--navy
+/how-it-works/                                 scrollWidth 547/390 SIDEWAYS SCROLL | OVERLAP: strong "12:39 AM in Jaipur" x span "Outside reply hour" ; span "now" x span "Outside reply hour"
+/about/                                        scrollWidth 406/390 SIDEWAYS SCROLL | OVERLAP: p.ps-label "The founder" x span "Stand-in: no photo"
+/custom-trip/                                  scrollWidth 390/390 ok
+/custom-trip/ menu open                        scrollWidth 390/390 ok
+/payment-terms/                                scrollWidth 390/390 ok
+/cancellation-policy/                          scrollWidth 390/390 ok
+/privacy/                                      scrollWidth 390/390 ok
+/thank-you/                                    scrollWidth 390/390 ok
+/no-such-page/                                 scrollWidth 390/390 ok
+
+######## text 200% @1440
+/?loader=off                                   scrollWidth 1440/1440 ok | beyond viewport: a.ur-btn.ur-btn--ghost "Get a quote" 1132..1567 ; a.ur-btn.ur-btn--ghost "Get a quote" 1132..1496 ; a.ur-btn.ur-btn--ghost "Get a quote" 1132..1604 | CLIPPED: a.ur-btn.ur-btn--ghost "Get a quote" cut by div.rd-journey | OVERLAP: p.ur-eyebrow "Trips" x h2#trips-h "Who’s travelling?"
+/trips/                                        scrollWidth 1440/1440 ok | beyond viewport: a.ur-btn.ur-btn--ghost "Get my quote" 1025..1474 ; a.ur-btn.ur-btn--ghost "Get my quote" 1025..1510 | OVERLAP: span.cp-name "Goa" x span.cp-kind "Couple Getaway" ; span "4 nights · 5 days " x span.cp-geo "On the Arabian Sea" ; span.cp-name "Kashmir" x span.cp-kind "Couple" ; span "5 nights · 6 days " x span.cp-geo "In the Himalaya." ; span.cp-name "Jaisalmer" x span.cp-kind "Desert Camp" ; span "3 nights · 4 days " x span.cp-geo "In the Thar Desert"
+   sheet step 1 + errors + dates: scrollWidth 632/440 SIDEWAYS SCROLL; sheet 900px of 900px viewport, sticky head 97px; beyond: ur-input,ur-input,ur-label,ur-input,ur-error
+/trips/goa-couple-getaway/                     scrollWidth 1440/1440 ok | OVERLAP: a "‹ Trips" x span.cp-name "Goa" ; span.cp-name "Goa" x span.cp-kind "Couple Getaway" ; span "4 nights · 5 days" x span.cp-geo "On the Arabian Sea" ; span.cp-else__n.cp-name--soon "Meghalaya" x span.cp-else__n.cp-else__n--any "Somewhere else"
+/trips/meghalaya/                              scrollWidth 1440/1440 ok | beyond viewport: li "Shnongpat / Dawki" -117..430 | CLIPPED: li "Shnongpat / Dawki" cut by div.rd-wl.ur-band--navy | OVERLAP: span.ur-badge.ur-badge--soon "Coming Feb–Mar 202" x h1 "Meghalaya, slowly."
+/how-it-works/                                 scrollWidth 1440/1440 ok
+/about/                                        scrollWidth 1440/1440 ok
+/custom-trip/                                  scrollWidth 1440/1440 ok
+/payment-terms/                                scrollWidth 1440/1440 ok
+/cancellation-policy/                          scrollWidth 1440/1440 ok
+/privacy/                                      scrollWidth 1440/1440 ok
+/thank-you/                                    scrollWidth 1440/1440 ok
+/no-such-page/                                 scrollWidth 1440/1440 ok
+
+######## text spacing @390
+/?loader=off                                   scrollWidth 390/390 ok
+/trips/                                        scrollWidth 390/390 ok | beyond viewport: a.cp-more "See this trip" 218..424 ; a.cp-more "See this trip" 218..449 | OVERLAP: p.cp-cap "Bearings and strai" x a.ur-btn.ur-btn--primary "Get my quote" ; span "4 nights · 5 days " x span.cp-geo "On the Arabian Sea" ; a.ur-btn.ur-btn--ghost "Get my quote for G" x a.cp-more "See this trip: Goa" ; span "5 nights · 6 days " x span.cp-geo "In the Himalaya." ; a.ur-btn.ur-btn--ghost "Get my quote for K" x a.cp-more "See this trip: Kas" ; a.ur-btn.ur-btn--ghost "Get my quote for J" x a.cp-more "See this trip: Jai"
+/trips/ menu open                              scrollWidth 390/390 ok | beyond viewport: a.cp-more "See this trip" 218..424 ; a.cp-more "See this trip" 218..449 | OVERLAP: span "4 nights · 5 days " x span.cp-geo "On the Arabian Sea" ; a.ur-btn.ur-btn--ghost "Get my quote for G" x a.cp-more "See this trip: Goa" ; span "5 nights · 6 days " x span.cp-geo "In the Himalaya." ; a.ur-btn.ur-btn--ghost "Get my quote for K" x a.cp-more "See this trip: Kas" ; a.ur-btn.ur-btn--ghost "Get my quote for J" x a.cp-more "See this trip: Jai"
+   sheet step 1 + errors + dates: scrollWidth 410/390 SIDEWAYS SCROLL; sheet 776px of 844px viewport, sticky head 81px; beyond: ur-input,ur-input,ur-label,ur-input,ur-error
+/trips/goa-couple-getaway/                     scrollWidth 390/390 ok | OVERLAP: span "4 nights · 5 days" x span.cp-geo "On the Arabian Sea" ; span.ur-badge "Price on request" x a.ur-btn.ur-btn--primary "Get my quote"
+/trips/meghalaya/                              scrollWidth 390/390 ok | beyond viewport: li "Shnongpat / Dawki" -4..295 | CLIPPED: li "Shnongpat / Dawki" cut by div.rd-wl.ur-band--navy
+/how-it-works/                                 scrollWidth 404/390 SIDEWAYS SCROLL | OVERLAP: span "12:39 AM" x span "Outside reply hour" ; strong "12:39 AM in Jaipur" x span "Outside reply hour" ; span "now" x span "Outside reply hour"
+/about/                                        scrollWidth 390/390 ok | OVERLAP: span "12:39 AM" x span "Outside reply hour" ; strong "12:39 AM in Jaipur" x span "Outside reply hour" ; span "now" x span "Outside reply hour"
+/custom-trip/                                  scrollWidth 390/390 ok
+/custom-trip/ menu open                        scrollWidth 390/390 ok
+/payment-terms/                                scrollWidth 390/390 ok
+/cancellation-policy/                          scrollWidth 390/390 ok
+/privacy/                                      scrollWidth 390/390 ok
+/thank-you/                                    scrollWidth 390/390 ok
+/no-such-page/                                 scrollWidth 390/390 ok
+
+######## text spacing @1440
+/?loader=off                                   scrollWidth 1440/1440 ok | beyond viewport: a.ur-btn.ur-btn--ghost "Get a quote" 1190..1474 ; a.ur-btn.ur-btn--ghost "Get a quote" 1190..1498 | CLIPPED: a.ur-btn.ur-btn--ghost "Get a quote" cut by div.rd-journey
+/trips/                                        scrollWidth 1440/1440 ok | OVERLAP: a.ur-btn.ur-btn--ghost "Get my quote for G" x a.cp-more "See this trip: Goa" ; a.ur-btn.ur-btn--ghost "Get my quote for K" x a.cp-more "See this trip: Kas" ; a.ur-btn.ur-btn--ghost "Get my quote for J" x a.cp-more "See this trip: Jai"
+   sheet step 1 + errors + dates: scrollWidth 440/440 ok; sheet 900px of 900px viewport, sticky head 81px; beyond: none
+/trips/goa-couple-getaway/                     scrollWidth 1440/1440 ok
+/trips/meghalaya/                              scrollWidth 1440/1440 ok
+/how-it-works/                                 scrollWidth 1440/1440 ok | OVERLAP: span "12:39 AM" x span "Outside reply hour" ; strong "12:39 AM in Jaipur" x span "Outside reply hour" ; span "now" x span "Outside reply hour"
+/about/                                        scrollWidth 1440/1440 ok | OVERLAP: span "12:39 AM" x span "Outside reply hour" ; strong "12:39 AM in Jaipur" x span "Outside reply hour" ; span "now" x span "Outside reply hour"
+/custom-trip/                                  scrollWidth 1440/1440 ok
+/payment-terms/                                scrollWidth 1440/1440 ok
+/cancellation-policy/                          scrollWidth 1440/1440 ok
+/privacy/                                      scrollWidth 1440/1440 ok
+/thank-you/                                    scrollWidth 1440/1440 ok
+/no-such-page/                                 scrollWidth 1440/1440 ok
+
+######## 320 x 256 (1280 x 1024 at 400%)
+/trips/ scrolled: ur-header static vis=visible -900..-795 | cp-strip sticky vis=visible 215..280 | ur-bar fixed vis=visible 191..256 of 256
+   sheet: 236px tall, sticky head 81px, leaves 155px to read the form (content 1037px)
+/how-it-works/ scrolled: ur-header static vis=visible -900..-795 | ur-bar fixed vis=hidden 263..328 of 256
+   sheet: 236px tall, sticky head 81px, leaves 155px to read the form (content 1037px)

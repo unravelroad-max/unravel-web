@@ -1,0 +1,148 @@
+valley 390 popup-1-who: 22 items
+valley 390 popup-2-city: 15 items
+valley 390 popup-3-budget: 21 items
+valley 390 solo-20000: 169 items
+valley 390 solo-5000-empty: 126 items
+valley 390 corporate: 190 items
+valley 390 show-all: 459 items
+valley 390 callback-empty: 22 items
+valley 390 callback-invalid: 26 items
+valley 390 callback-sending: 24 items
+valley 390 callback-not-sent: 28 items
+valley 390 callback-from-trip: 22 items
+valley 390 popup-1-selected: 22 items
+valley 390 callback-sent-MOCKED: 13 items
+valley 1440 popup-1-who: 22 items
+valley 1440 popup-2-city: 15 items
+valley 1440 popup-3-budget: 21 items
+valley 1440 home: 460 items
+valley 1440 solo-20000: 170 items
+valley 1440 solo-5000-empty: 127 items
+valley 1440 corporate: 191 items
+valley 1440 callback-empty: 22 items
+valley 1440 callback-invalid: 26 items
+valley 1440 callback-sending: 24 items
+valley 1440 callback-not-sent: 28 items
+valley 1440 callback-from-trip: 22 items
+valley 1440 popup-1-selected: 22 items
+valley 1440 callback-sent-MOCKED: 13 items
+mist 390 popup-1-who: 22 items
+mist 390 popup-2-city: 15 items
+mist 390 popup-3-budget: 21 items
+mist 390 solo-20000: 169 items
+mist 390 solo-5000-empty: 126 items
+mist 390 corporate: 190 items
+mist 390 show-all: 459 items
+mist 390 callback-empty: 22 items
+mist 390 callback-invalid: 26 items
+mist 390 callback-sending: 24 items
+mist 390 callback-not-sent: 28 items
+mist 390 callback-from-trip: 22 items
+mist 390 popup-1-selected: 22 items
+mist 390 callback-sent-MOCKED: 13 items
+mist 1440 popup-1-who: 22 items
+mist 1440 popup-2-city: 15 items
+mist 1440 popup-3-budget: 21 items
+mist 1440 home: 460 items
+mist 1440 solo-20000: 170 items
+mist 1440 solo-5000-empty: 127 items
+mist 1440 corporate: 191 items
+mist 1440 callback-empty: 22 items
+mist 1440 callback-invalid: 26 items
+mist 1440 callback-sending: 24 items
+mist 1440 callback-not-sent: 28 items
+mist 1440 callback-from-trip: 22 items
+mist 1440 popup-1-selected: 22 items
+mist 1440 callback-sent-MOCKED: 13 items
+dusk 390 popup-1-who: 22 items
+dusk 390 popup-2-city: 15 items
+dusk 390 popup-3-budget: 21 items
+dusk 390 solo-20000: 169 items
+dusk 390 solo-5000-empty: 126 items
+dusk 390 corporate: 190 items
+dusk 390 show-all: 459 items
+dusk 390 callback-empty: 22 items
+dusk 390 callback-invalid: 26 items
+dusk 390 callback-sending: 24 items
+dusk 390 callback-not-sent: 28 items
+dusk 390 callback-from-trip: 22 items
+dusk 390 popup-1-selected: 22 items
+dusk 390 callback-sent-MOCKED: 13 items
+dusk 1440 popup-1-who: 22 items
+dusk 1440 popup-2-city: 15 items
+dusk 1440 popup-3-budget: 21 items
+dusk 1440 home: 460 items
+dusk 1440 solo-20000: 170 items
+dusk 1440 solo-5000-empty: 127 items
+dusk 1440 corporate: 191 items
+dusk 1440 callback-empty: 22 items
+dusk 1440 callback-invalid: 26 items
+dusk 1440 callback-sending: 24 items
+dusk 1440 callback-not-sent: 28 items
+dusk 1440 callback-from-trip: 22 items
+dusk 1440 popup-1-selected: 22 items
+dusk 1440 callback-sent-MOCKED: 13 items
+
+BELOW THE MINIMUM
+valley text   2.33  need 3  x1  dialog | Sending… | #091938 on #f7a972 px:2.33 20px/700 op 0.55 | callback-sending 390
+valley icon   2.33  need 3  x1  dialog | icon in "Sending…" | #091938 on #f7a972 px:2.33 px/ op 0.55 | callback-sending 390
+mist   text   2.33  need 3  x2  dialog | Sending… | #091938 on #f8aa73 px:2.33 20px/700 op 0.55 | callback-sending 390
+mist   icon   2.33  need 3  x2  dialog | icon in "Sending…" | #091938 on #f8aa73 px:2.33 px/ op 0.55 | callback-sending 390
+valley text   2.34  need 3  x1  dialog | Sending… | #091938 on #f8a972 px:2.34 20px/700 op 0.55 | callback-sending 1440
+valley icon   2.34  need 3  x1  dialog | icon in "Sending…" | #091938 on #f8a972 px:2.34 px/ op 0.55 | callback-sending 1440
+dusk   text   2.6   need 3  x2  dialog | Sending… | #0c1d40 on #e6975b px:2.6 20px/700 op 0.55 | callback-sending 390
+dusk   icon   2.6   need 3  x2  dialog | icon in "Sending…" | #0c1d40 on #e6975b px:2.6 px/ op 0.55 | callback-sending 390
+
+LOWEST PASSING (ten per theme)
+valley border 3.21  need 3  x34  hero | button "Call me back" | #5776a0 out #c0d9f3 in #c0d9f3
+valley text   4.91  need 4.5  x24  top bar | All | #bed4eb on #345684
+valley text   4.91  need 4.5  x124  hero | Placeholder WhatsApp number. The real one is | #3f597f on #c0d9f3
+valley text   5.15  need 4.5  x2  dialog | Just me | #485b7d on #ecdec2
+valley border 3.66  need 3  x60  dialog | button "Solo Just me" | #8c7755 out #f6ecd5 in #f6ecd5
+valley border 3.66  need 3  x8  dialog | span "+91" | #8c7755 out #f6ecd5 in #ecdec2
+valley border 3.66  need 3  x7  dialog | input ":r0:-phone" | #8c7755 out #ecdec2 in #f6ecd5
+valley text   5.83  need 4.5  x274  dialog | Step | #485b7d on #f6ecd5
+valley border 4.02  need 3  x8  top bar | button "Call me back" | #8aa8ca out #214375 in #214375
+valley border 4.08  need 3  x36  trip card | button "Call me back about Rishikesh b" | #5776a0 out #e7f1fc in #e7f1fc
+mist   text   4.87  need 4.5  x24  top bar | All | #c4d7eb on #3b5981
+mist   text   5.02  need 4.5  x2  dialog | Just me | #4d5e7d on #eee0c6
+mist   border 3.5   need 3  x34  hero | button "Call me back" | #637c9e out #dceaf8 in #dceaf8
+mist   text   5.32  need 4.5  x124  hero | Placeholder WhatsApp number. The real one is | #485f80 on #dceaf8
+mist   border 3.67  need 3  x60  dialog | button "Solo Just me" | #8c785a out #f7eed8 in #f7eed8
+mist   border 3.67  need 3  x8  dialog | span "+91" | #8c785a out #f7eed8 in #eee0c6
+mist   border 3.67  need 3  x7  dialog | input ":r0:-phone" | #8c785a out #eee0c6 in #f7eed8
+mist   text   5.66  need 4.5  x274  dialog | Step | #4d5e7d on #f7eed8
+mist   border 3.88  need 3  x8  top bar | button "Call me back" | #8fabca out #294875 in #294875
+mist   border 3.96  need 3  x36  trip card | button "Call me back about Rishikesh b" | #637c9e out #f1f7fc in #f1f7fc
+dusk   text   4.65  need 4.5  x124  hero | Placeholder WhatsApp number. The real one is | #d4e5f7 on #46658e
+dusk   text   4.65  need 4.5  x2  dialog | Just me | #2e3f60 on #beaa85
+dusk   border 3.22  need 3  x34  hero | button "Call me back" | #a6c1dd out #46658e in #46658e
+dusk   text   5.09  need 4.5  x24  top bar | All | #c0d3e8 on #38537c
+dusk   text   5.34  need 4.5  x274  dialog | Step | #2e3f60 on #c8b795
+dusk   text   5.36  need 4.5  x288  trip card | Solo | #d4e5f7 on #3e5b87
+dusk   text   5.41  need 4.5  x130  hero | Travel, stay, food and activities from your  | #faf3e3 on #46658e
+dusk   text   5.5   need 4.5  x6  dialog | Enter your name, in letters only. | #7f002c on #c8b795
+dusk   border 3.7   need 3  x36  trip card | button "Call me back about Rishikesh b" | #a6c1dd out #3e5b87 in #3e5b87
+dusk   border 3.81  need 3  x60  dialog | button "Solo Just me" | #675131 out #c8b795 in #c8b795
+
+SLIDER AND SWITCH (unique)
+valley slider {"frac":1,"filledVsPanel":9.35,"emptyVsPanel":null,"filledVsEmpty":null,"thumbVsPanel":2.38,"thumbRing":"#203a6d","thumbRingVsPanel":9.47,"thumbRingVsThumb":3.98} | e.g. popup-3-budget 390
+valley slider {"frac":0.16,"filledVsPanel":9.35,"emptyVsPanel":1.44,"filledVsEmpty":6.49,"thumbVsPanel":2.38,"thumbRing":"#203b6e","thumbRingVsPanel":9.35,"thumbRingVsThumb":3.92} | e.g. solo-20000 390
+valley switch {"pillVsTrack":6.36,"trackVsBar":1.32} | e.g. solo-20000 390
+valley slider {"frac":0,"filledVsPanel":null,"emptyVsPanel":1.44,"filledVsEmpty":null,"thumbVsPanel":2.38,"thumbRing":"#203b6e","thumbRingVsPanel":9.35,"thumbRingVsThumb":3.92} | e.g. solo-5000-empty 390
+valley slider {"frac":1,"filledVsPanel":9.35,"emptyVsPanel":null,"filledVsEmpty":null,"thumbVsPanel":2.38,"thumbRing":"#203b6d","thumbRingVsPanel":9.37,"thumbRingVsThumb":3.93} | e.g. popup-3-budget 1440
+valley slider {"frac":1,"filledVsPanel":9.35,"emptyVsPanel":null,"filledVsEmpty":null,"thumbVsPanel":2.38,"thumbRing":"#203b6e","thumbRingVsPanel":9.35,"thumbRingVsThumb":3.92} | e.g. home 1440
+valley slider {"frac":0.16,"filledVsPanel":9.35,"emptyVsPanel":1.44,"filledVsEmpty":6.49,"thumbVsPanel":2.38,"thumbRing":"#203b6d","thumbRingVsPanel":9.37,"thumbRingVsThumb":3.93} | e.g. solo-20000 1440
+mist slider {"frac":1,"filledVsPanel":9.14,"emptyVsPanel":null,"filledVsEmpty":null,"thumbVsPanel":2.42,"thumbRing":"#253d6b","thumbRingVsPanel":9.28,"thumbRingVsThumb":3.83} | e.g. popup-3-budget 390
+mist slider {"frac":0.16,"filledVsPanel":9.14,"emptyVsPanel":1.41,"filledVsEmpty":6.48,"thumbVsPanel":2.42,"thumbRing":"#263e6c","thumbRingVsPanel":9.14,"thumbRingVsThumb":3.77} | e.g. solo-20000 390
+mist switch {"pillVsTrack":6.2,"trackVsBar":1.29} | e.g. solo-20000 390
+mist slider {"frac":0,"filledVsPanel":null,"emptyVsPanel":1.41,"filledVsEmpty":null,"thumbVsPanel":2.42,"thumbRing":"#263e6c","thumbRingVsPanel":9.14,"thumbRingVsThumb":3.77} | e.g. solo-5000-empty 390
+mist slider {"frac":1,"filledVsPanel":9.14,"emptyVsPanel":null,"filledVsEmpty":null,"thumbVsPanel":2.42,"thumbRing":"#263e6c","thumbRingVsPanel":9.14,"thumbRingVsThumb":3.77} | e.g. home 1440
+mist slider {"frac":0.16,"filledVsPanel":9.14,"emptyVsPanel":1.41,"filledVsEmpty":6.48,"thumbVsPanel":2.42,"thumbRing":"#253d6b","thumbRingVsPanel":9.28,"thumbRingVsThumb":3.83} | e.g. solo-20000 1440
+dusk slider {"frac":1,"filledVsPanel":7.67,"emptyVsPanel":null,"filledVsEmpty":null,"thumbVsPanel":1.29,"thumbRing":"#11244a","thumbRingVsPanel":7.75,"thumbRingVsThumb":6.02} | e.g. popup-3-budget 390
+dusk slider {"frac":0.16,"filledVsPanel":7.67,"emptyVsPanel":1.49,"filledVsEmpty":5.15,"thumbVsPanel":1.29,"thumbRing":"#11254b","thumbRingVsPanel":7.67,"thumbRingVsThumb":5.95} | e.g. solo-20000 390
+dusk switch {"pillVsTrack":3.95,"trackVsBar":1.41} | e.g. solo-20000 390
+dusk slider {"frac":0,"filledVsPanel":null,"emptyVsPanel":1.49,"filledVsEmpty":null,"thumbVsPanel":1.29,"thumbRing":"#11254b","thumbRingVsPanel":7.67,"thumbRingVsThumb":5.95} | e.g. solo-5000-empty 390
+dusk slider {"frac":1,"filledVsPanel":7.67,"emptyVsPanel":null,"filledVsEmpty":null,"thumbVsPanel":1.29,"thumbRing":"#10244b","thumbRingVsPanel":7.75,"thumbRingVsThumb":6.01} | e.g. popup-3-budget 1440
+dusk slider {"frac":1,"filledVsPanel":7.67,"emptyVsPanel":null,"filledVsEmpty":null,"thumbVsPanel":1.29,"thumbRing":"#11254b","thumbRingVsPanel":7.67,"thumbRingVsThumb":5.95} | e.g. home 1440
+dusk slider {"frac":0.16,"filledVsPanel":7.67,"emptyVsPanel":1.49,"filledVsEmpty":5.15,"thumbVsPanel":1.29,"thumbRing":"#10244b","thumbRingVsPanel":7.75,"thumbRingVsThumb":6.01} | e.g. solo-20000 1440

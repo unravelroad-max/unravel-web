@@ -1,0 +1,110 @@
+{
+ "cpu": 1,
+ "frames": 289,
+ "seconds": 4.81,
+ "note": "CDP CPU throttling slows the renderer main thread only; raster and GPU threads run at this machine's full speed",
+ "perFrameMs": {
+  "ThreadPoolForegroundWorker | RasterTask": {
+   "total": 2074,
+   "perFrame": 7.18,
+   "max": 5.6,
+   "n": 1599
+  },
+  "CrRendererMain | RunTask": {
+   "total": 912,
+   "perFrame": 3.15,
+   "max": 17.1,
+   "n": 1940
+  },
+  "CrRendererMain | UpdateLayoutTree": {
+   "total": 228,
+   "perFrame": 0.79,
+   "max": 6,
+   "n": 289
+  },
+  "CrRendererMain | FireAnimationFrame": {
+   "total": 199,
+   "perFrame": 0.69,
+   "max": 3,
+   "n": 579
+  },
+  "CrRendererMain | FunctionCall": {
+   "total": 198,
+   "perFrame": 0.68,
+   "max": 7.1,
+   "n": 607
+  },
+  "VizCompositorThread | RunTask": {
+   "total": 175,
+   "perFrame": 0.6,
+   "max": 3.2,
+   "n": 1224
+  },
+  "CrRendererMain | Layout": {
+   "total": 166,
+   "perFrame": 0.58,
+   "max": 8.6,
+   "n": 289
+  },
+  "CrRendererMain | Paint": {
+   "total": 110,
+   "perFrame": 0.38,
+   "max": 1.6,
+   "n": 579
+  },
+  "Compositor | RunTask": {
+   "total": 99,
+   "perFrame": 0.34,
+   "max": 0.5,
+   "n": 3073
+  },
+  "CrRendererMain | Layerize": {
+   "total": 61,
+   "perFrame": 0.21,
+   "max": 0.5,
+   "n": 289
+  },
+  "CrBrowserMain | RunTask": {
+   "total": 55,
+   "perFrame": 0.19,
+   "max": 1.2,
+   "n": 1043
+  },
+  "CrRendererMain | PrePaint": {
+   "total": 49,
+   "perFrame": 0.17,
+   "max": 0.4,
+   "n": 289
+  },
+  "CrRendererMain | ParseHTML": {
+   "total": 33,
+   "perFrame": 0.12,
+   "max": 0.6,
+   "n": 834
+  },
+  "CrRendererMain | Commit": {
+   "total": 30,
+   "perFrame": 0.1,
+   "max": 0.9,
+   "n": 289
+  },
+  "CrRendererMain | UpdateLayer": {
+   "total": 13,
+   "perFrame": 0.05,
+   "max": 0.1,
+   "n": 918
+  },
+  "D-Bus thread | RunTask": {
+   "total": 13,
+   "perFrame": 0.04,
+   "max": 0.3,
+   "n": 743
+  },
+  "CrRendererMain | MajorGC": {
+   "total": 9,
+   "perFrame": 0.03,
+   "max": 4.7,
+   "n": 2
+  }
+ }
+}

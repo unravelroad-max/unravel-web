@@ -1,0 +1,22 @@
+# Stay photos, written by the panel in /ops/ as freshly encoded JPEGs with random names.
+# Nothing in this folder may ever run as code, and nothing but a .jpg is served from it.
+# Three ways of saying it, like the deny files of the private folders (Apache 2.4, older syntax, LiteSpeed).
+Options -ExecCGI -Indexes
+<IfModule mod_php.c>
+php_flag engine off
+</IfModule>
+<IfModule mod_authz_core.c>
+<FilesMatch "(?<!\.jpg)$">
+Require all denied
+</FilesMatch>
+</IfModule>
+<IfModule !mod_authz_core.c>
+<FilesMatch "(?<!\.jpg)$">
+Order allow,deny
+Deny from all
+</FilesMatch>
+</IfModule>
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule !\.jpg$ - [F]
+</IfModule>

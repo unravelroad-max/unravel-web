@@ -1,0 +1,94 @@
+1440 Chrome font size 32px         home               outside:3 clipped:0 spills:0 collisions:0 fonts {"rootPx":"32px","leadLineBoxPx":43,"switchLabelBoxPx":41,"bodyComputed":"36.32px"}
+      outside: span "Personalise" text spans x 1322..1467 of 1440
+      outside: button "Call me back" text spans x 1540..1700 of 1440
+      outside: button "Personalise" box spans x 1262..1491 of 1440
+1440 Chrome font size 32px         solo-5000-empty    outside:3 clipped:0 spills:0 collisions:0 fonts {"rootPx":"32px","leadLineBoxPx":43,"switchLabelBoxPx":41,"bodyComputed":"36.32px"}
+      outside: span "Personalise" text spans x 1322..1467 of 1440
+      outside: button "Call me back" text spans x 1540..1700 of 1440
+      outside: button "Personalise" box spans x 1262..1491 of 1440
+1440 Chrome font size 32px         popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"32px","leadLineBoxPx":43,"switchLabelBoxPx":41,"bodyComputed":"36.32px"}
+1440 Chrome font size 32px         popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"32px","leadLineBoxPx":43,"switchLabelBoxPx":41,"bodyComputed":"36.32px"}
+1440 Chrome font size 32px         callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"32px","leadLineBoxPx":43,"switchLabelBoxPx":41,"bodyComputed":"36.32px"}
+1440 Chrome font size 24px (Very large) home               outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"24px","leadLineBoxPx":34,"switchLabelBoxPx":31,"bodyComputed":"28.32px"}
+1440 Chrome font size 24px (Very large) solo-5000-empty    outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"24px","leadLineBoxPx":34,"switchLabelBoxPx":31,"bodyComputed":"28.32px"}
+1440 Chrome font size 24px (Very large) popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"24px","leadLineBoxPx":34,"switchLabelBoxPx":31,"bodyComputed":"28.32px"}
+1440 Chrome font size 24px (Very large) popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"24px","leadLineBoxPx":34,"switchLabelBoxPx":31,"bodyComputed":"28.32px"}
+1440 Chrome font size 24px (Very large) callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"24px","leadLineBoxPx":34,"switchLabelBoxPx":31,"bodyComputed":"28.32px"}
+390 Chrome font size 32px          home               outside:6 clipped:0 spills:1 collisions:0 fonts {"rootPx":"32px","leadLineBoxPx":41,"switchLabelBoxPx":41,"bodyComputed":"34px"}
+      outside: button "Call me back" text spans x 425..586 of 390
+      outside: span "Couple" text spans x 356..437 of 390
+      outside: span "Corporate" text spans x 479..599 of 390
+      outside: p "₹1,00,000" text spans x 64..430 of 390
+      outside: label "Couple" box spans x 325..468 of 390
+      outside: label "Corporate" box spans x 468..611 of 390
+      spills: a "12 trips fit See them" label spills 5px outside its 262x106 box
+390 Chrome font size 32px          solo-5000-empty    outside:5 clipped:0 spills:1 collisions:0 fonts {"rootPx":"32px","leadLineBoxPx":41,"switchLabelBoxPx":41,"bodyComputed":"34px"}
+      outside: button "Call me back" text spans x 425..586 of 390
+      outside: span "Couple" text spans x 356..437 of 390
+      outside: span "Corporate" text spans x 479..599 of 390
+      outside: label "Couple" box spans x 325..468 of 390
+      outside: label "Corporate" box spans x 468..611 of 390
+      spills: button "Raise budget to ₹9,000" label spills 48px outside its 246x56 box
+390 Chrome font size 32px          popup-1-who        outside:7 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:83 fonts {"rootPx":"32px","leadLineBoxPx":41,"switchLabelBoxPx":41,"bodyComputed":"34px"}
+      outside: span "Just me" text spans x 303..401 of 390
+      outside: span "Two of us" text spans x 286..401 of 390
+      outside: span "An office offsite" text spans x 321..392 of 390
+      outside: button "" box spans x 353..441 of 390
+      outside: button "Solo Just me" box spans x 72..434 of 390
+      outside: button "Couple Two of us" box spans x 72..434 of 390
+      outside: button "Corporate team An office offsite" box spans x 72..434 of 390
+390 Chrome font size 32px          popup-3-budget     outside:3 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:123 fonts {"rootPx":"32px","leadLineBoxPx":41,"switchLabelBoxPx":41,"bodyComputed":"34px"}
+      outside: p "₹1,00,000" text spans x 72..438 of 390
+      outside: button "Show my trips" text spans x 260..449 of 390
+      outside: button "" box spans x 353..441 of 390
+390 Chrome font size 32px          callback-not-sent  outside:0 clipped:0 spills:2 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"32px","leadLineBoxPx":41,"switchLabelBoxPx":41,"bodyComputed":"34px"}
+      spills: label "Afternoon" label spills 2px outside its 115x88 box
+      spills: a "Plan on WhatsApp" label spills 49px outside its 178x96 box
+360 text-spacing                   home               outside:3 clipped:0 spills:0 collisions:0
+      outside: button "Call me back" text spans x 253..362 of 360
+      outside: span "Corporate" text spans x 291..369 of 360
+      outside: label "Corporate" box spans x 286..375 of 360
+360 text-spacing                   solo-5000-empty    outside:3 clipped:0 spills:0 collisions:0
+      outside: button "Call me back" text spans x 253..362 of 360
+      outside: span "Corporate" text spans x 291..369 of 360
+      outside: label "Corporate" box spans x 286..375 of 360
+360 text-spacing                   popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0
+360 text-spacing                   popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0
+360 text-spacing                   callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0
+375 text-spacing                   home               outside:1 clipped:0 spills:0 collisions:0
+      outside: button "Call me back" box spans x 236..379 of 375
+375 text-spacing                   solo-5000-empty    outside:1 clipped:0 spills:0 collisions:0
+      outside: button "Call me back" box spans x 236..379 of 375
+375 text-spacing                   popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0
+375 text-spacing                   popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0
+375 text-spacing                   callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0
+360 Android text scale 1 (emulated) home               outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 1 (emulated) solo-5000-empty    outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 1 (emulated) popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 1 (emulated) popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 1 (emulated) callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+390 Android text scale 1 (emulated) home               outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 1 (emulated) solo-5000-empty    outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 1 (emulated) popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 1 (emulated) popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 1 (emulated) callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+360 Android text scale 1.3 (emulated) home               outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 1.3 (emulated) solo-5000-empty    outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 1.3 (emulated) popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 1.3 (emulated) popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 1.3 (emulated) callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+390 Android text scale 1.3 (emulated) home               outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 1.3 (emulated) solo-5000-empty    outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 1.3 (emulated) popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 1.3 (emulated) popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 1.3 (emulated) callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+360 Android text scale 2 (emulated) home               outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 2 (emulated) solo-5000-empty    outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 2 (emulated) popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 2 (emulated) popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+360 Android text scale 2 (emulated) callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.08px"}
+390 Android text scale 2 (emulated) home               outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 2 (emulated) solo-5000-empty    outside:0 clipped:0 spills:0 collisions:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 2 (emulated) popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 2 (emulated) popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}
+390 Android text scale 2 (emulated) callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 fonts {"rootPx":"16px","leadLineBoxPx":20,"switchLabelBoxPx":20,"bodyComputed":"17.17px"}

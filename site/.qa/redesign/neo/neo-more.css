@@ -1,0 +1,57 @@
+/* Neo-brutalist layer, strength "more" (docs/REDESIGN.md section 15.4). One step stronger than "a little".
+   Proof stylesheet: inject it AFTER neo-little.css; it only states what differs. */
+
+/* ---------- 1. tokens ---------- */
+:root {
+  --radius-control: 0px;      /* "a little": 4px */
+  --radius-card: 0px;         /* "a little": 6px */
+  --border-control: 3px;      /* "a little": 2px */
+  --ring-width: 3px;
+  --ring-offset: 4px;
+  --shadow-card: 6px 6px 0 var(--hard);     /* "a little": 4px */
+  --shadow-float: 8px 8px 0 var(--hard);    /* "a little": 6px */
+  --shadow-control: 4px 4px 0 var(--hard);  /* "a little": 3px */
+  --press: 4px;
+}
+/* The dashes take the ink colour, at full strength, in every context. */
+.on-ground, .on-ground-alt { --lane: var(--ground-ink); }
+.on-surface, .panel, .ur-dialog { --lane: var(--surface-ink); --lane-alpha: 1; }
+:root { --lane: var(--ground-ink); }
+
+/* ---------- 2. component rules ---------- */
+
+/* globals.css: h1 and h2 in capitals at weight 800. Capitals that wrap need line-height 1 or more (Hallmark 55a). */
+.h-display, .h-section { font-weight: 800; text-transform: uppercase; letter-spacing: 0; line-height: 1.02; }
+.h-display > span:first-child { line-height: 1.1; }
+/* Capitals run wider, so the display size comes down to keep "YOU PAY US ₹0." on one line at 360 and at 1440. */
+@media (max-width: 1023px) { :root { --text-display: clamp(2.75rem, 13vw, 4.5rem); } }
+@media (min-width: 1024px) { :root { --text-display: clamp(3.75rem, 5.2vw + 0.5rem, 5.5rem); } }
+
+/* Button.tsx: the quiet button is a block too. */
+a.rounded-control.font-display.border-control, button.rounded-control.font-display.tracking-button.border-control {
+  box-shadow: var(--shadow-control);
+  transition-property: color, background-color, transform, box-shadow;
+}
+a.rounded-control.font-display.border-control:active, button.rounded-control.font-display.tracking-button.border-control:active { transform: translate(var(--press), var(--press)); box-shadow: none; }
+a.rounded-control.font-display.border-control:focus-visible, button.rounded-control.font-display.tracking-button.border-control:focus-visible { box-shadow: none; }
+
+/* TripCard.tsx: 12px between the two blocks, so one shadow never touches the next block. */
+#trips article > .flex.flex-wrap { gap: 12px; }
+
+/* OnboardingDialog.tsx */
+.ur-dialog button[aria-pressed]:active, .ur-dialog button[aria-pressed="true"] { transform: translate(4px, 4px); }
+
+/* Hero.tsx and EarnStrip.tsx: two stickers, the headline tag and the tag that opens the bill. */
+#hero-title .tag-zero { transform: rotate(-4deg); margin-inline: 0.08em 0.14em; }
+.tag-zero { border-radius: 0; }
+#how-we-earn .tag-zero { transform: rotate(-3deg); box-shadow: var(--shadow-control); }
+
+/* TopBar.tsx: square switch. */
+[role="radiogroup"] { border-radius: 0; }
+
+/* FloatingWhatsApp.tsx: a square block. */
+a.fixed.rounded-full.bg-accent, a.fixed.rounded-full.bg-accent > span { border-radius: 0; }
+a.fixed.rounded-full.bg-accent:active { transform: translate(4px, 4px); }
+
+/* HeroBudget.module.css */
+input[type="range"]::-webkit-slider-thumb { box-shadow: 3px 3px 0 var(--surface-ink); }

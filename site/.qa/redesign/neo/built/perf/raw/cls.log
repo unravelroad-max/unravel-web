@@ -1,0 +1,54 @@
+
+first visit 390x844: load, intro, pop-up opens: CLS 0 (counting shifts within 500 ms of input: 0), 0 shifts, 0 without recent input 
+
+first visit 390x844: answering the pop-up and "Show my trips": CLS 0 (counting shifts within 500 ms of input: 0.0621), 3 shifts, 0 without recent input 
+   0.05404 at 8749 ms (after input): dialog.ur-dialog "Door to door trips. You pay us ₹0.Step 3" [16,234,364,382] -> [16,190,364,470]
+   0.01573 at 10267 ms (after input): div.panel.mt-6.p-4 "Leaving fromDelhiChandigarhMumbaiBengalu" [16,375,362,341] -> [16,401,362,341] | div.mt-6.lg:col-start-1.lg:row-start-2 "Plan on WhatsApp Call me backWhatsApp nu" [16,736,361,108] -> [16,762,361,82]
+   0.00808 at 7973 ms (after input): dialog.ur-dialog "Door to door trips. You pay us ₹0.Step 2" [16,219,364,411] -> [16,234,364,382]
+
+first visit 360x740: load, intro, pop-up opens: CLS 0 (counting shifts within 500 ms of input: 0), 0 shifts, 0 without recent input 
+
+first visit 360x740: answering the pop-up and "Show my trips": CLS 0 (counting shifts within 500 ms of input: 0.0818), 3 shifts, 0 without recent input 
+   0.06988 at 8715 ms (after input): dialog.ur-dialog "Door to door trips. You pay us ₹0.Step 3" [16,182,334,382] -> [16,138,334,470]
+   0.01195 at 7936 ms (after input): dialog.ur-dialog "Door to door trips. You pay us ₹0.Step 2" [16,165,334,415] -> [16,182,334,382]
+   0.00043 at 10234 ms (after input): label.label.block "Budget per head, door to door" [34,526,292,17] -> [34,526,292,17] | span "1 trip fits" [34,690,80,19] -> [34,690,67,19]
+
+returning visitor (corporate, Mumbai, ₹20,000), 4x CPU, fast network: CLS 0 (counting shifts within 500 ms of input: 0.0157), 1 shifts, 0 without recent input 
+   0.01573 at 492 ms (after input): div.panel.mt-6.p-4 "Leaving fromDelhiChandigarhMumbaiBengalu" [16,375,362,341] -> [16,401,362,341] | div.mt-6.lg:col-start-1.lg:row-start-2 "Plan on WhatsApp Call me backWhatsApp nu" [16,736,361,108] -> [16,762,361,82]
+   first paint showed: {"t":308,"hero":"Travel, stay, food and activities from your door a","count":"12 trips fit your budget. All travellers, from Delhi.","heroH":812,"budget":"100000","city":"delhi"} 
+   then became: {"hero":"Team offsites from the office door and back: trave","count":"1 trip fits your budget. Corporate, from Mumbai.","heroH":838,"budget":"20000","city":"mumbai"} at ~532 ms
+
+returning visitor (corporate, Mumbai, ₹20,000), 4x CPU, slow 4G: CLS 0.0157 (counting shifts within 500 ms of input: 0.1406), 3 shifts, 1 without recent input 
+   0.12456 at 1573 ms (after input): div.panel.mt-6.p-4 "Leaving fromDelhiChandigarhMumbaiBengalu" [16,457,362,341] -> [16,401,362,341] | p.mt-3.max-w-[36ch].text-pretty "Travel, stay, food and activities from y" [16,330,353,103] -> [16,274,353,103] | span.block "You pay us ₹0." [16,248,358,68] -> [16,191,358,68]
+   0.01607 at 1605 ms (after input): div.panel.mt-6.p-4 "Leaving fromDelhiChandigarhMumbaiBengalu" [16,401,362,341] -> [16,375,362,341] | div.mt-6.lg:col-start-1.lg:row-start-2 "Plan on WhatsApp Call me backWhatsApp nu" [16,762,361,82] -> [16,736,361,108] | span.relative.font-display.text-[1.0625rem] "Corporate" [286,77,81,20] -> [296,76,60,20]
+   0.01573 at 3389 ms: div.panel.mt-6.p-4 "Leaving fromDelhiChandigarhMumbaiBengalu" [16,375,362,341] -> [16,401,362,341] | div.mt-6.lg:col-start-1.lg:row-start-2 "Plan on WhatsApp Call me backWhatsApp nu" [16,736,361,108] -> [16,762,361,82]
+   first paint showed: {"t":1622,"hero":"Travel, stay, food and activities from your door a","count":"12 trips fit your budget. All travellers, from Delhi.","heroH":812,"budget":"100000","city":"delhi"} 
+   then became: {"hero":"Team offsites from the office door and back: trave","count":"1 trip fits your budget. Corporate, from Mumbai.","heroH":838,"budget":"20000","city":"mumbai"} at ~3399 ms
+
+returning visitor (corporate, Mumbai, ₹20,000), 6x CPU, slow 4G: CLS 0.0157 (counting shifts within 500 ms of input: 0.0161), 2 shifts, 1 without recent input 
+   0.01607 at 1662 ms (after input): div.panel.mt-6.p-4 "Leaving fromDelhiChandigarhMumbaiBengalu" [16,401,362,341] -> [16,375,362,341] | div.mt-6.lg:col-start-1.lg:row-start-2 "Plan on WhatsApp Call me backWhatsApp nu" [16,762,361,82] -> [16,736,361,108] | span.relative.font-display.text-[1.0625rem] "Corporate" [286,77,81,20] -> [296,76,60,20]
+   0.01573 at 3523 ms: div.panel.mt-6.p-4 "Leaving fromDelhiChandigarhMumbaiBengalu" [16,375,362,341] -> [16,401,362,341] | div.mt-6.lg:col-start-1.lg:row-start-2 "Plan on WhatsApp Call me backWhatsApp nu" [16,736,361,108] -> [16,762,361,82]
+   first paint showed: {"t":1680,"hero":"Travel, stay, food and activities from your door a","count":"12 trips fit your budget. All travellers, from Delhi.","heroH":812,"budget":"100000","city":"delhi"} 
+   then became: {"hero":"Team offsites from the office door and back: trave","count":"1 trip fits your budget. Corporate, from Mumbai.","heroH":838,"budget":"20000","city":"mumbai"} at ~3557 ms
+
+link /?loader=off&for=solo&budget=20000 (pop-up already answered), 4x CPU: CLS 0 (counting shifts within 500 ms of input: 0.0001), 1 shifts, 0 without recent input 
+   0.00007 at 471 ms (after input): span "2 trips fit" [34,673,80,19] -> [34,673,67,19]
+
+link /?loader=off&for=solo&budget=5000 (pop-up already answered), 4x CPU: CLS 0 (counting shifts within 500 ms of input: 0), 0 shifts, 0 without recent input 
+
+"Show all 12 trips" at 390x844, 4x CPU: CLS 0 (counting shifts within 500 ms of input: 0.5817), 1 shifts, 0 without recent input 
+   0.58166 at 2848 ms (after input): section#meet-ups.section "Meet travellers on your routeOwn room al" [0,354,390,490] -> [0,0,0,0] | (removed node) [16,353,358,2] -> [0,0,0,0]
+   before: {"scrollY":4918,"card6Top":-286,"card7Top":0,"card7Shown":false,"docHeight":6929,"button":278,"focus":"BODY"} 
+   after:  {"scrollY":4918,"card6Top":-286,"card7Top":278,"card7Shown":true,"docHeight":10253,"button":null,"focus":"LI"}
+
+fonts 2.5 s late, returning visitor (no pop-up), 390x844, 4x CPU: CLS 0.1265 (counting shifts within 500 ms of input: 0.1265), 1 shifts, 1 without recent input 
+   0.12649 at 2571 ms: div.panel.mt-6.p-4 "Leaving fromDelhiChandigarhMumbaiBengalu" [16,457,362,341] -> [16,375,362,341] | p.mt-3.max-w-[36ch].text-pretty "Travel, stay, food and activities from y" [16,330,353,103] -> [16,274,349,77] | span.block "You pay us ₹0." [16,248,358,68] -> [16,191,358,68]
+   heights with fallback fonts: {"h1":169.7,"heroLead":103,"heroPanel":336.8,"heroSection":893.4,"topBar":120,"firstCard":608.6,"page":7541,"fonts":0} 
+   heights with web fonts:      {"h1":114.2,"heroLead":77.3,"heroPanel":336.8,"heroSection":812.2,"topBar":120,"firstCard":548.6,"page":6929,"fonts":7}
+
+fonts 2.5 s late, first visit with the pop-up, loader off, 390x844, 4x CPU: CLS 0.1265 (counting shifts within 500 ms of input: 0.1265), 1 shifts, 1 without recent input 
+   0.12649 at 2582 ms: div.panel.mt-6.p-4 "Leaving fromDelhiChandigarhMumbaiBengalu" [16,457,362,341] -> [16,375,362,341] | p.mt-3.max-w-[36ch].text-pretty "Travel, stay, food and activities from y" [16,330,353,103] -> [16,274,349,77] | span.block "You pay us ₹0." [16,248,358,68] -> [16,191,358,68]
+   heights with fallback fonts: {"h1":169.7,"heroLead":103,"heroPanel":336.8,"heroSection":893.4,"topBar":120,"firstCard":608.6,"page":7541,"fonts":0} 
+   heights with web fonts:      {"h1":114.2,"heroLead":77.3,"heroPanel":336.8,"heroSection":812.2,"topBar":120,"firstCard":548.6,"page":6929,"fonts":7}
+
+fonts never arrive (heights): {"h1":169.7,"heroLead":103,"heroPanel":336.8,"heroSection":893.4,"topBar":120,"firstCard":608.6,"page":7541,"fonts":0}

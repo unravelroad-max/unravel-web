@@ -1,0 +1,50 @@
+
+######## 320
+/?loader=off                 scrollWidth 320/320 | outside the viewport: none
+/trips/                      scrollWidth 320/320 | outside the viewport: none
+/trips/goa-couple-getaway/   scrollWidth 320/320 | outside the viewport: none
+/trips/meghalaya/            scrollWidth 320/320 | outside the viewport: none
+/how-it-works/               scrollWidth 320/320 | outside the viewport: none
+/about/                      scrollWidth 320/320 | outside the viewport: none
+/custom-trip/                scrollWidth 320/320 | outside the viewport: none
+sheet, month mode: scrollWidth 320/320 | none outside
+sheet, exact dates: scrollWidth 356/320 | select.ur-input "Not sure yet, or somew" 16..356 (limit 320) ; input.ur-input "" 16..356 (limit 320) ; label.ur-label "To" 192..356 (limit 320) ; input.ur-input "" 192..356 (limit 320) ; div.ur-field "How many travellers?
+ " 16..356 (limit 320) ; input. "" 180..354 (limit 320) ; span. "I’ll reach on my own" 180..354 (limit 320)
+custom-trip form, exact dates: nothing outside the panel
+
+######## 360
+/?loader=off                 scrollWidth 360/360 | outside the viewport: none
+/trips/                      scrollWidth 360/360 | outside the viewport: none
+/trips/goa-couple-getaway/   scrollWidth 360/360 | outside the viewport: none
+/trips/meghalaya/            scrollWidth 360/360 | outside the viewport: none
+/how-it-works/               scrollWidth 360/360 | outside the viewport: none
+/about/                      scrollWidth 360/360 | outside the viewport: none
+/custom-trip/                scrollWidth 360/360 | outside the viewport: none
+sheet, month mode: scrollWidth 360/360 | none outside
+sheet, exact dates: scrollWidth 360/360 | none outside
+custom-trip form, exact dates: nothing outside the panel
+
+######## 390
+/?loader=off                 scrollWidth 390/390 | outside the viewport: none
+/trips/                      scrollWidth 390/390 | outside the viewport: none
+/trips/goa-couple-getaway/   scrollWidth 390/390 | outside the viewport: none
+/trips/meghalaya/            scrollWidth 390/390 | outside the viewport: none
+/how-it-works/               scrollWidth 390/390 | outside the viewport: none
+/about/                      scrollWidth 390/390 | outside the viewport: none
+/custom-trip/                scrollWidth 390/390 | outside the viewport: none
+sheet, month mode: scrollWidth 390/390 | none outside
+sheet, exact dates: scrollWidth 390/390 | none outside
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+page.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('#custom [data-when-toggle]')[22m
+
+    at /home/recruitkr-server/unraveled road/web/tools/checks/review-a11y/reflow2.mjs:53:16 {
+  log: [ "  - waiting for locator('#custom [data-when-toggle]')" ],
+  name: 'TimeoutError'
+}
+
+Node.js v26.15.0

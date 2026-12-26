@@ -1,0 +1,23 @@
+ok   [little] 390 pop-up open: no sideways scroll (0px)
+ok   [little] 390 pop-up: every control is at least 44x44
+ok   [little] 390 page: no sideways scroll (0px)
+ok   [little] 390 page: every hard shadow ends on screen (furthest right edge 378 of 390)
+ok   [little] 390 page: every control is at least 44x44
+ok   [little] 390 call-back open: no sideways scroll (0px)
+ok   [little] 390 call-back form: every control is at least 44x44
+ok   [little] 360 pop-up open: no sideways scroll (0px)
+ok   [little] 360 page: no sideways scroll (0px)
+ok   [little] 360 page: every hard shadow ends on screen (furthest right edge 348 of 360)
+ok   [little] 360 page: every control is at least 44x44
+ok   [little] 360: the headline's second line ends at x=328 (content edge 344), 68px tall
+note [little] 360: the two card buttons are on one row (second ends at x=326, card ends at x=344)
+ok   [little] 320 page: no sideways scroll (0px)
+ok   [little] 320 page: every hard shadow ends on screen (furthest right edge 308 of 320)
+ok   [little] 320 page: every control is at least 44x44
+ok   [little] 320: the headline's second line is one line (62px tall at 47.2px) and ends at x=296 (content edge 304)
+ok   [little] 1440 page: no sideways scroll (0px)
+ok   [little] 1440 page: every hard shadow ends on screen (furthest right edge 1427 of 1440)
+ok   [little] 1440: the perforations of the first row of tickets line up (411, 411, 411)
+ok   [little] 1440: every total has "per person, door to door" beside it (0 wrapped)
+
+[little] all checks passed

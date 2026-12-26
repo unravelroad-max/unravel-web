@@ -1,0 +1,1424 @@
+[
+  {
+    "config": "1440 Chrome font size 32px",
+    "state": "home",
+    "hscroll": 0,
+    "bodyScrollWidth": 1733,
+    "W": 1440,
+    "H": 900,
+    "outside": [
+      "span \"Personalise\" text spans x 1322..1467 of 1440",
+      "button \"Call me back\" text spans x 1540..1700 of 1440",
+      "button \"Personalise\" box spans x 1262..1491 of 1440"
+    ],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 136,
+    "fonts": {
+      "rootPx": "32px",
+      "leadLineBoxPx": 43,
+      "switchLabelBoxPx": 41,
+      "bodyComputed": "36.32px"
+    }
+  },
+  {
+    "config": "1440 Chrome font size 32px",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 1733,
+    "W": 1440,
+    "H": 900,
+    "outside": [
+      "span \"Personalise\" text spans x 1322..1467 of 1440",
+      "button \"Call me back\" text spans x 1540..1700 of 1440",
+      "button \"Personalise\" box spans x 1262..1491 of 1440"
+    ],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 136,
+    "fonts": {
+      "rootPx": "32px",
+      "leadLineBoxPx": 43,
+      "switchLabelBoxPx": 41,
+      "bodyComputed": "36.32px"
+    }
+  },
+  {
+    "config": "1440 Chrome font size 32px",
+    "state": "popup-1-who",
+    "hscroll": -15,
+    "bodyScrollWidth": 1733,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        265,
+        71,
+        896,
+        757
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "32px",
+      "leadLineBoxPx": 43,
+      "switchLabelBoxPx": 41,
+      "bodyComputed": "36.32px"
+    }
+  },
+  {
+    "config": "1440 Chrome font size 32px",
+    "state": "popup-3-budget",
+    "hscroll": -15,
+    "bodyScrollWidth": 1733,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        265,
+        32,
+        896,
+        836
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "32px",
+      "leadLineBoxPx": 43,
+      "switchLabelBoxPx": 41,
+      "bodyComputed": "36.32px"
+    }
+  },
+  {
+    "config": "1440 Chrome font size 32px",
+    "state": "callback-not-sent",
+    "hscroll": -15,
+    "bodyScrollWidth": 1733,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        265,
+        32,
+        896,
+        836
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "32px",
+      "leadLineBoxPx": 43,
+      "switchLabelBoxPx": 41,
+      "bodyComputed": "36.32px"
+    }
+  },
+  {
+    "config": "1440 Chrome font size 24px (Very large)",
+    "state": "home",
+    "hscroll": 0,
+    "bodyScrollWidth": 1440,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 102,
+    "fonts": {
+      "rootPx": "24px",
+      "leadLineBoxPx": 34,
+      "switchLabelBoxPx": 31,
+      "bodyComputed": "28.32px"
+    }
+  },
+  {
+    "config": "1440 Chrome font size 24px (Very large)",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 1440,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 102,
+    "fonts": {
+      "rootPx": "24px",
+      "leadLineBoxPx": 34,
+      "switchLabelBoxPx": 31,
+      "bodyComputed": "28.32px"
+    }
+  },
+  {
+    "config": "1440 Chrome font size 24px (Very large)",
+    "state": "popup-1-who",
+    "hscroll": -15,
+    "bodyScrollWidth": 1425,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        377,
+        166,
+        672,
+        568
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "24px",
+      "leadLineBoxPx": 34,
+      "switchLabelBoxPx": 31,
+      "bodyComputed": "28.32px"
+    }
+  },
+  {
+    "config": "1440 Chrome font size 24px (Very large)",
+    "state": "popup-3-budget",
+    "hscroll": -15,
+    "bodyScrollWidth": 1425,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        377,
+        116,
+        672,
+        668
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "24px",
+      "leadLineBoxPx": 34,
+      "switchLabelBoxPx": 31,
+      "bodyComputed": "28.32px"
+    }
+  },
+  {
+    "config": "1440 Chrome font size 24px (Very large)",
+    "state": "callback-not-sent",
+    "hscroll": -15,
+    "bodyScrollWidth": 1425,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        377,
+        24,
+        672,
+        852
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "24px",
+      "leadLineBoxPx": 34,
+      "switchLabelBoxPx": 31,
+      "bodyComputed": "28.32px"
+    }
+  },
+  {
+    "config": "390 Chrome font size 32px",
+    "state": "home",
+    "hscroll": 0,
+    "bodyScrollWidth": 619,
+    "W": 390,
+    "H": 844,
+    "outside": [
+      "button \"Call me back\" text spans x 425..586 of 390",
+      "span \"Couple\" text spans x 356..437 of 390",
+      "span \"Corporate\" text spans x 479..599 of 390",
+      "p \"₹1,00,000\" text spans x 64..430 of 390",
+      "label \"Couple\" box spans x 325..468 of 390",
+      "label \"Corporate\" box spans x 468..611 of 390"
+    ],
+    "clipped": [],
+    "spills": [
+      "a \"12 trips fit See them\" label spills 5px outside its 262x106 box"
+    ],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 240,
+    "fonts": {
+      "rootPx": "32px",
+      "leadLineBoxPx": 41,
+      "switchLabelBoxPx": 41,
+      "bodyComputed": "34px"
+    }
+  },
+  {
+    "config": "390 Chrome font size 32px",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 619,
+    "W": 390,
+    "H": 844,
+    "outside": [
+      "button \"Call me back\" text spans x 425..586 of 390",
+      "span \"Couple\" text spans x 356..437 of 390",
+      "span \"Corporate\" text spans x 479..599 of 390",
+      "label \"Couple\" box spans x 325..468 of 390",
+      "label \"Corporate\" box spans x 468..611 of 390"
+    ],
+    "clipped": [],
+    "spills": [
+      "button \"Raise budget to ₹9,000\" label spills 48px outside its 246x56 box"
+    ],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 240,
+    "fonts": {
+      "rootPx": "32px",
+      "leadLineBoxPx": 41,
+      "switchLabelBoxPx": 41,
+      "bodyComputed": "34px"
+    }
+  },
+  {
+    "config": "390 Chrome font size 32px",
+    "state": "popup-1-who",
+    "hscroll": 0,
+    "bodyScrollWidth": 619,
+    "W": 390,
+    "H": 844,
+    "outside": [
+      "span \"Just me\" text spans x 303..401 of 390",
+      "span \"Two of us\" text spans x 286..401 of 390",
+      "span \"An office offsite\" text spans x 321..392 of 390",
+      "button \"\" box spans x 353..441 of 390",
+      "button \"Solo Just me\" box spans x 72..434 of 390",
+      "button \"Couple Two of us\" box spans x 72..434 of 390",
+      "button \"Corporate team An office offsite\" box spans x 72..434 of 390"
+    ],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        32,
+        32,
+        326,
+        780
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 83
+    },
+    "fonts": {
+      "rootPx": "32px",
+      "leadLineBoxPx": 41,
+      "switchLabelBoxPx": 41,
+      "bodyComputed": "34px"
+    }
+  },
+  {
+    "config": "390 Chrome font size 32px",
+    "state": "popup-3-budget",
+    "hscroll": 0,
+    "bodyScrollWidth": 619,
+    "W": 390,
+    "H": 844,
+    "outside": [
+      "p \"₹1,00,000\" text spans x 72..438 of 390",
+      "button \"Show my trips\" text spans x 260..449 of 390",
+      "button \"\" box spans x 353..441 of 390"
+    ],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        32,
+        32,
+        326,
+        780
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 123
+    },
+    "fonts": {
+      "rootPx": "32px",
+      "leadLineBoxPx": 41,
+      "switchLabelBoxPx": 41,
+      "bodyComputed": "34px"
+    }
+  },
+  {
+    "config": "390 Chrome font size 32px",
+    "state": "callback-not-sent",
+    "hscroll": 0,
+    "bodyScrollWidth": 619,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [
+      "label \"Afternoon\" label spills 2px outside its 115x88 box",
+      "a \"Plan on WhatsApp\" label spills 49px outside its 178x96 box"
+    ],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        32,
+        32,
+        326,
+        780
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "32px",
+      "leadLineBoxPx": 41,
+      "switchLabelBoxPx": 41,
+      "bodyComputed": "34px"
+    }
+  },
+  {
+    "config": "360 text-spacing",
+    "state": "home",
+    "hscroll": 0,
+    "bodyScrollWidth": 379,
+    "W": 360,
+    "H": 740,
+    "outside": [
+      "button \"Call me back\" text spans x 253..362 of 360",
+      "span \"Corporate\" text spans x 291..369 of 360",
+      "label \"Corporate\" box spans x 286..375 of 360"
+    ],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120
+  },
+  {
+    "config": "360 text-spacing",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 379,
+    "W": 360,
+    "H": 740,
+    "outside": [
+      "button \"Call me back\" text spans x 253..362 of 360",
+      "span \"Corporate\" text spans x 291..369 of 360",
+      "label \"Corporate\" box spans x 286..375 of 360"
+    ],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120
+  },
+  {
+    "config": "360 text-spacing",
+    "state": "popup-1-who",
+    "hscroll": 0,
+    "bodyScrollWidth": 379,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        132,
+        328,
+        476
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "360 text-spacing",
+    "state": "popup-3-budget",
+    "hscroll": 0,
+    "bodyScrollWidth": 379,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        26,
+        328,
+        687
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "360 text-spacing",
+    "state": "callback-not-sent",
+    "hscroll": 0,
+    "bodyScrollWidth": 379,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        16,
+        328,
+        708
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "375 text-spacing",
+    "state": "home",
+    "hscroll": 0,
+    "bodyScrollWidth": 379,
+    "W": 375,
+    "H": 740,
+    "outside": [
+      "button \"Call me back\" box spans x 236..379 of 375"
+    ],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120
+  },
+  {
+    "config": "375 text-spacing",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 379,
+    "W": 375,
+    "H": 740,
+    "outside": [
+      "button \"Call me back\" box spans x 236..379 of 375"
+    ],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120
+  },
+  {
+    "config": "375 text-spacing",
+    "state": "popup-1-who",
+    "hscroll": 0,
+    "bodyScrollWidth": 379,
+    "W": 375,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        132,
+        343,
+        476
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "375 text-spacing",
+    "state": "popup-3-budget",
+    "hscroll": 0,
+    "bodyScrollWidth": 379,
+    "W": 375,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        47,
+        343,
+        645
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "375 text-spacing",
+    "state": "callback-not-sent",
+    "hscroll": 0,
+    "bodyScrollWidth": 379,
+    "W": 375,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        16,
+        343,
+        708
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "360 Android text scale 1 (emulated)",
+    "state": "home",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120,
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.08px"
+    }
+  },
+  {
+    "config": "360 Android text scale 1 (emulated)",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120,
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.08px"
+    }
+  },
+  {
+    "config": "360 Android text scale 1 (emulated)",
+    "state": "popup-1-who",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        170,
+        328,
+        400
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.08px"
+    }
+  },
+  {
+    "config": "360 Android text scale 1 (emulated)",
+    "state": "popup-3-budget",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        142,
+        328,
+        457
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.08px"
+    }
+  },
+  {
+    "config": "360 Android text scale 1 (emulated)",
+    "state": "callback-not-sent",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        16,
+        328,
+        708
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.08px"
+    }
+  },
+  {
+    "config": "390 Android text scale 1 (emulated)",
+    "state": "home",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120,
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.17px"
+    }
+  },
+  {
+    "config": "390 Android text scale 1 (emulated)",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120,
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.17px"
+    }
+  },
+  {
+    "config": "390 Android text scale 1 (emulated)",
+    "state": "popup-1-who",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        223,
+        358,
+        398
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.17px"
+    }
+  },
+  {
+    "config": "390 Android text scale 1 (emulated)",
+    "state": "popup-3-budget",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        194,
+        358,
+        457
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.17px"
+    }
+  },
+  {
+    "config": "390 Android text scale 1 (emulated)",
+    "state": "callback-not-sent",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        48,
+        358,
+        748
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.17px"
+    }
+  },
+  {
+    "config": "360 Android text scale 1.3 (emulated)",
+    "state": "home",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120,
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.08px"
+    }
+  },
+  {
+    "config": "360 Android text scale 1.3 (emulated)",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120,
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.08px"
+    }
+  },
+  {
+    "config": "360 Android text scale 1.3 (emulated)",
+    "state": "popup-1-who",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        170,
+        328,
+        400
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.08px"
+    }
+  },
+  {
+    "config": "360 Android text scale 1.3 (emulated)",
+    "state": "popup-3-budget",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        142,
+        328,
+        457
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.08px"
+    }
+  },
+  {
+    "config": "360 Android text scale 1.3 (emulated)",
+    "state": "callback-not-sent",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        16,
+        328,
+        708
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.08px"
+    }
+  },
+  {
+    "config": "390 Android text scale 1.3 (emulated)",
+    "state": "home",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120,
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.17px"
+    }
+  },
+  {
+    "config": "390 Android text scale 1.3 (emulated)",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120,
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.17px"
+    }
+  },
+  {
+    "config": "390 Android text scale 1.3 (emulated)",
+    "state": "popup-1-who",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        223,
+        358,
+        398
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.17px"
+    }
+  },
+  {
+    "config": "390 Android text scale 1.3 (emulated)",
+    "state": "popup-3-budget",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        194,
+        358,
+        457
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.17px"
+    }
+  },
+  {
+    "config": "390 Android text scale 1.3 (emulated)",
+    "state": "callback-not-sent",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        48,
+        358,
+        748
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.17px"
+    }
+  },
+  {
+    "config": "360 Android text scale 2 (emulated)",
+    "state": "home",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120,
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.08px"
+    }
+  },
+  {
+    "config": "360 Android text scale 2 (emulated)",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120,
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.08px"
+    }
+  },
+  {
+    "config": "360 Android text scale 2 (emulated)",
+    "state": "popup-1-who",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        170,
+        328,
+        400
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.08px"
+    }
+  },
+  {
+    "config": "360 Android text scale 2 (emulated)",
+    "state": "popup-3-budget",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        142,
+        328,
+        457
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.08px"
+    }
+  },
+  {
+    "config": "360 Android text scale 2 (emulated)",
+    "state": "callback-not-sent",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        16,
+        328,
+        708
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.08px"
+    }
+  },
+  {
+    "config": "390 Android text scale 2 (emulated)",
+    "state": "home",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120,
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.17px"
+    }
+  },
+  {
+    "config": "390 Android text scale 2 (emulated)",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120,
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.17px"
+    }
+  },
+  {
+    "config": "390 Android text scale 2 (emulated)",
+    "state": "popup-1-who",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        223,
+        358,
+        398
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.17px"
+    }
+  },
+  {
+    "config": "390 Android text scale 2 (emulated)",
+    "state": "popup-3-budget",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        194,
+        358,
+        457
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.17px"
+    }
+  },
+  {
+    "config": "390 Android text scale 2 (emulated)",
+    "state": "callback-not-sent",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        48,
+        358,
+        748
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    },
+    "fonts": {
+      "rootPx": "16px",
+      "leadLineBoxPx": 20,
+      "switchLabelBoxPx": 20,
+      "bodyComputed": "17.17px"
+    }
+  }
+]

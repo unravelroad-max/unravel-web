@@ -1,0 +1,96 @@
+/* Neo-brutalist layer, strength "a little" (docs/REDESIGN.md section 15).
+   Proof stylesheet: injected into the running build. Part 1 is the token block that goes into globals.css as is.
+   Part 2 stands in for class changes in the components; each rule names the file that will carry it. */
+
+/* ---------- 1. tokens ---------- */
+:root {
+  --radius-control: 4px;      /* was 8px */
+  --radius-card: 6px;         /* was 14px */
+  --border-control: 2px;      /* was 1.5px: every outline on the site */
+  --ring-width: 3px;          /* the focus ring is thicker than any outline */
+  --ring-offset: 3px;
+  --hard: var(--ground-ink);  /* the one colour of hard shadows */
+  --shadow-card: 4px 4px 0 var(--hard);     /* tickets, panels */
+  --shadow-float: 6px 6px 0 var(--hard);    /* dialogs */
+  --shadow-control: 3px 3px 0 var(--hard);  /* the two button recipes, the floating button, the headline tag */
+  --press: 3px;               /* how far a pressed button moves: all the way into its shadow */
+}
+/* Control borders are the context's ink, not the softer edge colour. */
+.on-ground, .on-ground-alt { --edge: var(--ground-ink); }
+.on-surface, .panel, .ur-dialog { --edge: var(--surface-ink); }
+.on-deep { --edge: var(--deep-ink); }
+
+/* ---------- 2. component rules ---------- */
+
+/* globals.css: focus ring */
+:focus-visible:not(.outline-none):not([type="range"]) { outline: var(--ring-width) solid var(--ring); outline-offset: var(--ring-offset); }
+
+/* globals.css: .panel and .ur-dialog get the outline */
+.panel { border: var(--border-control) solid var(--ink); }
+.ur-dialog { border: var(--border-control) solid var(--ink); }
+
+/* TripCard.tsx: outline on the ticket. The notches stay and take the outline: each is centred on the card's outer
+   edge, shows only its inner half, and so covers the straight border with a curve. For that the card stops clipping
+   (the head and foot have no fill of their own and the bill is in the middle, so nothing needs clipping). */
+#trips article { border: var(--border-control) solid var(--ink); overflow: visible; }
+#trips article .lane::before, #trips article .lane::after { box-sizing: border-box; border: var(--border-control) solid var(--ink); }
+#trips article .lane::before { left: calc(-9px - var(--border-control)); clip-path: inset(0 0 0 50%); }
+#trips article .lane::after { right: calc(-9px - var(--border-control)); clip-path: inset(0 50% 0 0); }
+/* The outline supplies the extra room at desktop: the zones pad 16px at every width (lg:px-5 goes), so
+   "₹11,200 per person, door to door" still fits one line in a three-column grid. */
+@media (min-width: 1024px) { #trips article > div:not(.lane) { padding-inline: 1rem; } }
+/* The outline takes 4px from the foot: the two buttons pad 10px, not 12px, so they still share a row at 360. */
+#trips article > .flex.flex-wrap > * { padding-inline: 10px !important; }
+
+/* Button.tsx: the primary is a block: the outline, a hard shadow, and a press that moves it into the shadow.
+   The quiet button keeps its outline (now 2px ink through --edge) and stays flat. */
+.bg-accent.rounded-control.font-display {
+  border: var(--border-control) solid var(--ring);
+  box-shadow: var(--shadow-control);
+  transition-property: color, background-color, transform, box-shadow;
+}
+.bg-accent.rounded-control.font-display:active { transform: translate(var(--press), var(--press)); box-shadow: none; }
+.bg-accent.rounded-control.font-display:focus-visible { box-shadow: none; }
+.bg-accent.rounded-control.font-display[aria-disabled="true"], .bg-accent.rounded-control.font-display:disabled { transform: none; box-shadow: none; }
+
+/* globals.css: the tag is outlined everywhere. Hero.tsx: in the headline it is the one sticker, tilted, with a shadow. */
+.tag-zero { border: var(--border-control) solid var(--ink); border-radius: 0.1em; }
+.tag-zero-row { border-radius: var(--radius-control); }
+#hero-title .tag-zero { transform: rotate(-3deg); box-shadow: var(--shadow-control); margin-inline: 0.06em 0.1em; }
+/* The outlined, tilted tag is about 10px wider: the phone display size comes down a step so "You pay us ₹0." stays on one line at 320. */
+@media (max-width: 1023px) { :root { --text-display: clamp(2.875rem, 13.5vw + 0.25rem, 4.5rem); } }
+
+/* TopBar.tsx: the switch is a squared track, not a pill. */
+[role="radiogroup"] { border-radius: var(--radius-card); }
+[role="radiogroup"] > span, [role="radiogroup"] label > span:last-child { border-radius: var(--radius-control); }
+/* TopBar.tsx and CallbackDialog.tsx: the two rings drawn on a sibling of a hidden radio match the global ring. */
+[role="radiogroup"] .peer:focus-visible ~ span:last-child, .ur-dialog .peer:focus-visible ~ span { outline-width: var(--ring-width); outline-offset: var(--ring-offset); }
+
+/* FloatingWhatsApp.tsx: outline and hard shadow. It stays round. */
+a.fixed.rounded-full.bg-accent { border: var(--border-control) solid var(--ground-ink); box-shadow: var(--shadow-control); }
+a.fixed.rounded-full.bg-accent:active { transform: translate(var(--press), var(--press)); box-shadow: none; }
+/* Focused, it lies flat on a pale halo wide enough to show on both sides of the ring, so the ring reads over the deep footer too. */
+a.fixed.rounded-full.bg-accent:focus-visible { box-shadow: 0 0 0 9px var(--ground-alt); }
+
+/* OnboardingDialog.tsx: option rows are blocks; the chosen one stays pressed. Step dashes are square. */
+.ur-dialog button[aria-pressed] { box-shadow: var(--shadow-control); transition-property: color, background-color, transform, box-shadow; }
+.ur-dialog button[aria-pressed]:active, .ur-dialog button[aria-pressed="true"] { transform: translate(var(--press), var(--press)); box-shadow: none; }
+.ur-dialog button[aria-pressed]:focus-visible { box-shadow: none; }
+.ur-dialog .h-1.w-8 { border-radius: 0; }
+
+/* globals.css: a field's border is already the ink, so its hover is the fill. */
+@media (hover: hover) { .field:hover { background-color: var(--hover); } }
+
+/* HeroBudget.module.css: a square thumb with the outline, on an outlined track. */
+input[type="range"]::-webkit-slider-runnable-track {
+  box-sizing: content-box;
+  border: var(--border-control) solid var(--surface-ink);
+  border-radius: var(--radius-control);
+  background: linear-gradient(to right, var(--surface-ink) calc(1rem + (100% - 2rem) * var(--frac)), var(--surface) calc(1rem + (100% - 2rem) * var(--frac)));
+}
+input[type="range"]::-webkit-slider-thumb {
+  border: var(--border-control) solid var(--surface-ink);
+  border-radius: var(--radius-control);
+  box-shadow: 2px 2px 0 var(--surface-ink);
+}
+input[type="range"]:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 3px var(--surface), 0 0 0 6px var(--surface-ink); }

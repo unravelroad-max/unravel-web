@@ -1,0 +1,317 @@
+RootWebArea "Unraveled Road: door to door trips. You pay us ₹0." [focused=true]
+  link "Skip to content"
+    StaticText "Skip to content"
+  banner
+    StaticText "Unraveled Road"
+    button "Personalise"
+      StaticText "Personalise"
+    button "Call me back"
+      StaticText "Call me back"
+    radiogroup "Show trips for"
+      LabelText
+        radio "All"
+        StaticText "All"
+      LabelText
+        radio "Solo"
+        StaticText "Solo"
+      LabelText
+        radio "Couple"
+        StaticText "Couple"
+      LabelText
+        radio "Corporate" [checked=true]
+        StaticText "Corporate"
+  main
+    region "Door to door trips. You pay us ₹0 ."
+      heading "Door to door trips. You pay us ₹0 ." [level=1]
+        StaticText "Door to door trips."
+        StaticText "You pay us "
+        StaticText "₹0"
+        StaticText "."
+      paragraph
+        StaticText "Team offsites from the office door and back: travel, stay, food and activities in one total per head. Your company pays the partners their normal price. They pay us."
+      group "Your city and budget"
+        LabelText
+          StaticText "Leaving from"
+        combobox "Leaving from" value="Delhi"
+          MenuListPopup
+            option "Delhi" [selected=true]
+            option "Chandigarh"
+            option "Mumbai"
+            option "Bengaluru"
+            option "Jaipur"
+        LabelText
+          StaticText "Budget "
+          StaticText "per head"
+          StaticText ", door to door"
+        paragraph
+          StaticText "₹1,00,000"
+        slider "Budget per head, door to door" value="100000" [valuetext=100000]
+        link "4trips fit See them"
+          StaticText "4"
+          StaticText "trips fit"
+          StaticText "See them"
+      link "Plan on WhatsApp"
+        StaticText "Plan on WhatsApp"
+      button "Call me back"
+        StaticText "Call me back"
+      paragraph
+        StaticText "Placeholder WhatsApp number. The real one is not set yet."
+    region "Partners pay us. You never do."
+      heading "Partners pay us. You never do." [level=2]
+        StaticText "Partners pay us. You never do."
+      list
+        listitem [level=1]
+          heading "You pay us ₹0" [level=3]
+            StaticText "You pay us ₹0"
+          paragraph
+            StaticText "No booking fee. No service fee. Nothing is added to your bill."
+        listitem [level=1]
+          heading "Same price as booking direct" [level=3]
+            StaticText "Same price as booking direct"
+          paragraph
+            StaticText "You pay the hotel, the cab and the guide their normal price. Check any of them yourself."
+        listitem [level=1]
+          heading "We earn 5–10% from partners" [level=3]
+            StaticText "We earn 5–10% from partners"
+          paragraph
+            StaticText "Hotels and partners pay us for sending guests. Every trip shows the exact rupee amount."
+    region "Trips"
+      heading "Trips" [level=2]
+        StaticText "Trips"
+      status [live=polite]
+        StaticText "4"
+        StaticText "trips fit"
+        StaticText " your budget"
+      paragraph
+        StaticText "Corporate"
+        StaticText ", from "
+        StaticText "Delhi"
+        StaticText ", up to"
+        StaticText "₹1,00,000"
+        StaticText "per head"
+      paragraph
+        StaticText "Sample trips and prices. Not real offers yet."
+      list
+        listitem [level=1]
+          article "Jim Corbett offsite"
+            StaticText "Corporate"
+            StaticText ", "
+            StaticText "2"
+            StaticText " days, from "
+            StaticText "Delhi"
+            heading "Jim Corbett offsite" [level=3]
+              StaticText "Jim Corbett offsite"
+            paragraph
+              StaticText "A riverside resort with a meeting hall and a morning jeep safari."
+            StaticText "₹14,000"
+            StaticText "per head"
+            StaticText ", door to door"
+            DescriptionList
+              term "TravelCab"
+                StaticText "Travel"
+                StaticText "Cab"
+              definition
+                StaticText "₹2,500"
+              term "Stay"
+                StaticText "Stay"
+              definition
+                StaticText "₹6,500"
+              term "Food"
+                StaticText "Food"
+              definition
+                StaticText "₹3,000"
+              term "Activities"
+                StaticText "Activities"
+              definition
+                StaticText "₹2,000"
+            StaticText "You pay us"
+            StaticText "₹0"
+            StaticText "We earn"
+            StaticText "₹1,145"
+            StaticText "from partners"
+            link "Plan on WhatsApp : Jim Corbett offsite"
+              StaticText "Plan on WhatsApp"
+              StaticText ": "
+              StaticText "Jim Corbett offsite"
+            button "Call me back about Jim Corbett offsite"
+              StaticText "Call me back"
+              StaticText "about "
+              StaticText "Jim Corbett offsite"
+        listitem [level=1]
+          article "Lonavala strategy weekend"
+            StaticText "Corporate"
+            StaticText ", "
+            StaticText "2"
+            StaticText " days, from "
+            StaticText "Delhi"
+            heading "Lonavala strategy weekend" [level=3]
+              StaticText "Lonavala strategy weekend"
+            paragraph
+              StaticText "A hill villa block, a workshop room and one valley walk."
+            StaticText "₹19,000"
+            StaticText "per head"
+            StaticText ", door to door"
+            DescriptionList
+              term "TravelFlight"
+                StaticText "Travel"
+                StaticText "Flight"
+              definition
+                StaticText "₹8,000"
+              term "Stay"
+                StaticText "Stay"
+              definition
+                StaticText "₹7,000"
+              term "Food"
+                StaticText "Food"
+              definition
+                StaticText "₹2,800"
+              term "Activities"
+                StaticText "Activities"
+              definition
+                StaticText "₹1,200"
+            StaticText "You pay us"
+            StaticText "₹0"
+            StaticText "We earn"
+            StaticText "₹1,392"
+            StaticText "from partners"
+            link "Plan on WhatsApp : Lonavala strategy weekend"
+              StaticText "Plan on WhatsApp"
+              StaticText ": "
+              StaticText "Lonavala strategy weekend"
+            button "Call me back about Lonavala strategy weekend"
+              StaticText "Call me back"
+              StaticText "about "
+              StaticText "Lonavala strategy weekend"
+        listitem [level=1]
+          article "Jaisalmer desert camp offsite"
+            StaticText "Corporate"
+            StaticText ", "
+            StaticText "3"
+            StaticText " days, from "
+            StaticText "Delhi"
+            heading "Jaisalmer desert camp offsite" [level=3]
+              StaticText "Jaisalmer desert camp offsite"
+            paragraph
+              StaticText "Tents in the Sam dunes, a fort walk and a team dinner under the stars."
+            StaticText "₹23,500"
+            StaticText "per head"
+            StaticText ", door to door"
+            DescriptionList
+              term "TravelFlight"
+                StaticText "Travel"
+                StaticText "Flight"
+              definition
+                StaticText "₹7,500"
+              term "Stay"
+                StaticText "Stay"
+              definition
+                StaticText "₹9,000"
+              term "Food"
+                StaticText "Food"
+              definition
+                StaticText "₹3,600"
+              term "Activities"
+                StaticText "Activities"
+              definition
+                StaticText "₹3,400"
+            StaticText "You pay us"
+            StaticText "₹0"
+            StaticText "We earn"
+            StaticText "₹1,799"
+            StaticText "from partners"
+            link "Plan on WhatsApp : Jaisalmer desert camp offsite"
+              StaticText "Plan on WhatsApp"
+              StaticText ": "
+              StaticText "Jaisalmer desert camp offsite"
+            button "Call me back about Jaisalmer desert camp offsite"
+              StaticText "Call me back"
+              StaticText "about "
+              StaticText "Jaisalmer desert camp offsite"
+        listitem [level=1]
+          article "Goa team retreat"
+            StaticText "Corporate"
+            StaticText ", "
+            StaticText "3"
+            StaticText " days, from "
+            StaticText "Delhi"
+            heading "Goa team retreat" [level=3]
+              StaticText "Goa team retreat"
+            paragraph
+              StaticText "A beach resort in South Goa with a conference room and a sunset cruise."
+            StaticText "₹26,000"
+            StaticText "per head"
+            StaticText ", door to door"
+            DescriptionList
+              term "TravelFlight"
+                StaticText "Travel"
+                StaticText "Flight"
+              definition
+                StaticText "₹8,500"
+              term "Stay"
+                StaticText "Stay"
+              definition
+                StaticText "₹10,500"
+              term "Food"
+                StaticText "Food"
+              definition
+                StaticText "₹4,000"
+              term "Activities"
+                StaticText "Activities"
+              definition
+                StaticText "₹3,000"
+            StaticText "You pay us"
+            StaticText "₹0"
+            StaticText "We earn"
+            StaticText "₹1,995"
+            StaticText "from partners"
+            link "Plan on WhatsApp : Goa team retreat"
+              StaticText "Plan on WhatsApp"
+              StaticText ": "
+              StaticText "Goa team retreat"
+            button "Call me back about Goa team retreat"
+              StaticText "Call me back"
+              StaticText "about "
+              StaticText "Goa team retreat"
+    region "Why trust us"
+      heading "Why trust us" [level=2]
+        StaticText "Why trust us"
+      list
+        listitem [level=1]
+          heading "Our group’s own cabs" [level=3]
+            StaticText "Our group’s own cabs"
+          paragraph
+            StaticText "Road travel is by"
+            StaticText "[Cab company name]"
+            StaticText ", a company in our own group."
+        listitem [level=1]
+          heading "Every traveller ID-verified" [level=3]
+            StaticText "Every traveller ID-verified"
+          paragraph
+            StaticText "Aadhaar and phone are checked before anyone books or joins a meet-up. Nobody is asked for ID while browsing."
+        listitem [level=1]
+          heading "Plans built by our team" [level=3]
+            StaticText "Plans built by our team"
+          paragraph
+            StaticText "People on our team build every trip, from your door and back to it."
+  contentinfo
+    paragraph
+      StaticText "Unraveled Road"
+    paragraph
+      StaticText "Door to door trips. You pay us "
+      StaticText "₹0"
+      StaticText ". Prices are the same as booking direct, and every trip shows what partners pay us."
+    paragraph
+      StaticText "unraveledroad.com"
+    navigation "Footer"
+      list
+        listitem [level=1]
+          link "How we earn"
+            StaticText "How we earn"
+        listitem [level=1]
+          link "Trips"
+            StaticText "Trips"
+        listitem [level=1]
+          link "Why trust us"
+            StaticText "Why trust us"
+  link "Plan on WhatsApp (placeholder number)"
+  alert [live=assertive]

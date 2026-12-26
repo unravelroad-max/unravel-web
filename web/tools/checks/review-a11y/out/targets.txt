@@ -1,0 +1,30 @@
+390 /?loader=off                 28 targets | under 24: none
+390 /trips/                      30 targets | under 24: none
+   sheet step 1: under 24: none | 24–43: 
+   sheet step 2: under 24: a "Privacy policy" 96x18 inline(exempt) | 24–43: 
+   focusable while hidden (sheet open): INPUT.[hp_website] tabindex=-1
+390 /trips/goa-couple-getaway/   23 targets | under 24: a "Cancellation policy" 131x18 spacing ok in p. ; a "Payment terms" 110x18 spacing ok in p.
+390 /trips/meghalaya/            25 targets | under 24: a "Privacy policy" 96x18 inline-in-sentence(exempt) in span.
+   focusable while hidden/aria-hidden/off-screen: INPUT.[hp_website] tabindex=-1
+390 /how-it-works/               18 targets | under 24: none
+390 /about/                      17 targets | under 24: a "@adityalohia_100 on Instagram" 222x18 inline-in-sentence(exempt) in p.ps-hero__more
+390 /custom-trip/                28 targets | under 24: none
+   focusable while hidden/aria-hidden/off-screen: INPUT.[hp_website] tabindex=-1
+390 /payment-terms/              16 targets | under 24: a "cancellation policy" 129x18 inline-in-sentence(exempt) in p.
+390 /cancellation-policy/        15 targets | under 24: none
+390 /privacy/                    16 targets | under 24: none
+390 /thank-you/                  13 targets | under 24: none
+390 /no-such-page/               13 targets | under 24: none
+-- 390: targets between 24 and 43 px on a side (pass AA, below the 44 px preference):
+1440 /?loader=off                 31 targets | under 24: none
+1440 /trips/                      33 targets | under 24: none
+file:///home/recruitkr-server/unraveled%20road/web/tools/checks/review-a11y/targets.mjs:47
+          console.log(`   ${lab}: under 24: ${s.small.map((x) => `${x.tag} "${x.name}" ${x.w}x${x.h} ${x.inline ? 'inline(exempt)' : x.clash ? 'SPACING CLASH' : 'spacing ok'}`).join(' ; ') || 'none'} | 24–43: ${s.under44.filter((x) => document === undefined || true).map((x) => `${x.tag} "${x.name}" ${x.w}x${x.h}`).join(' ; ')}`);
+                                                                                                                                                                                                                                                                  ^
+
+ReferenceError: document is not defined
+    at file:///home/recruitkr-server/unraveled%20road/web/tools/checks/review-a11y/targets.mjs:47:259
+    at Array.filter (<anonymous>)
+    at file:///home/recruitkr-server/unraveled%20road/web/tools/checks/review-a11y/targets.mjs:47:222
+
+Node.js v26.15.0

@@ -1,0 +1,4 @@
+reduce 390 {"frames":92,"cardsSeen":12,"cardsWithInBetweenPositions":1,"mostDistinctPositionsOfOneCard":3,"cardsWhoseWidthChanged_scale":2,"longestFadeMs":149,"lastFrameWithAFadeMs":193}
+reduce 1440 {"frames":92,"cardsSeen":12,"cardsWithInBetweenPositions":0,"mostDistinctPositionsOfOneCard":2,"cardsWhoseWidthChanged_scale":8,"longestFadeMs":147,"lastFrameWithAFadeMs":182}
+no-preference 390 {"frames":92,"cardsSeen":12,"cardsWithInBetweenPositions":8,"mostDistinctPositionsOfOneCard":14,"cardsWhoseWidthChanged_scale":2,"longestFadeMs":149,"lastFrameWithAFadeMs":182}
+no-preference 1440 {"frames":92,"cardsSeen":12,"cardsWithInBetweenPositions":8,"mostDistinctPositionsOfOneCard":11,"cardsWhoseWidthChanged_scale":8,"longestFadeMs":147,"lastFrameWithAFadeMs":187}

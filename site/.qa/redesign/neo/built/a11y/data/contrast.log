@@ -1,0 +1,135 @@
+valley 390 popup-1-who: 23 items
+valley 390 popup-2-city: 17 items
+valley 390 popup-3-budget: 23 items
+valley 390 solo-20000: 178 items
+valley 390 solo-5000-empty: 131 items
+valley 390 corporate: 205 items
+valley 390 show-all: 498 items
+valley 390 callback-empty: 23 items
+valley 390 callback-invalid: 27 items
+valley 390 callback-sending: 25 items
+valley 390 callback-not-sent: 28 items
+valley 390 callback-from-trip: 23 items
+valley 390 popup-1-selected: 23 items
+valley 390 callback-sent-MOCKED: 13 items
+valley 1440 popup-1-who: 23 items
+valley 1440 popup-2-city: 17 items
+valley 1440 popup-3-budget: 23 items
+valley 1440 home: 502 items
+valley 1440 solo-20000: 182 items
+valley 1440 solo-5000-empty: 135 items
+valley 1440 corporate: 209 items
+valley 1440 callback-empty: 23 items
+valley 1440 callback-invalid: 27 items
+valley 1440 callback-sending: 25 items
+valley 1440 callback-not-sent: 28 items
+valley 1440 callback-from-trip: 23 items
+valley 1440 popup-1-selected: 23 items
+valley 1440 callback-sent-MOCKED: 13 items
+mist 390 popup-1-who: 23 items
+mist 390 popup-2-city: 17 items
+mist 390 popup-3-budget: 23 items
+mist 390 solo-20000: 178 items
+mist 390 solo-5000-empty: 131 items
+mist 390 corporate: 205 items
+mist 390 show-all: 498 items
+mist 390 callback-empty: 23 items
+mist 390 callback-invalid: 27 items
+mist 390 callback-sending: 25 items
+mist 390 callback-not-sent: 28 items
+mist 390 callback-from-trip: 23 items
+mist 390 popup-1-selected: 23 items
+mist 390 callback-sent-MOCKED: 13 items
+mist 1440 popup-1-who: 23 items
+mist 1440 popup-2-city: 17 items
+mist 1440 popup-3-budget: 23 items
+mist 1440 home: 502 items
+mist 1440 solo-20000: 182 items
+mist 1440 solo-5000-empty: 135 items
+mist 1440 corporate: 209 items
+mist 1440 callback-empty: 23 items
+mist 1440 callback-invalid: 27 items
+mist 1440 callback-sending: 25 items
+mist 1440 callback-not-sent: 28 items
+mist 1440 callback-from-trip: 23 items
+mist 1440 popup-1-selected: 23 items
+mist 1440 callback-sent-MOCKED: 13 items
+dusk 390 popup-1-who: 23 items
+dusk 390 popup-2-city: 17 items
+dusk 390 popup-3-budget: 23 items
+dusk 390 solo-20000: 178 items
+dusk 390 solo-5000-empty: 131 items
+dusk 390 corporate: 205 items
+dusk 390 show-all: 498 items
+dusk 390 callback-empty: 23 items
+dusk 390 callback-invalid: 27 items
+dusk 390 callback-sending: 25 items
+dusk 390 callback-not-sent: 28 items
+dusk 390 callback-from-trip: 23 items
+dusk 390 popup-1-selected: 23 items
+dusk 390 callback-sent-MOCKED: 13 items
+dusk 1440 popup-1-who: 23 items
+dusk 1440 popup-2-city: 17 items
+dusk 1440 popup-3-budget: 23 items
+dusk 1440 home: 502 items
+dusk 1440 solo-20000: 182 items
+dusk 1440 solo-5000-empty: 135 items
+dusk 1440 corporate: 209 items
+dusk 1440 callback-empty: 23 items
+dusk 1440 callback-invalid: 27 items
+dusk 1440 callback-sending: 25 items
+dusk 1440 callback-not-sent: 28 items
+dusk 1440 callback-from-trip: 23 items
+dusk 1440 popup-1-selected: 23 items
+dusk 1440 callback-sent-MOCKED: 13 items
+
+BELOW THE MINIMUM
+valley border 1.93  need 3  x20  hero | span "₹0" | #203b6e out #c0d9f3 in #f97322 solid 2px  | home 1440
+mist   border 2.29  need 3  x20  hero | span "₹0" | #263e6c out #dceaf8 in #f97322 solid 2px  | home 1440
+dusk   border 2.36  need 3  x20  hero | span "₹0" | #faf3e3 out #46658e in #ff7e2d solid 2px  | home 1440
+
+LOWEST PASSING (ten per theme)
+valley text   4.91  need 4.5  x24  top bar | All | #bed4eb on #345684
+valley text   4.91  need 4.5  x124  hero | WhatsApp number not set yet. The button open | #3f597f on #c0d9f3
+valley text   5.15  need 4.5  x2  dialog | Just me | #485b7d on #ecdec2
+valley text   5.83  need 4.5  x272  dialog | Step | #485b7d on #f6ecd5
+valley text   6.21  need 4.5  x42  dialog | Next | #091938 on #f97322
+valley text   6.24  need 4.5  x288  trip card | Solo | #3f597f on #e7f1fc
+valley icon   4.16  need 3  x1  dialog | icon in "Sending…" | #091938 on #f88b45
+valley icon   4.16  need 3  x1  dialog | icon in "Sending…" | #091938 on #f88b46
+valley text   4.18  need 3  x1  dialog | Sending… | #091938 on #f88b45
+valley text   4.19  need 3  x1  dialog | Sending… | #091938 on #f88b46
+mist   text   4.87  need 4.5  x24  top bar | All | #c4d7eb on #3b5981
+mist   text   5.02  need 4.5  x2  dialog | Just me | #4d5e7d on #eee0c6
+mist   text   5.32  need 4.5  x124  hero | WhatsApp number not set yet. The button open | #485f80 on #dceaf8
+mist   text   5.66  need 4.5  x272  dialog | Step | #4d5e7d on #f7eed8
+mist   text   6.03  need 4.5  x288  trip card | Solo | #485f80 on #f1f7fc
+mist   text   6.21  need 4.5  x42  dialog | Next | #091938 on #f97322
+mist   icon   4.15  need 3  x1  dialog | icon in "Sending…" | #091938 on #f98c46
+mist   icon   4.16  need 3  x1  dialog | icon in "Sending…" | #091938 on #f88b46
+mist   text   4.17  need 3  x1  dialog | Sending… | #091938 on #f88b46
+mist   text   4.17  need 3  x1  dialog | Sending… | #091938 on #f98c46
+dusk   border 3.04  need 3  x18  hero | div "Your city and budget" | #11254b out #46658e in #c8b795
+dusk   text   4.65  need 4.5  x124  hero | WhatsApp number not set yet. The button open | #d4e5f7 on #46658e
+dusk   text   4.65  need 4.5  x2  dialog | Just me | #2e3f60 on #beaa85
+dusk   text   5.09  need 4.5  x24  top bar | All | #c0d3e8 on #38537c
+dusk   text   5.34  need 4.5  x272  dialog | Step | #2e3f60 on #c8b795
+dusk   text   5.36  need 4.5  x288  trip card | Solo | #d4e5f7 on #3e5b87
+dusk   text   5.41  need 4.5  x130  hero | Travel, stay, food and activities from your  | #faf3e3 on #46658e
+dusk   text   5.5   need 4.5  x6  dialog | Enter your name, in letters only. | #7f002c on #c8b795
+dusk   text   6.23  need 4.5  x36  trip card | Call me back | #faf3e3 on #3e5b87
+dusk   text   6.54  need 4.5  x42  dialog | Next | #0c1d40 on #ff7e2d
+
+SLIDER AND SWITCH (unique)
+valley slider {"frac":1,"filledVsPanel":9.35,"emptyVsPanel":null,"filledVsEmpty":null,"thumbVsPanel":2.38,"thumbRing":"#203b6e","thumbRingVsPanel":9.35,"thumbRingVsThumb":3.92} | e.g. popup-3-budget 390
+valley slider {"frac":0.16,"filledVsPanel":9.35,"emptyVsPanel":1,"filledVsEmpty":9.35,"thumbVsPanel":2.38,"thumbRing":"#203b6e","thumbRingVsPanel":9.35,"thumbRingVsThumb":3.92} | e.g. solo-20000 390
+valley switch {"pillVsTrack":6.36,"trackVsBar":1.32} | e.g. solo-20000 390
+valley slider {"frac":0,"filledVsPanel":null,"emptyVsPanel":1,"filledVsEmpty":null,"thumbVsPanel":2.38,"thumbRing":"#203b6e","thumbRingVsPanel":9.35,"thumbRingVsThumb":3.92} | e.g. solo-5000-empty 390
+mist slider {"frac":1,"filledVsPanel":9.14,"emptyVsPanel":null,"filledVsEmpty":null,"thumbVsPanel":2.42,"thumbRing":"#263e6c","thumbRingVsPanel":9.14,"thumbRingVsThumb":3.77} | e.g. popup-3-budget 390
+mist slider {"frac":0.16,"filledVsPanel":9.14,"emptyVsPanel":1,"filledVsEmpty":9.14,"thumbVsPanel":2.42,"thumbRing":"#263e6c","thumbRingVsPanel":9.14,"thumbRingVsThumb":3.77} | e.g. solo-20000 390
+mist switch {"pillVsTrack":6.2,"trackVsBar":1.29} | e.g. solo-20000 390
+mist slider {"frac":0,"filledVsPanel":null,"emptyVsPanel":1,"filledVsEmpty":null,"thumbVsPanel":2.42,"thumbRing":"#263e6c","thumbRingVsPanel":9.14,"thumbRingVsThumb":3.77} | e.g. solo-5000-empty 390
+dusk slider {"frac":1,"filledVsPanel":7.67,"emptyVsPanel":null,"filledVsEmpty":null,"thumbVsPanel":1.29,"thumbRing":"#11254b","thumbRingVsPanel":7.67,"thumbRingVsThumb":5.95} | e.g. popup-3-budget 390
+dusk slider {"frac":0.16,"filledVsPanel":7.67,"emptyVsPanel":1,"filledVsEmpty":7.67,"thumbVsPanel":1.29,"thumbRing":"#11254b","thumbRingVsPanel":7.67,"thumbRingVsThumb":5.95} | e.g. solo-20000 390
+dusk switch {"pillVsTrack":3.95,"trackVsBar":1.41} | e.g. solo-20000 390
+dusk slider {"frac":0,"filledVsPanel":null,"emptyVsPanel":1,"filledVsEmpty":null,"thumbVsPanel":1.29,"thumbRing":"#11254b","thumbRingVsPanel":7.67,"thumbRingVsThumb":5.95} | e.g. solo-5000-empty 390

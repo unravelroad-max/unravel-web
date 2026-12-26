@@ -1,0 +1,2128 @@
+[
+ {
+  "page": "/?loader=off",
+  "width": 390,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag143"
+    ],
+    "nodes": [
+     {
+      "target": "h1",
+      "html": "<h1 data-rise=\"\" data-revealed=\"\">Where every road tells a story.</h1>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-hero__text > .ur-lede",
+      "html": "<p class=\"ur-lede\">Small-group &amp; couple trips across India. Checked stays. One person on WhatsApp.</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "div[data-bar-after=\"\"] > .ur-btn--primary[href$=\"#quote\"][data-quote-open=\"\"]",
+      "html": "<a class=\"ur-btn ur-btn--primary\" href=\"#quote\" data-quote-open=\"\">Get my quote</a>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "div[data-bar-after=\"\"] > .ur-wa-link > span:nth-child(2)",
+      "html": "<span>Chat on WhatsApp</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-hours",
+      "html": "<p class=\"rd-hours\">We reply 9 AM–9 PM, usually within the hour.</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".ur-eyebrow",
+      "html": "<p class=\"ur-eyebrow\">Trips</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "#trips-h",
+      "html": "<h2 id=\"trips-h\">Who’s travelling?</h2>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-who > .ur-chip:nth-child(1) > span",
+      "html": "<span>Couples</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-who > .ur-chip:nth-child(2) > span",
+      "html": "<span>Small groups</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-who > .ur-chip:nth-child(3) > span",
+      "html": "<span>Women-first</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".ur-muted",
+      "html": "<p class=\"ur-muted\">Price on request — we quote for your exact dates in 24 hours.</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "a[href$=\"goa-couple-getaway/\"]",
+      "html": "<a href=\"/trips/goa-couple-getaway/\">Goa Couple Getaway</a>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-trip.rd-stop[data-who=\"couple\"]:nth-child(1) > .rd-meta",
+      "html": "<p class=\"rd-meta\">4 nights · 5 days · Couple</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-trip.rd-stop[data-who=\"couple\"]:nth-child(1) > .ur-badges > .ur-badge:nth-child(1)",
+      "html": "<span class=\"ur-badge\">Price on request</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-trip.rd-stop[data-who=\"couple\"]:nth-child(1) > .ur-badges > .ur-badge:nth-child(2)",
+      "html": "<span class=\"ur-badge\">Departures from February 2027</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "a[data-package=\"goa-couple-getaway\"]",
+      "html": "<a class=\"ur-btn ur-btn--ghost ur-btn--sm\" href=\"#quote\" data-quote-open=\"\" data-package=\"goa-couple-getaway\">Get a quote<span class=\"ur-vh\"> for Goa Couple Get",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "a[href$=\"kashmir-couple/\"]",
+      "html": "<a href=\"/trips/kashmir-couple/\">Kashmir Couple</a>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-trip.rd-stop[data-who=\"couple\"]:nth-child(2) > .rd-meta",
+      "html": "<p class=\"rd-meta\">5 nights · 6 days · Couple</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-trip.rd-stop[data-who=\"couple\"]:nth-child(2) > .ur-badges > .ur-badge:nth-child(1)",
+      "html": "<span class=\"ur-badge\">Price on request</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-trip.rd-stop[data-who=\"couple\"]:nth-child(2) > .ur-badges > .ur-badge:nth-child(2)",
+      "html": "<span class=\"ur-badge\">Departures from February 2027</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "a[data-package=\"kashmir-couple\"]",
+      "html": "<a class=\"ur-btn ur-btn--ghost ur-btn--sm\" href=\"#quote\" data-quote-open=\"\" data-package=\"kashmir-couple\">Get a quote<span class=\"ur-vh\"> for Kashmir Couple</sp",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "a[href$=\"jaisalmer-desert-camp/\"]",
+      "html": "<a href=\"/trips/jaisalmer-desert-camp/\">Jaisalmer Desert Camp</a>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "li[data-who=\"group\"] > .rd-meta",
+      "html": "<p class=\"rd-meta\">3 nights · 4 days · Small group</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "li[data-who=\"group\"] > .ur-badges > .ur-badge:nth-child(1)",
+      "html": "<span class=\"ur-badge\">Price on request</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "li[data-who=\"group\"] > .ur-badges > .ur-badge:nth-child(2)",
+      "html": "<span class=\"ur-badge\">Departures from February 2027</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "a[data-package=\"jaisalmer-desert-camp\"]",
+      "html": "<a class=\"ur-btn ur-btn--ghost ur-btn--sm\" href=\"#quote\" data-quote-open=\"\" data-package=\"jaisalmer-desert-camp\">Get a quote<span class=\"ur-vh\"> for Jaisalmer D",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "a[href$=\"meghalaya/\"]",
+      "html": "<a href=\"/trips/meghalaya/\">Meghalaya</a>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-soon > .rd-meta",
+      "html": "<p class=\"rd-meta\">Not open for booking yet</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".ur-badge--soon",
+      "html": "<span class=\"ur-badge ur-badge--soon\">Coming Feb–Mar 2027</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "a[href$=\"meghalaya/#waitlist\"]",
+      "html": "<a class=\"ur-btn ur-btn--ghost ur-btn--sm\" href=\"/trips/meghalaya/#waitlist\" data-quote-open=\"\" data-package=\"meghalaya\" data-type=\"waitlist\">Join the waitlist<",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-turn:nth-child(3) > .rd-sign.is-on.rd-pop",
+      "html": "<p class=\"rd-sign rd-pop is-on\">Drawings, not photos. We have no trip photos yet.</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "#how-h",
+      "html": "<h2 id=\"how-h\">How it works</h2>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-key",
+      "html": "<p class=\"rd-key\">Why travel with us</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(1) > .rd-dot--num.rd-dot.is-on",
+      "html": "<span class=\"rd-dot rd-dot--num rd-pop is-on\" aria-hidden=\"true\">1</span>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(1) > h3",
+      "html": "<h3>Enquire</h3>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(1) > .rd-why > span",
+      "html": "<span><span class=\"ur-vh\">Why travel with us: </span>One person on WhatsApp, reply within 1 hour</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(2) > .rd-dot--num.rd-dot.is-on",
+      "html": "<span class=\"rd-dot rd-dot--num rd-pop is-on\" aria-hidden=\"true\">2</span>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(2) > h3",
+      "html": "<h3>Quote in 24 hours</h3>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(2) > .rd-why > span",
+      "html": "<span><span class=\"ur-vh\">Why travel with us: </span>What’s included, what’s not, what extras cost — before you pay</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(3) > .rd-dot--num.rd-dot.is-on",
+      "html": "<span class=\"rd-dot rd-dot--num rd-pop is-on\" aria-hidden=\"true\">3</span>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(3) > h3",
+      "html": "<h3>30–50% advance</h3>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(3) > .rd-why > span",
+      "html": "<span><span class=\"ur-vh\">Why travel with us: </span>Pay only to our business account, with a numbered invoice</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(4) > .rd-dot--num.rd-dot.is-on",
+      "html": "<span class=\"rd-dot rd-dot--num rd-pop is-on\" aria-hidden=\"true\">4</span>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(4) > h3",
+      "html": "<h3>Voucher in 2 hours, or a full refund</h3>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(4) > .rd-why > span",
+      "html": "<span><span class=\"ur-vh\">Why travel with us: </span>Stays we’ve checked ourselves</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-turn:nth-child(5) > .rd-sign.is-on.rd-pop",
+      "html": "<p class=\"rd-sign rd-pop is-on\">Based in Jaipur, Rajasthan</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".ur-standin > span",
+      "html": "<span>Photo of adi<br>stand-in</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "#adi-h",
+      "html": "<h2 id=\"adi-h\">Hi, I’m adi.</h2>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-stop[data-reveal=\"\"][data-revealed=\"\"] > .ur-lede",
+      "html": "<p class=\"ur-lede\">About two years of independent travel across India. Based in Jaipur.</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".ur-wrap > .rd-stop[data-reveal=\"\"][data-revealed=\"\"] > p:nth-child(4)",
+      "html": "<p>I’m the one person on WhatsApp for your whole trip.</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-links > a[href$=\"about/\"]",
+      "html": "<a href=\"/about/\">Read our story</a>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-links > a:nth-child(2)",
+      "html": "<a href=\"https://www.instagram.com/adityalohia_100/\">@adityalohia_100 on Instagram</a>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "#custom-h",
+      "html": "<h2 id=\"custom-h\" data-reveal=\"\" data-revealed=\"\">Not seeing your trip?</h2>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-narrow",
+      "html": "<a class=\"ur-btn ur-btn--ghost rd-narrow\" href=\"/custom-trip/\" data-quote-open=\"\" data-type=\"custom\">Plan my custom trip</a>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "#custom > .ur-wrap > .ur-actions > .ur-wa-link > span:nth-child(2)",
+      "html": "<span>Chat on WhatsApp</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "#custom > .ur-wrap > p",
+      "html": "<p>We reply 9 AM–9 PM, usually within the hour.</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     }
+    ]
+   }
+  ],
+  "passes": 45
+ },
+ {
+  "page": "/trips/",
+  "width": 390,
+  "reduced": false,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "help": "All page content should be contained by landmarks",
+    "tags": [
+     "best-practice"
+    ],
+    "nodes": [
+     {
+      "target": ".ur-bar",
+      "html": "<div class=\"ur-bar is-on\" data-bar=\"\">",
+      "msg": "Some page content is not contained by landmarks"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag143"
+    ],
+    "nodes": [
+     {
+      "target": "text[x=\"59.5\"][y=\"-99.1\"]",
+      "html": "<text x=\"59.5\" y=\"-99.1\">30</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"103.1\"][y=\"-55.5\"]",
+      "html": "<text x=\"103.1\" y=\"-55.5\">60</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"103.1\"][y=\"63.5\"]",
+      "html": "<text x=\"103.1\" y=\"63.5\">120</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"59.5\"][y=\"107.1\"]",
+      "html": "<text x=\"59.5\" y=\"107.1\">150</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-59.5\"][y=\"107.1\"]",
+      "html": "<text x=\"-59.5\" y=\"107.1\">210</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-103.1\"][y=\"63.5\"]",
+      "html": "<text x=\"-103.1\" y=\"63.5\">240</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-103.1\"][y=\"-55.5\"]",
+      "html": "<text x=\"-103.1\" y=\"-55.5\">300</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-59.5\"][y=\"-99.1\"]",
+      "html": "<text x=\"-59.5\" y=\"-99.1\">330</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[y=\"-109\"]",
+      "html": "<text class=\"cp-d-card\" y=\"-109\">N</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[x=\"115\"]",
+      "html": "<text class=\"cp-d-card\" x=\"115\" y=\"6.5\">E</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[y=\"122\"]",
+      "html": "<text class=\"cp-d-card\" y=\"122\">S</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[x=\"-115\"]",
+      "html": "<text class=\"cp-d-card\" x=\"-115\" y=\"6.5\">W</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "textpath[href$=\"#cp-arc-b\"]",
+      "html": "<textPath href=\"#cp-arc-b\" startOffset=\"50%\">Goa</textPath>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "a[href$=\"#trip-kashmir-couple\"] > .cp-mark__t > textpath[href$=\"#cp-arc-t\"]",
+      "html": "<textPath href=\"#cp-arc-t\" startOffset=\"50%\">Kashmir</textPath>",
+      "msg": "Element's background color could not be determined because it partially overlaps other elements"
+     },
+     {
+      "target": "a[href=\"#trip-jaisalmer-desert-camp\"] > .cp-mark__t > textpath[href$=\"#cp-arc-t\"]",
+      "html": "<textPath href=\"#cp-arc-t\" startOffset=\"50%\">Jaisalmer</textPath>",
+      "msg": "Element's background color could not be determined because it partially overlaps other elements"
+     },
+     {
+      "target": "a[href$=\"#trip-meghalaya\"] > .cp-mark__t > textpath[href$=\"#cp-arc-t\"]",
+      "html": "<textPath href=\"#cp-arc-t\" startOffset=\"50%\">Meghalaya</textPath>",
+      "msg": "Element's background color could not be determined because it partially overlaps other elements"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__facts > .cp-row__dir",
+      "html": "<span class=\"cp-row__dir\"><span data-cp-dir=\"meghalaya\">East</span> · <span class=\"cp-fig\"><span data-cp-deg=\"meghalaya\">92</span>°</span></span>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "span[data-cp-dir=\"meghalaya\"]",
+      "html": "<span data-cp-dir=\"meghalaya\">East</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__facts > .cp-row__dir > .cp-fig",
+      "html": "<span class=\"cp-fig\"><span data-cp-deg=\"meghalaya\">92</span>°</span>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "span[data-cp-deg=\"meghalaya\"]",
+      "html": "<span data-cp-deg=\"meghalaya\">92</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__facts > .cp-row__km",
+      "html": "<span class=\"cp-row__km\">about <span class=\"cp-fig\" data-cp-km=\"meghalaya\">1,610</span> km in a straight line from <span data-cp-hub=\"\">Jaipur</span></span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "span[data-cp-km=\"meghalaya\"]",
+      "html": "<span class=\"cp-fig\" data-cp-km=\"meghalaya\">1,610</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__facts > .cp-row__km > span[data-cp-hub=\"\"]",
+      "html": "<span data-cp-hub=\"\">Jaipur</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": ".cp-name--soon",
+      "html": "<span class=\"cp-name cp-name--soon\" data-cp-letters=\"\">Meghalaya</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__body[data-reveal-group=\"\"] > .cp-row__len[data-reveal=\"\"][data-revealed=\"\"] > .cp-geo",
+      "html": "<span class=\"cp-geo\">In the Khasi, Garo and Jaintia hills. Not open for booking yet.</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "a[href$=\"meghalaya/\"]",
+      "html": "<a class=\"ur-btn ur-btn--ghost\" href=\"/trips/meghalaya/\">Join the waitlist<span class=\"ur-vh\"> for Meghalaya</span></a>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     }
+    ]
+   }
+  ],
+  "passes": 45
+ },
+ {
+  "page": "/trips/goa-couple-getaway/",
+  "width": 390,
+  "reduced": false,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "help": "All page content should be contained by landmarks",
+    "tags": [
+     "best-practice"
+    ],
+    "nodes": [
+     {
+      "target": ".ur-bar",
+      "html": "<div class=\"ur-bar is-on\" data-bar=\"\">",
+      "msg": "Some page content is not contained by landmarks"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag143"
+    ],
+    "nodes": [
+     {
+      "target": "text[y=\"-109\"]",
+      "html": "<text class=\"cp-d-card\" y=\"-109\">N</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[x=\"115\"]",
+      "html": "<text class=\"cp-d-card\" x=\"115\" y=\"6.5\">E</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[y=\"122\"]",
+      "html": "<text class=\"cp-d-card\" y=\"122\">S</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[x=\"-115\"]",
+      "html": "<text class=\"cp-d-card\" x=\"-115\" y=\"6.5\">W</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "textpath",
+      "html": "<textPath href=\"#cp-arc-b\" startOffset=\"50%\">Goa</textPath>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     }
+    ]
+   }
+  ],
+  "passes": 44
+ },
+ {
+  "page": "/trips/meghalaya/",
+  "width": 390,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag143"
+    ],
+    "nodes": [
+     {
+      "target": "ol > li:nth-child(1)",
+      "html": "<li style=\"--x:18.75%;--y:12%\"><span class=\"rd-pin rd-pop is-on\" aria-hidden=\"true\"></span>Shillong</li>",
+      "msg": "Unable to determine contrast ratio"
+     },
+     {
+      "target": "ol > li:nth-child(2)",
+      "html": "<li style=\"--x:78%;--y:36%\"><span class=\"rd-pin rd-pop is-on\" aria-hidden=\"true\"></span>Sohra</li>",
+      "msg": "Unable to determine contrast ratio"
+     },
+     {
+      "target": "ol > li:nth-child(3)",
+      "html": "<li style=\"--x:22%;--y:64%\"><span class=\"rd-pin rd-pop is-on\" aria-hidden=\"true\"></span>Nongriat</li>",
+      "msg": "Unable to determine contrast ratio"
+     },
+     {
+      "target": "ol > li:nth-child(4)",
+      "html": "<li style=\"--x:75%;--y:92%\"><span class=\"rd-pin rd-pop is-on\" aria-hidden=\"true\"></span>Shnongpat / Dawki</li>",
+      "msg": "Unable to determine contrast ratio"
+     }
+    ]
+   }
+  ],
+  "passes": 45
+ },
+ {
+  "page": "/how-it-works/",
+  "width": 390,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [],
+  "passes": 44
+ },
+ {
+  "page": "/about/",
+  "width": 390,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [],
+  "passes": 44
+ },
+ {
+  "page": "/custom-trip/",
+  "width": 390,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag143"
+    ],
+    "nodes": [
+     {
+      "target": "#custom-trip",
+      "html": "<select class=\"ur-input\" id=\"custom-trip\" name=\"package_slug\" aria-describedby=\"custom-package_slug-err\">",
+      "msg": "Element's background color could not be determined due to a background image"
+     },
+     {
+      "target": "#custom-month",
+      "html": "<select class=\"ur-input\" id=\"custom-month\" name=\"travel_month\" required=\"\" aria-describedby=\"custom-when-err\">",
+      "msg": "Element's background color could not be determined due to a background image"
+     },
+     {
+      "target": "#custom > .ur-step[data-step=\"1\"][data-for=\"quote custom\"] > .ur-field[data-field=\"pax\"] > .ur-stepper > button[data-pax=\"-1\"][aria-label=\"One traveller fewer\"][type=\"button\"]",
+      "html": "<button type=\"button\" data-pax=\"-1\" data-js=\"\" aria-label=\"One traveller fewer\">−</button>",
+      "msg": "Element content contains only non-text characters"
+     }
+    ]
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "impact": "serious",
+    "help": "Elements must have their visible text as part of their accessible name",
+    "tags": [
+     "wcag253"
+    ],
+    "nodes": [
+     {
+      "target": "#custom > .ur-step[data-step=\"1\"][data-for=\"quote custom\"] > .ur-field[data-field=\"pax\"] > .ur-stepper > button[data-pax=\"-1\"][aria-label=\"One traveller fewer\"][type=\"button\"]",
+      "html": "<button type=\"button\" data-pax=\"-1\" data-js=\"\" aria-label=\"One traveller fewer\">−</button>",
+      "msg": "Unable to determine if the visible text is part of the accessible name"
+     },
+     {
+      "target": "#custom > .ur-step[data-step=\"1\"][data-for=\"quote custom\"] > .ur-field[data-field=\"pax\"] > .ur-stepper > button[data-pax=\"1\"][aria-label=\"One more traveller\"][type=\"button\"]",
+      "html": "<button type=\"button\" data-pax=\"1\" data-js=\"\" aria-label=\"One more traveller\">+</button>",
+      "msg": "Unable to determine if the visible text is part of the accessible name"
+     }
+    ]
+   }
+  ],
+  "passes": 43
+ },
+ {
+  "page": "/payment-terms/",
+  "width": 390,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [],
+  "passes": 39
+ },
+ {
+  "page": "/cancellation-policy/",
+  "width": 390,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [],
+  "passes": 44
+ },
+ {
+  "page": "/privacy/",
+  "width": 390,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [],
+  "passes": 38
+ },
+ {
+  "page": "/thank-you/",
+  "width": 390,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [],
+  "passes": 38
+ },
+ {
+  "page": "/no-such-page/",
+  "width": 390,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [],
+  "passes": 38
+ },
+ {
+  "page": "/?loader=off",
+  "width": 390,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [],
+  "passes": 45
+ },
+ {
+  "page": "/trips/",
+  "width": 390,
+  "reduced": true,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "help": "All page content should be contained by landmarks",
+    "tags": [
+     "best-practice"
+    ],
+    "nodes": [
+     {
+      "target": ".ur-bar",
+      "html": "<div class=\"ur-bar is-on\" data-bar=\"\">",
+      "msg": "Some page content is not contained by landmarks"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag143"
+    ],
+    "nodes": [
+     {
+      "target": "text[x=\"59.5\"][y=\"-99.1\"]",
+      "html": "<text x=\"59.5\" y=\"-99.1\">30</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"103.1\"][y=\"-55.5\"]",
+      "html": "<text x=\"103.1\" y=\"-55.5\">60</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"103.1\"][y=\"63.5\"]",
+      "html": "<text x=\"103.1\" y=\"63.5\">120</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"59.5\"][y=\"107.1\"]",
+      "html": "<text x=\"59.5\" y=\"107.1\">150</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-59.5\"][y=\"107.1\"]",
+      "html": "<text x=\"-59.5\" y=\"107.1\">210</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-103.1\"][y=\"63.5\"]",
+      "html": "<text x=\"-103.1\" y=\"63.5\">240</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-103.1\"][y=\"-55.5\"]",
+      "html": "<text x=\"-103.1\" y=\"-55.5\">300</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-59.5\"][y=\"-99.1\"]",
+      "html": "<text x=\"-59.5\" y=\"-99.1\">330</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[y=\"-109\"]",
+      "html": "<text class=\"cp-d-card\" y=\"-109\">N</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[x=\"115\"]",
+      "html": "<text class=\"cp-d-card\" x=\"115\" y=\"6.5\">E</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[y=\"122\"]",
+      "html": "<text class=\"cp-d-card\" y=\"122\">S</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[x=\"-115\"]",
+      "html": "<text class=\"cp-d-card\" x=\"-115\" y=\"6.5\">W</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "textpath[href$=\"#cp-arc-b\"]",
+      "html": "<textPath href=\"#cp-arc-b\" startOffset=\"50%\">Goa</textPath>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "a[href$=\"#trip-kashmir-couple\"] > .cp-mark__t > textpath[href$=\"#cp-arc-t\"]",
+      "html": "<textPath href=\"#cp-arc-t\" startOffset=\"50%\">Kashmir</textPath>",
+      "msg": "Element's background color could not be determined because it partially overlaps other elements"
+     },
+     {
+      "target": "a[href=\"#trip-jaisalmer-desert-camp\"] > .cp-mark__t > textpath[href$=\"#cp-arc-t\"]",
+      "html": "<textPath href=\"#cp-arc-t\" startOffset=\"50%\">Jaisalmer</textPath>",
+      "msg": "Element's background color could not be determined because it partially overlaps other elements"
+     },
+     {
+      "target": "a[href$=\"#trip-meghalaya\"] > .cp-mark__t > textpath[href$=\"#cp-arc-t\"]",
+      "html": "<textPath href=\"#cp-arc-t\" startOffset=\"50%\">Meghalaya</textPath>",
+      "msg": "Element's background color could not be determined because it partially overlaps other elements"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__facts > .cp-row__dir",
+      "html": "<span class=\"cp-row__dir\"><span data-cp-dir=\"meghalaya\">East</span> · <span class=\"cp-fig\"><span data-cp-deg=\"meghalaya\">92</span>°</span></span>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "span[data-cp-dir=\"meghalaya\"]",
+      "html": "<span data-cp-dir=\"meghalaya\">East</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__facts > .cp-row__dir > .cp-fig",
+      "html": "<span class=\"cp-fig\"><span data-cp-deg=\"meghalaya\">92</span>°</span>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "span[data-cp-deg=\"meghalaya\"]",
+      "html": "<span data-cp-deg=\"meghalaya\">92</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__facts > .cp-row__km",
+      "html": "<span class=\"cp-row__km\">about <span class=\"cp-fig\" data-cp-km=\"meghalaya\">1,610</span> km in a straight line from <span data-cp-hub=\"\">Jaipur</span></span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "span[data-cp-km=\"meghalaya\"]",
+      "html": "<span class=\"cp-fig\" data-cp-km=\"meghalaya\">1,610</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__facts > .cp-row__km > span[data-cp-hub=\"\"]",
+      "html": "<span data-cp-hub=\"\">Jaipur</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": ".cp-name--soon",
+      "html": "<span class=\"cp-name cp-name--soon\" data-cp-letters=\"\">Meghalaya</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__body[data-reveal-group=\"\"] > .cp-row__len[data-reveal=\"\"] > .cp-geo",
+      "html": "<span class=\"cp-geo\">In the Khasi, Garo and Jaintia hills. Not open for booking yet.</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "a[href$=\"meghalaya/\"]",
+      "html": "<a class=\"ur-btn ur-btn--ghost\" href=\"/trips/meghalaya/\">Join the waitlist<span class=\"ur-vh\"> for Meghalaya</span></a>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     }
+    ]
+   }
+  ],
+  "passes": 45
+ },
+ {
+  "page": "/trips/goa-couple-getaway/",
+  "width": 390,
+  "reduced": true,
+  "violations": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "help": "All page content should be contained by landmarks",
+    "tags": [
+     "best-practice"
+    ],
+    "nodes": [
+     {
+      "target": ".ur-bar",
+      "html": "<div class=\"ur-bar is-on\" data-bar=\"\">",
+      "msg": "Some page content is not contained by landmarks"
+     }
+    ]
+   }
+  ],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag143"
+    ],
+    "nodes": [
+     {
+      "target": "text[y=\"-109\"]",
+      "html": "<text class=\"cp-d-card\" y=\"-109\">N</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[x=\"115\"]",
+      "html": "<text class=\"cp-d-card\" x=\"115\" y=\"6.5\">E</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[y=\"122\"]",
+      "html": "<text class=\"cp-d-card\" y=\"122\">S</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[x=\"-115\"]",
+      "html": "<text class=\"cp-d-card\" x=\"-115\" y=\"6.5\">W</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "textpath",
+      "html": "<textPath href=\"#cp-arc-b\" startOffset=\"50%\">Goa</textPath>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     }
+    ]
+   }
+  ],
+  "passes": 44
+ },
+ {
+  "page": "/trips/meghalaya/",
+  "width": 390,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag143"
+    ],
+    "nodes": [
+     {
+      "target": "ol > li:nth-child(1)",
+      "html": "<li style=\"--x:18.75%;--y:12%\"><span class=\"rd-pin rd-pop\" aria-hidden=\"true\"></span>Shillong</li>",
+      "msg": "Unable to determine contrast ratio"
+     },
+     {
+      "target": "ol > li:nth-child(2)",
+      "html": "<li style=\"--x:78%;--y:36%\"><span class=\"rd-pin rd-pop\" aria-hidden=\"true\"></span>Sohra</li>",
+      "msg": "Unable to determine contrast ratio"
+     },
+     {
+      "target": "ol > li:nth-child(3)",
+      "html": "<li style=\"--x:22%;--y:64%\"><span class=\"rd-pin rd-pop\" aria-hidden=\"true\"></span>Nongriat</li>",
+      "msg": "Unable to determine contrast ratio"
+     },
+     {
+      "target": "ol > li:nth-child(4)",
+      "html": "<li style=\"--x:75%;--y:92%\"><span class=\"rd-pin rd-pop\" aria-hidden=\"true\"></span>Shnongpat / Dawki</li>",
+      "msg": "Unable to determine contrast ratio"
+     }
+    ]
+   }
+  ],
+  "passes": 45
+ },
+ {
+  "page": "/how-it-works/",
+  "width": 390,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [],
+  "passes": 43
+ },
+ {
+  "page": "/about/",
+  "width": 390,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [],
+  "passes": 43
+ },
+ {
+  "page": "/custom-trip/",
+  "width": 390,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag143"
+    ],
+    "nodes": [
+     {
+      "target": "#custom-trip",
+      "html": "<select class=\"ur-input\" id=\"custom-trip\" name=\"package_slug\" aria-describedby=\"custom-package_slug-err\">",
+      "msg": "Element's background color could not be determined due to a background image"
+     },
+     {
+      "target": "#custom-month",
+      "html": "<select class=\"ur-input\" id=\"custom-month\" name=\"travel_month\" required=\"\" aria-describedby=\"custom-when-err\">",
+      "msg": "Element's background color could not be determined due to a background image"
+     },
+     {
+      "target": "#custom > .ur-step[data-step=\"1\"][data-for=\"quote custom\"] > .ur-field[data-field=\"pax\"] > .ur-stepper > button[data-pax=\"-1\"][aria-label=\"One traveller fewer\"][type=\"button\"]",
+      "html": "<button type=\"button\" data-pax=\"-1\" data-js=\"\" aria-label=\"One traveller fewer\">−</button>",
+      "msg": "Element content contains only non-text characters"
+     }
+    ]
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "impact": "serious",
+    "help": "Elements must have their visible text as part of their accessible name",
+    "tags": [
+     "wcag253"
+    ],
+    "nodes": [
+     {
+      "target": "#custom > .ur-step[data-step=\"1\"][data-for=\"quote custom\"] > .ur-field[data-field=\"pax\"] > .ur-stepper > button[data-pax=\"-1\"][aria-label=\"One traveller fewer\"][type=\"button\"]",
+      "html": "<button type=\"button\" data-pax=\"-1\" data-js=\"\" aria-label=\"One traveller fewer\">−</button>",
+      "msg": "Unable to determine if the visible text is part of the accessible name"
+     },
+     {
+      "target": "#custom > .ur-step[data-step=\"1\"][data-for=\"quote custom\"] > .ur-field[data-field=\"pax\"] > .ur-stepper > button[data-pax=\"1\"][aria-label=\"One more traveller\"][type=\"button\"]",
+      "html": "<button type=\"button\" data-pax=\"1\" data-js=\"\" aria-label=\"One more traveller\">+</button>",
+      "msg": "Unable to determine if the visible text is part of the accessible name"
+     }
+    ]
+   }
+  ],
+  "passes": 43
+ },
+ {
+  "page": "/payment-terms/",
+  "width": 390,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [],
+  "passes": 39
+ },
+ {
+  "page": "/cancellation-policy/",
+  "width": 390,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [],
+  "passes": 43
+ },
+ {
+  "page": "/privacy/",
+  "width": 390,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [],
+  "passes": 38
+ },
+ {
+  "page": "/thank-you/",
+  "width": 390,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [],
+  "passes": 38
+ },
+ {
+  "page": "/no-such-page/",
+  "width": 390,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [],
+  "passes": 38
+ },
+ {
+  "page": "/?loader=off",
+  "width": 1440,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag143"
+    ],
+    "nodes": [
+     {
+      "target": "h1",
+      "html": "<h1 data-rise=\"\" data-revealed=\"\">Where every road tells a story.</h1>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-hero__text > .ur-lede",
+      "html": "<p class=\"ur-lede\">Small-group &amp; couple trips across India. Checked stays. One person on WhatsApp.</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "div[data-bar-after=\"\"] > .ur-btn--primary[href$=\"#quote\"][data-quote-open=\"\"]",
+      "html": "<a class=\"ur-btn ur-btn--primary\" href=\"#quote\" data-quote-open=\"\">Get my quote</a>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "div[data-bar-after=\"\"] > .ur-wa-link > span:nth-child(2)",
+      "html": "<span>Chat on WhatsApp</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-hours",
+      "html": "<p class=\"rd-hours\">We reply 9 AM–9 PM, usually within the hour.</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".ur-eyebrow",
+      "html": "<p class=\"ur-eyebrow\">Trips</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "#trips-h",
+      "html": "<h2 id=\"trips-h\">Who’s travelling?</h2>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-who > .ur-chip:nth-child(1) > span",
+      "html": "<span>Couples</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-who > .ur-chip:nth-child(2) > span",
+      "html": "<span>Small groups</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-who > .ur-chip:nth-child(3) > span",
+      "html": "<span>Women-first</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".ur-muted",
+      "html": "<p class=\"ur-muted\">Price on request — we quote for your exact dates in 24 hours.</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "a[href$=\"goa-couple-getaway/\"]",
+      "html": "<a href=\"/trips/goa-couple-getaway/\">Goa Couple Getaway</a>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-trip.rd-stop[data-who=\"couple\"]:nth-child(1) > .rd-meta",
+      "html": "<p class=\"rd-meta\">4 nights · 5 days · Couple</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-trip.rd-stop[data-who=\"couple\"]:nth-child(1) > .ur-badges > .ur-badge:nth-child(1)",
+      "html": "<span class=\"ur-badge\">Price on request</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-trip.rd-stop[data-who=\"couple\"]:nth-child(1) > .ur-badges > .ur-badge:nth-child(2)",
+      "html": "<span class=\"ur-badge\">Departures from February 2027</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "a[data-package=\"goa-couple-getaway\"]",
+      "html": "<a class=\"ur-btn ur-btn--ghost ur-btn--sm\" href=\"#quote\" data-quote-open=\"\" data-package=\"goa-couple-getaway\">Get a quote<span class=\"ur-vh\"> for Goa Couple Get",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "a[href$=\"kashmir-couple/\"]",
+      "html": "<a href=\"/trips/kashmir-couple/\">Kashmir Couple</a>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-trip.rd-stop[data-who=\"couple\"]:nth-child(2) > .rd-meta",
+      "html": "<p class=\"rd-meta\">5 nights · 6 days · Couple</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-trip.rd-stop[data-who=\"couple\"]:nth-child(2) > .ur-badges > .ur-badge:nth-child(1)",
+      "html": "<span class=\"ur-badge\">Price on request</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-trip.rd-stop[data-who=\"couple\"]:nth-child(2) > .ur-badges > .ur-badge:nth-child(2)",
+      "html": "<span class=\"ur-badge\">Departures from February 2027</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "a[data-package=\"kashmir-couple\"]",
+      "html": "<a class=\"ur-btn ur-btn--ghost ur-btn--sm\" href=\"#quote\" data-quote-open=\"\" data-package=\"kashmir-couple\">Get a quote<span class=\"ur-vh\"> for Kashmir Couple</sp",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "a[href$=\"jaisalmer-desert-camp/\"]",
+      "html": "<a href=\"/trips/jaisalmer-desert-camp/\">Jaisalmer Desert Camp</a>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "li[data-who=\"group\"] > .rd-meta",
+      "html": "<p class=\"rd-meta\">3 nights · 4 days · Small group</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "li[data-who=\"group\"] > .ur-badges > .ur-badge:nth-child(1)",
+      "html": "<span class=\"ur-badge\">Price on request</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "li[data-who=\"group\"] > .ur-badges > .ur-badge:nth-child(2)",
+      "html": "<span class=\"ur-badge\">Departures from February 2027</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "a[data-package=\"jaisalmer-desert-camp\"]",
+      "html": "<a class=\"ur-btn ur-btn--ghost ur-btn--sm\" href=\"#quote\" data-quote-open=\"\" data-package=\"jaisalmer-desert-camp\">Get a quote<span class=\"ur-vh\"> for Jaisalmer D",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "a[href$=\"meghalaya/\"]",
+      "html": "<a href=\"/trips/meghalaya/\">Meghalaya</a>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-soon > .rd-meta",
+      "html": "<p class=\"rd-meta\">Not open for booking yet</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".ur-badge--soon",
+      "html": "<span class=\"ur-badge ur-badge--soon\">Coming Feb–Mar 2027</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "a[href$=\"meghalaya/#waitlist\"]",
+      "html": "<a class=\"ur-btn ur-btn--ghost ur-btn--sm\" href=\"/trips/meghalaya/#waitlist\" data-quote-open=\"\" data-package=\"meghalaya\" data-type=\"waitlist\">Join the waitlist<",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-turn:nth-child(3) > .rd-sign.is-on.rd-pop",
+      "html": "<p class=\"rd-sign rd-pop is-on\">Drawings, not photos. We have no trip photos yet.</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "#how-h",
+      "html": "<h2 id=\"how-h\">How it works</h2>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-key",
+      "html": "<p class=\"rd-key\">Why travel with us</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(1) > .rd-dot--num.rd-dot.is-on",
+      "html": "<span class=\"rd-dot rd-dot--num rd-pop is-on\" aria-hidden=\"true\">1</span>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(1) > h3",
+      "html": "<h3>Enquire</h3>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(1) > .rd-why > span",
+      "html": "<span><span class=\"ur-vh\">Why travel with us: </span>One person on WhatsApp, reply within 1 hour</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(2) > .rd-dot--num.rd-dot.is-on",
+      "html": "<span class=\"rd-dot rd-dot--num rd-pop is-on\" aria-hidden=\"true\">2</span>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(2) > h3",
+      "html": "<h3>Quote in 24 hours</h3>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(2) > .rd-why > span",
+      "html": "<span><span class=\"ur-vh\">Why travel with us: </span>What’s included, what’s not, what extras cost — before you pay</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(3) > .rd-dot--num.rd-dot.is-on",
+      "html": "<span class=\"rd-dot rd-dot--num rd-pop is-on\" aria-hidden=\"true\">3</span>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(3) > h3",
+      "html": "<h3>30–50% advance</h3>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(3) > .rd-why > span",
+      "html": "<span><span class=\"ur-vh\">Why travel with us: </span>Pay only to our business account, with a numbered invoice</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(4) > .rd-dot--num.rd-dot.is-on",
+      "html": "<span class=\"rd-dot rd-dot--num rd-pop is-on\" aria-hidden=\"true\">4</span>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(4) > h3",
+      "html": "<h3>Voucher in 2 hours, or a full refund</h3>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-step.rd-stop[data-reveal=\"\"]:nth-child(4) > .rd-why > span",
+      "html": "<span><span class=\"ur-vh\">Why travel with us: </span>Stays we’ve checked ourselves</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-turn:nth-child(5) > .rd-sign.is-on.rd-pop",
+      "html": "<p class=\"rd-sign rd-pop is-on\">Based in Jaipur, Rajasthan</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".ur-standin > span",
+      "html": "<span>Photo of adi<br>stand-in</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "#adi-h",
+      "html": "<h2 id=\"adi-h\">Hi, I’m adi.</h2>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-stop[data-reveal=\"\"][data-revealed=\"\"] > .ur-lede",
+      "html": "<p class=\"ur-lede\">About two years of independent travel across India. Based in Jaipur.</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".ur-wrap > .rd-stop[data-reveal=\"\"][data-revealed=\"\"] > p:nth-child(4)",
+      "html": "<p>I’m the one person on WhatsApp for your whole trip.</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-links > a[href$=\"about/\"]",
+      "html": "<a href=\"/about/\">Read our story</a>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-links > a:nth-child(2)",
+      "html": "<a href=\"https://www.instagram.com/adityalohia_100/\">@adityalohia_100 on Instagram</a>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "#custom-h",
+      "html": "<h2 id=\"custom-h\" data-reveal=\"\" data-revealed=\"\">Not seeing your trip?</h2>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": ".rd-wide",
+      "html": "<a class=\"ur-btn ur-btn--primary rd-wide\" href=\"/custom-trip/\" data-quote-open=\"\" data-type=\"custom\">Plan my custom trip</a>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "#custom > .ur-wrap > .ur-actions > .ur-wa-link > span:nth-child(2)",
+      "html": "<span>Chat on WhatsApp</span>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     },
+     {
+      "target": "#custom > .ur-wrap > p",
+      "html": "<p>We reply 9 AM–9 PM, usually within the hour.</p>",
+      "msg": "Element's background color could not be determined because it is overlapped by another element"
+     }
+    ]
+   }
+  ],
+  "passes": 44
+ },
+ {
+  "page": "/trips/",
+  "width": 1440,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag143"
+    ],
+    "nodes": [
+     {
+      "target": "text[x=\"59.5\"][y=\"-99.1\"]",
+      "html": "<text x=\"59.5\" y=\"-99.1\">30</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"103.1\"][y=\"-55.5\"]",
+      "html": "<text x=\"103.1\" y=\"-55.5\">60</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"103.1\"][y=\"63.5\"]",
+      "html": "<text x=\"103.1\" y=\"63.5\">120</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"59.5\"][y=\"107.1\"]",
+      "html": "<text x=\"59.5\" y=\"107.1\">150</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-59.5\"][y=\"107.1\"]",
+      "html": "<text x=\"-59.5\" y=\"107.1\">210</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-103.1\"][y=\"63.5\"]",
+      "html": "<text x=\"-103.1\" y=\"63.5\">240</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-103.1\"][y=\"-55.5\"]",
+      "html": "<text x=\"-103.1\" y=\"-55.5\">300</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-59.5\"][y=\"-99.1\"]",
+      "html": "<text x=\"-59.5\" y=\"-99.1\">330</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[y=\"-109\"]",
+      "html": "<text class=\"cp-d-card\" y=\"-109\">N</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[x=\"115\"]",
+      "html": "<text class=\"cp-d-card\" x=\"115\" y=\"6.5\">E</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[y=\"122\"]",
+      "html": "<text class=\"cp-d-card\" y=\"122\">S</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[x=\"-115\"]",
+      "html": "<text class=\"cp-d-card\" x=\"-115\" y=\"6.5\">W</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "textpath[href$=\"#cp-arc-b\"]",
+      "html": "<textPath href=\"#cp-arc-b\" startOffset=\"50%\">Goa</textPath>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "a[href$=\"#trip-kashmir-couple\"] > .cp-mark__t > textpath[href$=\"#cp-arc-t\"]",
+      "html": "<textPath href=\"#cp-arc-t\" startOffset=\"50%\">Kashmir</textPath>",
+      "msg": "Element's background color could not be determined because it partially overlaps other elements"
+     },
+     {
+      "target": "a[href=\"#trip-jaisalmer-desert-camp\"] > .cp-mark__t > textpath[href$=\"#cp-arc-t\"]",
+      "html": "<textPath href=\"#cp-arc-t\" startOffset=\"50%\">Jaisalmer</textPath>",
+      "msg": "Element's background color could not be determined because it partially overlaps other elements"
+     },
+     {
+      "target": "a[href$=\"#trip-meghalaya\"] > .cp-mark__t > textpath[href$=\"#cp-arc-t\"]",
+      "html": "<textPath href=\"#cp-arc-t\" startOffset=\"50%\">Meghalaya</textPath>",
+      "msg": "Element's background color could not be determined because it partially overlaps other elements"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__facts > .cp-row__dir",
+      "html": "<span class=\"cp-row__dir\"><span data-cp-dir=\"meghalaya\">East</span> · <span class=\"cp-fig\"><span data-cp-deg=\"meghalaya\">92</span>°</span></span>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "span[data-cp-dir=\"meghalaya\"]",
+      "html": "<span data-cp-dir=\"meghalaya\">East</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__facts > .cp-row__dir > .cp-fig",
+      "html": "<span class=\"cp-fig\"><span data-cp-deg=\"meghalaya\">92</span>°</span>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "span[data-cp-deg=\"meghalaya\"]",
+      "html": "<span data-cp-deg=\"meghalaya\">92</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__facts > .cp-row__km",
+      "html": "<span class=\"cp-row__km\">about <span class=\"cp-fig\" data-cp-km=\"meghalaya\">1,610</span> km in a straight line from <span data-cp-hub=\"\">Jaipur</span></span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "span[data-cp-km=\"meghalaya\"]",
+      "html": "<span class=\"cp-fig\" data-cp-km=\"meghalaya\">1,610</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__facts > .cp-row__km > span[data-cp-hub=\"\"]",
+      "html": "<span data-cp-hub=\"\">Jaipur</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": ".cp-name--soon",
+      "html": "<span class=\"cp-name cp-name--soon\" data-cp-letters=\"\">Meghalaya</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__body[data-reveal-group=\"\"] > .cp-row__len[data-reveal=\"\"][data-revealed=\"\"] > .cp-geo",
+      "html": "<span class=\"cp-geo\">In the Khasi, Garo and Jaintia hills. Not open for booking yet.</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "a[href$=\"meghalaya/\"]",
+      "html": "<a class=\"ur-btn ur-btn--ghost\" href=\"/trips/meghalaya/\">Join the waitlist<span class=\"ur-vh\"> for Meghalaya</span></a>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     }
+    ]
+   }
+  ],
+  "passes": 45
+ },
+ {
+  "page": "/trips/goa-couple-getaway/",
+  "width": 1440,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag143"
+    ],
+    "nodes": [
+     {
+      "target": "text[x=\"59.5\"][y=\"-99.1\"]",
+      "html": "<text x=\"59.5\" y=\"-99.1\">30</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"103.1\"][y=\"-55.5\"]",
+      "html": "<text x=\"103.1\" y=\"-55.5\">60</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"103.1\"][y=\"63.5\"]",
+      "html": "<text x=\"103.1\" y=\"63.5\">120</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"59.5\"][y=\"107.1\"]",
+      "html": "<text x=\"59.5\" y=\"107.1\">150</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-59.5\"][y=\"107.1\"]",
+      "html": "<text x=\"-59.5\" y=\"107.1\">210</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-103.1\"][y=\"63.5\"]",
+      "html": "<text x=\"-103.1\" y=\"63.5\">240</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-103.1\"][y=\"-55.5\"]",
+      "html": "<text x=\"-103.1\" y=\"-55.5\">300</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-59.5\"][y=\"-99.1\"]",
+      "html": "<text x=\"-59.5\" y=\"-99.1\">330</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[y=\"-109\"]",
+      "html": "<text class=\"cp-d-card\" y=\"-109\">N</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[x=\"115\"]",
+      "html": "<text class=\"cp-d-card\" x=\"115\" y=\"6.5\">E</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[y=\"122\"]",
+      "html": "<text class=\"cp-d-card\" y=\"122\">S</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[x=\"-115\"]",
+      "html": "<text class=\"cp-d-card\" x=\"-115\" y=\"6.5\">W</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "textpath",
+      "html": "<textPath href=\"#cp-arc-b\" startOffset=\"50%\">Goa</textPath>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     }
+    ]
+   }
+  ],
+  "passes": 43
+ },
+ {
+  "page": "/trips/meghalaya/",
+  "width": 1440,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag143"
+    ],
+    "nodes": [
+     {
+      "target": "ol > li:nth-child(1)",
+      "html": "<li style=\"--x:18.75%;--y:12%\"><span class=\"rd-pin rd-pop is-on\" aria-hidden=\"true\"></span>Shillong</li>",
+      "msg": "Unable to determine contrast ratio"
+     },
+     {
+      "target": "ol > li:nth-child(2)",
+      "html": "<li style=\"--x:78%;--y:36%\"><span class=\"rd-pin rd-pop is-on\" aria-hidden=\"true\"></span>Sohra</li>",
+      "msg": "Unable to determine contrast ratio"
+     },
+     {
+      "target": "ol > li:nth-child(3)",
+      "html": "<li style=\"--x:22%;--y:64%\"><span class=\"rd-pin rd-pop is-on\" aria-hidden=\"true\"></span>Nongriat</li>",
+      "msg": "Unable to determine contrast ratio"
+     },
+     {
+      "target": "ol > li:nth-child(4)",
+      "html": "<li style=\"--x:75%;--y:92%\"><span class=\"rd-pin rd-pop is-on\" aria-hidden=\"true\"></span>Shnongpat / Dawki</li>",
+      "msg": "Unable to determine contrast ratio"
+     }
+    ]
+   }
+  ],
+  "passes": 45
+ },
+ {
+  "page": "/how-it-works/",
+  "width": 1440,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [],
+  "passes": 43
+ },
+ {
+  "page": "/about/",
+  "width": 1440,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [],
+  "passes": 43
+ },
+ {
+  "page": "/custom-trip/",
+  "width": 1440,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag143"
+    ],
+    "nodes": [
+     {
+      "target": "#custom-trip",
+      "html": "<select class=\"ur-input\" id=\"custom-trip\" name=\"package_slug\" aria-describedby=\"custom-package_slug-err\">",
+      "msg": "Element's background color could not be determined due to a background image"
+     },
+     {
+      "target": "#custom-month",
+      "html": "<select class=\"ur-input\" id=\"custom-month\" name=\"travel_month\" required=\"\" aria-describedby=\"custom-when-err\">",
+      "msg": "Element's background color could not be determined due to a background image"
+     },
+     {
+      "target": "#custom > .ur-step[data-step=\"1\"][data-for=\"quote custom\"] > .ur-field[data-field=\"pax\"] > .ur-stepper > button[data-pax=\"-1\"][aria-label=\"One traveller fewer\"][type=\"button\"]",
+      "html": "<button type=\"button\" data-pax=\"-1\" data-js=\"\" aria-label=\"One traveller fewer\">−</button>",
+      "msg": "Element content contains only non-text characters"
+     }
+    ]
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "impact": "serious",
+    "help": "Elements must have their visible text as part of their accessible name",
+    "tags": [
+     "wcag253"
+    ],
+    "nodes": [
+     {
+      "target": "#custom > .ur-step[data-step=\"1\"][data-for=\"quote custom\"] > .ur-field[data-field=\"pax\"] > .ur-stepper > button[data-pax=\"-1\"][aria-label=\"One traveller fewer\"][type=\"button\"]",
+      "html": "<button type=\"button\" data-pax=\"-1\" data-js=\"\" aria-label=\"One traveller fewer\">−</button>",
+      "msg": "Unable to determine if the visible text is part of the accessible name"
+     },
+     {
+      "target": "#custom > .ur-step[data-step=\"1\"][data-for=\"quote custom\"] > .ur-field[data-field=\"pax\"] > .ur-stepper > button[data-pax=\"1\"][aria-label=\"One more traveller\"][type=\"button\"]",
+      "html": "<button type=\"button\" data-pax=\"1\" data-js=\"\" aria-label=\"One more traveller\">+</button>",
+      "msg": "Unable to determine if the visible text is part of the accessible name"
+     }
+    ]
+   }
+  ],
+  "passes": 43
+ },
+ {
+  "page": "/payment-terms/",
+  "width": 1440,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [],
+  "passes": 38
+ },
+ {
+  "page": "/cancellation-policy/",
+  "width": 1440,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [],
+  "passes": 43
+ },
+ {
+  "page": "/privacy/",
+  "width": 1440,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [],
+  "passes": 37
+ },
+ {
+  "page": "/thank-you/",
+  "width": 1440,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [],
+  "passes": 37
+ },
+ {
+  "page": "/no-such-page/",
+  "width": 1440,
+  "reduced": false,
+  "violations": [],
+  "incomplete": [],
+  "passes": 37
+ },
+ {
+  "page": "/?loader=off",
+  "width": 1440,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [],
+  "passes": 44
+ },
+ {
+  "page": "/trips/",
+  "width": 1440,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag143"
+    ],
+    "nodes": [
+     {
+      "target": "text[x=\"59.5\"][y=\"-99.1\"]",
+      "html": "<text x=\"59.5\" y=\"-99.1\">30</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"103.1\"][y=\"-55.5\"]",
+      "html": "<text x=\"103.1\" y=\"-55.5\">60</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"103.1\"][y=\"63.5\"]",
+      "html": "<text x=\"103.1\" y=\"63.5\">120</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"59.5\"][y=\"107.1\"]",
+      "html": "<text x=\"59.5\" y=\"107.1\">150</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-59.5\"][y=\"107.1\"]",
+      "html": "<text x=\"-59.5\" y=\"107.1\">210</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-103.1\"][y=\"63.5\"]",
+      "html": "<text x=\"-103.1\" y=\"63.5\">240</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-103.1\"][y=\"-55.5\"]",
+      "html": "<text x=\"-103.1\" y=\"-55.5\">300</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-59.5\"][y=\"-99.1\"]",
+      "html": "<text x=\"-59.5\" y=\"-99.1\">330</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[y=\"-109\"]",
+      "html": "<text class=\"cp-d-card\" y=\"-109\">N</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[x=\"115\"]",
+      "html": "<text class=\"cp-d-card\" x=\"115\" y=\"6.5\">E</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[y=\"122\"]",
+      "html": "<text class=\"cp-d-card\" y=\"122\">S</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[x=\"-115\"]",
+      "html": "<text class=\"cp-d-card\" x=\"-115\" y=\"6.5\">W</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "textpath[href$=\"#cp-arc-b\"]",
+      "html": "<textPath href=\"#cp-arc-b\" startOffset=\"50%\">Goa</textPath>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "a[href$=\"#trip-kashmir-couple\"] > .cp-mark__t > textpath[href$=\"#cp-arc-t\"]",
+      "html": "<textPath href=\"#cp-arc-t\" startOffset=\"50%\">Kashmir</textPath>",
+      "msg": "Element's background color could not be determined because it partially overlaps other elements"
+     },
+     {
+      "target": "a[href=\"#trip-jaisalmer-desert-camp\"] > .cp-mark__t > textpath[href$=\"#cp-arc-t\"]",
+      "html": "<textPath href=\"#cp-arc-t\" startOffset=\"50%\">Jaisalmer</textPath>",
+      "msg": "Element's background color could not be determined because it partially overlaps other elements"
+     },
+     {
+      "target": "a[href$=\"#trip-meghalaya\"] > .cp-mark__t > textpath[href$=\"#cp-arc-t\"]",
+      "html": "<textPath href=\"#cp-arc-t\" startOffset=\"50%\">Meghalaya</textPath>",
+      "msg": "Element's background color could not be determined because it partially overlaps other elements"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__facts > .cp-row__dir",
+      "html": "<span class=\"cp-row__dir\"><span data-cp-dir=\"meghalaya\">East</span> · <span class=\"cp-fig\"><span data-cp-deg=\"meghalaya\">92</span>°</span></span>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "span[data-cp-dir=\"meghalaya\"]",
+      "html": "<span data-cp-dir=\"meghalaya\">East</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__facts > .cp-row__dir > .cp-fig",
+      "html": "<span class=\"cp-fig\"><span data-cp-deg=\"meghalaya\">92</span>°</span>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "span[data-cp-deg=\"meghalaya\"]",
+      "html": "<span data-cp-deg=\"meghalaya\">92</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__facts > .cp-row__km",
+      "html": "<span class=\"cp-row__km\">about <span class=\"cp-fig\" data-cp-km=\"meghalaya\">1,610</span> km in a straight line from <span data-cp-hub=\"\">Jaipur</span></span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "span[data-cp-km=\"meghalaya\"]",
+      "html": "<span class=\"cp-fig\" data-cp-km=\"meghalaya\">1,610</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__facts > .cp-row__km > span[data-cp-hub=\"\"]",
+      "html": "<span data-cp-hub=\"\">Jaipur</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": ".cp-name--soon",
+      "html": "<span class=\"cp-name cp-name--soon\" data-cp-letters=\"\">Meghalaya</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "#trip-meghalaya > .cp-row__body[data-reveal-group=\"\"] > .cp-row__len[data-reveal=\"\"] > .cp-geo",
+      "html": "<span class=\"cp-geo\">In the Khasi, Garo and Jaintia hills. Not open for booking yet.</span>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     },
+     {
+      "target": "a[href$=\"meghalaya/\"]",
+      "html": "<a class=\"ur-btn ur-btn--ghost\" href=\"/trips/meghalaya/\">Join the waitlist<span class=\"ur-vh\"> for Meghalaya</span></a>",
+      "msg": "Element's background color could not be determined due to a background gradient"
+     }
+    ]
+   }
+  ],
+  "passes": 45
+ },
+ {
+  "page": "/trips/goa-couple-getaway/",
+  "width": 1440,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag143"
+    ],
+    "nodes": [
+     {
+      "target": "text[x=\"59.5\"][y=\"-99.1\"]",
+      "html": "<text x=\"59.5\" y=\"-99.1\">30</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"103.1\"][y=\"-55.5\"]",
+      "html": "<text x=\"103.1\" y=\"-55.5\">60</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"103.1\"][y=\"63.5\"]",
+      "html": "<text x=\"103.1\" y=\"63.5\">120</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"59.5\"][y=\"107.1\"]",
+      "html": "<text x=\"59.5\" y=\"107.1\">150</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-59.5\"][y=\"107.1\"]",
+      "html": "<text x=\"-59.5\" y=\"107.1\">210</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-103.1\"][y=\"63.5\"]",
+      "html": "<text x=\"-103.1\" y=\"63.5\">240</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-103.1\"][y=\"-55.5\"]",
+      "html": "<text x=\"-103.1\" y=\"-55.5\">300</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[x=\"-59.5\"][y=\"-99.1\"]",
+      "html": "<text x=\"-59.5\" y=\"-99.1\">330</text>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     },
+     {
+      "target": "text[y=\"-109\"]",
+      "html": "<text class=\"cp-d-card\" y=\"-109\">N</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[x=\"115\"]",
+      "html": "<text class=\"cp-d-card\" x=\"115\" y=\"6.5\">E</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[y=\"122\"]",
+      "html": "<text class=\"cp-d-card\" y=\"122\">S</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "text[x=\"-115\"]",
+      "html": "<text class=\"cp-d-card\" x=\"-115\" y=\"6.5\">W</text>",
+      "msg": "Element content is too short to determine if it is actual text content"
+     },
+     {
+      "target": "textpath",
+      "html": "<textPath href=\"#cp-arc-b\" startOffset=\"50%\">Goa</textPath>",
+      "msg": "Element's background color could not be determined because element contains an image node"
+     }
+    ]
+   }
+  ],
+  "passes": 43
+ },
+ {
+  "page": "/trips/meghalaya/",
+  "width": 1440,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag143"
+    ],
+    "nodes": [
+     {
+      "target": "ol > li:nth-child(1)",
+      "html": "<li style=\"--x:18.75%;--y:12%\"><span class=\"rd-pin rd-pop\" aria-hidden=\"true\"></span>Shillong</li>",
+      "msg": "Unable to determine contrast ratio"
+     },
+     {
+      "target": "ol > li:nth-child(2)",
+      "html": "<li style=\"--x:78%;--y:36%\"><span class=\"rd-pin rd-pop\" aria-hidden=\"true\"></span>Sohra</li>",
+      "msg": "Unable to determine contrast ratio"
+     },
+     {
+      "target": "ol > li:nth-child(3)",
+      "html": "<li style=\"--x:22%;--y:64%\"><span class=\"rd-pin rd-pop\" aria-hidden=\"true\"></span>Nongriat</li>",
+      "msg": "Unable to determine contrast ratio"
+     },
+     {
+      "target": "ol > li:nth-child(4)",
+      "html": "<li style=\"--x:75%;--y:92%\"><span class=\"rd-pin rd-pop\" aria-hidden=\"true\"></span>Shnongpat / Dawki</li>",
+      "msg": "Unable to determine contrast ratio"
+     }
+    ]
+   }
+  ],
+  "passes": 45
+ },
+ {
+  "page": "/how-it-works/",
+  "width": 1440,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [],
+  "passes": 42
+ },
+ {
+  "page": "/about/",
+  "width": 1440,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [],
+  "passes": 42
+ },
+ {
+  "page": "/custom-trip/",
+  "width": 1440,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag143"
+    ],
+    "nodes": [
+     {
+      "target": "#custom-trip",
+      "html": "<select class=\"ur-input\" id=\"custom-trip\" name=\"package_slug\" aria-describedby=\"custom-package_slug-err\">",
+      "msg": "Element's background color could not be determined due to a background image"
+     },
+     {
+      "target": "#custom-month",
+      "html": "<select class=\"ur-input\" id=\"custom-month\" name=\"travel_month\" required=\"\" aria-describedby=\"custom-when-err\">",
+      "msg": "Element's background color could not be determined due to a background image"
+     },
+     {
+      "target": "#custom > .ur-step[data-step=\"1\"][data-for=\"quote custom\"] > .ur-field[data-field=\"pax\"] > .ur-stepper > button[data-pax=\"-1\"][aria-label=\"One traveller fewer\"][type=\"button\"]",
+      "html": "<button type=\"button\" data-pax=\"-1\" data-js=\"\" aria-label=\"One traveller fewer\">−</button>",
+      "msg": "Element content contains only non-text characters"
+     }
+    ]
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "impact": "serious",
+    "help": "Elements must have their visible text as part of their accessible name",
+    "tags": [
+     "wcag253"
+    ],
+    "nodes": [
+     {
+      "target": "#custom > .ur-step[data-step=\"1\"][data-for=\"quote custom\"] > .ur-field[data-field=\"pax\"] > .ur-stepper > button[data-pax=\"-1\"][aria-label=\"One traveller fewer\"][type=\"button\"]",
+      "html": "<button type=\"button\" data-pax=\"-1\" data-js=\"\" aria-label=\"One traveller fewer\">−</button>",
+      "msg": "Unable to determine if the visible text is part of the accessible name"
+     },
+     {
+      "target": "#custom > .ur-step[data-step=\"1\"][data-for=\"quote custom\"] > .ur-field[data-field=\"pax\"] > .ur-stepper > button[data-pax=\"1\"][aria-label=\"One more traveller\"][type=\"button\"]",
+      "html": "<button type=\"button\" data-pax=\"1\" data-js=\"\" aria-label=\"One more traveller\">+</button>",
+      "msg": "Unable to determine if the visible text is part of the accessible name"
+     }
+    ]
+   }
+  ],
+  "passes": 43
+ },
+ {
+  "page": "/payment-terms/",
+  "width": 1440,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [],
+  "passes": 38
+ },
+ {
+  "page": "/cancellation-policy/",
+  "width": 1440,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [],
+  "passes": 42
+ },
+ {
+  "page": "/privacy/",
+  "width": 1440,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [],
+  "passes": 37
+ },
+ {
+  "page": "/thank-you/",
+  "width": 1440,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [],
+  "passes": 37
+ },
+ {
+  "page": "/no-such-page/",
+  "width": 1440,
+  "reduced": true,
+  "violations": [],
+  "incomplete": [],
+  "passes": 37
+ }
+]

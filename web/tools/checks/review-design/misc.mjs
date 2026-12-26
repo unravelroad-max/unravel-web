@@ -1,0 +1,15 @@
+import { launch, BASE, S, sleep } from './lib.mjs';
+const browser = await launch();
+let ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+let page = await ctx.newPage();
+await page.goto(BASE + '/thank-you/?ref=UR-2701-0042&name=Asha', { waitUntil: 'load' }); await sleep(1500);
+await page.screenshot({ path: S('misc-thanks-ref') });
+await ctx.close();
+ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, reducedMotion: 'reduce' });
+page = await ctx.newPage();
+await page.goto(BASE + '/', { waitUntil: 'load' }); await sleep(800);
+await page.screenshot({ path: S('misc-rm-home-full'), fullPage: true });
+await page.goto(BASE + '/how-it-works/', { waitUntil: 'load' }); await sleep(800);
+await page.screenshot({ path: S('misc-rm-how-full'), fullPage: true });
+await ctx.close();
+await browser.close();

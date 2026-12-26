@@ -1,0 +1,54 @@
+/* Unraveled Road: the founder's panel at /ops/. A plain working tool: dense, no decoration, no motion.
+   Builds on base.css: tokens only, no colour values. Classes are prefixed ops-. Phone first (390 px). */
+
+.ops{padding-block:var(--ur-s5) var(--ur-s8);font-size:1rem}
+.ops h1{margin-bottom:var(--ur-s3);font-size:1.75rem;line-height:1.15;overflow-wrap:anywhere}
+.ops h2{margin:var(--ur-s6) 0 var(--ur-s3);padding-top:var(--ur-s4);border-top:1px solid var(--ur-line);font-size:1.3125rem;line-height:1.2}
+.ops h3{margin-bottom:var(--ur-s2);font-size:1.0625rem;overflow-wrap:anywhere}
+.ops p,.ops ul,.ops dl{margin-bottom:var(--ur-s3)}
+.ops .ur-panel h2{margin-top:0;padding-top:0;border-top:0}
+.ops .ur-hint{font-size:.9375rem}
+.ops-count{display:inline-block;min-width:1.6em;padding:0 var(--ur-s2);border-radius:var(--ur-r-pill);background:var(--ur-navy);color:var(--ur-cream);font-size:.875rem;font-weight:600;line-height:1.6;text-align:center;vertical-align:middle}
+
+/* The panel's own links, above the heading. */
+.ops-nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 var(--ur-s5);margin-bottom:var(--ur-s4);border-bottom:1px solid var(--ur-line)}
+.ops-nav a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:var(--ur-navy);font-weight:600;text-decoration:none}
+.ops-nav a:hover,.ops-nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}
+.ops-nav form{margin-left:auto}
+
+.ops-note{padding:var(--ur-s3) var(--ur-s4);border:2px solid var(--ur-success);border-radius:var(--ur-r-control);background:var(--ur-paper);font-weight:600}
+.ops-alert ul{margin:0;padding-left:var(--ur-s5)}
+
+/* A list of things to open: the name, a line about it, its state. */
+.ops-list{padding:0;list-style:none;border-top:1px solid var(--ur-line)}
+.ops-list li{display:flex;flex-wrap:wrap;align-items:center;gap:var(--ur-s1) var(--ur-s4);padding:var(--ur-s2) 0;border-bottom:1px solid var(--ur-line)}
+.ops-list a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;overflow-wrap:anywhere}
+.ops-list span{min-width:0;overflow-wrap:anywhere}
+.ops-wide{flex-basis:100%;color:var(--ur-muted)}
+
+/* Facts as label and value, as many columns as fit. */
+.ops-facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:var(--ur-s3) var(--ur-s4)}
+.ops-facts dt{color:var(--ur-muted);font-size:.875rem;line-height:1.3}
+.ops-facts dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+
+.ops-block{margin-bottom:var(--ur-s4);padding:var(--ur-s4)}
+.ops-block h3 a{display:inline-flex;align-items:center;min-height:44px}
+.ops-form{display:grid;gap:var(--ur-s4)}
+.ops-form>p{margin:0}
+.ops-narrow{max-width:24rem}
+.ops-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:var(--ur-s4);align-items:start}
+.ops-grid>*{min-width:0}
+.ops-checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:0 var(--ur-s4)}
+.ops .ur-check{align-items:center}
+.ops .ur-check input{margin:0}
+.ops-row{display:flex;flex-wrap:wrap;gap:var(--ur-s2)}
+.ops input[type=file]{padding:var(--ur-s2)}
+.ops details{margin-top:var(--ur-s3)}
+.ops summary{display:flex;align-items:center;min-height:44px;color:var(--ur-road-deep);font-weight:600;cursor:pointer}
+.ops summary::before{content:"+";width:1.2em;font-weight:700}
+.ops details[open]>summary::before{content:"−"}
+.ops summary::-webkit-details-marker{display:none}
+
+.ops-photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:var(--ur-s4);align-items:start}
+.ops-photos .ur-panel{padding:var(--ur-s3)}
+.ops-photos img{display:block;width:100%;height:auto;border-radius:var(--ur-r-control);background:var(--ur-sand)}

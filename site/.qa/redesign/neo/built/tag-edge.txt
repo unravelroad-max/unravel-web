@@ -1,0 +1,4 @@
+1440 headline tag, mid-height, from 4px left of its box: #c0d9f3 #c0d9f3 #c0d9f3 #c0d9f3 #c0d9f3 #c0d9f3 #b1cbe7 #203b6e #313f67 #f97322 #f97322 #f97322 #f97322 #f97322 #f97322 #f97322
+   line #203b6e vs page #c0d9f3: 7.56:1 | vs the tag's fill #f97322: 3.92:1
+390x844: 29 Tab stops; the visible floating button is over the focused control at 0; it took focus itself 1 time(s), at the end
+360x680: 29 Tab stops; the visible floating button is over the focused control at 0; it took focus itself 1 time(s), at the end

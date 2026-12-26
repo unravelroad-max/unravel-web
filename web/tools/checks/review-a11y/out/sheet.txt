@@ -1,0 +1,298 @@
+
+######## width 390, motion no-preference
+--- menu
+[data-menu-toggle] => role=button name="Menu" desc="" ignored=false {"invalid":"false","focusable":true,"focused":true,"expanded":false}
+nav links focusable while closed: 0
+after Enter: [data-menu-toggle] => role=button name="Menu" desc="" ignored=false {"invalid":"false","focusable":true,"focused":true,"expanded":true,"controls":"ur-nav"}
+tab order after open: a "Trips" > a "How it works" > a "About" > a "Chat on WhatsApp" > a "Plan my trip" > a "Get my quote"
+after Esc: focus button "Menu" | expanded false
+Space opens: true
+#ur-nav => role=none name="undefined" desc="" ignored=true {}
+--- sheet: open from the hero button with Enter
+open? true | focus: h2#quote-title "Get my quote"
+#quote => role=dialog name="Get my quote" desc="" ignored=false {"focusable":true,"modal":true,"labelledby":"Get my quote"}
+#quote [data-sheet-close] => role=button name="Close the form" desc="" ignored=false {"invalid":"false","focusable":true}
+background inert (elementsFromPoint outside dialog blocked)? header focusable: false
+step 1 tab cycle (14):
+   button "Close the form"
+   select#quote-form-trip[name=package_slug] "Not sure yet, or somewhere else Goa Coup"
+   input#quote-form-where[name=destination_idea] ""
+   select#quote-form-month[name=travel_month] "Choose a month February 2027 March 2027 "
+   button "Use exact dates instead"
+   button "One traveller fewer"
+   input#quote-form-pax[name=pax] ""
+   button "One more traveller"
+   input[name=hub]=jaipur ""
+   button "Next: budget and contact"
+   a "Chat on WhatsApp"
+   body "Unraveled Road Skip Skip to content Menu"
+   dialog#quote "Get my quote Leave this empty Step 1 of "
+   button "Close the form"
+focus stayed inside dialog: true
+--- step 1 errors
+focus after empty Next: select#quote-form-month[name=travel_month] "Choose a month February 2027 March 2027 "
+alert: {
+  hidden: false,
+  role: 'alert',
+  text: '2 things to fix below. What you typed is kept. Or skip the form: chat on WhatsApp'
+}
+#quote-form-month => role=combobox name="When?" desc="Choose a month, or use exact dates" ignored=false {"invalid":"true","focusable":true,"focused":true,"hasPopup":"menu","expanded":false,"describedby":"quote-form-when-err","labelledby":"When?"}
+#quote-form [name=hub][value=jaipur] => role=radio name="Jaipur" desc="" ignored=false {"invalid":"true","focusable":true,"checked":"false","labelledby":"Jaipur"}
+#quote-form fieldset[data-field=hub] => role=group name="Starting from" desc="Choose where you start from" ignored=false {"invalid":"false","describedby":"quote-form-hub-err","labelledby":"Starting from"}
+#quote-form-pax => role=spinbutton name="How many travellers?" desc="We run groups of 8–10. Tell us more and we’ll suggest a split or a private trip." ignored=false {"invalid":"false","focusable":true,"editable":"plaintext","settable":true,"required":true,"valuemin":1,"valuemax":20,"valuetext":"2","describedby":"quote-form-pax-note quote-form-pax-err","labelledby":"How many travellers?"}
+#quote-form [data-pax="-1"] => role=button name="One traveller fewer" desc="" ignored=false {"invalid":"false","focusable":true}
+#quote-form [data-when-toggle] => role=button name="Use exact dates instead" desc="" ignored=false {"invalid":"false","focusable":true}
+#quote-form-trip => role=combobox name="Which trip?" desc="" ignored=false {"invalid":"false","focusable":true,"hasPopup":"menu","expanded":false,"describedby":"quote-form-package_slug-err","labelledby":"Which trip?"}
+month after ArrowDown: 2027-02 | invalid cleared: null
+hub chips: ArrowRight from Jaipur (unchecked) -> input[name=hub]=delhi "" | checked: delhi
+ArrowRight again -> self
+ArrowLeft -> delhi
+pax after 9x +: 11 | note shown: block live=polite
+dates toggle: Choose a month instead | focus: button "Choose a month instead"
+#quote-form-from => role=Date name="From" desc="" ignored=false {"invalid":"false","focusable":true,"settable":true,"describedby":"quote-form-when-err","labelledby":"From"}
+--- step 2: focus after Next: legend "Step 2 of 2: you"
+#quote-form fieldset[data-step="2"] => role=group name="Step 2 of 2: you" desc="" ignored=false {"invalid":"false","labelledby":"Step 2 of 2: you"}
+step 2 tab cycle (14):
+   input[name=budget_band]=lt15 ""
+   input[name=stay_category]=unsure ""
+   input#quote-form-name[name=name] ""
+   input#quote-form-wa[name=whatsapp] ""
+   textarea#quote-form-note[name=note] ""
+   input[name=consent] ""
+   a "Privacy policy"
+   button "Back"
+   button "Send — plan my custom trip"
+   a "Chat on WhatsApp"
+   body "Unraveled Road Skip Skip to content Menu"
+   dialog#quote "Get my quote Leave this empty Step 1 of "
+   button "Close the form"
+   input[name=budget_band]=lt15 ""
+step 2 errors: focus input[name=budget_band]=lt15 ""
+alert: 4 things to fix below. What you typed is kept. Or skip the form: chat on WhatsApp
+#quote-form [name=budget_band][value=lt15] => role=radio name="Under ₹15k" desc="" ignored=false {"invalid":"true","focusable":true,"focused":true,"checked":"false","labelledby":"Under ₹15k"}
+#quote-form fieldset[data-field=budget_band] => role=group name="Budget per person" desc="Choose a budget band" ignored=false {"invalid":"false","describedby":"quote-form-budget_band-err","labelledby":"Budget per person"}
+#quote-form-name => role=textbox name="Your name" desc="Enter your name" ignored=false {"invalid":"true","focusable":true,"editable":"plaintext","settable":true,"multiline":false,"readonly":false,"required":true,"describedby":"quote-form-name-err","labelledby":"Your name"}
+#quote-form-wa => role=textbox name="WhatsApp number" desc="10 digits. We never ask for your email. Enter a 10-digit mobile number" ignored=false {"invalid":"true","focusable":true,"editable":"plaintext","settable":true,"multiline":false,"readonly":false,"required":true,"describedby":"quote-form-wa-hint quote-form-whatsapp-err","labelledby":"WhatsApp number"}
+#quote-form [name=consent] => role=checkbox name="I agree that Unraveled Road may contact me on WhatsApp about this trip. Privacy policy" desc="Tick the box so we can reply to you on WhatsApp" ignored=false {"invalid":"true","focusable":true,"checked":"false","describedby":"quote-form-consent-err","labelledby":"I agree that Unraveled Road may contact me on WhatsApp about this trip. Privacy policy"}
+#quote-form [name=stay_category][value="3star"] => role=radio name="3★" desc="" ignored=false {"invalid":"false","focusable":true,"checked":"false","labelledby":"3★"}
+--- Back
+focus after Back: legend "Step 1 of 2: the trip"
+--- Esc closes
+open? false | focus returned to: a "Get my quote"
+--- reopen, complete, send (mocked)
+answers kept: month 2027-02 pax 11
+done: focus div "Request received"
+[data-form-done="quote-form"] => role=group name="Request received" desc="" ignored=false {"focusable":true,"focused":true}
+title now: Request received
+done-state tab cycle:
+   a "Continue on WhatsApp"
+   a "How it works"
+   a "Cancellation policy"
+   body "Unraveled Road Skip Skip to content Menu"
+   button "Close the form"
+   a "Continue on WhatsApp"
+closed by button: open? false | focus: a "Get my quote"
+--- open from header CTA and (phone) the bottom bar
+header CTA opens: true title: Get my quote | focus h2#quote-title "Get my quote"
+focus back: a "Plan my trip"
+--- failure states (mock 500 and 429)
+after failed send: focus div "Couldn’t send. Your details are safe in "
+alert: Couldn’t send. Your details are safe in this form — tap to retry, or message us on WhatsApp. Try again Message us on WhatsApp WhatsApp not opening? Our number is +91 95091 55179. | buttons: BUTTON:Try again, A:Message us on WhatsApp
+#custom [data-form-alert] => role=alert name="" desc="" ignored=false {"live":"assertive","atomic":true,"relevant":"additions text","focusable":true,"focused":true}
+#custom [data-form-send] => role=button name="Send — plan my custom trip" desc="" ignored=false {"invalid":"false","focusable":true}
+
+######## width 1440, motion no-preference
+--- sheet: open from the hero button with Enter
+open? true | focus: h2#quote-title "Get my quote"
+#quote => role=dialog name="Get my quote" desc="" ignored=false {"focusable":true,"modal":true,"labelledby":"Get my quote"}
+#quote [data-sheet-close] => role=button name="Close the form" desc="" ignored=false {"invalid":"false","focusable":true}
+background inert (elementsFromPoint outside dialog blocked)? header focusable: false
+step 1 tab cycle (14):
+   button "Close the form"
+   select#quote-form-trip[name=package_slug] "Not sure yet, or somewhere else Goa Coup"
+   input#quote-form-where[name=destination_idea] ""
+   select#quote-form-month[name=travel_month] "Choose a month February 2027 March 2027 "
+   button "Use exact dates instead"
+   button "One traveller fewer"
+   input#quote-form-pax[name=pax] ""
+   button "One more traveller"
+   input[name=hub]=jaipur ""
+   button "Next: budget and contact"
+   a "Chat on WhatsApp"
+   body "Unraveled Road Skip Skip to content Menu"
+   dialog#quote "Get my quote Leave this empty Step 1 of "
+   button "Close the form"
+focus stayed inside dialog: true
+--- step 1 errors
+focus after empty Next: select#quote-form-month[name=travel_month] "Choose a month February 2027 March 2027 "
+alert: {
+  hidden: false,
+  role: 'alert',
+  text: '2 things to fix below. What you typed is kept. Or skip the form: chat on WhatsApp'
+}
+#quote-form-month => role=combobox name="When?" desc="Choose a month, or use exact dates" ignored=false {"invalid":"true","focusable":true,"focused":true,"hasPopup":"menu","expanded":false,"describedby":"quote-form-when-err","labelledby":"When?"}
+#quote-form [name=hub][value=jaipur] => role=radio name="Jaipur" desc="" ignored=false {"invalid":"true","focusable":true,"checked":"false","labelledby":"Jaipur"}
+#quote-form fieldset[data-field=hub] => role=group name="Starting from" desc="Choose where you start from" ignored=false {"invalid":"false","describedby":"quote-form-hub-err","labelledby":"Starting from"}
+#quote-form-pax => role=spinbutton name="How many travellers?" desc="We run groups of 8–10. Tell us more and we’ll suggest a split or a private trip." ignored=false {"invalid":"false","focusable":true,"editable":"plaintext","settable":true,"required":true,"valuemin":1,"valuemax":20,"valuetext":"2","describedby":"quote-form-pax-note quote-form-pax-err","labelledby":"How many travellers?"}
+#quote-form [data-pax="-1"] => role=button name="One traveller fewer" desc="" ignored=false {"invalid":"false","focusable":true}
+#quote-form [data-when-toggle] => role=button name="Use exact dates instead" desc="" ignored=false {"invalid":"false","focusable":true}
+#quote-form-trip => role=combobox name="Which trip?" desc="" ignored=false {"invalid":"false","focusable":true,"hasPopup":"menu","expanded":false,"describedby":"quote-form-package_slug-err","labelledby":"Which trip?"}
+month after ArrowDown: 2027-02 | invalid cleared: null
+hub chips: ArrowRight from Jaipur (unchecked) -> input[name=hub]=delhi "" | checked: delhi
+ArrowRight again -> self
+ArrowLeft -> delhi
+pax after 9x +: 11 | note shown: block live=polite
+dates toggle: Choose a month instead | focus: button "Choose a month instead"
+#quote-form-from => role=Date name="From" desc="" ignored=false {"invalid":"false","focusable":true,"settable":true,"describedby":"quote-form-when-err","labelledby":"From"}
+--- step 2: focus after Next: legend "Step 2 of 2: you"
+#quote-form fieldset[data-step="2"] => role=group name="Step 2 of 2: you" desc="" ignored=false {"invalid":"false","labelledby":"Step 2 of 2: you"}
+step 2 tab cycle (14):
+   input[name=budget_band]=lt15 ""
+   input[name=stay_category]=unsure ""
+   input#quote-form-name[name=name] ""
+   input#quote-form-wa[name=whatsapp] ""
+   textarea#quote-form-note[name=note] ""
+   input[name=consent] ""
+   a "Privacy policy"
+   button "Back"
+   button "Send — plan my custom trip"
+   a "Chat on WhatsApp"
+   body "Unraveled Road Skip Skip to content Menu"
+   dialog#quote "Get my quote Leave this empty Step 1 of "
+   button "Close the form"
+   input[name=budget_band]=lt15 ""
+step 2 errors: focus input[name=budget_band]=lt15 ""
+alert: 4 things to fix below. What you typed is kept. Or skip the form: chat on WhatsApp
+#quote-form [name=budget_band][value=lt15] => role=radio name="Under ₹15k" desc="" ignored=false {"invalid":"true","focusable":true,"focused":true,"checked":"false","labelledby":"Under ₹15k"}
+#quote-form fieldset[data-field=budget_band] => role=group name="Budget per person" desc="Choose a budget band" ignored=false {"invalid":"false","describedby":"quote-form-budget_band-err","labelledby":"Budget per person"}
+#quote-form-name => role=textbox name="Your name" desc="Enter your name" ignored=false {"invalid":"true","focusable":true,"editable":"plaintext","settable":true,"multiline":false,"readonly":false,"required":true,"describedby":"quote-form-name-err","labelledby":"Your name"}
+#quote-form-wa => role=textbox name="WhatsApp number" desc="10 digits. We never ask for your email. Enter a 10-digit mobile number" ignored=false {"invalid":"true","focusable":true,"editable":"plaintext","settable":true,"multiline":false,"readonly":false,"required":true,"describedby":"quote-form-wa-hint quote-form-whatsapp-err","labelledby":"WhatsApp number"}
+#quote-form [name=consent] => role=checkbox name="I agree that Unraveled Road may contact me on WhatsApp about this trip. Privacy policy" desc="Tick the box so we can reply to you on WhatsApp" ignored=false {"invalid":"true","focusable":true,"checked":"false","describedby":"quote-form-consent-err","labelledby":"I agree that Unraveled Road may contact me on WhatsApp about this trip. Privacy policy"}
+#quote-form [name=stay_category][value="3star"] => role=radio name="3★" desc="" ignored=false {"invalid":"false","focusable":true,"checked":"false","labelledby":"3★"}
+--- Back
+focus after Back: legend "Step 1 of 2: the trip"
+--- Esc closes
+open? false | focus returned to: a "Get my quote"
+--- reopen, complete, send (mocked)
+answers kept: month 2027-02 pax 11
+done: focus div "Request received"
+[data-form-done="quote-form"] => role=group name="Request received" desc="" ignored=false {"focusable":true,"focused":true}
+title now: Request received
+done-state tab cycle:
+   a "Continue on WhatsApp"
+   a "How it works"
+   a "Cancellation policy"
+   body "Unraveled Road Skip Skip to content Menu"
+   button "Close the form"
+   a "Continue on WhatsApp"
+closed by button: open? false | focus: a "Get my quote"
+--- open from header CTA and (phone) the bottom bar
+header CTA opens: true title: Get my quote | focus h2#quote-title "Get my quote"
+focus back: a "Plan my trip"
+--- failure states (mock 500 and 429)
+after failed send: focus div "Couldn’t send. Your details are safe in "
+alert: Couldn’t send. Your details are safe in this form — tap to retry, or message us on WhatsApp. Try again Message us on WhatsApp WhatsApp not opening? Our number is +91 95091 55179. | buttons: BUTTON:Try again, A:Message us on WhatsApp
+#custom [data-form-alert] => role=alert name="" desc="" ignored=false {"live":"assertive","atomic":true,"relevant":"additions text","focusable":true,"focused":true}
+#custom [data-form-send] => role=button name="Send — plan my custom trip" desc="" ignored=false {"invalid":"false","focusable":true}
+
+######## width 390, motion reduce
+--- menu
+[data-menu-toggle] => role=button name="Menu" desc="" ignored=false {"invalid":"false","focusable":true,"focused":true,"expanded":false}
+nav links focusable while closed: 0
+after Enter: [data-menu-toggle] => role=button name="Menu" desc="" ignored=false {"invalid":"false","focusable":true,"focused":true,"expanded":true,"controls":"ur-nav"}
+tab order after open: a "Trips" > a "How it works" > a "About" > a "Chat on WhatsApp" > a "Plan my trip" > a "Get my quote"
+after Esc: focus button "Menu" | expanded false
+Space opens: true
+#ur-nav => role=none name="undefined" desc="" ignored=true {}
+--- sheet: open from the hero button with Enter
+open? true | focus: h2#quote-title "Get my quote"
+#quote => role=dialog name="Get my quote" desc="" ignored=false {"focusable":true,"modal":true,"labelledby":"Get my quote"}
+#quote [data-sheet-close] => role=button name="Close the form" desc="" ignored=false {"invalid":"false","focusable":true}
+background inert (elementsFromPoint outside dialog blocked)? header focusable: false
+step 1 tab cycle (14):
+   button "Close the form"
+   select#quote-form-trip[name=package_slug] "Not sure yet, or somewhere else Goa Coup"
+   input#quote-form-where[name=destination_idea] ""
+   select#quote-form-month[name=travel_month] "Choose a month February 2027 March 2027 "
+   button "Use exact dates instead"
+   button "One traveller fewer"
+   input#quote-form-pax[name=pax] ""
+   button "One more traveller"
+   input[name=hub]=jaipur ""
+   button "Next: budget and contact"
+   a "Chat on WhatsApp"
+   body "Unraveled Road Skip Skip to content Menu"
+   dialog#quote "Get my quote Leave this empty Step 1 of "
+   button "Close the form"
+focus stayed inside dialog: true
+--- step 1 errors
+focus after empty Next: select#quote-form-month[name=travel_month] "Choose a month February 2027 March 2027 "
+alert: {
+  hidden: false,
+  role: 'alert',
+  text: '2 things to fix below. What you typed is kept. Or skip the form: chat on WhatsApp'
+}
+#quote-form-month => role=combobox name="When?" desc="Choose a month, or use exact dates" ignored=false {"invalid":"true","focusable":true,"focused":true,"hasPopup":"menu","expanded":false,"describedby":"quote-form-when-err","labelledby":"When?"}
+#quote-form [name=hub][value=jaipur] => role=radio name="Jaipur" desc="" ignored=false {"invalid":"true","focusable":true,"checked":"false","labelledby":"Jaipur"}
+#quote-form fieldset[data-field=hub] => role=group name="Starting from" desc="Choose where you start from" ignored=false {"invalid":"false","describedby":"quote-form-hub-err","labelledby":"Starting from"}
+#quote-form-pax => role=spinbutton name="How many travellers?" desc="We run groups of 8–10. Tell us more and we’ll suggest a split or a private trip." ignored=false {"invalid":"false","focusable":true,"editable":"plaintext","settable":true,"required":true,"valuemin":1,"valuemax":20,"valuetext":"2","describedby":"quote-form-pax-note quote-form-pax-err","labelledby":"How many travellers?"}
+#quote-form [data-pax="-1"] => role=button name="One traveller fewer" desc="" ignored=false {"invalid":"false","focusable":true}
+#quote-form [data-when-toggle] => role=button name="Use exact dates instead" desc="" ignored=false {"invalid":"false","focusable":true}
+#quote-form-trip => role=combobox name="Which trip?" desc="" ignored=false {"invalid":"false","focusable":true,"hasPopup":"menu","expanded":false,"describedby":"quote-form-package_slug-err","labelledby":"Which trip?"}
+month after ArrowDown: 2027-02 | invalid cleared: null
+hub chips: ArrowRight from Jaipur (unchecked) -> input[name=hub]=delhi "" | checked: delhi
+ArrowRight again -> self
+ArrowLeft -> delhi
+pax after 9x +: 11 | note shown: block live=polite
+dates toggle: Choose a month instead | focus: button "Choose a month instead"
+#quote-form-from => role=Date name="From" desc="" ignored=false {"invalid":"false","focusable":true,"settable":true,"describedby":"quote-form-when-err","labelledby":"From"}
+--- step 2: focus after Next: legend "Step 2 of 2: you"
+#quote-form fieldset[data-step="2"] => role=group name="Step 2 of 2: you" desc="" ignored=false {"invalid":"false","labelledby":"Step 2 of 2: you"}
+step 2 tab cycle (14):
+   input[name=budget_band]=lt15 ""
+   input[name=stay_category]=unsure ""
+   input#quote-form-name[name=name] ""
+   input#quote-form-wa[name=whatsapp] ""
+   textarea#quote-form-note[name=note] ""
+   input[name=consent] ""
+   a "Privacy policy"
+   button "Back"
+   button "Send — plan my custom trip"
+   a "Chat on WhatsApp"
+   body "Unraveled Road Skip Skip to content Menu"
+   dialog#quote "Get my quote Leave this empty Step 1 of "
+   button "Close the form"
+   input[name=budget_band]=lt15 ""
+step 2 errors: focus input[name=budget_band]=lt15 ""
+alert: 4 things to fix below. What you typed is kept. Or skip the form: chat on WhatsApp
+#quote-form [name=budget_band][value=lt15] => role=radio name="Under ₹15k" desc="" ignored=false {"invalid":"true","focusable":true,"focused":true,"checked":"false","labelledby":"Under ₹15k"}
+#quote-form fieldset[data-field=budget_band] => role=group name="Budget per person" desc="Choose a budget band" ignored=false {"invalid":"false","describedby":"quote-form-budget_band-err","labelledby":"Budget per person"}
+#quote-form-name => role=textbox name="Your name" desc="Enter your name" ignored=false {"invalid":"true","focusable":true,"editable":"plaintext","settable":true,"multiline":false,"readonly":false,"required":true,"describedby":"quote-form-name-err","labelledby":"Your name"}
+#quote-form-wa => role=textbox name="WhatsApp number" desc="10 digits. We never ask for your email. Enter a 10-digit mobile number" ignored=false {"invalid":"true","focusable":true,"editable":"plaintext","settable":true,"multiline":false,"readonly":false,"required":true,"describedby":"quote-form-wa-hint quote-form-whatsapp-err","labelledby":"WhatsApp number"}
+#quote-form [name=consent] => role=checkbox name="I agree that Unraveled Road may contact me on WhatsApp about this trip. Privacy policy" desc="Tick the box so we can reply to you on WhatsApp" ignored=false {"invalid":"true","focusable":true,"checked":"false","describedby":"quote-form-consent-err","labelledby":"I agree that Unraveled Road may contact me on WhatsApp about this trip. Privacy policy"}
+#quote-form [name=stay_category][value="3star"] => role=radio name="3★" desc="" ignored=false {"invalid":"false","focusable":true,"checked":"false","labelledby":"3★"}
+--- Back
+focus after Back: legend "Step 1 of 2: the trip"
+--- Esc closes
+open? false | focus returned to: a "Get my quote"
+--- reopen, complete, send (mocked)
+answers kept: month 2027-02 pax 11
+done: focus div "Request received"
+[data-form-done="quote-form"] => role=group name="Request received" desc="" ignored=false {"focusable":true,"focused":true}
+title now: Request received
+done-state tab cycle:
+   a "Continue on WhatsApp"
+   a "How it works"
+   a "Cancellation policy"
+   body "Unraveled Road Skip Skip to content Menu"
+   button "Close the form"
+   a "Continue on WhatsApp"
+closed by button: open? false | focus: a "Get my quote"
+--- open from header CTA and (phone) the bottom bar
+header CTA opens: true title: Get my quote | focus h2#quote-title "Get my quote"
+focus back: a "Plan my trip"
+--- failure states (mock 500 and 429)
+after failed send: focus div "Couldn’t send. Your details are safe in "
+alert: Couldn’t send. Your details are safe in this form — tap to retry, or message us on WhatsApp. Try again Message us on WhatsApp WhatsApp not opening? Our number is +91 95091 55179. | buttons: BUTTON:Try again, A:Message us on WhatsApp
+#custom [data-form-alert] => role=alert name="" desc="" ignored=false {"live":"assertive","atomic":true,"relevant":"additions text","focusable":true,"focused":true}
+#custom [data-form-send] => role=button name="Send — plan my custom trip" desc="" ignored=false {"invalid":"false","focusable":true}

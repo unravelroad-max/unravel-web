@@ -1,0 +1,106 @@
+ok   320 pop-up open: no sideways scroll
+ok   320 pop-up: every control 44px or more
+ok   320 pop-up: its 6px hard shadow ends at x=310 of 320; no sideways scroll inside it (0)
+ok   320 page: no sideways scroll
+ok   320 page: every control 44px or more
+ok   320 page: every hard shadow ends on screen (furthest 308 of 320); soft shadows: 0
+ok   320 page, scrolled to the end: no sideways scroll
+ok   320 call-back form open: no sideways scroll
+ok   320 call-back form: every control 44px or more
+ok   360 pop-up open: no sideways scroll
+ok   360 pop-up: every control 44px or more
+ok   360 pop-up: its 6px hard shadow ends at x=350 of 360; no sideways scroll inside it (0)
+ok   360 page: no sideways scroll
+ok   360 page: every control 44px or more
+ok   360 page: every hard shadow ends on screen (furthest 348 of 360); soft shadows: 0
+ok   360 page, scrolled to the end: no sideways scroll
+ok   360 call-back form open: no sideways scroll
+ok   360 call-back form: every control 44px or more
+ok   390 pop-up open: no sideways scroll
+ok   390 pop-up: every control 44px or more
+ok   390 pop-up: its 6px hard shadow ends at x=380 of 390; no sideways scroll inside it (0)
+ok   390 page: no sideways scroll
+ok   390 page: every control 44px or more
+ok   390 page: every hard shadow ends on screen (furthest 378 of 390); soft shadows: 0
+ok   390 page, scrolled to the end: no sideways scroll
+ok   390 call-back form open: no sideways scroll
+ok   390 call-back form: every control 44px or more
+ok   412 pop-up open: no sideways scroll
+ok   412 pop-up: every control 44px or more
+ok   412 pop-up: its 6px hard shadow ends at x=402 of 412; no sideways scroll inside it (0)
+ok   412 page: no sideways scroll
+ok   412 page: every control 44px or more
+ok   412 page: every hard shadow ends on screen (furthest 400 of 412); soft shadows: 0
+ok   412 page, scrolled to the end: no sideways scroll
+ok   412 call-back form open: no sideways scroll
+ok   412 call-back form: every control 44px or more
+ok   1440 pop-up open: no sideways scroll
+ok   1440 pop-up: its 6px hard shadow ends at x=943 of 1440; no sideways scroll inside it (0)
+ok   1440 page: no sideways scroll
+ok   1440 page: every hard shadow ends on screen (furthest 1427 of 1440); soft shadows: 0
+ok   1440 page, scrolled to the end: no sideways scroll
+ok   1440 call-back form open: no sideways scroll
+ok   320: the caption is on its own line under the price on all 12 cards
+ok   320: card heights in the list of 12: 604.6, 631 (1-line title and blurb group: 604.6; 2-line title and blurb group: 631)
+     320: card buttons on one row on 0 of 12 cards
+ok   360: all 12 cards in the list are one height (548.6)
+ok   360: the caption is on its own line under the price on all 12 cards
+ok   360: card heights in the list of 12: 548.6 (1-line title and blurb group: 548.6)
+ok   360: the two card buttons share one row on every card
+ok   390: all 12 cards in the list are one height (548.6)
+ok   390: the caption is on its own line under the price on all 12 cards
+ok   390: card heights in the list of 12: 548.6 (1-line title and blurb group: 548.6)
+ok   390: the two card buttons share one row on every card
+ok   412: the caption is on its own line under the price on all 12 cards
+ok   412: card heights in the list of 12: 548.6 (1-line title and blurb group: 548.6)
+ok   412: the two card buttons share one row on every card
+ok   320: selected "Corporate" has 6.1px and 6.1px of side padding in its block (label 16px)
+ok   320: wordmark and actions share row one, the switch is below at y=60, bar 120px tall
+ok   360: selected "Corporate" has 9.3px and 9.3px of side padding in its block (label 17px)
+ok   360: wordmark and actions share row one, the switch is below at y=60, bar 120px tall
+ok   390: selected "Corporate" has 13.1px and 13.1px of side padding in its block (label 17px)
+ok   390: wordmark and actions share row one, the switch is below at y=60, bar 120px tall
+ok   844x390 landscape: top bar 96px tall (120 before the fix), 52px stays stuck (13% of the screen)
+ok   1440: Tab order in the top bar follows the eye: Skip to content > switch (all) > Personalise > Call me back > DelhiChandigarhMumba > INPUT
+ok   M3: dashed lines after the last row: Meet-ups 0, Trust 0
+ok   M8 and M9: select appearance none, chevron drawn with linear-gradient(to right top, rgba(0, 0,..., caret-color rgb(32, 59, 110) (ink rgb(32, 59, 110))
+ok   I3: --scrim is #21437566
+ok   perf 7: render-blocking stylesheets on the page: 1
+     I3 timing, loader off: intro out of the way at 78ms, pop-up open at 524ms (gap 446ms)
+     primary
+       rest    {"transform":"none","shadow":"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(32, 59, 110) 3px 3px 0px 0px","outline":"3px none offset 0px","bg":"rgb(249, 115, 34)"}
+       hover   {"transform":"none","shadow":"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(32, 59, 110) 3px 3px 0px 0px","outline":"3px none offset 0px","bg":"rgb(234, 99, 12)"}
+       pressed {"transform":"matrix(1, 0, 0, 1, 3, 3)","shadow":"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px","outline":"3px none offset 0px","bg":"rgb(219, 93, 22)"}
+       focus   {"transform":"none","shadow":"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px","outline":"3px solid offset 3px","bg":"rgb(249, 115, 34)","tag":"A"}
+ok   primary button pressed: moved 3px right and down, shadow gone
+ok   primary button focused: flat, ring 3px solid offset 3px
+ok   primary button hover: colour only, no lift, no shadow change
+     floating
+       rest    {"transform":"none","shadow":"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(32, 59, 110) 3px 3px 0px 0px","outline":"3px none offset 0px","bg":"rgb(249, 115, 34)"}
+       hover   {"transform":"none","shadow":"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(32, 59, 110) 3px 3px 0px 0px","outline":"3px none offset 0px","bg":"rgb(234, 99, 12)"}
+       pressed {"transform":"matrix(1, 0, 0, 1, 3, 3)","shadow":"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px","outline":"3px none offset 0px","bg":"rgb(219, 93, 22)"}
+       focus   {"transform":"none","shadow":"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(231, 241, 252) 0px 0px 0px 9px","outline":"3px solid offset 3px","bg":"rgb(249, 115, 34)","tag":"A"}
+ok   floating button pressed: moved 3px right and down, shadow gone
+ok   floating button focused: ring 3px solid offset 3px, 9px pale halo
+     slider
+       rest    {"transform":"none","shadow":"none","outline":"3px none offset 0px","bg":"rgba(0, 0, 0, 0)"}
+       hover   {"transform":"none","shadow":"none","outline":"3px none offset 0px","bg":"rgba(0, 0, 0, 0)"}
+       pressed {"transform":"none","shadow":"none","outline":"3px none offset 0px","bg":"rgba(0, 0, 0, 0)"}
+       focus   {"transform":"none","shadow":"none","outline":"3px none offset 3px","bg":"rgba(0, 0, 0, 0)","tag":"INPUT"}
+     quiet
+       rest    {"transform":"none","shadow":"none","outline":"3px none offset 0px","bg":"rgba(0, 0, 0, 0)"}
+       hover   {"transform":"none","shadow":"none","outline":"3px none offset 0px","bg":"rgb(231, 241, 252)"}
+       pressed {"transform":"matrix(1, 0, 0, 1, 0, 1)","shadow":"none","outline":"3px none offset 0px","bg":"rgb(231, 241, 252)"}
+       focus   {"transform":"none","shadow":"none","outline":"3px solid offset 3px","bg":"rgba(0, 0, 0, 0)","tag":"BUTTON"}
+ok   quiet button: flat, pressed nudges 1px down
+     option row (focused: SoloJust me)
+       rest    {"transform":"none","shadow":"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(32, 59, 110) 3px 3px 0px 0px","bg":"rgba(0, 0, 0, 0)","outline":"3px none offset 0px"}
+       hover   {"transform":"none","shadow":"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgb(32, 59, 110) 3px 3px 0px 0px","bg":"rgb(236, 222, 194)","outline":"3px none offset 0px"}
+       pressed {"transform":"matrix(1, 0, 0, 1, 3, 3)","shadow":"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px","bg":"rgb(236, 222, 194)","outline":"3px none offset 0px"}
+       focus   {"transform":"none","shadow":"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px","bg":"rgba(0, 0, 0, 0)","outline":"3px solid offset 3px"}
+ok   option row: 3px hard shadow at rest; pressed, it moves 3px into it
+ok   option row focused: flat, ring 3px solid offset 3px
+ok   chosen option row stays pressed: {"transform":"matrix(1, 0, 0, 1, 3, 3)","shadow":"none","bg":"rgb(236, 222, 194)","outline":"3px none offset 0px"}
+ok   reduced motion: pressed at once (matrix(1, 0, 0, 1, 3, 3)), transition 1e-05s
+
+all checks passed

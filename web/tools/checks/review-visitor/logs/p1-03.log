@@ -1,0 +1,91 @@
+skip box {"x":299.484375,"y":12,"width":78.515625,"height":44}
+skip tapped at 1786ms; "Get my quote" tappable at 3185ms (1399ms after skip)
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-03-after-skip.png
+chip box {"x":139.875,"y":157.578125,"width":126.734375,"height":44}
+url after chip http://127.0.0.1:8034/
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-03-chip-smallgroups-a.png
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-03-chip-smallgroups-b.png
+VISIBLE after chip: Departures from February 2027 | Get a quote | for Jaisalmer Desert Camp | Meghalaya | Not open for booking yet | Coming Feb–Mar 2027 | Join the waitlist | for Meghalaya | How it works | Why travel with us | Enquire | Why travel with us: | One person on WhatsApp, reply within 1 hour | Get my quote
+trip href /trips/jaisalmer-desert-camp/
+trip page load 67 ms http://127.0.0.1:8034/
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-03-trip-top.png
+TRIP PAGE HEIGHT 3895
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-03-trip-f02.png
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-03-trip-f03.png
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-03-trip-f04.png
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-03-trip-f05.png
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-03-trip-f06.png
+TRIP TEXT: Skip to content
+Menu
+Plan my trip
+‹ Trips
+SMALL GROUP · JAISALMER
+Jaisalmer
+Desert Camp
+3 nights · 4 days In the Thar Desert.
+N
+E
+S
+W
+JAISALMER
+WEST · 271°
+about 480 km in a straight line from Jaipur
+Price on request
+Departures from February 2027
+Starting from
+Jaipur
+Delhi
+We reply 9 AM–9 PM, usually within the hour.
+The measured facts
+Length
+3 nights · 4 days
+Type
+Small group
+Region
+Jaisalmer
+Direction from Jaipur
+West, about 271°
+Straight line from Jaipur
+about 480 km
+to Jaisalmer. Not the travel distance.
+Departures
+From February 2027
+Price
+On request
+We quote for your exact dates in 24 hours.
+What we can’t show you yet
+We’re checking the day-by-day plan with our local partners. Ask for it with your quote.
+What’s included, what’s not and what extras cost isn’t listed here yet. We tell you before you pay.
+The stays for this trip aren’t listed here yet. Ask which ones with your quote.
+No photographs here yet. We only show our own.
+Ask with my quote
+Cancellation and payment
+Cancellation
+How cancellations and refunds work is on one page. Read it before you pay.
+Cancellation policy
+Payment
+30–50% advance. Pay only to our business account, with a numbered invoice. Voucher in 2 hours, or a full refund.
+Payment terms
+The other directions
+Goa
+South · 189°
+Kashmir
+North · 353°
+Meghalaya
+East · 92° · Coming Feb–Mar 2027
+Somewhere else
+Not seeing your trip? Plan my custom trip
+Price on request — we quote for your exact dates in 24 hours.
+We reply 9 AM–9 PM, usually within the hour.
+Instagram @unraveled.road
+Founder @adityalohia_100
+WhatsApp +91 95091 55179
+adi@unraveledroad.com
+Cancellation policy
+Payment terms
+Privacy
+Based in Jaipur, Rajasthan
+© 2027 Unraveled Road
+Get my quote
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-03-back-home-0_8s.png
+back at http://127.0.0.1:8034/ skip visible on return: false

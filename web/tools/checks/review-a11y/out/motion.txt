@@ -1,0 +1,94 @@
+######## 1. prefers-reduced-motion: reduce
+390 /                            html.class="js" data-intro=null overlay=none | still 0.7s apart=true | same after scrolling all=false | running animations=0 | hidden text: ur-btn ur-btn--primary:"Get my quote" op=1.00 vis=hidden
+390 /trips/                      html.class="js cp-js" data-intro=null overlay=absent | still 0.7s apart=true | same after scrolling all=false | running animations=0 | hidden text: none
+390 /trips/goa-couple-getaway/   html.class="js cp-js" data-intro=null overlay=absent | still 0.7s apart=false | same after scrolling all=false | running animations=0 | hidden text: none
+390 /trips/meghalaya/            html.class="js" data-intro=null overlay=absent | still 0.7s apart=true | same after scrolling all=true | running animations=0 | hidden text: none
+390 /how-it-works/               html.class="js" data-intro=null overlay=absent | still 0.7s apart=true | same after scrolling all=true | running animations=0 | hidden text: ur-btn ur-btn--primary:"Get my quote" op=1.00 vis=hidden
+390 /about/                      html.class="js" data-intro=null overlay=absent | still 0.7s apart=true | same after scrolling all=true | running animations=0 | hidden text: ur-btn ur-btn--primary:"Get my quote" op=1.00 vis=hidden
+390 /custom-trip/                html.class="js" data-intro=null overlay=absent | still 0.7s apart=true | same after scrolling all=true | running animations=0 | hidden text: none
+390 /payment-terms/              html.class="js" data-intro=null overlay=absent | still 0.7s apart=true | same after scrolling all=true | running animations=0 | hidden text: ur-btn ur-btn--primary:"Get my quote" op=1.00 vis=hidden
+390 /cancellation-policy/        html.class="js" data-intro=null overlay=absent | still 0.7s apart=true | same after scrolling all=true | running animations=0 | hidden text: ur-btn ur-btn--primary:"Get my quote" op=1.00 vis=hidden
+390 /privacy/                    html.class="js" data-intro=null overlay=absent | still 0.7s apart=true | same after scrolling all=true | running animations=0 | hidden text: ur-btn ur-btn--primary:"Get my quote" op=1.00 vis=hidden
+390 /thank-you/                  html.class="js" data-intro=null overlay=absent | still 0.7s apart=true | same after scrolling all=true | running animations=0 | hidden text: none
+390 /no-such-page/               html.class="js" data-intro=null overlay=absent | still 0.7s apart=true | same after scrolling all=true | running animations=0 | hidden text: ur-btn ur-btn--primary:"Get my quote" op=1.00 vis=hidden
+390 sheet open after 50 ms: transform="none" running=0
+390 sheet closed 50 ms after Esc: true
+390 hub switch after 60 ms: needle="rotate(194deg)" km="1,500"
+1440 /                            html.class="js" data-intro=null overlay=none | still 0.7s apart=true | same after scrolling all=false | running animations=0 | hidden text: none
+1440 /trips/                      html.class="js cp-js" data-intro=null overlay=absent | still 0.7s apart=false | same after scrolling all=true | running animations=0 | hidden text: none
+1440 /trips/goa-couple-getaway/   html.class="js cp-js" data-intro=null overlay=absent | still 0.7s apart=true | same after scrolling all=true | running animations=0 | hidden text: none
+1440 /trips/meghalaya/            html.class="js" data-intro=null overlay=absent | still 0.7s apart=true | same after scrolling all=true | running animations=0 | hidden text: none
+1440 /how-it-works/               html.class="js" data-intro=null overlay=absent | still 0.7s apart=false | same after scrolling all=false | running animations=0 | hidden text: none
+1440 /about/                      html.class="js" data-intro=null overlay=absent | still 0.7s apart=true | same after scrolling all=true | running animations=0 | hidden text: none
+1440 /custom-trip/                html.class="js" data-intro=null overlay=absent | still 0.7s apart=true | same after scrolling all=true | running animations=0 | hidden text: none
+1440 /payment-terms/              html.class="js" data-intro=null overlay=absent | still 0.7s apart=true | same after scrolling all=false | running animations=0 | hidden text: none
+1440 /cancellation-policy/        html.class="js" data-intro=null overlay=absent | still 0.7s apart=true | same after scrolling all=false | running animations=0 | hidden text: none
+1440 /privacy/                    html.class="js" data-intro=null overlay=absent | still 0.7s apart=true | same after scrolling all=false | running animations=0 | hidden text: none
+1440 /thank-you/                  html.class="js" data-intro=null overlay=absent | still 0.7s apart=true | same after scrolling all=true | running animations=0 | hidden text: none
+1440 /no-such-page/               html.class="js" data-intro=null overlay=absent | still 0.7s apart=true | same after scrolling all=true | running animations=0 | hidden text: none
+1440 sheet open after 50 ms: transform="none" running=0
+1440 sheet closed 50 ms after Esc: true
+1440 hub switch after 60 ms: needle="rotate(194deg)" km="1,500"
+
+######## 2. motion on: is anything still moving 5 s after it started?
+390 /?loader=off                 frame identical 6 s after last trigger=true | running=[] | still hidden: ur-btn ur-btn--primary:"Get my quote" op=1.00 vis=hidden
+390 /trips/                      frame identical 6 s after last trigger=true | running=[] | still hidden: none
+390 /trips/goa-couple-getaway/   frame identical 6 s after last trigger=false | running=[] | still hidden: none
+390 /trips/meghalaya/            frame identical 6 s after last trigger=true | running=[] | still hidden: none
+390 /how-it-works/               frame identical 6 s after last trigger=true | running=[] | still hidden: ur-btn ur-btn--primary:"Get my quote" op=1.00 vis=hidden
+390 /about/                      frame identical 6 s after last trigger=true | running=[] | still hidden: ur-btn ur-btn--primary:"Get my quote" op=1.00 vis=hidden
+390 /custom-trip/                frame identical 6 s after last trigger=true | running=[] | still hidden: none
+390 /payment-terms/              frame identical 6 s after last trigger=true | running=[] | still hidden: ur-btn ur-btn--primary:"Get my quote" op=1.00 vis=hidden
+390 /cancellation-policy/        frame identical 6 s after last trigger=true | running=[] | still hidden: ur-btn ur-btn--primary:"Get my quote" op=1.00 vis=hidden
+390 /privacy/                    frame identical 6 s after last trigger=true | running=[] | still hidden: ur-btn ur-btn--primary:"Get my quote" op=1.00 vis=hidden
+390 /thank-you/                  frame identical 6 s after last trigger=true | running=[] | still hidden: none
+390 /no-such-page/               frame identical 6 s after last trigger=true | running=[] | still hidden: ur-btn ur-btn--primary:"Get my quote" op=1.00 vis=hidden
+1440 /?loader=off                 frame identical 6 s after last trigger=true | running=[] | still hidden: none
+1440 /trips/                      frame identical 6 s after last trigger=false | running=[] | still hidden: none
+1440 /trips/goa-couple-getaway/   frame identical 6 s after last trigger=true | running=[] | still hidden: none
+1440 /trips/meghalaya/            frame identical 6 s after last trigger=true | running=[] | still hidden: none
+1440 /how-it-works/               frame identical 6 s after last trigger=true | running=[] | still hidden: none
+1440 /about/                      frame identical 6 s after last trigger=true | running=[] | still hidden: none
+1440 /custom-trip/                frame identical 6 s after last trigger=true | running=[] | still hidden: none
+1440 /payment-terms/              frame identical 6 s after last trigger=true | running=[] | still hidden: none
+1440 /cancellation-policy/        frame identical 6 s after last trigger=true | running=[] | still hidden: none
+1440 /privacy/                    frame identical 6 s after last trigger=true | running=[] | still hidden: none
+1440 /thank-you/                  frame identical 6 s after last trigger=true | running=[] | still hidden: none
+1440 /no-such-page/               frame identical 6 s after last trigger=true | running=[] | still hidden: none
+
+######## 3. letter-by-letter and word-by-word text in the accessibility tree while it animates
+/trips/goa-couple-getaway/ h1: 3 split spans; heading name="Goa Couple Getaway"; text nodes exposed: ["Goa","Couple Getaway"]
+   html: <span class="cp-name" data-cp-letters="" style="--n:3"><span style="position: absolute; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); clip-path: inset(50%); width: 1px; height: 1px; white-space: nowrap;">Goa</span><span data-word="0" data-line="0" style="display: inline-block;" aria-hidden="true"><span class="cp-char" data-char="0" data-line="0" data-word="0" style="display: inline-block; opacity: 0.1482; transfo
+   after 2.5 s: <span class="cp-name" data-cp-letters="" style="--n:3">Goa</span> <span class="cp-kind">Couple Getaway</span>
+/trips/ h1: 4 split spans; heading name="Four trips, four directions."; text nodes exposed: ["Four trips, four directions."]
+   html: <span style="position: absolute; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); clip-path: inset(50%); width: 1px; height: 1px; white-space: nowrap;">Four trips, four directions.</span><span class="ur-word" data-word="0" data-line="0" style="display: inline-block; opacity: 0.2752; transform: translateY(0.4349em);" aria-hidden="true">Four</span> <span class="ur-word" data-word="1" data-line="0" style="display: inli
+   after 2.5 s: Four trips, four directions.
+/trips/ #trip-goa-couple-getaway h2: 3 split spans; heading name="Goa Couple Getaway"; text nodes exposed: ["Goa","Couple Getaway"]
+   html: <span class="cp-name" data-cp-letters=""><span style="position: absolute; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); clip-path: inset(50%); width: 1px; height: 1px; white-space: nowrap;">Goa</span><span data-word="0" data-line="0" style="display: inline-block;" aria-hidden="true"><span class="cp-char" data-char="0" data-line="0" data-word="0" style="display: inline-block; opacity: 0.2377; transform: translateY
+   after 2.5 s: <span class="cp-name" data-cp-letters="">Goa</span> <span class="cp-kind">Couple Getaway</span>
+/how-it-works/ h1: 3 split spans; heading name="How it works"; text nodes exposed: ["How it works"]
+   html: <span style="position: absolute; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); clip-path: inset(50%); width: 1px; height: 1px; white-space: nowrap;">How it works</span><span class="ur-word" data-word="0" data-line="0" style="display: inline-block; opacity: 0.2528; transform: translateY(0.4483em);" aria-hidden="true">How</span> <span class="ur-word" data-word="1" data-line="0" style="display: inline-block; opacity
+   after 2.5 s: How it works
+
+######## 4. the intro
+-- 390: natural play
+5757ms state=null inert=[div.ur-bar] notInert=[a.ur-skip,header.ur-header,main,dialog.ur-sheet,footer.ur-footer] active=BODY.
+   after: focus=BODY overlay in DOM=false any inert left=1 (bar inert is expected) html overflow=visible
+   second visit in the session: data-intro=null
+-- 390: Escape: page back after 807 ms; data-intro=null; focus=BODY; inert left=
+   first Tab after: Skip to content
+-- 390: Skip (Enter): page back after 814 ms; data-intro=null; focus=BODY; inert left=
+   first Tab after: Skip to content
+-- 390: Escape at once: page back after 5763 ms; data-intro=null; focus=BODY; inert left=ur-bar
+   first Tab after: Skip to content
+-- 1440: natural play
+22ms state=wait inert=[] notInert=[a.ur-skip,header.ur-header,main,dialog.ur-sheet,footer.ur-footer] active=BODY.
+5799ms state=null inert=[div.ur-bar] notInert=[a.ur-skip,header.ur-header,main,dialog.ur-sheet,footer.ur-footer] active=BODY.
+   after: focus=BODY overlay in DOM=false any inert left=1 (bar inert is expected) html overflow=visible
+   second visit in the session: data-intro=null
+-- 1440: Escape: page back after 805 ms; data-intro=null; focus=BODY; inert left=
+   first Tab after: Skip to content
+-- 1440: Skip (Enter): page back after 819 ms; data-intro=null; focus=BODY; inert left=
+   first Tab after: Skip to content
+-- 1440: Escape at once: page back after 5795 ms; data-intro=null; focus=BODY; inert left=ur-bar
+   first Tab after: Skip to content

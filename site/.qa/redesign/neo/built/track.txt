@@ -1,0 +1,2 @@
+down through the empty track at 70% (budget 20,000): #f6ecd5 #f6ecd5 #f6ecd5 #f6ecd5 #203b6e #203b6e #f6ecd5 #f6ecd5 #f6ecd5 #f6ecd5 #f6ecd5 #f6ecd5 #f6ecd5 #f6ecd5 #203b6e #203b6e #f6ecd5 #f6ecd5 #f6ecd5 #f6ecd5
+outline #203b6e vs panel #f6ecd5: 9.35:1; outline rows: 4px (top and bottom); inside the outline: #f6ecd5 (1:1 vs panel)

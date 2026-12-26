@@ -1,0 +1,97 @@
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-05-step1-empty-next.png
+AFTER EMPTY NEXT: Menu | Plan my trip | ‹ Trips | Small group · Jaisalmer | Jaisalmer | Desert Camp | 3 nights · 4 days | In the Thar Desert. | N | E | S | W | Jaisalmer | West | · | 271 | ° | about | 480 | km in a straight line from | Jaipur | Price on request | Departures from February 2027 | Starting from | Jaipur | Delhi | We reply 9 AM–9 PM, usually within the hour. | The measured facts | Length | 3 nights · 4 days | Get my quote | Jaisalmer Desert Camp | Leave this empty | 2 things to fix below. What you typed is kept. | Or skip the form: chat on WhatsApp | Step 1 of 2: | the trip | Which trip? | When? | Use exact dates instead | Choose a month, or use exact dates | How many travellers? | − | + | Starting from | Jaipur | Delhi | I’ll reach on my own | Choose where you start from | Next: budget and contact | Get my quote
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-05-step1-filled.png
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-05-step2-top.png
+STEP2 FIELDS: [{"tag":"BUTTON","type":"button","name":"","label":"Close the form"},{"tag":"INPUT","type":"text","name":"hp_website","label":"Leave this empty "},{"tag":"INPUT","type":"radio","name":"budget_band","label":"Under ₹15k","req":true,"val":false},{"tag":"INPUT","type":"radio","name":"budget_band","label":"₹15–25k","val":false},{"tag":"INPUT","type":"radio","name":"budget_band","label":"₹25–40k","val":false},{"tag":"INPUT","type":"radio","name":"budget_band","label":"₹40–60k","val":false},{"tag":"INPUT","type":"radio","name":"budget_band","label":"₹60k+","val":false},{"tag":"INPUT","type":"radio","name":"stay_category","label":"Homestay","val":false},{"tag":"INPUT","type":"radio","name":"stay_category","label":"3★","val":false},{"tag":"INPUT","type":"radio","name":"stay_category","label":"4★","val":false},{"tag":"INPUT","type":"radio","name":"stay_category","label":"Boutique","val":false},{"tag":"INPUT","type":"radio","name":"stay_category","label":"Not sure","val":true},{"tag":"INPUT","type":"text","name":"name","label":"Your name","req":true},{"tag":"INPUT","type":"tel","name":"whatsapp","label":"WhatsApp number","req":true},{"tag":"TEXTAREA","type":"textarea","name":"note","label":"Anything else? Optional"},{"tag":"INPUT","type":"checkbox","name":"consent","label":"I agree that Unraveled Road may contact me on WhatsApp about this trip","req":true,"val":false},{"tag":"BUTTON","type":"button","name":"","label":"Back"},{"tag":"BUTTON","type":"submit","name":"","label":"Send — get my quote in 24 hours"}]
+STEP2 VISIBLE: Menu | Plan my trip | ‹ Trips | Small group · Jaisalmer | Jaisalmer | Desert Camp | 3 nights · 4 days | In the Thar Desert. | N | E | S | W | Jaisalmer | West | · | 271 | ° | about | 480 | km in a straight line from | Jaipur | Price on request | Departures from February 2027 | Starting from | Jaipur | Delhi | We reply 9 AM–9 PM, usually within the hour. | The measured facts | Length | 3 nights · 4 days | Get my quote | Jaisalmer Desert Camp | Leave this empty | Step 2 of 2: | you | Budget per person | Under ₹15k | ₹15–25k | ₹25–40k | ₹40–60k | ₹60k+ | Stay | Homestay | 3★ | 4★ | Boutique | Not sure | Your name | WhatsApp number | +91 | 10 digits. We never ask for your email. | Anything else? | Optional | Get my quote
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-05-step2-bottom.png
+STEP2 VISIBLE (bottom): Menu | Plan my trip | ‹ Trips | Small group · Jaisalmer | Jaisalmer | Desert Camp | 3 nights · 4 days | In the Thar Desert. | N | E | S | W | Jaisalmer | West | · | 271 | ° | about | 480 | km in a straight line from | Jaipur | Price on request | Departures from February 2027 | Starting from | Jaipur | Delhi | We reply 9 AM–9 PM, usually within the hour. | The measured facts | Length | 3 nights · 4 days | Get my quote | Jaisalmer Desert Camp | Leave this empty | Stay | Homestay | 3★ | 4★ | Boutique | Not sure | Your name | WhatsApp number | +91 | 10 digits. We never ask for your email. | Anything else? | Optional | I agree that Unraveled Road may contact me on WhatsApp about this trip. | Privacy policy | Back | Send — get my quote in 24 hours | Rather talk? | Chat on WhatsApp | We reply 9 AM–9 PM. | Get my quote
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-05-step2-filled.png
+FILLED FIELDS: [{"tag":"BUTTON","type":"button","name":"","label":"Close the form"},{"tag":"INPUT","type":"text","name":"hp_website","label":"Leave this empty "},{"tag":"INPUT","type":"radio","name":"budget_band","label":"Under ₹15k","req":true,"val":true},{"tag":"INPUT","type":"radio","name":"budget_band","label":"₹15–25k","val":false},{"tag":"INPUT","type":"radio","name":"budget_band","label":"₹25–40k","val":false},{"tag":"INPUT","type":"radio","name":"budget_band","label":"₹40–60k","val":false},{"tag":"INPUT","type":"radio","name":"budget_band","label":"₹60k+","val":false},{"tag":"INPUT","type":"radio","name":"stay_category","label":"Homestay","val":false},{"tag":"INPUT","type":"radio","name":"stay_category","label":"3★","val":false},{"tag":"INPUT","type":"radio","name":"stay_category","label":"4★","val":false},{"tag":"INPUT","type":"radio","name":"stay_category","label":"Boutique","val":false},{"tag":"INPUT","type":"radio","name":"stay_category","label":"Not sure","val":true},{"tag":"INPUT","type":"text","name":"name","label":"Your name","req":true,"val":"Test Visitor Walk"},{"tag":"INPUT","type":"tel","name":"whatsapp","label":"WhatsApp number","req":true,"val":"9000000201"},{"tag":"TEXTAREA","type":"textarea","name":"note","label":"Anything else? Optional"},{"tag":"INPUT","type":"checkbox","name":"consent","label":"I agree that Unraveled Road may contact me on WhatsApp about this trip","req":true,"val":true},{"tag":"BUTTON","type":"button","name":"","label":"Back"},{"tag":"BUTTON","type":"submit","name":"","label":"Send — get my quote in 24 hours"}]
+ms since page load at send: 8632
+submit label: Send — get my quote in 24 hours
+POST http://127.0.0.1:8034/api/lead.php 200 255ms
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-05-sending-0_4s.png
+AFTER SEND url: http://127.0.0.1:8034/trips/jaisalmer-desert-camp/ 4066ms
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-05-confirm-top.png
+CONFIRM TEXT: Skip to content
+Menu
+Plan my trip
+‹ Trips
+SMALL GROUP · JAISALMER
+Jaisalmer
+Desert Camp
+3 nights · 4 days In the Thar Desert.
+N
+E
+S
+W
+JAISALMER
+WEST · 271°
+about 480 km in a straight line from Jaipur
+Price on request
+Departures from February 2027
+Starting from
+Jaipur
+Delhi
+We reply 9 AM–9 PM, usually within the hour.
+The measured facts
+Length
+3 nights · 4 days
+Type
+Small group
+Region
+Jaisalmer
+Direction from Jaipur
+West, about 271°
+Straight line from Jaipur
+about 480 km
+to Jaisalmer. Not the travel distance.
+Departures
+From February 2027
+Price
+On request
+We quote for your exact dates in 24 hours.
+What we can’t show you yet
+We’re checking the day-by-day plan with our local partners. Ask for it with your quote.
+What’s included, what’s not and what extras cost isn’t listed here yet. We tell you before you pay.
+The stays for this trip aren’t listed here yet. Ask which ones with your quote.
+No photographs here yet. We only show our own.
+Ask with my quote
+Cancellation and payment
+Cancellation
+How cancellations and refunds work is on one page. Read it before you pay.
+Cancellation policy
+Payment
+30–50% advance. Pay only to our business account, with a numbered invoice. Voucher in 2 hours, or a full refund.
+Payment terms
+The other directions
+Goa
+South · 189°
+Kashmir
+North · 353°
+Meghalaya
+East · 92° · Coming Feb–Mar 2027
+Somewhere else
+Not seeing your trip? Plan my custom trip
+Price on request — we quote for your exact dates in 24 hours.
+We reply 9 AM–9 PM, usually within the hour.
+Request received
+Got it, Test Visitor Walk.
+Your request: UR-2612-CR34D
+We reply on WhatsApp 9 AM–9 PM, usually within the hour. Your full quote comes within 24 hours.
+It’s late — expect us by 10 AM.
+Continue on WhatsApp
+While you wait: How it works · Cancellation policy
+Instagram @unraveled.road
+Founder @adityalohia_100
+WhatsApp +91 95091 55179
+adi@unraveledroad.com
+Cancellation policy
+Payment terms
+Privacy
+Based in Jaipur, Rajasthan
+© 2027 Unraveled Road
+Get my quote
+CONFIRM LINKS: [["‹ Trips","/trips/"],["Get my quote","#quote"],["Chat on WhatsApp","https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I%E2%80%99m%20looking%20at%20Jaisalmer%20Desert%20Camp."],["Ask with my quote","#quote"],["Cancellation policy","/cancellation-policy/"],["Payment terms","/payment-terms/"],["Goa South · 189°","/trips/goa-couple-getaway/"],["Kashmir North · 353°","/trips/kashmir-couple/"],["Meghalaya East · 92° · Coming Feb–Mar 2027","/trips/meghalaya/"],["Somewhere else Not seeing your trip? Plan my custo","/custom-trip/"],["Get my quote","#quote"],["Chat on WhatsApp","https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I%E2%80%99m%20looking%20at%20Jaisalmer%20Desert%20Camp."],["Privacy policy","/privacy/"],["Chat on WhatsApp","https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I%E2%80%99m%20looking%20at%20Jaisalmer%20Desert%20Camp."],["Continue on WhatsApp","https://wa.me/919509155179?text=Hi%20Unraveled%20Road%2C%20I%27m%20Test%20Visitor%20Walk.%20Quote%20request%20UR-2612-CR34D%3A%20Jaisalmer%20Desert%20Camp%20%C2%B7%20Mar%202027%20%C2%B7%204%20pax%20%C2%B7%20from%20Jaipur%20%C2%B7%20under%20%E2%82%B915k."],["How it works","/how-it-works/"],["Cancellation policy","/cancellation-policy/"]]
+SHOT /home/recruitkr-server/unraveled road/web/tools/checks/review-visitor/shots/p1-05-confirm-full.png

@@ -1,0 +1,125 @@
+360x640 /?loader=off                 slider in view:false thumb at 312,628 -> hit: the slider; thumb covered 32x12 of 32x32; tap: null
+360x640 /?loader=off&budget=60000    slider in view:false thumb at 201,628 -> hit: the slider; thumb covered 0x12 of 32x32; tap: null
+360x680 /?loader=off                 slider in view:true thumb at 312,628 -> hit: svg "Plan on WhatsApp (placeholder number)"; thumb covered 32x32 of 32x32; tap: opened chrome-error://chromewebdata/
+360x680 /?loader=off&budget=60000    slider in view:true thumb at 201,628 -> hit: the slider; thumb covered 0x32 of 32x32; tap: stayed on the page
+360x720 /?loader=off                 slider in view:true thumb at 312,628 -> hit: the slider; thumb covered 32x0 of 32x32; tap: stayed on the page
+360x720 /?loader=off&budget=60000    slider in view:true thumb at 201,628 -> hit: the slider; thumb covered 0x0 of 32x32; tap: stayed on the page
+390x660 /?loader=off                 slider in view:true thumb at 342,611 -> hit: path "Plan on WhatsApp (placeholder number)"; thumb covered 32x32 of 32x32; tap: opened chrome-error://chromewebdata/
+390x660 /?loader=off&budget=60000    slider in view:true thumb at 218,611 -> hit: the slider; thumb covered 0x32 of 32x32; tap: stayed on the page
+412x660 /?loader=off                 slider in view:true thumb at 364,618 -> hit: svg "Plan on WhatsApp (placeholder number)"; thumb covered 32x32 of 32x32; tap: opened chrome-error://chromewebdata/
+412x660 /?loader=off&budget=60000    slider in view:true thumb at 231,618 -> hit: the slider; thumb covered 0x32 of 32x32; tap: stayed on the page
+390 at 150% page zoom    260  home               outside:3 clipped:0 spills:0 collisions:0 stuck bar 120px = 21%
+      outside: button "Call me back" text spans x 213..293 of 260
+      outside: span "Corporate" text spans x 241..300 of 260
+      outside: label "Corporate" box spans x 235..306 of 260
+390 at 150% page zoom    260  solo-5000-empty    outside:3 clipped:0 spills:0 collisions:0 stuck bar 120px = 21%
+      outside: button "Call me back" text spans x 213..293 of 260
+      outside: span "Corporate" text spans x 241..300 of 260
+      outside: label "Corporate" box spans x 235..306 of 260
+390 at 150% page zoom    260  popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 stuck bar 120px = 21%
+390 at 150% page zoom    260  popup-3-budget     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 stuck bar 120px = 21%
+390 at 150% page zoom    260  callback-empty     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 stuck bar 120px = 21%
+390 at 150% page zoom    260  callback-not-sent  outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 stuck bar 120px = 21%
+360 at 150%              240  home               outside:3 clipped:0 spills:0 collisions:0 stuck bar 120px = 24%
+      outside: button "Call me back" text spans x 213..293 of 240
+      outside: span "Corporate" text spans x 241..300 of 240
+      outside: label "Corporate" box spans x 235..306 of 240
+360 at 150%              240  solo-5000-empty    outside:3 clipped:0 spills:1 collisions:0 stuck bar 120px = 24%
+      outside: button "Call me back" text spans x 213..293 of 240
+      outside: span "Corporate" text spans x 241..300 of 240
+      outside: label "Corporate" box spans x 235..306 of 240
+      spills: button "Raise budget to ₹9,000" label spills 2px outside its 168x52 box
+360 at 150%              240  popup-1-who        outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:6 stuck bar 120px = 24%
+360 at 150%              240  popup-3-budget     outside:1 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:18 stuck bar 120px = 24%
+      outside: button "Show my trips" box spans x 115..242 of 240
+360 at 150%              240  callback-empty     outside:0 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:0 stuck bar 120px = 24%
+360 at 150%              240  callback-not-sent  outside:0 clipped:0 spills:1 collisions:0 dialog fits:true innerHScroll:0 stuck bar 120px = 24%
+      spills: a "Plan on WhatsApp" label spills 8px outside its 132x48 box
+390 at 200%              195  home               outside:59 clipped:0 spills:1 collisions:0 stuck bar 120px = 28%
+      outside: button "Call me back" text spans x 213..293 of 195
+      outside: span "Couple" text spans x 179..219 of 195
+      outside: span "Corporate" text spans x 241..300 of 195
+      outside: p "₹1,00,000" text spans x 32..215 of 195
+      outside: p "Solo, 4 days, from Delhi" text spans x 168..199 of 195
+      spills: a "12 trips fit See them" label spills 3px outside its 131x53 box
+390 at 200%              195  solo-5000-empty    outside:5 clipped:0 spills:1 collisions:0 stuck bar 120px = 28%
+      outside: button "Call me back" text spans x 213..293 of 195
+      outside: span "Couple" text spans x 179..219 of 195
+      outside: span "Corporate" text spans x 241..300 of 195
+      outside: label "Couple" box spans x 163..235 of 195
+      outside: label "Corporate" box spans x 235..306 of 195
+      spills: button "Raise budget to ₹9,000" label spills 24px outside its 123x52 box
+390 at 200%              195  popup-1-who        outside:7 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:51 stuck bar 120px = 28%
+      outside: span "Just me" text spans x 164..213 of 195
+      outside: span "Two of us" text spans x 156..213 of 195
+      outside: span "An office offsite" text spans x 173..209 of 195
+      outside: button "" box spans x 176..220 of 195
+      outside: button "Solo Just me" box spans x 36..230 of 195
+390 at 200%              195  popup-3-budget     outside:3 clipped:0 spills:0 collisions:0 dialog fits:true innerHScroll:63 stuck bar 120px = 28%
+      outside: p "₹1,00,000" text spans x 16..199 of 195
+      outside: button "Show my trips" text spans x 111..206 of 195
+      outside: button "" box spans x 156..200 of 195
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('button', { name: 'Call me back', exact: true }).first()[22m
+[2m    - locator resolved to <button type="button" aria-haspopup="dialog" class="inline-flex select-none items-center justify-center gap-2 whitespace-nowrap rounded-control font-display font-bold tracking-button transition-colors duration-micro ease-out active:translate-y-px disabled:translate-y-0 disabled:cursor-not-allowed disabled:opacity-55 aria-disabled:translate-y-0 aria-disabled:cursor-not-allowed aria-disabled:opacity-55 border-control border-edge text-ink hover:bg-hover active:bg-hover disabled:bg-transparent aria-disabl…>Call me back</button>[22m
+[2m  - attempting click action[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is visible, enabled and stable[22m
+[2m      - scrolling into view if needed[22m
+[2m      - done scrolling[22m
+[2m      - element is outside of the viewport[22m
+[2m    - retrying click action[22m
+[2m    - waiting 20ms[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is visible, enabled and stable[22m
+[2m      - scrolling into view if needed[22m
+[2m      - done scrolling[22m
+[2m      - element is outside of the viewport[22m
+[2m    - retrying click action[22m
+[2m      - waiting 100ms[22m
+[2m    58 × waiting for element to be visible, enabled and stable[22m
+[2m       - element is visible, enabled and stable[22m
+[2m       - scrolling into view if needed[22m
+[2m       - done scrolling[22m
+[2m       - element is outside of the viewport[22m
+[2m     - retrying click action[22m
+[2m       - waiting 500ms[22m
+
+    at callback (/home/recruitkr-server/unraveled road/site/.qa/redesign/tests/a11y/states.mjs:5:81)
+    at Object.setup (/home/recruitkr-server/unraveled road/site/.qa/redesign/tests/a11y/states.mjs:63:13)
+    at async file:///home/recruitkr-server/unraveled%20road/site/.qa/redesign/tests/a11y/08-extra.mjs:44:18 {
+  log: [
+    "  - waiting for getByRole('button', { name: 'Call me back', exact: true }).first()",
+    '    - locator resolved to <button type="button" aria-haspopup="dialog" class="inline-flex select-none items-center justify-center gap-2 whitespace-nowrap rounded-control font-display font-bold tracking-button transition-colors duration-micro ease-out active:translate-y-px disabled:translate-y-0 disabled:cursor-not-allowed disabled:opacity-55 aria-disabled:translate-y-0 aria-disabled:cursor-not-allowed aria-disabled:opacity-55 border-control border-edge text-ink hover:bg-hover active:bg-hover disabled:bg-transparent aria-disabl…>Call me back</button>',
+    '  - attempting click action',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is visible, enabled and stable',
+    '      - scrolling into view if needed',
+    '      - done scrolling',
+    '      - element is outside of the viewport',
+    '    - retrying click action',
+    '    - waiting 20ms',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is visible, enabled and stable',
+    '      - scrolling into view if needed',
+    '      - done scrolling',
+    '      - element is outside of the viewport',
+    '    - retrying click action',
+    '      - waiting 100ms',
+    '    58 × waiting for element to be visible, enabled and stable',
+    '       - element is visible, enabled and stable',
+    '       - scrolling into view if needed',
+    '       - done scrolling',
+    '       - element is outside of the viewport',
+    '     - retrying click action',
+    '       - waiting 500ms'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v26.15.0

@@ -1,0 +1,1212 @@
+{
+ "when": "2026-12-19T09:50:04.755Z",
+ "runs": [
+  {
+   "cpu": 1,
+   "scrollToTrips": false,
+   "budgetAfterDrag": "100000",
+   "slider": {
+    "inputEvents": 186,
+    "distinctValues": 96,
+    "inputToFrameMs": {
+     "n": 186,
+     "avg": 3.8,
+     "p50": 3.4,
+     "p95": 6.9,
+     "max": 9.9
+    },
+    "handlerDelayMs": {
+     "n": 186,
+     "avg": 0,
+     "p50": 0,
+     "p95": 0.1,
+     "max": 0.4
+    },
+    "eventTimingMs": {
+     "reported": 0,
+     "n": 0,
+     "avg": null,
+     "p50": null,
+     "p95": null,
+     "max": null,
+     "over100": 0,
+     "over200": 0,
+     "processing": {
+      "n": 0,
+      "avg": null,
+      "p50": null,
+      "p95": null,
+      "max": null
+     },
+     "inputDelay": {
+      "n": 0,
+      "avg": null,
+      "p50": null,
+      "p95": null,
+      "max": null
+     }
+    },
+    "frames": {
+     "n": 387,
+     "avg": 16.7,
+     "p50": 16.7,
+     "p95": 16.7,
+     "max": 16.8,
+     "over50": 0,
+     "over33": 0,
+     "fps": 60
+    },
+    "longtasks": [],
+    "loaf": []
+   },
+   "taps": [
+    {
+     "label": "Solo",
+     "interactionMs": 32,
+     "events": [
+      "pointerdown 32ms (delay 8, handlers 0)",
+      "touchstart 32ms (delay 8, handlers 0)",
+      "pointerup 32ms (delay 8, handlers 0)",
+      "touchend 32ms (delay 8, handlers 0)",
+      "click 32ms (delay 9, handlers 5)",
+      "click 32ms (delay 9, handlers 4)"
+     ],
+     "changeToFrameMs": 13.8,
+     "next700ms": {
+      "n": 42,
+      "avg": 16.7,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.8,
+      "over50": 0,
+      "over33": 0
+     },
+     "longtasks": [],
+     "loaf": []
+    },
+    {
+     "label": "Couple",
+     "interactionMs": 0,
+     "events": [],
+     "changeToFrameMs": 9.8,
+     "next700ms": {
+      "n": 42,
+      "avg": 16.7,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.8,
+      "over50": 0,
+      "over33": 0
+     },
+     "longtasks": [],
+     "loaf": []
+    },
+    {
+     "label": "Corporate",
+     "interactionMs": 40,
+     "events": [
+      "pointerdown 40ms (delay 16, handlers 0)",
+      "touchstart 40ms (delay 16, handlers 0)",
+      "pointerup 40ms (delay 16, handlers 0)",
+      "touchend 40ms (delay 16, handlers 0)",
+      "click 40ms (delay 17, handlers 7)",
+      "click 40ms (delay 17, handlers 7)"
+     ],
+     "changeToFrameMs": 12,
+     "next700ms": {
+      "n": 42,
+      "avg": 16.7,
+      "p50": 16.7,
+      "p95": 16.7,
+      "max": 16.8,
+      "over50": 0,
+      "over33": 0
+     },
+     "longtasks": [],
+     "loaf": []
+    },
+    {
+     "label": "All",
+     "interactionMs": 24,
+     "events": [
+      "pointerdown 24ms (delay 3, handlers 0)",
+      "touchstart 24ms (delay 3, handlers 0)",
+      "pointerup 24ms (delay 3, handlers 0)",
+      "touchend 24ms (delay 3, handlers 0)",
+      "click 24ms (delay 4, handlers 8)",
+      "click 24ms (delay 4, handlers 8)"
+     ],
+     "changeToFrameMs": 9.7,
+     "next700ms": {
+      "n": 42,
+      "avg": 16.7,
+      "p50": 16.7,
+      "p95": 16.7,
+      "max": 16.8,
+      "over50": 0,
+      "over33": 0
+     },
+     "longtasks": [],
+     "loaf": []
+    }
+   ]
+  },
+  {
+   "cpu": 4,
+   "scrollToTrips": false,
+   "budgetAfterDrag": "100000",
+   "slider": {
+    "inputEvents": 186,
+    "distinctValues": 96,
+    "inputToFrameMs": {
+     "n": 186,
+     "avg": 14.1,
+     "p50": 11,
+     "p95": 29.7,
+     "max": 64.2
+    },
+    "handlerDelayMs": {
+     "n": 186,
+     "avg": 0.1,
+     "p50": 0,
+     "p95": 0.4,
+     "max": 0.6
+    },
+    "eventTimingMs": {
+     "reported": 0,
+     "n": 0,
+     "avg": null,
+     "p50": null,
+     "p95": null,
+     "max": null,
+     "over100": 0,
+     "over200": 0,
+     "processing": {
+      "n": 0,
+      "avg": null,
+      "p50": null,
+      "p95": null,
+      "max": null
+     },
+     "inputDelay": {
+      "n": 0,
+      "avg": null,
+      "p50": null,
+      "p95": null,
+      "max": null
+     }
+    },
+    "frames": {
+     "n": 549,
+     "avg": 16.8,
+     "p50": 16.7,
+     "p95": 16.7,
+     "max": 49.9,
+     "over50": 0,
+     "over33": 1,
+     "fps": 59.6
+    },
+    "longtasks": [
+     {
+      "t": 5179,
+      "dur": 54
+     }
+    ],
+    "loaf": [
+     {
+      "t": 3547,
+      "dur": 55,
+      "blocking": 0,
+      "render": 6,
+      "styleLayout": 5,
+      "scripts": [
+       {
+        "dur": 33,
+        "layout": 3,
+        "invoker": "#document.oninput",
+        "fn": "uM",
+        "src": "fd9d1056-877671e9694123b2.js"
+       }
+      ]
+     },
+     {
+      "t": 5165,
+      "dur": 62,
+      "blocking": 0,
+      "render": 5,
+      "styleLayout": 4,
+      "scripts": [
+       {
+        "dur": 42,
+        "layout": 21,
+        "invoker": "#document.oninput",
+        "fn": "uM",
+        "src": "fd9d1056-877671e9694123b2.js"
+       }
+      ]
+     }
+    ]
+   },
+   "taps": [
+    {
+     "label": "Solo",
+     "interactionMs": 40,
+     "events": [
+      "pointerdown 40ms (delay 2, handlers 0)",
+      "touchstart 40ms (delay 2, handlers 0)",
+      "pointerup 40ms (delay 2, handlers 0)",
+      "touchend 40ms (delay 2, handlers 0)",
+      "click 40ms (delay 6, handlers 20)",
+      "click 40ms (delay 7, handlers 19)"
+     ],
+     "changeToFrameMs": 15.5,
+     "next700ms": {
+      "n": 42,
+      "avg": 16.7,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.8,
+      "over50": 0,
+      "over33": 0
+     },
+     "longtasks": [],
+     "loaf": []
+    },
+    {
+     "label": "Couple",
+     "interactionMs": 72,
+     "events": [
+      "pointerdown 72ms (delay 15, handlers 0)",
+      "touchstart 72ms (delay 15, handlers 0)",
+      "pointerup 72ms (delay 16, handlers 0)",
+      "touchend 72ms (delay 16, handlers 0)",
+      "click 72ms (delay 19, handlers 34)",
+      "click 72ms (delay 20, handlers 34)"
+     ],
+     "changeToFrameMs": 19,
+     "next700ms": {
+      "n": 41,
+      "avg": 17.1,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 33.3,
+      "over50": 0,
+      "over33": 0
+     },
+     "longtasks": [],
+     "loaf": []
+    },
+    {
+     "label": "Corporate",
+     "interactionMs": 64,
+     "events": [
+      "pointerdown 64ms (delay 12, handlers 0)",
+      "touchstart 64ms (delay 13, handlers 0)",
+      "pointerup 64ms (delay 13, handlers 0)",
+      "touchend 64ms (delay 14, handlers 0)",
+      "click 64ms (delay 19, handlers 33)",
+      "click 64ms (delay 20, handlers 32)"
+     ],
+     "changeToFrameMs": 17.3,
+     "next700ms": {
+      "n": 41,
+      "avg": 17.1,
+      "p50": 16.7,
+      "p95": 16.7,
+      "max": 33.4,
+      "over50": 0,
+      "over33": 0
+     },
+     "longtasks": [],
+     "loaf": []
+    },
+    {
+     "label": "All",
+     "interactionMs": 64,
+     "events": [
+      "pointerdown 64ms (delay 12, handlers 0)",
+      "touchstart 64ms (delay 12, handlers 0)",
+      "pointerup 64ms (delay 12, handlers 0)",
+      "touchend 64ms (delay 13, handlers 0)",
+      "click 64ms (delay 16, handlers 34)",
+      "click 64ms (delay 16, handlers 33)"
+     ],
+     "changeToFrameMs": 17.9,
+     "next700ms": {
+      "n": 41,
+      "avg": 17.1,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 33.3,
+      "over50": 0,
+      "over33": 0
+     },
+     "longtasks": [],
+     "loaf": []
+    }
+   ]
+  },
+  {
+   "cpu": 4,
+   "scrollToTrips": false,
+   "budgetAfterDrag": "100000",
+   "slider": {
+    "inputEvents": 186,
+    "distinctValues": 96,
+    "inputToFrameMs": {
+     "n": 186,
+     "avg": 13.2,
+     "p50": 11,
+     "p95": 26.8,
+     "max": 41.8
+    },
+    "handlerDelayMs": {
+     "n": 186,
+     "avg": 0.1,
+     "p50": 0,
+     "p95": 0.3,
+     "max": 0.9
+    },
+    "eventTimingMs": {
+     "reported": 0,
+     "n": 0,
+     "avg": null,
+     "p50": null,
+     "p95": null,
+     "max": null,
+     "over100": 0,
+     "over200": 0,
+     "processing": {
+      "n": 0,
+      "avg": null,
+      "p50": null,
+      "p95": null,
+      "max": null
+     },
+     "inputDelay": {
+      "n": 0,
+      "avg": null,
+      "p50": null,
+      "p95": null,
+      "max": null
+     }
+    },
+    "frames": {
+     "n": 557,
+     "avg": 16.7,
+     "p50": 16.7,
+     "p95": 16.8,
+     "max": 33.3,
+     "over50": 0,
+     "over33": 0,
+     "fps": 59.8
+    },
+    "longtasks": [],
+    "loaf": []
+   },
+   "taps": [
+    {
+     "label": "Solo",
+     "interactionMs": 64,
+     "events": [
+      "pointerdown 64ms (delay 15, handlers 0)",
+      "touchstart 64ms (delay 15, handlers 0)",
+      "pointerup 64ms (delay 16, handlers 0)",
+      "touchend 64ms (delay 17, handlers 0)",
+      "click 64ms (delay 24, handlers 23)",
+      "click 64ms (delay 26, handlers 21)"
+     ],
+     "changeToFrameMs": 20.7,
+     "next700ms": {
+      "n": 42,
+      "avg": 16.7,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.8,
+      "over50": 0,
+      "over33": 0
+     },
+     "longtasks": [],
+     "loaf": []
+    },
+    {
+     "label": "Couple",
+     "interactionMs": 96,
+     "events": [
+      "pointerdown 96ms (delay 14, handlers 0)",
+      "touchstart 96ms (delay 14, handlers 0)",
+      "pointerup 96ms (delay 14, handlers 0)",
+      "touchend 96ms (delay 14, handlers 0)",
+      "click 96ms (delay 18, handlers 52)",
+      "click 96ms (delay 19, handlers 51)"
+     ],
+     "changeToFrameMs": 36.7,
+     "next700ms": {
+      "n": 40,
+      "avg": 17.5,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 50,
+      "over50": 0,
+      "over33": 1
+     },
+     "longtasks": [
+      {
+       "t": 13782,
+       "dur": 61
+      }
+     ],
+     "loaf": [
+      {
+       "t": 13779,
+       "dur": 70,
+       "blocking": 16,
+       "render": 4,
+       "styleLayout": 3,
+       "scripts": [
+        {
+         "dur": 51,
+         "layout": 40,
+         "invoker": "#document.onclick",
+         "fn": "uM",
+         "src": "fd9d1056-877671e9694123b2.js"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Corporate",
+     "interactionMs": 88,
+     "events": [
+      "pointerdown 88ms (delay 18, handlers 0)",
+      "touchstart 88ms (delay 18, handlers 0)",
+      "pointerup 88ms (delay 19, handlers 0)",
+      "touchend 88ms (delay 19, handlers 0)",
+      "click 88ms (delay 25, handlers 50)",
+      "click 88ms (delay 25, handlers 50)"
+     ],
+     "changeToFrameMs": 20.5,
+     "next700ms": {
+      "n": 40,
+      "avg": 17.5,
+      "p50": 16.7,
+      "p95": 16.7,
+      "max": 50,
+      "over50": 0,
+      "over33": 1
+     },
+     "longtasks": [
+      {
+       "t": 15383,
+       "dur": 58
+      }
+     ],
+     "loaf": [
+      {
+       "t": 15378,
+       "dur": 66,
+       "blocking": 11,
+       "render": 3,
+       "styleLayout": 2,
+       "scripts": [
+        {
+         "dur": 50,
+         "layout": 28,
+         "invoker": "#document.onclick",
+         "fn": "uM",
+         "src": "fd9d1056-877671e9694123b2.js"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "All",
+     "interactionMs": 80,
+     "events": [
+      "pointerdown 80ms (delay 18, handlers 1)",
+      "touchstart 80ms (delay 18, handlers 0)",
+      "pointerup 80ms (delay 19, handlers 0)",
+      "touchend 80ms (delay 19, handlers 0)",
+      "click 80ms (delay 21, handlers 36)",
+      "click 80ms (delay 23, handlers 35)"
+     ],
+     "changeToFrameMs": 34.1,
+     "next700ms": {
+      "n": 41,
+      "avg": 17.1,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 33.3,
+      "over50": 0,
+      "over33": 0
+     },
+     "longtasks": [],
+     "loaf": []
+    }
+   ]
+  },
+  {
+   "cpu": 4,
+   "scrollToTrips": false,
+   "budgetAfterDrag": "100000",
+   "slider": {
+    "inputEvents": 186,
+    "distinctValues": 96,
+    "inputToFrameMs": {
+     "n": 186,
+     "avg": 14.4,
+     "p50": 11.8,
+     "p95": 28.9,
+     "max": 42.8
+    },
+    "handlerDelayMs": {
+     "n": 186,
+     "avg": 0.1,
+     "p50": 0,
+     "p95": 0.5,
+     "max": 0.8
+    },
+    "eventTimingMs": {
+     "reported": 0,
+     "n": 0,
+     "avg": null,
+     "p50": null,
+     "p95": null,
+     "max": null,
+     "over100": 0,
+     "over200": 0,
+     "processing": {
+      "n": 0,
+      "avg": null,
+      "p50": null,
+      "p95": null,
+      "max": null
+     },
+     "inputDelay": {
+      "n": 0,
+      "avg": null,
+      "p50": null,
+      "p95": null,
+      "max": null
+     }
+    },
+    "frames": {
+     "n": 544,
+     "avg": 16.8,
+     "p50": 16.7,
+     "p95": 16.8,
+     "max": 33.4,
+     "over50": 0,
+     "over33": 0,
+     "fps": 59.4
+    },
+    "longtasks": [],
+    "loaf": [
+     {
+      "t": 3560,
+      "dur": 51,
+      "blocking": 0,
+      "render": 2,
+      "styleLayout": 1,
+      "scripts": [
+       {
+        "dur": 33,
+        "layout": 2,
+        "invoker": "#document.oninput",
+        "fn": "uM",
+        "src": "fd9d1056-877671e9694123b2.js"
+       }
+      ]
+     }
+    ]
+   },
+   "taps": [
+    {
+     "label": "Solo",
+     "interactionMs": 56,
+     "events": [
+      "pointerdown 56ms (delay 16, handlers 0)",
+      "touchstart 56ms (delay 17, handlers 0)",
+      "pointerup 56ms (delay 17, handlers 0)",
+      "touchend 56ms (delay 17, handlers 0)",
+      "click 56ms (delay 22, handlers 22)",
+      "click 56ms (delay 24, handlers 20)"
+     ],
+     "changeToFrameMs": 14.9,
+     "next700ms": {
+      "n": 42,
+      "avg": 16.7,
+      "p50": 16.7,
+      "p95": 16.7,
+      "max": 16.8,
+      "over50": 0,
+      "over33": 0
+     },
+     "longtasks": [],
+     "loaf": []
+    },
+    {
+     "label": "Couple",
+     "interactionMs": 56,
+     "events": [
+      "pointerdown 56ms (delay 11, handlers 1)",
+      "touchstart 56ms (delay 11, handlers 0)",
+      "pointerup 56ms (delay 11, handlers 0)",
+      "touchend 56ms (delay 12, handlers 0)",
+      "click 56ms (delay 15, handlers 33)",
+      "click 56ms (delay 16, handlers 32)"
+     ],
+     "changeToFrameMs": 18.5,
+     "next700ms": {
+      "n": 42,
+      "avg": 16.7,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.8,
+      "over50": 0,
+      "over33": 0
+     },
+     "longtasks": [],
+     "loaf": []
+    },
+    {
+     "label": "Corporate",
+     "interactionMs": 64,
+     "events": [
+      "pointerdown 64ms (delay 15, handlers 1)",
+      "touchstart 64ms (delay 16, handlers 0)",
+      "pointerup 64ms (delay 16, handlers 0)",
+      "touchend 64ms (delay 17, handlers 0)",
+      "click 64ms (delay 19, handlers 31)",
+      "click 64ms (delay 20, handlers 30)"
+     ],
+     "changeToFrameMs": 21.5,
+     "next700ms": {
+      "n": 42,
+      "avg": 16.7,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.8,
+      "over50": 0,
+      "over33": 0
+     },
+     "longtasks": [],
+     "loaf": []
+    },
+    {
+     "label": "All",
+     "interactionMs": 56,
+     "events": [
+      "pointerdown 56ms (delay 4, handlers 0)",
+      "touchstart 56ms (delay 4, handlers 0)",
+      "pointerup 56ms (delay 4, handlers 0)",
+      "touchend 56ms (delay 4, handlers 0)",
+      "click 56ms (delay 8, handlers 30)",
+      "click 56ms (delay 8, handlers 30)"
+     ],
+     "changeToFrameMs": 18.3,
+     "next700ms": {
+      "n": 41,
+      "avg": 17.1,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 33.3,
+      "over50": 0,
+      "over33": 0
+     },
+     "longtasks": [],
+     "loaf": []
+    }
+   ]
+  },
+  {
+   "cpu": 4,
+   "scrollToTrips": true,
+   "budgetAfterDrag": "100000",
+   "slider": {
+    "inputEvents": 186,
+    "distinctValues": 96,
+    "inputToFrameMs": {
+     "n": 186,
+     "avg": 12.9,
+     "p50": 10.4,
+     "p95": 27.8,
+     "max": 78.6
+    },
+    "handlerDelayMs": {
+     "n": 186,
+     "avg": 0,
+     "p50": 0,
+     "p95": 0.4,
+     "max": 0.6
+    },
+    "eventTimingMs": {
+     "reported": 0,
+     "n": 0,
+     "avg": null,
+     "p50": null,
+     "p95": null,
+     "max": null,
+     "over100": 0,
+     "over200": 0,
+     "processing": {
+      "n": 0,
+      "avg": null,
+      "p50": null,
+      "p95": null,
+      "max": null
+     },
+     "inputDelay": {
+      "n": 0,
+      "avg": null,
+      "p50": null,
+      "p95": null,
+      "max": null
+     }
+    },
+    "frames": {
+     "n": 534,
+     "avg": 16.7,
+     "p50": 16.7,
+     "p95": 16.8,
+     "max": 33.4,
+     "over50": 0,
+     "over33": 0,
+     "fps": 59.8
+    },
+    "longtasks": [],
+    "loaf": [
+     {
+      "t": 4258,
+      "dur": 55,
+      "blocking": 0,
+      "render": 5,
+      "styleLayout": 4,
+      "scripts": [
+       {
+        "dur": 34,
+        "layout": 11,
+        "invoker": "#document.oninput",
+        "fn": "uM",
+        "src": "fd9d1056-877671e9694123b2.js"
+       }
+      ]
+     }
+    ]
+   },
+   "taps": [
+    {
+     "label": "Solo",
+     "interactionMs": 64,
+     "events": [
+      "pointerdown 64ms (delay 18, handlers 0)",
+      "touchstart 64ms (delay 18, handlers 0)",
+      "pointerup 64ms (delay 18, handlers 0)",
+      "touchend 64ms (delay 18, handlers 0)",
+      "click 64ms (delay 22, handlers 32)",
+      "click 64ms (delay 24, handlers 30)"
+     ],
+     "changeToFrameMs": 18.5,
+     "next700ms": {
+      "n": 42,
+      "avg": 16.7,
+      "p50": 16.7,
+      "p95": 16.7,
+      "max": 16.7,
+      "over50": 0,
+      "over33": 0
+     },
+     "longtasks": [],
+     "loaf": []
+    },
+    {
+     "label": "Couple",
+     "interactionMs": 56,
+     "events": [
+      "pointerdown 56ms (delay 3, handlers 0)",
+      "touchstart 56ms (delay 3, handlers 0)",
+      "pointerup 56ms (delay 3, handlers 0)",
+      "touchend 56ms (delay 3, handlers 0)",
+      "click 56ms (delay 7, handlers 32)",
+      "click 56ms (delay 7, handlers 32)"
+     ],
+     "changeToFrameMs": 17.5,
+     "next700ms": {
+      "n": 41,
+      "avg": 17.1,
+      "p50": 16.7,
+      "p95": 16.7,
+      "max": 33.3,
+      "over50": 0,
+      "over33": 0
+     },
+     "longtasks": [],
+     "loaf": []
+    },
+    {
+     "label": "Corporate",
+     "interactionMs": 64,
+     "events": [
+      "pointerdown 64ms (delay 15, handlers 0)",
+      "touchstart 64ms (delay 15, handlers 0)",
+      "pointerup 64ms (delay 15, handlers 0)",
+      "touchend 64ms (delay 15, handlers 0)",
+      "click 64ms (delay 18, handlers 30)",
+      "click 64ms (delay 18, handlers 30)"
+     ],
+     "changeToFrameMs": 20.2,
+     "next700ms": {
+      "n": 42,
+      "avg": 16.7,
+      "p50": 16.7,
+      "p95": 16.7,
+      "max": 16.8,
+      "over50": 0,
+      "over33": 0
+     },
+     "longtasks": [],
+     "loaf": []
+    },
+    {
+     "label": "All",
+     "interactionMs": 56,
+     "events": [
+      "pointerdown 56ms (delay 2, handlers 0)",
+      "touchstart 56ms (delay 2, handlers 0)",
+      "pointerup 56ms (delay 3, handlers 0)",
+      "touchend 56ms (delay 3, handlers 0)",
+      "click 56ms (delay 5, handlers 32)",
+      "click 56ms (delay 6, handlers 31)"
+     ],
+     "changeToFrameMs": 20.1,
+     "next700ms": {
+      "n": 41,
+      "avg": 17.1,
+      "p50": 16.7,
+      "p95": 16.7,
+      "max": 33.3,
+      "over50": 0,
+      "over33": 0
+     },
+     "longtasks": [],
+     "loaf": []
+    }
+   ]
+  },
+  {
+   "cpu": 6,
+   "scrollToTrips": false,
+   "budgetAfterDrag": "100000",
+   "slider": {
+    "inputEvents": 186,
+    "distinctValues": 96,
+    "inputToFrameMs": {
+     "n": 186,
+     "avg": 21.7,
+     "p50": 17.1,
+     "p95": 45.4,
+     "max": 81.3
+    },
+    "handlerDelayMs": {
+     "n": 186,
+     "avg": 0.1,
+     "p50": 0,
+     "p95": 0.6,
+     "max": 1.1
+    },
+    "eventTimingMs": {
+     "reported": 0,
+     "n": 0,
+     "avg": null,
+     "p50": null,
+     "p95": null,
+     "max": null,
+     "over100": 0,
+     "over200": 0,
+     "processing": {
+      "n": 0,
+      "avg": null,
+      "p50": null,
+      "p95": null,
+      "max": null
+     },
+     "inputDelay": {
+      "n": 0,
+      "avg": null,
+      "p50": null,
+      "p95": null,
+      "max": null
+     }
+    },
+    "frames": {
+     "n": 559,
+     "avg": 17.3,
+     "p50": 16.7,
+     "p95": 16.8,
+     "max": 50.1,
+     "over50": 2,
+     "over33": 3,
+     "fps": 57.9
+    },
+    "longtasks": [
+     {
+      "t": 4382,
+      "dur": 58
+     },
+     {
+      "t": 5266,
+      "dur": 55
+     }
+    ],
+    "loaf": [
+     {
+      "t": 1850,
+      "dur": 51,
+      "blocking": 0,
+      "render": 2,
+      "styleLayout": 1,
+      "scripts": [
+       {
+        "dur": 31,
+        "layout": 2,
+        "invoker": "#document.oninput",
+        "fn": "uM",
+        "src": "fd9d1056-877671e9694123b2.js"
+       }
+      ]
+     },
+     {
+      "t": 3568,
+      "dur": 53,
+      "blocking": 0,
+      "render": 3,
+      "styleLayout": 2,
+      "scripts": [
+       {
+        "dur": 35,
+        "layout": 3,
+        "invoker": "#document.oninput",
+        "fn": "uM",
+        "src": "fd9d1056-877671e9694123b2.js"
+       }
+      ]
+     },
+     {
+      "t": 4367,
+      "dur": 66,
+      "blocking": 1,
+      "render": 8,
+      "styleLayout": 5,
+      "scripts": [
+       {
+        "dur": 42,
+        "layout": 15,
+        "invoker": "#document.oninput",
+        "fn": "uM",
+        "src": "fd9d1056-877671e9694123b2.js"
+       }
+      ]
+     },
+     {
+      "t": 5250,
+      "dur": 58,
+      "blocking": 0,
+      "render": 10,
+      "styleLayout": 6,
+      "scripts": [
+       {
+        "dur": 30,
+        "layout": 15,
+        "invoker": "#document.oninput",
+        "fn": "uM",
+        "src": "fd9d1056-877671e9694123b2.js"
+       }
+      ]
+     },
+     {
+      "t": 5369,
+      "dur": 56,
+      "blocking": 0,
+      "render": 6,
+      "styleLayout": 6,
+      "scripts": [
+       {
+        "dur": 36,
+        "layout": 19,
+        "invoker": "#document.oninput",
+        "fn": "uM",
+        "src": "fd9d1056-877671e9694123b2.js"
+       }
+      ]
+     }
+    ]
+   },
+   "taps": [
+    {
+     "label": "Solo",
+     "interactionMs": 56,
+     "events": [
+      "pointerdown 56ms (delay 6, handlers 0)",
+      "touchstart 56ms (delay 6, handlers 0)",
+      "pointerup 56ms (delay 6, handlers 0)",
+      "touchend 56ms (delay 7, handlers 0)",
+      "click 56ms (delay 12, handlers 34)",
+      "click 56ms (delay 15, handlers 31)"
+     ],
+     "changeToFrameMs": 18.9,
+     "next700ms": {
+      "n": 41,
+      "avg": 17.1,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 33.4,
+      "over50": 0,
+      "over33": 0
+     },
+     "longtasks": [],
+     "loaf": []
+    },
+    {
+     "label": "Couple",
+     "interactionMs": 88,
+     "events": [
+      "pointerdown 88ms (delay 8, handlers 0)",
+      "touchstart 88ms (delay 8, handlers 0)",
+      "pointerup 88ms (delay 8, handlers 0)",
+      "touchend 88ms (delay 9, handlers 0)",
+      "click 88ms (delay 14, handlers 52)",
+      "click 88ms (delay 15, handlers 51)"
+     ],
+     "changeToFrameMs": 31,
+     "next700ms": {
+      "n": 40,
+      "avg": 17.5,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 50.1,
+      "over50": 1,
+      "over33": 1
+     },
+     "longtasks": [
+      {
+       "t": 14135,
+       "dur": 62
+      }
+     ],
+     "loaf": [
+      {
+       "t": 14133,
+       "dur": 68,
+       "blocking": 16,
+       "render": 4,
+       "styleLayout": 2,
+       "scripts": [
+        {
+         "dur": 50,
+         "layout": 34,
+         "invoker": "#document.onclick",
+         "fn": "uM",
+         "src": "fd9d1056-877671e9694123b2.js"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Corporate",
+     "interactionMs": 88,
+     "events": [
+      "pointerdown 88ms (delay 5, handlers 0)",
+      "touchstart 88ms (delay 5, handlers 0)",
+      "pointerup 88ms (delay 5, handlers 0)",
+      "touchend 88ms (delay 5, handlers 0)",
+      "click 88ms (delay 15, handlers 55)",
+      "click 88ms (delay 15, handlers 54)"
+     ],
+     "changeToFrameMs": 32.5,
+     "next700ms": {
+      "n": 39,
+      "avg": 17.9,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 66.7,
+      "over50": 1,
+      "over33": 1
+     },
+     "longtasks": [
+      {
+       "t": 15736,
+       "dur": 70
+      }
+     ],
+     "loaf": [
+      {
+       "t": 15733,
+       "dur": 77,
+       "blocking": 24,
+       "render": 4,
+       "styleLayout": 2,
+       "scripts": [
+        {
+         "dur": 53,
+         "layout": 31,
+         "invoker": "#document.onclick",
+         "fn": "uM",
+         "src": "fd9d1056-877671e9694123b2.js"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "All",
+     "interactionMs": 112,
+     "events": [
+      "pointerdown 112ms (delay 15, handlers 0)",
+      "touchstart 112ms (delay 15, handlers 0)",
+      "pointerup 112ms (delay 15, handlers 0)",
+      "touchend 112ms (delay 16, handlers 0)",
+      "click 112ms (delay 22, handlers 67)",
+      "click 112ms (delay 24, handlers 66)"
+     ],
+     "changeToFrameMs": 32.9,
+     "next700ms": {
+      "n": 38,
+      "avg": 18.4,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 83.3,
+      "over50": 1,
+      "over33": 1
+     },
+     "longtasks": [
+      {
+       "t": 17338,
+       "dur": 83
+      }
+     ],
+     "loaf": [
+      {
+       "t": 17334,
+       "dur": 92,
+       "blocking": 37,
+       "render": 4,
+       "styleLayout": 2,
+       "scripts": [
+        {
+         "dur": 66,
+         "layout": 35,
+         "invoker": "#document.onclick",
+         "fn": "uM",
+         "src": "fd9d1056-877671e9694123b2.js"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

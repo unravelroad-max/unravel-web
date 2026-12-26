@@ -1,0 +1,127 @@
+320x568                        show-all           hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:64px=11%
+320x568                        solo-5000-empty    hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:64px=11%
+320x568                        corporate          hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:64px=11%
+320x568                        popup-1-who        hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+320x568                        popup-2-city       hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+320x568                        popup-3-budget     hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+320x568                        callback-empty     hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+320x568                        callback-invalid   hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+320x568                        callback-not-sent  hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+320x568                        intro              hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:64px=11%
+320x256 (400% of 1280x1024)    show-all           hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:52px=20%
+320x256 (400% of 1280x1024)    solo-5000-empty    hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:52px=20%
+320x256 (400% of 1280x1024)    corporate          hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:52px=20%
+320x256 (400% of 1280x1024)    popup-1-who        hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+320x256 (400% of 1280x1024)    popup-2-city       hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+320x256 (400% of 1280x1024)    popup-3-budget     hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+320x256 (400% of 1280x1024)    callback-empty     hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+320x256 (400% of 1280x1024)    callback-invalid   hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+320x256 (400% of 1280x1024)    callback-not-sent  hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+320x256 (400% of 1280x1024)    intro              hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:52px=20%
+720x450 (200% of 1440x900)     home               hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:52px=12%
+720x450 (200% of 1440x900)     solo-5000-empty    hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:52px=12%
+720x450 (200% of 1440x900)     corporate          hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:52px=12%
+720x450 (200% of 1440x900)     popup-1-who        hscroll:-15 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+720x450 (200% of 1440x900)     popup-2-city       hscroll:-15 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+720x450 (200% of 1440x900)     popup-3-budget     hscroll:-15 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+720x450 (200% of 1440x900)     callback-empty     hscroll:-15 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+720x450 (200% of 1440x900)     callback-invalid   hscroll:-15 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+720x450 (200% of 1440x900)     callback-not-sent  hscroll:-15 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+720x450 (200% of 1440x900)     intro              hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:52px=12%
+390 text-spacing               show-all           hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:82px=10%
+390 text-spacing               solo-5000-empty    hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:82px=10%
+390 text-spacing               corporate          hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:82px=10%
+390 text-spacing               popup-1-who        hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+390 text-spacing               popup-2-city       hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+390 text-spacing               popup-3-budget     hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+390 text-spacing               callback-empty     hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+390 text-spacing               callback-invalid   hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+390 text-spacing               callback-not-sent  hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+390 text-spacing               intro              hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:82px=10%
+320 text-spacing               show-all           hscroll:0 outside:0 clipped:0 spills:1 collisions:0 stuckBar:82px=14%
+      spills: label "Corporate" label spills 2px outside its 70x44 box
+320 text-spacing               solo-5000-empty    hscroll:0 outside:0 clipped:0 spills:1 collisions:0 stuckBar:82px=14%
+      spills: label "Corporate" label spills 2px outside its 70x44 box
+320 text-spacing               corporate          hscroll:0 outside:0 clipped:0 spills:1 collisions:0 stuckBar:82px=14%
+      spills: label "Corporate" label spills 3px outside its 70x44 box
+320 text-spacing               popup-1-who        hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+320 text-spacing               popup-2-city       hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+320 text-spacing               popup-3-budget     hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+320 text-spacing               callback-empty     hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+320 text-spacing               callback-invalid   hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+320 text-spacing               callback-not-sent  hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+320 text-spacing               intro              hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:82px=14%
+1440 text-spacing              home               hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:68px=8%
+1440 text-spacing              solo-5000-empty    hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:68px=8%
+1440 text-spacing              corporate          hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:68px=8%
+1440 text-spacing              popup-1-who        hscroll:-15 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+1440 text-spacing              popup-2-city       hscroll:-15 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+1440 text-spacing              popup-3-budget     hscroll:-15 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+1440 text-spacing              callback-empty     hscroll:-15 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+1440 text-spacing              callback-invalid   hscroll:-15 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+1440 text-spacing              callback-not-sent  hscroll:-15 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+1440 text-spacing              intro              hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:68px=8%
+390 text 200%                  show-all           hscroll:0 outside:1 clipped:0 spills:3 collisions:0 stuckBar:224px=27%
+      outside: p "₹1,00,000" text spans x 66..432 of 390
+      spills: label "Couple" label spills 2px outside its 78x88 box
+      spills: label "Corporate" label spills 21px outside its 78x88 box
+      spills: a "12 trips fit See them" label spills 5px outside its 258x106 box
+390 text 200%                  solo-5000-empty    hscroll:0 outside:0 clipped:0 spills:3 collisions:0 stuckBar:224px=27%
+      spills: label "Couple" label spills 2px outside its 78x88 box
+      spills: label "Corporate" label spills 21px outside its 78x88 box
+      spills: button "Raise budget to ₹9,000" label spills 50px outside its 242x60 box
+390 text 200%                  corporate          hscroll:0 outside:1 clipped:0 spills:3 collisions:0 stuckBar:224px=27%
+      outside: p "₹1,00,000" text spans x 66..432 of 390
+      spills: label "Couple" label spills 2px outside its 78x88 box
+      spills: label "Corporate" label spills 23px outside its 78x88 box
+      spills: a "4 trips fit See them" label spills 5px outside its 258x106 box
+390 text 200%                  popup-1-who        hscroll:0 outside:7 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:91
+      outside: span "Just me" text spans x 306..404 of 390
+      outside: span "Two of us" text spans x 289..404 of 390
+      outside: span "An office offsite" text spans x 324..395 of 390
+      outside: button "" box spans x 359..447 of 390
+      outside: button "Solo Just me" box spans x 74..438 of 390
+      outside: button "Couple Two of us" box spans x 74..438 of 390
+390 text 200%                  popup-2-city       hscroll:0 outside:1 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:91
+      outside: button "" box spans x 359..447 of 390
+390 text 200%                  popup-3-budget     hscroll:0 outside:3 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:133
+      outside: p "₹1,00,000" text spans x 74..440 of 390
+      outside: button "Show my trips" text spans x 266..455 of 390
+      outside: button "" box spans x 359..447 of 390
+390 text 200%                  callback-empty     hscroll:0 outside:0 clipped:0 spills:1 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+      spills: label "Afternoon" label spills 3px outside its 113x88 box
+390 text 200%                  callback-invalid   hscroll:0 outside:0 clipped:0 spills:1 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+      spills: label "Afternoon" label spills 3px outside its 113x88 box
+390 text 200%                  callback-not-sent  hscroll:0 outside:0 clipped:0 spills:2 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+      spills: label "Afternoon" label spills 3px outside its 113x88 box
+      spills: a "Plan on WhatsApp" label spills 51px outside its 174x96 box
+390 text 200%                  intro              hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:224px=27%
+360 text 150%                  show-all           hscroll:0 outside:0 clipped:0 spills:1 collisions:0 stuckBar:168px=23%
+      spills: label "Corporate" label spills 7px outside its 75x66 box
+360 text 150%                  solo-5000-empty    hscroll:0 outside:0 clipped:0 spills:2 collisions:0 stuckBar:168px=23%
+      spills: label "Corporate" label spills 7px outside its 75x66 box
+      spills: button "Raise budget to ₹9,000" label spills 5px outside its 248x52 box
+360 text 150%                  corporate          hscroll:0 outside:0 clipped:0 spills:1 collisions:0 stuckBar:168px=23%
+      spills: label "Corporate" label spills 9px outside its 75x66 box
+360 text 150%                  popup-1-who        hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:3
+360 text 150%                  popup-2-city       hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:3
+360 text 150%                  popup-3-budget     hscroll:0 outside:1 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:35
+      outside: button "Show my trips" box spans x 176..369 of 360
+360 text 150%                  callback-empty     hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+360 text 150%                  callback-invalid   hscroll:0 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+360 text 150%                  callback-not-sent  hscroll:0 outside:0 clipped:0 spills:1 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+      spills: a "Plan on WhatsApp" label spills 8px outside its 196x72 box
+360 text 150%                  intro              hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:168px=23%
+1440 text 200%                 home               hscroll:0 outside:1 clipped:0 spills:0 collisions:0 stuckBar:160px=18%
+      outside: button "Call me back" text spans x 1444..1605 of 1440
+1440 text 200%                 solo-5000-empty    hscroll:0 outside:1 clipped:0 spills:0 collisions:0 stuckBar:160px=18%
+      outside: button "Call me back" text spans x 1444..1605 of 1440
+1440 text 200%                 corporate          hscroll:0 outside:1 clipped:0 spills:0 collisions:0 stuckBar:160px=18%
+      outside: button "Call me back" text spans x 1444..1605 of 1440
+1440 text 200%                 popup-1-who        hscroll:-15 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+1440 text 200%                 popup-2-city       hscroll:-15 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:false innerHScroll:0
+1440 text 200%                 popup-3-budget     hscroll:-15 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+1440 text 200%                 callback-empty     hscroll:-15 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+1440 text 200%                 callback-invalid   hscroll:-15 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+1440 text 200%                 callback-not-sent  hscroll:-15 outside:0 clipped:0 spills:0 collisions:0 dialog fits:true scrollsInside:true innerHScroll:0
+1440 text 200%                 intro              hscroll:0 outside:0 clipped:0 spills:0 collisions:0 stuckBar:160px=18%

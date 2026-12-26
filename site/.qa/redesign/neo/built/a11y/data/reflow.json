@@ -1,0 +1,2006 @@
+[
+  {
+    "config": "320x568",
+    "state": "show-all",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120,
+    "stuckBar": {
+      "visiblePx": 64,
+      "ofViewport": "11%"
+    }
+  },
+  {
+    "config": "320x568",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120,
+    "stuckBar": {
+      "visiblePx": 64,
+      "ofViewport": "11%"
+    }
+  },
+  {
+    "config": "320x568",
+    "state": "corporate",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120,
+    "stuckBar": {
+      "visiblePx": 64,
+      "ofViewport": "11%"
+    }
+  },
+  {
+    "config": "320x568",
+    "state": "popup-1-who",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        79,
+        288,
+        409
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "320x568",
+    "state": "popup-2-city",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        96,
+        288,
+        376
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "320x568",
+    "state": "popup-3-budget",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        52,
+        288,
+        464
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "320x568",
+    "state": "callback-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        16,
+        288,
+        536
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "320x568",
+    "state": "callback-invalid",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        16,
+        288,
+        536
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "320x568",
+    "state": "callback-not-sent",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        16,
+        288,
+        536
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "320x568",
+    "state": "intro",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 120,
+    "stuckBar": {
+      "visiblePx": 64,
+      "ofViewport": "11%"
+    }
+  },
+  {
+    "config": "320x256 (400% of 1280x1024)",
+    "state": "show-all",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 256,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 96,
+    "stuckBar": {
+      "visiblePx": 52,
+      "ofViewport": "20%"
+    }
+  },
+  {
+    "config": "320x256 (400% of 1280x1024)",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 256,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 96,
+    "stuckBar": {
+      "visiblePx": 52,
+      "ofViewport": "20%"
+    }
+  },
+  {
+    "config": "320x256 (400% of 1280x1024)",
+    "state": "corporate",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 256,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 96,
+    "stuckBar": {
+      "visiblePx": 52,
+      "ofViewport": "20%"
+    }
+  },
+  {
+    "config": "320x256 (400% of 1280x1024)",
+    "state": "popup-1-who",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 256,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        16,
+        288,
+        224
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "320x256 (400% of 1280x1024)",
+    "state": "popup-2-city",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 256,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        16,
+        288,
+        224
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "320x256 (400% of 1280x1024)",
+    "state": "popup-3-budget",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 256,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        16,
+        288,
+        224
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "320x256 (400% of 1280x1024)",
+    "state": "callback-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 256,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        16,
+        288,
+        224
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "320x256 (400% of 1280x1024)",
+    "state": "callback-invalid",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 256,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        16,
+        288,
+        224
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "320x256 (400% of 1280x1024)",
+    "state": "callback-not-sent",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 256,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        16,
+        288,
+        224
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "320x256 (400% of 1280x1024)",
+    "state": "intro",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 256,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 96,
+    "stuckBar": {
+      "visiblePx": 52,
+      "ofViewport": "20%"
+    }
+  },
+  {
+    "config": "720x450 (200% of 1440x900)",
+    "state": "home",
+    "hscroll": 0,
+    "bodyScrollWidth": 720,
+    "W": 720,
+    "H": 450,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 96,
+    "stuckBar": {
+      "visiblePx": 52,
+      "ofViewport": "12%"
+    }
+  },
+  {
+    "config": "720x450 (200% of 1440x900)",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 720,
+    "W": 720,
+    "H": 450,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 96,
+    "stuckBar": {
+      "visiblePx": 52,
+      "ofViewport": "12%"
+    }
+  },
+  {
+    "config": "720x450 (200% of 1440x900)",
+    "state": "corporate",
+    "hscroll": 0,
+    "bodyScrollWidth": 720,
+    "W": 720,
+    "H": 450,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 96,
+    "stuckBar": {
+      "visiblePx": 52,
+      "ofViewport": "12%"
+    }
+  },
+  {
+    "config": "720x450 (200% of 1440x900)",
+    "state": "popup-1-who",
+    "hscroll": -15,
+    "bodyScrollWidth": 705,
+    "W": 720,
+    "H": 450,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        129,
+        32,
+        448,
+        386
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "720x450 (200% of 1440x900)",
+    "state": "popup-2-city",
+    "hscroll": -15,
+    "bodyScrollWidth": 705,
+    "W": 720,
+    "H": 450,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        129,
+        64,
+        448,
+        322
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "720x450 (200% of 1440x900)",
+    "state": "popup-3-budget",
+    "hscroll": -15,
+    "bodyScrollWidth": 705,
+    "W": 720,
+    "H": 450,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        129,
+        16,
+        448,
+        418
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "720x450 (200% of 1440x900)",
+    "state": "callback-empty",
+    "hscroll": -15,
+    "bodyScrollWidth": 705,
+    "W": 720,
+    "H": 450,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        129,
+        16,
+        448,
+        418
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "720x450 (200% of 1440x900)",
+    "state": "callback-invalid",
+    "hscroll": -15,
+    "bodyScrollWidth": 705,
+    "W": 720,
+    "H": 450,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        129,
+        16,
+        448,
+        418
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "720x450 (200% of 1440x900)",
+    "state": "callback-not-sent",
+    "hscroll": -15,
+    "bodyScrollWidth": 705,
+    "W": 720,
+    "H": 450,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        129,
+        16,
+        448,
+        418
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "720x450 (200% of 1440x900)",
+    "state": "intro",
+    "hscroll": 0,
+    "bodyScrollWidth": 720,
+    "W": 720,
+    "H": 450,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 96,
+    "stuckBar": {
+      "visiblePx": 52,
+      "ofViewport": "12%"
+    }
+  },
+  {
+    "config": "390 text-spacing",
+    "state": "show-all",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 138,
+    "stuckBar": {
+      "visiblePx": 82,
+      "ofViewport": "10%"
+    }
+  },
+  {
+    "config": "390 text-spacing",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 138,
+    "stuckBar": {
+      "visiblePx": 82,
+      "ofViewport": "10%"
+    }
+  },
+  {
+    "config": "390 text-spacing",
+    "state": "corporate",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 138,
+    "stuckBar": {
+      "visiblePx": 82,
+      "ofViewport": "10%"
+    }
+  },
+  {
+    "config": "390 text-spacing",
+    "state": "popup-1-who",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        179,
+        358,
+        486
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "390 text-spacing",
+    "state": "popup-2-city",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        194,
+        358,
+        456
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "390 text-spacing",
+    "state": "popup-3-budget",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        95,
+        358,
+        653
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "390 text-spacing",
+    "state": "callback-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        70,
+        358,
+        704
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "390 text-spacing",
+    "state": "callback-invalid",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        41,
+        358,
+        762
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "390 text-spacing",
+    "state": "callback-not-sent",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        20,
+        358,
+        805
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "390 text-spacing",
+    "state": "intro",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 138,
+    "stuckBar": {
+      "visiblePx": 82,
+      "ofViewport": "10%"
+    }
+  },
+  {
+    "config": "320 text-spacing",
+    "state": "show-all",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [
+      "label \"Corporate\" label spills 2px outside its 70x44 box"
+    ],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 138,
+    "stuckBar": {
+      "visiblePx": 82,
+      "ofViewport": "14%"
+    }
+  },
+  {
+    "config": "320 text-spacing",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [
+      "label \"Corporate\" label spills 2px outside its 70x44 box"
+    ],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 138,
+    "stuckBar": {
+      "visiblePx": 82,
+      "ofViewport": "14%"
+    }
+  },
+  {
+    "config": "320 text-spacing",
+    "state": "corporate",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [
+      "label \"Corporate\" label spills 3px outside its 70x44 box"
+    ],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 138,
+    "stuckBar": {
+      "visiblePx": 82,
+      "ofViewport": "14%"
+    }
+  },
+  {
+    "config": "320 text-spacing",
+    "state": "popup-1-who",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        16,
+        288,
+        536
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "320 text-spacing",
+    "state": "popup-2-city",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        19,
+        288,
+        531
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "320 text-spacing",
+    "state": "popup-3-budget",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        16,
+        288,
+        536
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "320 text-spacing",
+    "state": "callback-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        16,
+        288,
+        536
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "320 text-spacing",
+    "state": "callback-invalid",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        16,
+        288,
+        536
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "320 text-spacing",
+    "state": "callback-not-sent",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        16,
+        16,
+        288,
+        536
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "320 text-spacing",
+    "state": "intro",
+    "hscroll": 0,
+    "bodyScrollWidth": 320,
+    "W": 320,
+    "H": 568,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 138,
+    "stuckBar": {
+      "visiblePx": 82,
+      "ofViewport": "14%"
+    }
+  },
+  {
+    "config": "1440 text-spacing",
+    "state": "home",
+    "hscroll": 0,
+    "bodyScrollWidth": 1440,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 68,
+    "stuckBar": {
+      "visiblePx": 68,
+      "ofViewport": "8%"
+    }
+  },
+  {
+    "config": "1440 text-spacing",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 1440,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 68,
+    "stuckBar": {
+      "visiblePx": 68,
+      "ofViewport": "8%"
+    }
+  },
+  {
+    "config": "1440 text-spacing",
+    "state": "corporate",
+    "hscroll": 0,
+    "bodyScrollWidth": 1440,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 68,
+    "stuckBar": {
+      "visiblePx": 68,
+      "ofViewport": "8%"
+    }
+  },
+  {
+    "config": "1440 text-spacing",
+    "state": "popup-1-who",
+    "hscroll": -15,
+    "bodyScrollWidth": 1425,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        489,
+        207,
+        448,
+        486
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "1440 text-spacing",
+    "state": "popup-2-city",
+    "hscroll": -15,
+    "bodyScrollWidth": 1425,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        489,
+        218,
+        448,
+        464
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "1440 text-spacing",
+    "state": "popup-3-budget",
+    "hscroll": -15,
+    "bodyScrollWidth": 1425,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        489,
+        95,
+        448,
+        710
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "1440 text-spacing",
+    "state": "callback-empty",
+    "hscroll": -15,
+    "bodyScrollWidth": 1425,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        489,
+        94,
+        448,
+        712
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "1440 text-spacing",
+    "state": "callback-invalid",
+    "hscroll": -15,
+    "bodyScrollWidth": 1425,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        489,
+        76,
+        448,
+        749
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "1440 text-spacing",
+    "state": "callback-not-sent",
+    "hscroll": -15,
+    "bodyScrollWidth": 1425,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        489,
+        54,
+        448,
+        792
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "1440 text-spacing",
+    "state": "intro",
+    "hscroll": 0,
+    "bodyScrollWidth": 1440,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 68,
+    "stuckBar": {
+      "visiblePx": 68,
+      "ofViewport": "8%"
+    }
+  },
+  {
+    "config": "390 text 200%",
+    "state": "show-all",
+    "hscroll": 0,
+    "bodyScrollWidth": 432,
+    "W": 390,
+    "H": 844,
+    "outside": [
+      "p \"₹1,00,000\" text spans x 66..432 of 390"
+    ],
+    "clipped": [],
+    "spills": [
+      "label \"Couple\" label spills 2px outside its 78x88 box",
+      "label \"Corporate\" label spills 21px outside its 78x88 box",
+      "a \"12 trips fit See them\" label spills 5px outside its 258x106 box"
+    ],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 336,
+    "stuckBar": {
+      "visiblePx": 224,
+      "ofViewport": "27%"
+    }
+  },
+  {
+    "config": "390 text 200%",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 390,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [
+      "label \"Couple\" label spills 2px outside its 78x88 box",
+      "label \"Corporate\" label spills 21px outside its 78x88 box",
+      "button \"Raise budget to ₹9,000\" label spills 50px outside its 242x60 box"
+    ],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 336,
+    "stuckBar": {
+      "visiblePx": 224,
+      "ofViewport": "27%"
+    }
+  },
+  {
+    "config": "390 text 200%",
+    "state": "corporate",
+    "hscroll": 0,
+    "bodyScrollWidth": 432,
+    "W": 390,
+    "H": 844,
+    "outside": [
+      "p \"₹1,00,000\" text spans x 66..432 of 390"
+    ],
+    "clipped": [],
+    "spills": [
+      "label \"Couple\" label spills 2px outside its 78x88 box",
+      "label \"Corporate\" label spills 23px outside its 78x88 box",
+      "a \"4 trips fit See them\" label spills 5px outside its 258x106 box"
+    ],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 336,
+    "stuckBar": {
+      "visiblePx": 224,
+      "ofViewport": "27%"
+    }
+  },
+  {
+    "config": "390 text 200%",
+    "state": "popup-1-who",
+    "hscroll": 0,
+    "bodyScrollWidth": 432,
+    "W": 390,
+    "H": 844,
+    "outside": [
+      "span \"Just me\" text spans x 306..404 of 390",
+      "span \"Two of us\" text spans x 289..404 of 390",
+      "span \"An office offsite\" text spans x 324..395 of 390",
+      "button \"\" box spans x 359..447 of 390",
+      "button \"Solo Just me\" box spans x 74..438 of 390",
+      "button \"Couple Two of us\" box spans x 74..438 of 390",
+      "button \"Corporate team An office offsite\" box spans x 74..438 of 390"
+    ],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        32,
+        32,
+        326,
+        780
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 91
+    }
+  },
+  {
+    "config": "390 text 200%",
+    "state": "popup-2-city",
+    "hscroll": 0,
+    "bodyScrollWidth": 432,
+    "W": 390,
+    "H": 844,
+    "outside": [
+      "button \"\" box spans x 359..447 of 390"
+    ],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        32,
+        32,
+        326,
+        780
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 91
+    }
+  },
+  {
+    "config": "390 text 200%",
+    "state": "popup-3-budget",
+    "hscroll": 0,
+    "bodyScrollWidth": 432,
+    "W": 390,
+    "H": 844,
+    "outside": [
+      "p \"₹1,00,000\" text spans x 74..440 of 390",
+      "button \"Show my trips\" text spans x 266..455 of 390",
+      "button \"\" box spans x 359..447 of 390"
+    ],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        32,
+        32,
+        326,
+        780
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 133
+    }
+  },
+  {
+    "config": "390 text 200%",
+    "state": "callback-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 432,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [
+      "label \"Afternoon\" label spills 3px outside its 113x88 box"
+    ],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        32,
+        32,
+        326,
+        780
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "390 text 200%",
+    "state": "callback-invalid",
+    "hscroll": 0,
+    "bodyScrollWidth": 432,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [
+      "label \"Afternoon\" label spills 3px outside its 113x88 box"
+    ],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        32,
+        32,
+        326,
+        780
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "390 text 200%",
+    "state": "callback-not-sent",
+    "hscroll": 0,
+    "bodyScrollWidth": 432,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [
+      "label \"Afternoon\" label spills 3px outside its 113x88 box",
+      "a \"Plan on WhatsApp\" label spills 51px outside its 174x96 box"
+    ],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        32,
+        32,
+        326,
+        780
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "390 text 200%",
+    "state": "intro",
+    "hscroll": 0,
+    "bodyScrollWidth": 432,
+    "W": 390,
+    "H": 844,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 336,
+    "stuckBar": {
+      "visiblePx": 224,
+      "ofViewport": "27%"
+    }
+  },
+  {
+    "config": "360 text 150%",
+    "state": "show-all",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [
+      "label \"Corporate\" label spills 7px outside its 75x66 box"
+    ],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 252,
+    "stuckBar": {
+      "visiblePx": 168,
+      "ofViewport": "23%"
+    }
+  },
+  {
+    "config": "360 text 150%",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [
+      "label \"Corporate\" label spills 7px outside its 75x66 box",
+      "button \"Raise budget to ₹9,000\" label spills 5px outside its 248x52 box"
+    ],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 252,
+    "stuckBar": {
+      "visiblePx": 168,
+      "ofViewport": "23%"
+    }
+  },
+  {
+    "config": "360 text 150%",
+    "state": "corporate",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [
+      "label \"Corporate\" label spills 9px outside its 75x66 box"
+    ],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 252,
+    "stuckBar": {
+      "visiblePx": 168,
+      "ofViewport": "23%"
+    }
+  },
+  {
+    "config": "360 text 150%",
+    "state": "popup-1-who",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        24,
+        24,
+        312,
+        692
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 3
+    }
+  },
+  {
+    "config": "360 text 150%",
+    "state": "popup-2-city",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        24,
+        55,
+        312,
+        630
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 3
+    }
+  },
+  {
+    "config": "360 text 150%",
+    "state": "popup-3-budget",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [
+      "button \"Show my trips\" box spans x 176..369 of 360"
+    ],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        24,
+        24,
+        312,
+        692
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 35
+    }
+  },
+  {
+    "config": "360 text 150%",
+    "state": "callback-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        24,
+        24,
+        312,
+        692
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "360 text 150%",
+    "state": "callback-invalid",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        24,
+        24,
+        312,
+        692
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "360 text 150%",
+    "state": "callback-not-sent",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [
+      "a \"Plan on WhatsApp\" label spills 8px outside its 196x72 box"
+    ],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        24,
+        24,
+        312,
+        692
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "360 text 150%",
+    "state": "intro",
+    "hscroll": 0,
+    "bodyScrollWidth": 360,
+    "W": 360,
+    "H": 740,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 252,
+    "stuckBar": {
+      "visiblePx": 168,
+      "ofViewport": "23%"
+    }
+  },
+  {
+    "config": "1440 text 200%",
+    "state": "home",
+    "hscroll": 0,
+    "bodyScrollWidth": 1639,
+    "W": 1440,
+    "H": 900,
+    "outside": [
+      "button \"Call me back\" text spans x 1444..1605 of 1440"
+    ],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 160,
+    "stuckBar": {
+      "visiblePx": 160,
+      "ofViewport": "18%"
+    }
+  },
+  {
+    "config": "1440 text 200%",
+    "state": "solo-5000-empty",
+    "hscroll": 0,
+    "bodyScrollWidth": 1639,
+    "W": 1440,
+    "H": 900,
+    "outside": [
+      "button \"Call me back\" text spans x 1444..1605 of 1440"
+    ],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 160,
+    "stuckBar": {
+      "visiblePx": 160,
+      "ofViewport": "18%"
+    }
+  },
+  {
+    "config": "1440 text 200%",
+    "state": "corporate",
+    "hscroll": 0,
+    "bodyScrollWidth": 1639,
+    "W": 1440,
+    "H": 900,
+    "outside": [
+      "button \"Call me back\" text spans x 1444..1605 of 1440"
+    ],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 160,
+    "stuckBar": {
+      "visiblePx": 160,
+      "ofViewport": "18%"
+    }
+  },
+  {
+    "config": "1440 text 200%",
+    "state": "popup-1-who",
+    "hscroll": -15,
+    "bodyScrollWidth": 1639,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        265,
+        68,
+        896,
+        764
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "1440 text 200%",
+    "state": "popup-2-city",
+    "hscroll": -15,
+    "bodyScrollWidth": 1639,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        265,
+        154,
+        896,
+        592
+      ],
+      "fitsViewport": true,
+      "scrollsInside": false,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "1440 text 200%",
+    "state": "popup-3-budget",
+    "hscroll": -15,
+    "bodyScrollWidth": 1639,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        265,
+        32,
+        896,
+        836
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "1440 text 200%",
+    "state": "callback-empty",
+    "hscroll": -15,
+    "bodyScrollWidth": 1639,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        265,
+        32,
+        896,
+        836
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "1440 text 200%",
+    "state": "callback-invalid",
+    "hscroll": -15,
+    "bodyScrollWidth": 1639,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        265,
+        32,
+        896,
+        836
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "1440 text 200%",
+    "state": "callback-not-sent",
+    "hscroll": -15,
+    "bodyScrollWidth": 1639,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "dialog": {
+      "box": [
+        265,
+        32,
+        896,
+        836
+      ],
+      "fitsViewport": true,
+      "scrollsInside": true,
+      "innerHScroll": 0
+    }
+  },
+  {
+    "config": "1440 text 200%",
+    "state": "intro",
+    "hscroll": 0,
+    "bodyScrollWidth": 1639,
+    "W": 1440,
+    "H": 900,
+    "outside": [],
+    "clipped": [],
+    "spills": [],
+    "collisions": [],
+    "notes": [],
+    "headerHeight": 160,
+    "stuckBar": {
+      "visiblePx": 160,
+      "ofViewport": "18%"
+    }
+  }
+]

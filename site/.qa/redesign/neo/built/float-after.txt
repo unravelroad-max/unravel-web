@@ -1,0 +1,21 @@
+360x740: 264 positions, button shown at 10; a control under it at 0, an amount under it at 0
+   first screen: {"thumbOnScreen":true,"thumb":[310,631],"floatShown":false,"floatBox":[288,668],"thumbCovered":false,"hitAtThumb":"input#hero-budget","tabbable":false,"tapOpenedNewPage":false}
+390x844: 255 positions, button shown at 5; a control under it at 0, an amount under it at 0
+   first screen: {"thumbOnScreen":true,"thumb":[340,613],"floatShown":false,"floatBox":[318,772],"thumbCovered":false,"hitAtThumb":"input#hero-budget","tabbable":false,"tapOpenedNewPage":false}
+412x915: 251 positions, button shown at 2; a control under it at 0, an amount under it at 0
+   first screen: {"thumbOnScreen":true,"thumb":[362,620],"floatShown":false,"floatBox":[340,843],"thumbCovered":false,"hitAtThumb":"input#hero-budget","tabbable":false,"tapOpenedNewPage":false}
+360x680: 266 positions, button shown at 12; a control under it at 0, an amount under it at 0
+   first screen: {"thumbOnScreen":true,"thumb":[310,631],"floatShown":false,"floatBox":[288,608],"thumbCovered":false,"hitAtThumb":"input#hero-budget","tabbable":false,"tapOpenedNewPage":false}
+390x660: 263 positions, button shown at 13; a control under it at 0, an amount under it at 0
+   first screen: {"thumbOnScreen":true,"thumb":[340,613],"floatShown":false,"floatBox":[318,588],"thumbCovered":false,"hitAtThumb":"input#hero-budget","tabbable":false,"tapOpenedNewPage":false}
+412x660: 262 positions, button shown at 13; a control under it at 0, an amount under it at 0
+   first screen: {"thumbOnScreen":true,"thumb":[362,620],"floatShown":false,"floatBox":[340,588],"thumbCovered":false,"hitAtThumb":"input#hero-budget","tabbable":false,"tapOpenedNewPage":false}
+768x1024: 232 positions, button shown at 0; a control under it at 0, an amount under it at 0
+   first screen: {"thumbOnScreen":true,"thumb":[710,666],"floatShown":false,"floatBox":[696,952],"thumbCovered":false,"hitAtThumb":"input#hero-budget","tabbable":false,"tapOpenedNewPage":false}
+1024x768: 189 positions, button shown at 2; a control under it at 0, an amount under it at 0
+   first screen: {"thumbOnScreen":true,"thumb":[942,488],"floatShown":false,"floatBox":[952,696],"thumbCovered":false,"hitAtThumb":"input#hero-budget","tabbable":false}
+1280x800: 174 positions, button shown at 174; a control under it at 0, an amount under it at 0
+   first screen: {"thumbOnScreen":true,"thumb":[1134,497],"floatShown":true,"floatBox":[1208,728],"thumbCovered":false,"hitAtThumb":"input#hero-budget","tabbable":true}
+1440x900: 172 positions, button shown at 172; a control under it at 0, an amount under it at 0
+   first screen: {"thumbOnScreen":true,"thumb":[1214,527],"floatShown":true,"floatBox":[1368,828],"thumbCovered":false,"hitAtThumb":"input#hero-budget","tabbable":true}
+total positions with a control under the button: 0; with an amount: 0

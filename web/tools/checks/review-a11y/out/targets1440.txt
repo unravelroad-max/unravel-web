@@ -1,0 +1,19 @@
+1440 /?loader=off                 31 targets | under 24: none
+1440 /trips/                      33 targets | under 24: none
+   sheet step 1: under 24: none | 24–43: a "Trips" 37x48
+   sheet step 2: under 24: a "Privacy policy" 96x18 inline(exempt) | 24–43: a "Trips" 37x48
+   focusable while hidden (sheet open): INPUT.[hp_website] tabindex=-1
+1440 /trips/goa-couple-getaway/   28 targets | under 24: a "Cancellation policy" 131x18 spacing ok in p. ; a "Payment terms" 110x18 spacing ok in p.
+1440 /trips/meghalaya/            28 targets | under 24: a "Privacy policy" 96x18 inline-in-sentence(exempt) in span.
+   focusable while hidden/aria-hidden/off-screen: INPUT.[hp_website] tabindex=-1
+1440 /how-it-works/               21 targets | under 24: none
+1440 /about/                      20 targets | under 24: a "@adityalohia_100 on Instagram" 222x18 inline-in-sentence(exempt) in p.ps-hero__more
+1440 /custom-trip/                31 targets | under 24: none
+   focusable while hidden/aria-hidden/off-screen: INPUT.[hp_website] tabindex=-1
+1440 /payment-terms/              19 targets | under 24: a "cancellation policy" 136x20 inline-in-sentence(exempt) in p.
+1440 /cancellation-policy/        18 targets | under 24: none
+1440 /privacy/                    19 targets | under 24: none
+1440 /thank-you/                  16 targets | under 24: none
+1440 /no-such-page/               16 targets | under 24: none
+-- 1440: targets between 24 and 43 px on a side (pass AA, below the 44 px preference):
+   a. "Trips" 37x48  (first seen /?loader=off)

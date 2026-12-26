@@ -1,0 +1,414 @@
+{
+ "partsAt": {
+  "0.5": {
+   "trees.innerHTML": {
+    "ms": 0.008,
+    "uses": 0,
+    "chars": 0
+   },
+   "props.innerHTML": {
+    "ms": 1.992,
+    "uses": 18,
+    "chars": 1627
+   },
+   "led d": {
+    "ms": 0.077,
+    "chars": 8783
+   },
+   "ledGlow d": {
+    "ms": 0.078,
+    "chars": 9787
+   },
+   "ribs d": {
+    "ms": 0.022,
+    "chars": 1322
+   },
+   "dash d": {
+    "ms": 0.02,
+    "chars": 1521
+   },
+   "wall d": {
+    "ms": 0.018,
+    "chars": 124
+   },
+   "floor d": {
+    "ms": 0.023,
+    "chars": 55
+   },
+   "edge d": {
+    "ms": 0.02,
+    "chars": 110
+   },
+   "strip d": {
+    "ms": 0.015,
+    "chars": 106
+   },
+   "wash d": {
+    "ms": 0.025,
+    "chars": 106
+   },
+   "car transform": {
+    "ms": 0.038,
+    "descendants": 83
+   },
+   "car filter": {
+    "ms": 0.042
+   },
+   "nothing (getBBox only)": {
+    "ms": 0
+   },
+   "elementsInSvg": 254
+  },
+  "1.6": {
+   "trees.innerHTML": {
+    "ms": 4.48,
+    "uses": 30,
+    "chars": 3029
+   },
+   "props.innerHTML": {
+    "ms": 1.858,
+    "uses": 9,
+    "chars": 931
+   },
+   "led d": {
+    "ms": 0.072,
+    "chars": 4900
+   },
+   "ledGlow d": {
+    "ms": 0.068,
+    "chars": 5319
+   },
+   "ribs d": {
+    "ms": 0.018,
+    "chars": 797
+   },
+   "dash d": {
+    "ms": 0.022,
+    "chars": 1527
+   },
+   "wall d": {
+    "ms": 0.028,
+    "chars": 124
+   },
+   "floor d": {
+    "ms": 0.035,
+    "chars": 55
+   },
+   "edge d": {
+    "ms": 0.018,
+    "chars": 110
+   },
+   "strip d": {
+    "ms": 0.022,
+    "chars": 106
+   },
+   "wash d": {
+    "ms": 0.037,
+    "chars": 108
+   },
+   "car transform": {
+    "ms": 0.033,
+    "descendants": 83
+   },
+   "car filter": {
+    "ms": 0.048
+   },
+   "nothing (getBBox only)": {
+    "ms": 0.002
+   },
+   "elementsInSvg": 275
+  },
+  "2.6": {
+   "trees.innerHTML": {
+    "ms": 3.145,
+    "uses": 32,
+    "chars": 3230
+   },
+   "props.innerHTML": {
+    "ms": 0.385,
+    "uses": 4,
+    "chars": 404
+   },
+   "led d": {
+    "ms": 0.033,
+    "chars": 1392
+   },
+   "ledGlow d": {
+    "ms": 0.028,
+    "chars": 1428
+   },
+   "ribs d": {
+    "ms": 0.027,
+    "chars": 194
+   },
+   "dash d": {
+    "ms": 0.022,
+    "chars": 1507
+   },
+   "wall d": {
+    "ms": 0.023,
+    "chars": 124
+   },
+   "floor d": {
+    "ms": 0.018,
+    "chars": 55
+   },
+   "edge d": {
+    "ms": 0.015,
+    "chars": 110
+   },
+   "strip d": {
+    "ms": 0.025,
+    "chars": 106
+   },
+   "wash d": {
+    "ms": 0.017,
+    "chars": 108
+   },
+   "car transform": {
+    "ms": 0.037,
+    "descendants": 83
+   },
+   "car filter": {
+    "ms": 0.033
+   },
+   "nothing (getBBox only)": {
+    "ms": 0.002
+   },
+   "elementsInSvg": 272
+  },
+  "3.3": {
+   "trees.innerHTML": {
+    "ms": 3.63,
+    "uses": 32,
+    "chars": 3241
+   },
+   "props.innerHTML": {
+    "ms": 0.012,
+    "uses": 0,
+    "chars": 0
+   },
+   "led d": {
+    "ms": 0.018,
+    "chars": 0
+   },
+   "ledGlow d": {
+    "ms": 0.022,
+    "chars": 0
+   },
+   "ribs d": {
+    "ms": 0.023,
+    "chars": 0
+   },
+   "dash d": {
+    "ms": 0.017,
+    "chars": 1499
+   },
+   "wall d": {
+    "ms": 0.022,
+    "chars": 0
+   },
+   "floor d": {
+    "ms": 0.015,
+    "chars": 0
+   },
+   "edge d": {
+    "ms": 0.023,
+    "chars": 0
+   },
+   "strip d": {
+    "ms": 0.018,
+    "chars": 0
+   },
+   "wash d": {
+    "ms": 0.03,
+    "chars": 0
+   },
+   "car transform": {
+    "ms": 0.033,
+    "descendants": 83
+   },
+   "car filter": {
+    "ms": 0.038
+   },
+   "nothing (getBBox only)": {
+    "ms": 0.008
+   },
+   "elementsInSvg": 268
+  }
+ },
+ "raster": [
+  {
+   "variant": "baseline",
+   "cpu": 1,
+   "frames": 290,
+   "rasterMsPerFrame": 6.61,
+   "mainMsPerFrame": 2.7,
+   "paintMsPerFrame": 0.32,
+   "styleMsPerFrame": 0.69,
+   "layoutMsPerFrame": 0.49,
+   "scriptMsPerFrame": 0.62,
+   "layerizeMsPerFrame": 0.18
+  },
+  {
+   "variant": "baseline",
+   "cpu": 1,
+   "frames": 289,
+   "rasterMsPerFrame": 7.1,
+   "mainMsPerFrame": 2.85,
+   "paintMsPerFrame": 0.34,
+   "styleMsPerFrame": 0.72,
+   "layoutMsPerFrame": 0.46,
+   "scriptMsPerFrame": 0.63,
+   "layerizeMsPerFrame": 0.19
+  },
+  {
+   "variant": "no car brightness filter",
+   "cpu": 1,
+   "frames": 289,
+   "rasterMsPerFrame": 7.49,
+   "mainMsPerFrame": 3.27,
+   "paintMsPerFrame": 0.41,
+   "styleMsPerFrame": 0.82,
+   "layoutMsPerFrame": 0.55,
+   "scriptMsPerFrame": 0.65,
+   "layerizeMsPerFrame": 0.23
+  },
+  {
+   "variant": "no car brightness filter",
+   "cpu": 1,
+   "frames": 290,
+   "rasterMsPerFrame": 7.94,
+   "mainMsPerFrame": 3.57,
+   "paintMsPerFrame": 0.42,
+   "styleMsPerFrame": 0.91,
+   "layoutMsPerFrame": 0.57,
+   "scriptMsPerFrame": 0.78,
+   "layerizeMsPerFrame": 0.23
+  },
+  {
+   "variant": "no svg blurs",
+   "cpu": 1,
+   "frames": 290,
+   "rasterMsPerFrame": 6.15,
+   "mainMsPerFrame": 3.62,
+   "paintMsPerFrame": 0.42,
+   "styleMsPerFrame": 0.9,
+   "layoutMsPerFrame": 0.64,
+   "scriptMsPerFrame": 0.9,
+   "layerizeMsPerFrame": 0.2
+  },
+  {
+   "variant": "no svg blurs",
+   "cpu": 1,
+   "frames": 290,
+   "rasterMsPerFrame": 5.82,
+   "mainMsPerFrame": 3.16,
+   "paintMsPerFrame": 0.37,
+   "styleMsPerFrame": 0.81,
+   "layoutMsPerFrame": 0.5,
+   "scriptMsPerFrame": 0.73,
+   "layerizeMsPerFrame": 0.19
+  },
+  {
+   "variant": "no filters at all",
+   "cpu": 1,
+   "frames": 290,
+   "rasterMsPerFrame": 8.08,
+   "mainMsPerFrame": 3.46,
+   "paintMsPerFrame": 0.45,
+   "styleMsPerFrame": 0.88,
+   "layoutMsPerFrame": 0.56,
+   "scriptMsPerFrame": 0.73,
+   "layerizeMsPerFrame": 0.23
+  },
+  {
+   "variant": "no filters at all",
+   "cpu": 1,
+   "frames": 289,
+   "rasterMsPerFrame": 7.89,
+   "mainMsPerFrame": 3.43,
+   "paintMsPerFrame": 0.46,
+   "styleMsPerFrame": 0.86,
+   "layoutMsPerFrame": 0.59,
+   "scriptMsPerFrame": 0.7,
+   "layerizeMsPerFrame": 0.23
+  }
+ ],
+ "longestTasks6x": [
+  {
+   "atSecond": 4.01,
+   "ms": 71.7,
+   "inside": [
+    "FireAnimationFrame 58.7ms",
+    "v8.callFunction page-f0209b1971dab606.js:S 58.7ms",
+    "FunctionCall page-f0209b1971dab606.js:S 57.5ms",
+    "MajorGC 54.2ms",
+    "V8.GCFinalizeMC 54.1ms",
+    "V8.GC_MARK_COMPACTOR 54.0ms",
+    "V8.GC_MC_EVACUATE 3.6ms",
+    "UpdateLayoutTree 4.7ms",
+    "Layout 3.3ms"
+   ]
+  },
+  {
+   "atSecond": 0.11,
+   "ms": 57.9,
+   "inside": [
+    "v8.callFunction 117-b9f321b1eca24000.js:M 57.9ms",
+    "FunctionCall 117-b9f321b1eca24000.js:M 46.5ms",
+    "v8.callFunction 870-3c14758a4ff15f5b.js:v 9.5ms",
+    "FunctionCall 870-3c14758a4ff15f5b.js:v 9.5ms"
+   ]
+  },
+  {
+   "atSecond": 2.31,
+   "ms": 40.9,
+   "inside": [
+    "FireAnimationFrame 4.5ms",
+    "v8.callFunction page-f0209b1971dab606.js:S 4.5ms",
+    "FunctionCall page-f0209b1971dab606.js:S 4.5ms",
+    "UpdateLayoutTree 14.5ms",
+    "Layout 4.8ms",
+    "Paint 5.8ms"
+   ]
+  },
+  {
+   "atSecond": 2.35,
+   "ms": 39.1,
+   "inside": [
+    "FireAnimationFrame 7.9ms",
+    "v8.callFunction page-f0209b1971dab606.js:S 7.9ms",
+    "FunctionCall page-f0209b1971dab606.js:S 7.9ms",
+    "UpdateLayoutTree 13.8ms",
+    "Layout 5.4ms"
+   ]
+  },
+  {
+   "atSecond": 1.62,
+   "ms": 32.3,
+   "inside": [
+    "FireAnimationFrame 7.7ms",
+    "v8.callFunction page-f0209b1971dab606.js:S 7.7ms",
+    "FunctionCall page-f0209b1971dab606.js:S 7.7ms",
+    "UpdateLayoutTree 8.4ms",
+    "Layout 4.4ms",
+    "Paint 3.4ms",
+    "Paint 3.3ms"
+   ]
+  },
+  {
+   "atSecond": 1.67,
+   "ms": 29,
+   "inside": [
+    "FireAnimationFrame 4.6ms",
+    "v8.callFunction page-f0209b1971dab606.js:S 4.6ms",
+    "FunctionCall page-f0209b1971dab606.js:S 4.6ms",
+    "UpdateLayoutTree 11.0ms",
+    "PrePaint 5.4ms",
+    "Paint 4.0ms",
+    "Paint 3.9ms"
+   ]
+  }
+ ]
+}

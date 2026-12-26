@@ -1,0 +1,99 @@
+valley 390  home               stops:30 notFocusVisible:0 weakRing:2 covered/offscreen:3 outsideDialog:0
+     weak ring  a "Skip to content"  changed 10566px  ring #214375 behind #214375  1:1  median 8.02
+     weak ring  input#hero-budget[range] "100000"  changed 1982px  ring #f6ecd5 behind #f6ecd5  1:1  median 9.35
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+     covered    a "Plan on WhatsApp"  underHeader 0%  underFloat 4%  inViewport true rect 16,732,358,52
+     covered    button "Call me back"  underHeader 0%  underFloat 11%  inViewport true rect 16,792,358,52
+valley 390  solo-5000-empty    stops:18 notFocusVisible:0 weakRing:2 covered/offscreen:3 outsideDialog:0
+     weak ring  a "Skip to content"  changed 10787px  ring #214375 behind #214375  1:1  median 7.62
+     weak ring  input#hero-budget[range] "5000"  changed 2045px  ring #f6ecd5 behind #f6ecd5  1:1  median 9.35
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+     covered    a "Plan on WhatsApp"  underHeader 0%  underFloat 4%  inViewport true rect 16,732,358,52
+     covered    button "Call me back"  underHeader 0%  underFloat 11%  inViewport true rect 16,792,358,52
+valley 390  popup-1-who        stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 390  popup-2-city       stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 390  popup-3-budget     stops:5 notFocusVisible:0 weakRing:1 covered/offscreen:0 outsideDialog:0
+     weak ring  input#onboarding-budget[range] "100000"  changed 1981px  ring #f6ecd5 behind #f6ecd5  1:1  median 9.35
+valley 390  callback-empty     stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 390  callback-invalid   stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 390  callback-not-sent  stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 1440 home               stops:41 notFocusVisible:0 weakRing:1 covered/offscreen:1 outsideDialog:0
+     weak ring  input#hero-budget[range] "100000"  changed 604px  ring #f6ecd5 behind #f6ecd5  1:1  median 5
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+valley 1440 solo-5000-empty    stops:18 notFocusVisible:0 weakRing:1 covered/offscreen:1 outsideDialog:0
+     weak ring  input#hero-budget[range] "5000"  changed 620px  ring #f6ecd5 behind #f6ecd5  1:1  median 4.57
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+valley 1440 popup-1-who        stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 1440 popup-2-city       stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 1440 popup-3-budget     stops:5 notFocusVisible:0 weakRing:1 covered/offscreen:0 outsideDialog:0
+     weak ring  input#onboarding-budget[range] "100000"  changed 604px  ring #f6ecd5 behind #f6ecd5  1:1  median 5
+valley 1440 callback-empty     stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 1440 callback-invalid   stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+valley 1440 callback-not-sent  stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+mist   390  home               stops:30 notFocusVisible:0 weakRing:2 covered/offscreen:3 outsideDialog:0
+     weak ring  a "Skip to content"  changed 10567px  ring #294875 behind #294875  1:1  median 7.6
+     weak ring  input#hero-budget[range] "100000"  changed 1982px  ring #f7eed8 behind #f7eed8  1:1  median 9.14
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+     covered    a "Plan on WhatsApp"  underHeader 0%  underFloat 4%  inViewport true rect 16,732,358,52
+     covered    button "Call me back"  underHeader 0%  underFloat 11%  inViewport true rect 16,792,358,52
+mist   390  solo-5000-empty    stops:18 notFocusVisible:0 weakRing:2 covered/offscreen:3 outsideDialog:0
+     weak ring  a "Skip to content"  changed 10788px  ring #294875 behind #294875  1:1  median 7.26
+     weak ring  input#hero-budget[range] "5000"  changed 2045px  ring #f7eed8 behind #f7eed8  1:1  median 9.14
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+     covered    a "Plan on WhatsApp"  underHeader 0%  underFloat 4%  inViewport true rect 16,732,358,52
+     covered    button "Call me back"  underHeader 0%  underFloat 11%  inViewport true rect 16,792,358,52
+mist   390  popup-1-who        stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+mist   390  popup-2-city       stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+mist   390  popup-3-budget     stops:5 notFocusVisible:0 weakRing:1 covered/offscreen:0 outsideDialog:0
+     weak ring  input#onboarding-budget[range] "100000"  changed 1981px  ring #f7eed8 behind #f7eed8  1:1  median 9.14
+mist   390  callback-empty     stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+mist   390  callback-invalid   stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+mist   390  callback-not-sent  stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+mist   1440 home               stops:41 notFocusVisible:0 weakRing:1 covered/offscreen:1 outsideDialog:0
+     weak ring  input#hero-budget[range] "100000"  changed 603px  ring #f7eed8 behind #f7eed8  1:1  median 4.93
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+mist   1440 solo-5000-empty    stops:18 notFocusVisible:0 weakRing:1 covered/offscreen:1 outsideDialog:0
+     weak ring  input#hero-budget[range] "5000"  changed 619px  ring #f7eed8 behind #f7eed8  1:1  median 4.44
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+mist   1440 popup-1-who        stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+mist   1440 popup-2-city       stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+mist   1440 popup-3-budget     stops:5 notFocusVisible:0 weakRing:1 covered/offscreen:0 outsideDialog:0
+     weak ring  input#onboarding-budget[range] "100000"  changed 604px  ring #f7eed8 behind #f7eed8  1:1  median 4.93
+mist   1440 callback-empty     stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+mist   1440 callback-invalid   stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+mist   1440 callback-not-sent  stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   390  home               stops:30 notFocusVisible:0 weakRing:3 covered/offscreen:3 outsideDialog:0
+     weak ring  a "Skip to content"  changed 11173px  ring #233c67 behind #233c67  1:1  median 8.24
+     weak ring  input#hero-budget[range] "100000"  changed 1963px  ring #c8b795 behind #c8b795  1:1  median 7.67
+     weak ring  a "Plan on WhatsApp (placeholder number)"  changed 4697px  ring #3e5b87 behind #223b66  1.62:1  median 1.72
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+     covered    a "Plan on WhatsApp"  underHeader 0%  underFloat 4%  inViewport true rect 16,732,358,52
+     covered    button "Call me back"  underHeader 0%  underFloat 11%  inViewport true rect 16,792,358,52
+dusk   390  solo-5000-empty    stops:18 notFocusVisible:0 weakRing:2 covered/offscreen:3 outsideDialog:0
+     weak ring  a "Skip to content"  changed 11170px  ring #233c67 behind #233c67  1:1  median 8.28
+     weak ring  a "Plan on WhatsApp (placeholder number)"  changed 4697px  ring #3e5b87 behind #223b66  1.62:1  median 1.72
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+     covered    a "Plan on WhatsApp"  underHeader 0%  underFloat 4%  inViewport true rect 16,732,358,52
+     covered    button "Call me back"  underHeader 0%  underFloat 11%  inViewport true rect 16,792,358,52
+dusk   390  popup-1-who        stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   390  popup-2-city       stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   390  popup-3-budget     stops:5 notFocusVisible:0 weakRing:1 covered/offscreen:0 outsideDialog:0
+     weak ring  input#onboarding-budget[range] "100000"  changed 1962px  ring #c8b795 behind #c8b795  1:1  median 7.67
+dusk   390  callback-empty     stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   390  callback-invalid   stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   390  callback-not-sent  stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   1440 home               stops:41 notFocusVisible:0 weakRing:2 covered/offscreen:1 outsideDialog:0
+     weak ring  input#hero-budget[range] "100000"  changed 593px  ring #c8b795 behind #c8b795  1:1  median 4.81
+     weak ring  a "Plan on WhatsApp (placeholder number)"  changed 1186px  ring #3e5b87 behind #223b66  1.62:1  median 1.77
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+dusk   1440 solo-5000-empty    stops:18 notFocusVisible:0 weakRing:2 covered/offscreen:1 outsideDialog:0
+     weak ring  input#hero-budget[range] "5000"  changed 609px  ring #c8b795 behind #c8b795  1:1  median 4.53
+     weak ring  a "Plan on WhatsApp (placeholder number)"  changed 1186px  ring #3e5b87 behind #223b66  1.62:1  median 1.77
+     covered    a "Skip to content"  underHeader 100%  underFloat 0%  inViewport true rect 16,16,139,48
+dusk   1440 popup-1-who        stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   1440 popup-2-city       stops:5 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   1440 popup-3-budget     stops:5 notFocusVisible:0 weakRing:1 covered/offscreen:0 outsideDialog:0
+     weak ring  input#onboarding-budget[range] "100000"  changed 591px  ring #c8b795 behind #c8b795  1:1  median 4.82
+dusk   1440 callback-empty     stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   1440 callback-invalid   stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0
+dusk   1440 callback-not-sent  stops:6 notFocusVisible:0 weakRing:0 covered/offscreen:0 outsideDialog:0

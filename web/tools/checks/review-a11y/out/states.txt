@@ -1,0 +1,27 @@
+390 /trips/ menu open                        violations: region[moderate] x1: .ur-bar — Some page content is not contained by landmarks  (contrast undetermined on 26 nodes)
+390 /trips/ filtered + women-first note      violations: region[moderate] x1: .ur-bar — Some page content is not contained by landmarks  (contrast undetermined on 26 nodes)
+390 sheet step 1                             violations: none  || needs review: label-content-name-mismatch[serious] x2: button[data-pax="-1"] — Unable to determine if the visible text is part of the accessible name ;; button[data-pax="1"] — Unable to determine if the visible text is part of the accessible name  (contrast undetermined on 3 nodes)
+390 sheet step 1, dates, errors              violations: none  || needs review: label-content-name-mismatch[serious] x2: button[data-pax="-1"] — Unable to determine if the visible text is part of the accessible name ;; button[data-pax="1"] — Unable to determine if the visible text is part of the accessible name  (contrast undetermined on 4 nodes)
+390 sheet step 2                             violations: none
+390 sheet step 2 errors                      violations: none
+390 sheet send failed                        violations: none
+390 sheet sent                               violations: none  (contrast undetermined on 3 nodes)
+390 /trips/meghalaya/ form errors            violations: none  (contrast undetermined on 4 nodes)
+390 /custom-trip/ step 1 errors              violations: none  || needs review: label-content-name-mismatch[serious] x2: button[data-pax="-1"][aria-label="One traveller fewer"][type="button"] — Unable to determine if the visible text is part of the accessible name ;; > button[data-pax="1"][aria-label="One more traveller"][type="button"] — Unable to determine if the visible text is part of the accessible name  (contrast undetermined on 3 nodes)
+390 / intro held at 2.1 s                    violations: none  (contrast undetermined on 3 nodes)
+390 no JavaScript /trips/: dialog open attr=true, nav links visible=true, Update button visible=true
+1440 /trips/ filtered + women-first note     violations: none  (contrast undetermined on 26 nodes)
+1440 sheet step 1                            violations: none  || needs review: label-content-name-mismatch[serious] x2: button[data-pax="-1"] — Unable to determine if the visible text is part of the accessible name ;; button[data-pax="1"] — Unable to determine if the visible text is part of the accessible name  (contrast undetermined on 3 nodes)
+1440 sheet step 1, dates, errors             violations: none  || needs review: label-content-name-mismatch[serious] x2: button[data-pax="-1"] — Unable to determine if the visible text is part of the accessible name ;; button[data-pax="1"] — Unable to determine if the visible text is part of the accessible name  (contrast undetermined on 4 nodes)
+1440 sheet step 2                            violations: none  (contrast undetermined on 3 nodes)
+1440 sheet step 2 errors                     violations: none
+1440 sheet send failed                       violations: none
+1440 sheet sent                              violations: none
+1440 /trips/meghalaya/ form errors           violations: none  (contrast undetermined on 4 nodes)
+1440 /custom-trip/ step 1 errors             violations: none  || needs review: label-content-name-mismatch[serious] x2: button[data-pax="-1"][aria-label="One traveller fewer"][type="button"] — Unable to determine if the visible text is part of the accessible name ;; > button[data-pax="1"][aria-label="One more traveller"][type="button"] — Unable to determine if the visible text is part of the accessible name  (contrast undetermined on 3 nodes)
+1440 / intro held at 2.1 s                   violations: none  (contrast undetermined on 3 nodes)
+1440 no JavaScript /trips/: dialog open attr=true, nav links visible=true, Update button visible=true
+
+######## forced colours (Windows High Contrast emulation)
+dark {"checked":"bg rgb(0, 0, 0) text rgb(255, 255, 255) border rgb(255, 255, 255) 1px","unchecked":"bg rgb(0, 0, 0) text rgb(255, 255, 255) border rgb(255, 255, 255) 1px","primary":"bg rgb(0, 0, 0) text rgb(255, 255, 255) border rgb(255, 255, 255) 1px","input":"bg rgb(0, 0, 0) text rgb(255, 255, 255) border rgb(255, 255, 255) 1px"}
+light {"checked":"bg rgb(255, 255, 255) text rgb(0, 0, 0) border rgb(0, 0, 0) 1px","unchecked":"bg rgb(255, 255, 255) text rgb(0, 0, 0) border rgb(0, 0, 0) 1px","primary":"bg rgb(255, 255, 255) text rgb(0, 0, 0) border rgb(0, 0, 0) 1px","input":"bg rgb(255, 255, 255) text rgb(0, 0, 0) border rgb(0, 0, 0) 1px"}

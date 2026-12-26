@@ -1,0 +1,68 @@
+same 1440, motion allowed: cards leave (All to Solo)
+     before {"frames":74,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":38,"cardsThatFade":8,"longestFadeMs":161,"cardsThatTravel":8,"longestTravelMs":183,"cardsDrawnSmaller":8,"smallestScale":0.97,"lastCardRemovedAtMs":233}
+     after  {"frames":74,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":42,"cardsThatFade":8,"longestFadeMs":161,"cardsThatTravel":8,"longestTravelMs":183,"cardsDrawnSmaller":8,"smallestScale":0.97,"lastCardRemovedAtMs":237}
+same 1440, motion allowed: cards swap (Solo to Couple)
+     before {"frames":74,"cardsAtStart":4,"cardsAtEnd":4,"firstFadeFrameMs":16,"cardsThatFade":8,"longestFadeMs":161,"cardsThatTravel":8,"longestTravelMs":183,"cardsDrawnSmaller":8,"smallestScale":0.97,"lastCardRemovedAtMs":210}
+     after  {"frames":74,"cardsAtStart":4,"cardsAtEnd":4,"firstFadeFrameMs":15,"cardsThatFade":8,"longestFadeMs":149,"cardsThatTravel":8,"longestTravelMs":184,"cardsDrawnSmaller":8,"smallestScale":0.97,"lastCardRemovedAtMs":208}
+same 1440, motion allowed: cards enter (Couple to All)
+     before {"frames":74,"cardsAtStart":4,"cardsAtEnd":12,"firstFadeFrameMs":16,"cardsThatFade":8,"longestFadeMs":165,"cardsThatTravel":12,"longestTravelMs":199,"cardsDrawnSmaller":8,"smallestScale":0.97,"lastCardRemovedAtMs":null}
+     after  {"frames":74,"cardsAtStart":4,"cardsAtEnd":12,"firstFadeFrameMs":15,"cardsThatFade":8,"longestFadeMs":164,"cardsThatTravel":12,"longestTravelMs":199,"cardsDrawnSmaller":8,"smallestScale":0.97,"lastCardRemovedAtMs":null}
+same 1440, motion allowed: slider, six big steps down
+     before {"frames":74,"cardsAtStart":12,"cardsAtEnd":10,"firstFadeFrameMs":31,"cardsThatFade":2,"longestFadeMs":164,"cardsThatTravel":9,"longestTravelMs":200,"cardsDrawnSmaller":2,"smallestScale":0.97,"lastCardRemovedAtMs":228}
+     after  {"frames":74,"cardsAtStart":12,"cardsAtEnd":10,"firstFadeFrameMs":31,"cardsThatFade":2,"longestFadeMs":164,"cardsThatTravel":9,"longestTravelMs":200,"cardsDrawnSmaller":2,"smallestScale":0.97,"lastCardRemovedAtMs":229}
+same 1440, reduced motion: cards leave (All to Solo)
+     before {"frames":74,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":44,"cardsThatFade":8,"longestFadeMs":160,"cardsThatTravel":2,"longestTravelMs":46,"cardsDrawnSmaller":8,"smallestScale":0.97,"lastCardRemovedAtMs":238}
+     after  {"frames":74,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":41,"cardsThatFade":8,"longestFadeMs":149,"cardsThatTravel":2,"longestTravelMs":52,"cardsDrawnSmaller":8,"smallestScale":0.97,"lastCardRemovedAtMs":241}
+same 1440, reduced motion: cards swap (Solo to Couple)
+     before {"frames":74,"cardsAtStart":4,"cardsAtEnd":4,"firstFadeFrameMs":17,"cardsThatFade":8,"longestFadeMs":159,"cardsThatTravel":1,"longestTravelMs":26,"cardsDrawnSmaller":8,"smallestScale":0.97,"lastCardRemovedAtMs":210}
+     after  {"frames":74,"cardsAtStart":4,"cardsAtEnd":4,"firstFadeFrameMs":16,"cardsThatFade":8,"longestFadeMs":165,"cardsThatTravel":1,"longestTravelMs":31,"cardsDrawnSmaller":8,"smallestScale":0.97,"lastCardRemovedAtMs":214}
+same 1440, reduced motion: cards enter (Couple to All)
+     before {"frames":74,"cardsAtStart":4,"cardsAtEnd":12,"firstFadeFrameMs":16,"cardsThatFade":8,"longestFadeMs":164,"cardsThatTravel":0,"longestTravelMs":0,"cardsDrawnSmaller":0,"smallestScale":1,"lastCardRemovedAtMs":null}
+     after  {"frames":74,"cardsAtStart":4,"cardsAtEnd":12,"firstFadeFrameMs":18,"cardsThatFade":8,"longestFadeMs":166,"cardsThatTravel":0,"longestTravelMs":0,"cardsDrawnSmaller":0,"smallestScale":1,"lastCardRemovedAtMs":null}
+DIFF 1440, reduced motion: slider, six big steps down
+     before {"frames":74,"cardsAtStart":12,"cardsAtEnd":10,"firstFadeFrameMs":33,"cardsThatFade":2,"longestFadeMs":163,"cardsThatTravel":1,"longestTravelMs":13,"cardsDrawnSmaller":2,"smallestScale":0.97,"lastCardRemovedAtMs":229}
+     after  {"frames":74,"cardsAtStart":12,"cardsAtEnd":10,"firstFadeFrameMs":37,"cardsThatFade":2,"longestFadeMs":166,"cardsThatTravel":5,"longestTravelMs":16,"cardsDrawnSmaller":2,"smallestScale":0.97,"lastCardRemovedAtMs":236}
+DIFF 1440: app start with Solo saved
+     before {"frames":39,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":114,"cardsThatFade":8,"longestFadeMs":162,"cardsThatTravel":8,"longestTravelMs":196,"cardsDrawnSmaller":8,"smallestScale":0.97,"lastCardRemovedAtMs":310}
+     after  {"frames":26,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":null,"cardsThatFade":0,"longestFadeMs":0,"cardsThatTravel":0,"longestTravelMs":0,"cardsDrawnSmaller":0,"smallestScale":1,"lastCardRemovedAtMs":104}
+DIFF 1440: app start with Solo saved, slow 4G and 4x CPU
+     before {"frames":134,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":1962,"cardsThatFade":8,"longestFadeMs":107,"cardsThatTravel":12,"longestTravelMs":1997,"cardsDrawnSmaller":8,"smallestScale":0.97,"lastCardRemovedAtMs":2102}
+     after  {"frames":120,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":null,"cardsThatFade":0,"longestFadeMs":0,"cardsThatTravel":12,"longestTravelMs":49,"cardsDrawnSmaller":0,"smallestScale":1,"lastCardRemovedAtMs":1866}
+DIFF 1440: Solo tapped the moment the app has started, slow 4G and 4x CPU
+     before {"frames":53,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":1916,"cardsThatFade":8,"longestFadeMs":117,"cardsThatTravel":8,"longestTravelMs":151,"cardsDrawnSmaller":8,"smallestScale":0.97,"lastCardRemovedAtMs":2067}
+     after  {"frames":43,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":null,"cardsThatFade":0,"longestFadeMs":0,"cardsThatTravel":0,"longestTravelMs":0,"cardsDrawnSmaller":0,"smallestScale":1,"lastCardRemovedAtMs":1802}
+same 390, motion allowed: cards leave (All to Solo)
+     before {"frames":73,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":36,"cardsThatFade":8,"longestFadeMs":164,"cardsThatTravel":8,"longestTravelMs":205,"cardsDrawnSmaller":8,"smallestScale":0,"lastCardRemovedAtMs":234}
+     after  {"frames":74,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":33,"cardsThatFade":8,"longestFadeMs":160,"cardsThatTravel":8,"longestTravelMs":194,"cardsDrawnSmaller":8,"smallestScale":0,"lastCardRemovedAtMs":227}
+same 390, motion allowed: cards swap (Solo to Couple)
+     before {"frames":74,"cardsAtStart":4,"cardsAtEnd":4,"firstFadeFrameMs":20,"cardsThatFade":8,"longestFadeMs":166,"cardsThatTravel":8,"longestTravelMs":182,"cardsDrawnSmaller":8,"smallestScale":0.97,"lastCardRemovedAtMs":219}
+     after  {"frames":74,"cardsAtStart":4,"cardsAtEnd":4,"firstFadeFrameMs":15,"cardsThatFade":8,"longestFadeMs":163,"cardsThatTravel":8,"longestTravelMs":182,"cardsDrawnSmaller":8,"smallestScale":0.97,"lastCardRemovedAtMs":211}
+same 390, motion allowed: cards enter (Couple to All)
+     before {"frames":74,"cardsAtStart":4,"cardsAtEnd":12,"firstFadeFrameMs":16,"cardsThatFade":8,"longestFadeMs":167,"cardsThatTravel":6,"longestTravelMs":199,"cardsDrawnSmaller":10,"smallestScale":0,"lastCardRemovedAtMs":null}
+     after  {"frames":73,"cardsAtStart":4,"cardsAtEnd":12,"firstFadeFrameMs":17,"cardsThatFade":8,"longestFadeMs":167,"cardsThatTravel":6,"longestTravelMs":200,"cardsDrawnSmaller":10,"smallestScale":0,"lastCardRemovedAtMs":null}
+same 390, motion allowed: slider, six big steps down
+     before {"frames":73,"cardsAtStart":12,"cardsAtEnd":10,"firstFadeFrameMs":34,"cardsThatFade":2,"longestFadeMs":167,"cardsThatTravel":3,"longestTravelMs":200,"cardsDrawnSmaller":7,"smallestScale":0,"lastCardRemovedAtMs":234}
+     after  {"frames":74,"cardsAtStart":12,"cardsAtEnd":10,"firstFadeFrameMs":38,"cardsThatFade":2,"longestFadeMs":150,"cardsThatTravel":3,"longestTravelMs":200,"cardsDrawnSmaller":7,"smallestScale":0,"lastCardRemovedAtMs":238}
+same 390, reduced motion: cards leave (All to Solo)
+     before {"frames":74,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":38,"cardsThatFade":8,"longestFadeMs":163,"cardsThatTravel":0,"longestTravelMs":0,"cardsDrawnSmaller":8,"smallestScale":0,"lastCardRemovedAtMs":235}
+     after  {"frames":74,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":41,"cardsThatFade":8,"longestFadeMs":149,"cardsThatTravel":0,"longestTravelMs":0,"cardsDrawnSmaller":8,"smallestScale":0,"lastCardRemovedAtMs":224}
+same 390, reduced motion: cards swap (Solo to Couple)
+     before {"frames":74,"cardsAtStart":4,"cardsAtEnd":4,"firstFadeFrameMs":24,"cardsThatFade":8,"longestFadeMs":159,"cardsThatTravel":2,"longestTravelMs":26,"cardsDrawnSmaller":8,"smallestScale":0.97,"lastCardRemovedAtMs":216}
+     after  {"frames":74,"cardsAtStart":4,"cardsAtEnd":4,"firstFadeFrameMs":16,"cardsThatFade":8,"longestFadeMs":160,"cardsThatTravel":2,"longestTravelMs":27,"cardsDrawnSmaller":8,"smallestScale":0.97,"lastCardRemovedAtMs":209}
+same 390, reduced motion: cards enter (Couple to All)
+     before {"frames":74,"cardsAtStart":4,"cardsAtEnd":12,"firstFadeFrameMs":14,"cardsThatFade":8,"longestFadeMs":166,"cardsThatTravel":0,"longestTravelMs":0,"cardsDrawnSmaller":6,"smallestScale":0,"lastCardRemovedAtMs":null}
+     after  {"frames":74,"cardsAtStart":4,"cardsAtEnd":12,"firstFadeFrameMs":23,"cardsThatFade":8,"longestFadeMs":148,"cardsThatTravel":0,"longestTravelMs":0,"cardsDrawnSmaller":6,"smallestScale":0,"lastCardRemovedAtMs":null}
+same 390, reduced motion: slider, six big steps down
+     before {"frames":74,"cardsAtStart":12,"cardsAtEnd":10,"firstFadeFrameMs":35,"cardsThatFade":2,"longestFadeMs":160,"cardsThatTravel":1,"longestTravelMs":10,"cardsDrawnSmaller":7,"smallestScale":0,"lastCardRemovedAtMs":245}
+     after  {"frames":74,"cardsAtStart":12,"cardsAtEnd":10,"firstFadeFrameMs":31,"cardsThatFade":2,"longestFadeMs":166,"cardsThatTravel":1,"longestTravelMs":16,"cardsDrawnSmaller":7,"smallestScale":0,"lastCardRemovedAtMs":230}
+DIFF 390: app start with Solo saved
+     before {"frames":40,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":119,"cardsThatFade":8,"longestFadeMs":164,"cardsThatTravel":2,"longestTravelMs":181,"cardsDrawnSmaller":8,"smallestScale":0,"lastCardRemovedAtMs":317}
+     after  {"frames":25,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":null,"cardsThatFade":0,"longestFadeMs":0,"cardsThatTravel":0,"longestTravelMs":0,"cardsDrawnSmaller":6,"smallestScale":0,"lastCardRemovedAtMs":99}
+DIFF 390: app start with Solo saved, slow 4G and 4x CPU
+     before {"frames":139,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":1951,"cardsThatFade":8,"longestFadeMs":114,"cardsThatTravel":6,"longestTravelMs":1999,"cardsDrawnSmaller":8,"smallestScale":0,"lastCardRemovedAtMs":2116}
+     after  {"frames":123,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":null,"cardsThatFade":0,"longestFadeMs":0,"cardsThatTravel":6,"longestTravelMs":35,"cardsDrawnSmaller":6,"smallestScale":0,"lastCardRemovedAtMs":1842}
+DIFF 390: Solo tapped the moment the app has started, slow 4G and 4x CPU
+     before {"frames":55,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":1919,"cardsThatFade":8,"longestFadeMs":141,"cardsThatTravel":2,"longestTravelMs":158,"cardsDrawnSmaller":8,"smallestScale":0,"lastCardRemovedAtMs":2095}
+     after  {"frames":43,"cardsAtStart":12,"cardsAtEnd":4,"firstFadeFrameMs":null,"cardsThatFade":0,"longestFadeMs":0,"cardsThatTravel":0,"longestTravelMs":0,"cardsDrawnSmaller":6,"smallestScale":0,"lastCardRemovedAtMs":1821}
+
+The two builds differ.

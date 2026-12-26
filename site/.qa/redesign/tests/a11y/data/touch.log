@@ -1,0 +1,120 @@
+360 show-all           targets:42 under44:0 under24:0 overlaps:0 smallest:"Personalise" 44x44, "Call me back" 114x44, "All" 80x44
+360 solo-5000-empty    targets:19 under44:0 under24:0 overlaps:0 smallest:"Personalise" 44x44, "Call me back" 114x44, "All" 80x44
+360 corporate          targets:23 under44:0 under24:0 overlaps:0 smallest:"Personalise" 44x44, "Call me back" 114x44, "All" 80x44
+360 popup-1-who        targets:4 under44:0 under24:0 overlaps:0 smallest:"BUTTON" 44x44, "Solo Just me" 288x56, "Couple Two of us" 288x56
+360 popup-2-city       targets:4 under44:0 under24:0 overlaps:0 smallest:"BUTTON" 44x44, "Delhi Chandigarh Mumbai Bengaluru Jaipur" 288x48, "Back" 67x48
+360 popup-3-budget     targets:4 under44:0 under24:0 overlaps:0 smallest:"BUTTON" 44x44, "onboarding-budget" 288x44, "Back" 67x48
+360 callback-empty     targets:8 under44:0 under24:0 overlaps:0 smallest:"BUTTON" 44x44, "Morning" 140x44, "Afternoon" 140x44
+360 callback-invalid   targets:8 under44:0 under24:0 overlaps:0 smallest:"BUTTON" 44x44, "Morning" 140x44, "Afternoon" 140x44
+360 callback-not-sent  targets:8 under44:0 under24:0 overlaps:0 smallest:"BUTTON" 44x44, "Morning" 140x44, "Afternoon" 140x44
+360 intro              targets:1 under44:0 under24:0 overlaps:0 smallest:"Skip intro" 79x44
+390 show-all           targets:42 under44:0 under24:0 overlaps:0 smallest:"Personalise" 44x44, "Call me back" 114x44, "All" 88x44
+390 solo-5000-empty    targets:19 under44:0 under24:0 overlaps:0 smallest:"Personalise" 44x44, "Call me back" 114x44, "All" 88x44
+390 corporate          targets:23 under44:0 under24:0 overlaps:0 smallest:"Personalise" 44x44, "Call me back" 114x44, "All" 88x44
+390 popup-1-who        targets:4 under44:0 under24:0 overlaps:0 smallest:"BUTTON" 44x44, "Solo Just me" 318x56, "Couple Two of us" 318x56
+390 popup-2-city       targets:4 under44:0 under24:0 overlaps:0 smallest:"BUTTON" 44x44, "Delhi Chandigarh Mumbai Bengaluru Jaipur" 318x48, "Back" 67x48
+390 popup-3-budget     targets:4 under44:0 under24:0 overlaps:0 smallest:"BUTTON" 44x44, "onboarding-budget" 318x44, "Back" 67x48
+390 callback-empty     targets:8 under44:0 under24:0 overlaps:0 smallest:"BUTTON" 44x44, "Morning" 155x44, "Afternoon" 155x44
+390 callback-invalid   targets:8 under44:0 under24:0 overlaps:0 smallest:"BUTTON" 44x44, "Morning" 155x44, "Afternoon" 155x44
+390 callback-not-sent  targets:8 under44:0 under24:0 overlaps:0 smallest:"BUTTON" 44x44, "Morning" 155x44, "Afternoon" 155x44
+390 intro              targets:1 under44:0 under24:0 overlaps:0 smallest:"Skip intro" 79x44
+412 show-all           targets:42 under44:0 under24:0 overlaps:0 smallest:"Personalise" 44x44, "Call me back" 114x44, "All" 93x44
+412 solo-5000-empty    targets:19 under44:0 under24:0 overlaps:0 smallest:"Personalise" 44x44, "Call me back" 114x44, "All" 93x44
+412 corporate          targets:23 under44:0 under24:0 overlaps:0 smallest:"Personalise" 44x44, "Call me back" 114x44, "All" 93x44
+412 popup-1-who        targets:4 under44:0 under24:0 overlaps:0 smallest:"BUTTON" 44x44, "Solo Just me" 340x56, "Couple Two of us" 340x56
+412 popup-2-city       targets:4 under44:0 under24:0 overlaps:0 smallest:"BUTTON" 44x44, "Delhi Chandigarh Mumbai Bengaluru Jaipur" 340x48, "Back" 67x48
+412 popup-3-budget     targets:4 under44:0 under24:0 overlaps:0 smallest:"BUTTON" 44x44, "onboarding-budget" 340x44, "Back" 67x48
+412 callback-empty     targets:8 under44:0 under24:0 overlaps:0 smallest:"BUTTON" 44x44, "Morning" 166x44, "Afternoon" 166x44
+412 callback-invalid   targets:8 under44:0 under24:0 overlaps:0 smallest:"BUTTON" 44x44, "Morning" 166x44, "Afternoon" 166x44
+412 callback-not-sent  targets:8 under44:0 under24:0 overlaps:0 smallest:"BUTTON" 44x44, "Morning" 166x44, "Afternoon" 166x44
+412 intro              targets:1 under44:0 under24:0 overlaps:0 smallest:"Skip intro" 79x44
+360x740 /?loader=off
+   first screen: control "12 trips fit See them" covered 40x44px (14% of it, 14% of its width) | text "them"
+   end of page:  nothing under the button
+360x740 /?loader=off&for=solo&budget=5000
+   first screen: control "No trips fit. Cheapest is ₹8,500 See the" covered 40x48px (14% of it, 14% of its width) | text "them"
+   end of page:  nothing under the button
+360x740 /?loader=off&for=corporate
+   first screen: control "4 trips fit See them" covered 40x44px (14% of it, 14% of its width) | text "them"
+   end of page:  nothing under the button
+390x844 /?loader=off
+   first screen: control "Plan on WhatsApp" covered 56x12px (4% of it, 16% of its width) | control "Call me back" covered 56x32px (10% of it, 16% of its width)
+   end of page:  nothing under the button
+390x844 /?loader=off&for=solo&budget=5000
+   first screen: control "Plan on WhatsApp" covered 56x12px (4% of it, 16% of its width) | control "Call me back" covered 56x32px (10% of it, 16% of its width)
+   end of page:  nothing under the button
+390x844 /?loader=off&for=corporate
+   first screen: control "Plan on WhatsApp" covered 56x38px (11% of it, 16% of its width) | control "Call me back" covered 56x6px (2% of it, 16% of its width)
+   end of page:  nothing under the button
+412x915 /?loader=off
+   first screen: control "Call me back" covered 56x11px (3% of it, 15% of its width) | text "set yet."
+   end of page:  nothing under the button
+412x915 /?loader=off&for=solo&budget=5000
+   first screen: control "Call me back" covered 56x11px (3% of it, 15% of its width) | text "set yet."
+   end of page:  nothing under the button
+412x915 /?loader=off&for=corporate
+   first screen: control "Call me back" covered 56x37px (11% of it, 15% of its width) | text "set yet."
+   end of page:  nothing under the button
+
+360 wide, first screen, by viewport height:
+   560: Budget per person, door to door 40x20
+   580: Budget per person, door to door 40x20
+   600: Budget per person, door to door 40x14
+   620: -
+   640: hero-budget 40x18
+   660: hero-budget 40x38
+   680: hero-budget 40x42   text: ₹1,00,000
+   700: hero-budget 40x22 | 12 trips fit See them 40x11   text: ₹1,00,000
+   720: hero-budget 40x2 | 12 trips fit See them 40x31   text: ₹1,00,000 / them
+   740: 12 trips fit See them 40x44   text: them
+   760: 12 trips fit See them 40x29   text: them
+   780: 12 trips fit See them 40x9 | Plan on WhatsApp 56x15
+   800: Plan on WhatsApp 56x35
+   820: Plan on WhatsApp 56x52
+   840: Plan on WhatsApp 56x33 | Call me back 56x11
+   860: Plan on WhatsApp 56x13 | Call me back 56x31
+   880: Call me back 56x51
+   900: Call me back 56x37   text: is not set
+   920: Call me back 56x17   text: is not set
+
+390 wide, first screen, by viewport height:
+   560: Budget per person, door to door 40x20
+   580: Budget per person, door to door 40x17
+   600: -
+   620: hero-budget 40x15
+   640: hero-budget 40x35
+   660: hero-budget 40x44   text: ₹1,00,000
+   680: hero-budget 40x25 | 12 trips fit See them 40x8   text: ₹1,00,000
+   700: hero-budget 40x5 | 12 trips fit See them 40x28   text: ₹1,00,000 / them
+   720: 12 trips fit See them 40x44   text: ₹1,00,000 / them
+   740: 12 trips fit See them 40x32   text: them
+   760: 12 trips fit See them 40x12 | Plan on WhatsApp 56x12
+   780: Plan on WhatsApp 56x32
+   800: Plan on WhatsApp 56x52
+   820: Plan on WhatsApp 56x36 | Call me back 56x8
+   840: Plan on WhatsApp 56x16 | Call me back 56x28
+   860: Call me back 56x48
+   880: Call me back 56x40   text: not set yet.
+   900: Call me back 56x20   text: not set yet.
+   920: -   text: not set yet.
+
+412 wide, first screen, by viewport height:
+   560: Budget per person, door to door 40x20
+   580: Budget per person, door to door 40x20
+   600: Budget per person, door to door 40x3
+   620: hero-budget 40x8
+   640: hero-budget 40x28
+   660: hero-budget 40x44   text: ₹1,00,000
+   680: hero-budget 40x32 | 12 trips fit See them 40x2   text: ₹1,00,000
+   700: hero-budget 40x12 | 12 trips fit See them 40x22   text: ₹1,00,000 / them
+   720: 12 trips fit See them 40x42   text: ₹1,00,000 / them
+   740: 12 trips fit See them 40x38   text: them
+   760: 12 trips fit See them 40x18 | Plan on WhatsApp 56x6   text: them
+   780: Plan on WhatsApp 56x26
+   800: Plan on WhatsApp 56x46
+   820: Plan on WhatsApp 56x42 | Call me back 56x2
+   840: Plan on WhatsApp 56x22 | Call me back 56x22
+   860: Plan on WhatsApp 56x2 | Call me back 56x42
+   880: Call me back 56x46
+   900: Call me back 56x26   text: set yet.
+   920: Call me back 56x6   text: set yet.
