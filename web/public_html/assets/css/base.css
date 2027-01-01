@@ -150,16 +150,74 @@ html:not(.js) [data-js],html.js [data-nojs]{display:none!important}
 html.js .ur-header__nav{flex-direction:column}
 html.js .ur-header__nav:not(.is-open){display:none}
 
-/* ---------- footer ---------- */
-.ur-footer__in{display:grid;gap:var(--ur-s5);max-width:calc(var(--ur-w) + 2*var(--ur-pad));margin-inline:auto;padding:var(--ur-s7) var(--ur-pad)}
-.ur-footer__logo{display:block;width:auto;height:80px}
+/* ---------- footer: the view in the logo's "o" (footer.php, footer.js) ----------
+   The --ft colours are the logo file's own. --p runs 0 to 1 as the footer scrolls in; 1 is the finished picture. */
+.ur-footer{--p:1;--ft-sky:#F3B77A;--ft-sun:#E4572E;--ft-hill:#4F8B7B;--ft-road:#FBF5E9;--ft-ground:#0F3D3A;background:var(--ft-ground)}
+.ur-footer.is-night{--ft-sky:#1A2D4E;--ft-sun:#FBF5E9;--ft-hill:#2B5F57;--ft-road:#B9C4BC}
+.ur-footer__sky{position:relative;overflow:hidden;padding-top:var(--ur-s7)}
+.ur-footer__sky::before{content:"";position:absolute;inset:0 0 8px;background:var(--ft-sky);transition:background-color .9s} /* short of the edge, so no line of sky shows under the ground */
+.ur-footer__sky::after{content:"";position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .9s;background:radial-gradient(circle at 12% 18%,var(--ur-cream) 1.5px,transparent 2px),radial-gradient(circle at 34% 9%,var(--ur-cream) 1px,transparent 1.5px),radial-gradient(circle at 58% 14%,var(--ur-cream) 1.5px,transparent 2px),radial-gradient(circle at 71% 34%,var(--ur-cream) 1px,transparent 1.5px),radial-gradient(circle at 88% 11%,var(--ur-cream) 1.5px,transparent 2px),radial-gradient(circle at 94% 44%,var(--ur-cream) 1px,transparent 1.5px)}
+.ur-footer.is-night .ur-footer__sky::after{opacity:1}
+.ur-footer__sun{position:absolute;left:68%;bottom:max(84px,9vw);width:max(150px,24vw);aspect-ratio:1;border-radius:50%;background:var(--ft-sun);cursor:pointer;transform:translate(-50%,calc((1 - var(--p))*70%));transition:background-color .9s,scale .9s var(--ur-ease)}
+.ur-footer.is-night .ur-footer__sun{scale:.5}
+/* footer.js paints the sky, sun, clouds and stars here; until then, or without WebGL, the flat ones above show. */
+.ur-footer__air{position:absolute;inset:0 0 8px;width:100%;height:calc(100% - 8px);opacity:0;pointer-events:none;transition:opacity .6s}
+.ur-footer.has-air .ur-footer__air{opacity:1}
+.ur-footer.has-air .ur-footer__sky::after{opacity:0}
+.ur-footer.has-air .ur-footer__sun{background:none}
+.ur-footer__mark{position:relative;max-width:calc(var(--ur-w) + 2*var(--ur-pad));margin-inline:auto;padding-inline:var(--ur-pad);pointer-events:none}
+.ur-footer__logo{display:block;width:min(100%,44vw + 190px,640px);height:auto;transition:opacity .9s}
+.ur-footer__logo--night{position:absolute;top:0;left:var(--ur-pad);max-width:calc(100% - 2*var(--ur-pad));opacity:0}
+.ur-footer.is-night .ur-footer__logo{opacity:0}
+.ur-footer.is-night .ur-footer__logo--night{opacity:1}
+.ur-footer__land{position:relative;display:block;overflow:visible;width:100%;height:max(200px,20vw);margin-top:-2.5vw;pointer-events:none}
+.ur-footer__land :is(path,rect,circle,stop){transition:fill .9s,stop-color .9s,opacity .9s}
+.ur-footer__hill{fill:url(#ft-lit)}
+.ur-footer__s1{stop-color:color-mix(in srgb,var(--ft-hill) 72%,var(--ft-sky))}
+.ur-footer__s2{stop-color:var(--ft-hill)}
+.ur-footer__s3{stop-color:color-mix(in srgb,var(--ft-hill) 72%,var(--ft-ground))}
+.ur-footer__far{fill:#DE9A6B}
+.ur-footer.is-night .ur-footer__far{fill:#24445A}
+.ur-footer__folds{fill:none;stroke:var(--ft-ground);stroke-width:2;stroke-linecap:round;opacity:.16}
+.ur-footer__pines{fill:color-mix(in srgb,var(--ft-hill) 42%,var(--ft-ground))}
+.ur-footer__camp path{fill:#E4572E}
+.ur-footer__camp path+path{fill:var(--ft-ground)}
+.ur-footer.is-night .ur-footer__camp path+path{fill:#FFD27A}
+.ur-footer__birds{fill:none;stroke:var(--ft-ground);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;transition:opacity .6s}
+.ur-footer.is-night .ur-footer__birds{opacity:0}
+.ur-footer__birds path{transform-box:fill-box;transform-origin:center}
+.ur-footer.is-live .ur-footer__birds{animation:ft-glide 14s ease-in-out infinite alternate}
+.ur-footer.is-live .ur-footer__birds path{animation:ft-flap .9s ease-in-out infinite alternate}
+.ur-footer.is-live .ur-footer__birds path:nth-child(2){animation-duration:.75s}
+@keyframes ft-glide{to{transform:translate(70px,-16px)}}
+@keyframes ft-flap{to{transform:scaleY(.35)}}
+.ur-footer__road{fill:url(#ft-way)}
+.ur-footer__s4{stop-color:color-mix(in srgb,var(--ft-road) 70%,var(--ft-sky))}
+.ur-footer__s5{stop-color:var(--ft-road)}
+.ur-footer__dash{fill:none;stroke:var(--ft-hill);stroke-width:.3;stroke-dasharray:1.3 1;opacity:.75}
+.ur-footer__grass{fill:none;stroke:var(--ft-ground);stroke-width:2;stroke-linecap:round}
+.ur-footer__dust{fill:color-mix(in srgb,var(--ft-road) 70%,var(--ft-hill))}
+.ur-footer .ur-footer__roll{fill:#FBF5E9}
+.ur-footer__strap,.ur-footer__seam{fill:none;stroke:var(--ft-ground);stroke-width:2}
+.ur-footer__seam{stroke-width:1.5;stroke-linecap:round;opacity:.45}
+.ur-footer__driver{fill:#F3B77A}
+.ur-footer__shine{fill:#FBF5E9;opacity:.28}
+.ur-footer__tail{fill:#E4572E}
+.ur-footer__tread{fill:none;stroke:#FBF5E9;stroke-width:1.5;stroke-dasharray:3 4.330;opacity:.35}
+.ur-footer__ground,.ur-footer__glass,.ur-footer__tyre,.ur-footer__trim{fill:var(--ft-ground)}
+.ur-footer__body{fill:var(--ur-yellow)}
+.ur-footer__load{fill:#E4572E}
+.ur-footer__rim,.ur-footer__lamp{fill:#FBF5E9}
+.ur-footer__spoke{stroke:var(--ft-ground);stroke-width:2}
+.ur-footer__beam{fill:url(#ft-beam);opacity:0;transition:opacity .5s .4s}
+.ur-footer.is-night .ur-footer__beam{opacity:1}
+.ur-footer__in{display:grid;grid-template-columns:1fr 1fr;gap:var(--ur-s5);max-width:calc(var(--ur-w) + 2*var(--ur-pad));margin-inline:auto;padding:var(--ur-s5) var(--ur-pad) var(--ur-s6)}
+.ur-footer__now,.ur-footer__list[aria-label=Contact],.ur-footer__end{grid-column:1/-1}
+.ur-footer__now p{max-width:17em;margin-bottom:var(--ur-s4);font-size:1.5rem;font-weight:600;line-height:1.25;text-wrap:balance}
 .ur-footer__list{margin:0;padding:0;list-style:none}
-.ur-footer__list a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
-.ur-footer{border-top:1px solid var(--ur-ridge)}
-.ur-footer__end{margin:0;padding-top:9px}
-/* The picture that ends the page. Its sky fades into the navy above; the fade is over before the lettering starts. */
-.ur-footer__art{display:block;width:100%;-webkit-mask-image:linear-gradient(transparent,rgb(0 0 0/.3) 4%,rgb(0 0 0/.75) 8%,#000 12%);mask-image:linear-gradient(transparent,rgb(0 0 0/.3) 4%,rgb(0 0 0/.75) 8%,#000 12%)}
-.ur-footer .ur-footer__in{padding-bottom:var(--ur-s5)}
+.ur-footer__list a{display:inline-flex;align-items:center;min-width:44px;min-height:44px;overflow-wrap:anywhere;text-decoration-color:transparent;transition:text-decoration-color .2s}
+.ur-footer__list a:hover,.ur-footer__list a:focus-visible{text-decoration-color:currentColor}
+.ur-footer__end{margin:0}
 html.js body:has(.ur-bar) .ur-footer{padding-bottom:calc(65px + env(safe-area-inset-bottom))}
 
 /* ---------- form ---------- */
@@ -263,7 +321,6 @@ html.motion [data-rise] .ur-word{display:inline-block;max-width:100%;overflow-wr
 @media (min-width:640px){
   :root{--ur-pad:24px}
   .ur-cards{grid-template-columns:repeat(2,1fr)}
-  .ur-footer__in{grid-template-columns:1fr 1fr}
   html.js .ur-sheet{inset:0 0 0 auto;width:440px;height:100dvh;max-height:none;border-radius:var(--ur-r-card) 0 0 var(--ur-r-card)}
   html.js .ur-sheet__head::before{display:none}
   .ur-sheet__head,.ur-sheet__body{padding-inline:var(--ur-s6)}
@@ -278,7 +335,12 @@ html.motion [data-rise] .ur-word{display:inline-block;max-width:100%;overflow-wr
   .ur-header__nav,html.js .ur-header__nav,html.js .ur-header__nav:not(.is-open){display:flex;flex:none;flex-direction:row;flex-wrap:nowrap;gap:var(--ur-s5);padding:0}
   .ur-header__cta{display:inline-flex}
   .ur-cards{grid-template-columns:repeat(4,1fr)}
-  .ur-footer__in{grid-template-columns:1.4fr 1fr 1fr 1fr;align-items:start}
+  .ur-footer__in{grid-template-columns:1.7fr .8fr 1fr auto;grid-template-rows:auto 1fr}
+  .ur-footer__now{grid-area:1/1}
+  .ur-footer__end{grid-area:2/1;align-self:end}
+  .ur-footer__list{grid-area:1/2/3}
+  .ur-footer__list[aria-label=Policies]{grid-column:3}
+  .ur-footer__list[aria-label=Contact]{grid-column:4}
   .ur-bar{display:none}
   html.js body:has(.ur-bar) .ur-footer{padding-bottom:0}
 }

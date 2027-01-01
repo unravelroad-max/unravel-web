@@ -101,7 +101,7 @@ $types = [
 ];
 $ext  = strtolower(pathinfo($path, PATHINFO_EXTENSION));
 $file = realpath(__DIR__ . $path);
-if (isset($types[$ext]) && $file && str_starts_with($file, __DIR__ . '/') && !str_contains($path, '/.') && is_file($file)) {
+if (isset($types[$ext]) && $file && str_starts_with($file, __DIR__ . DIRECTORY_SEPARATOR) && !str_contains($path, '/.') && is_file($file)) {
     header('Content-Type: ' . $types[$ext]);
     header('Cache-Control: ' . (str_starts_with($path, '/assets/') ? 'public, max-age=2592000' : 'public, max-age=86400'));
     if (in_array($ext, ['css', 'js', 'svg', 'txt', 'xml', 'webmanifest'], true)) {

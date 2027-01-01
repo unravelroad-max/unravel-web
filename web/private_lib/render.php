@@ -111,7 +111,7 @@ function ur_page_end(): void
     if ($page['bar']) {
         require __DIR__ . '/partials/bar.php';
     }
-    foreach (array_merge(['anime.v1.min', 'site'], $page['js']) as $name) {
+    foreach (array_merge(['anime.v1.min', 'site', 'footer'], $page['js']) as $name) {
         $src = ur_asset('/assets/js/' . $name . '.js');
         echo $src ? '<script src="' . e($src) . '" defer></script>' . "\n" : '<!-- not built yet: ' . e($name) . ".js -->\n";
     }

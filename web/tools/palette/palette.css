@@ -18,7 +18,7 @@
 /* main: the big bands. light: soft bands. dark: text and the footer. */
 .ur-band--navy,.ur-closing,.hm-dark{background:var(--p-main)}
 .ur-band--sand{background:var(--p-light);--ur-muted:var(--p-dark)}
-.ur-footer{background:var(--p-dark)}
+.ur-footer{--ft-ground:var(--p-dark)}
 ::selection{background:var(--p-light)}
 
 /* accent: the main button, the chosen chip, the slider, and the line under a link */

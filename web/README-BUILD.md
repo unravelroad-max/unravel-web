@@ -417,6 +417,15 @@ Plan photos come alive on the home, plans and trips pages: snow falls and slides
 - Drifting cloud needs a wide `cut` round a tower or mast, or a ghost of it appears beside it.
 - Nothing runs with reduced motion or data saver on, or without WebGL: the still photo stays. A slow phone gets a softer picture, not a jerky one.
 
+## The footer (rebuilt 1 Jan 2027)
+
+`private_lib/partials/footer.php`, the footer block in `base.css`, `assets/js/footer.js`. It is the view inside the logo's "o", opened up: the colours and the road path are the logo file's own, so a new logo means new values there (`--ft-*`). The logo itself is the two brand files, never redrawn.
+
+- `--p` (0 to 1) brings the sun up and drives the jeep along the ridge with the scroll. Without JavaScript or with reduced motion it is the finished picture.
+- The sky, sun, moon, clouds and stars are one WebGL shader in `footer.js`, at most 30 frames a second and only while on screen. A slow device gets a coarser picture, then the flat sky of `base.css`, which is also what shows without WebGL.
+- Night from 6 PM to 6 AM in Jaipur; the button (and the sun, for a mouse) changes it.
+- The old picture `assets/img/footer-road-*.webp` is no longer used.
+
 ## Second palette (comparison only)
 
 `php -S 127.0.0.1:8020 -t public_html tools/palette/router.php` shows the live pages with `tools/palette/palette.css` loaded last. The site's own files do not know about it. To adopt it, move those rules into `brand.css` and `plans.css`.
