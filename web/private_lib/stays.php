@@ -2,8 +2,9 @@
 /* Stays: the price rule and the ONLY code that may read stays for a public page.
 
    The price rule (founder, 24 Dec 2026): the owner proposes the amount they receive per night,
-   lower than their regular price. We add our share on top; that is the traveller's price. The
-   proposal waits for the founder; if he neither approves nor declines, it goes live by itself.
+   lower than their regular price. We add our share on top; that is the traveller's price.
+   Nothing an owner types reaches the site by itself: a price is live only when the founder has
+   approved it, at our suggested price or his own (28 Dec 2026; before that it went live after 48 hours).
 
    Hidden until a booking is confirmed: everything in the table stay_private, the owner's own room
    names, how many rooms exist, and which vendor a stay belongs to. ur_stays_public() reads a
@@ -16,10 +17,9 @@ require_once __DIR__ . '/db.php';
 
 const UR_STAY_MARGIN_PCT      = 10;            // our share of the traveller's price
 const UR_STAY_ROUND_PAISE     = 5000;          // the traveller's price is rounded up to ₹50
-const UR_STAY_AUTO_LIVE_HOURS = 48;            // "36 to 72 hours": one number, in the middle
 const UR_STAY_FIRST_NIGHT     = '2027-02-01';  // no stay before February 2027
 const UR_STAY_BADGE_MONTHS    = 12;            // a visit older than this no longer counts
-const UR_STAY_TERMS_VERSION   = 'p1';
+const UR_STAY_TERMS_VERSION   = 'p2';
 
 const UR_STAY_KINDS = [
     'hotel' => 'Hotel', 'homestay' => 'Homestay', 'hostel' => 'Hostel or dormitory', 'pg' => 'PG', 'camp' => 'Camp',
@@ -89,10 +89,20 @@ function ur_stay_rate_problem(int $regularPaise, int $netPaise): ?string
     return null;
 }
 
-/** When a proposal made at $now ('Y-m-d H:i:s') goes live by itself. */
-function ur_stay_auto_live_at(string $now): string
+/**
+ * Who on our side is making this request: ['who' => 'founder' | 'team:5', 'name', 'role'], or null for an
+ * owner and for the public. Set once by ur_ops_run() and the API; read by the history and by ur_notify().
+ */
+function ur_actor(?array $set = null): ?array
 {
-    return date('Y-m-d H:i:s', strtotime($now) + UR_STAY_AUTO_LIVE_HOURS * 3600);
+    static $actor = null;
+    return $actor = $set ?? $actor;
+}
+
+/** Add one line to a vendor's history. $kind is 'system' for what the site did, or a contact typed in /ops/. */
+function ur_vendor_event(PDO $pdo, int $vendorId, string $note, string $now, string $kind = 'system'): void
+{
+    $pdo->prepare('INSERT INTO vendor_events (vendor_id, kind, actor, note, created_at) VALUES (?, ?, ?, ?, ?)')->execute([$vendorId, $kind, ur_actor()['name'] ?? null, $note, $now]);
 }
 
 /** The first night anyone can book, seen from $today ('Y-m-d'). Prices on cards are for the week after it. */
@@ -119,10 +129,9 @@ function ur_stay_open_rooms(array $rooms): array
 }
 
 /**
- * The live rate rows of the given rooms, oldest start first: [room_id => [row, ...]].
- * $now is 'Y-m-d H:i:s' in Jaipur time.
+ * The live (approved) rate rows of the given rooms, oldest start first: [room_id => [row, ...]].
  */
-function ur_stay_live_rates(PDO $pdo, array $roomIds, string $now): array
+function ur_stay_live_rates(PDO $pdo, array $roomIds): array
 {
     if (!$roomIds) {
         return [];
@@ -130,10 +139,10 @@ function ur_stay_live_rates(PDO $pdo, array $roomIds, string $now): array
     $q = $pdo->prepare(
         "SELECT room_id, valid_from, sell_paise, weekend_sell_paise FROM stay_rates
           WHERE room_id IN (" . implode(',', array_fill(0, count($roomIds), '?')) . ")
-            AND (status = 'approved' OR (status = 'pending' AND auto_live_at <= ?))
-          ORDER BY valid_from, id"
+            AND status = 'approved'
+          ORDER BY valid_from, decided_at, id"
     );
-    $q->execute([...array_map('intval', $roomIds), $now]);
+    $q->execute(array_map('intval', array_values($roomIds)));
     $out = [];
     foreach ($q as $row) {
         $out[(int) $row['room_id']][] = $row;
@@ -222,7 +231,7 @@ function ur_stays_public(PDO $pdo, string $now): array
     ) as $r) {
         $rooms[(int) $r['id']] = $r;
     }
-    $rates  = ur_stay_live_rates($pdo, array_keys($rooms), $now);
+    $rates  = ur_stay_live_rates($pdo, array_keys($rooms));
     $photos = [];
     foreach ($pdo->query(
         "SELECT stay_id, room_id, file, width, height, alt_text FROM stay_photos WHERE stay_id IN ($in) ORDER BY sort, id"

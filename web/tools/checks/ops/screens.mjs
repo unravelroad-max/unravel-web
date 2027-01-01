@@ -28,7 +28,7 @@ let failed = 0;
 const say = (ok, what, extra = '') => { if (!ok) failed++; console.log((ok ? '  ok    ' : '  FAIL  ') + what + (ok || !extra ? '' : '\n        ' + extra)); };
 
 /** Things a finger has to hit, measured in the page. An inline link inside a sentence is left out: its line is the target. */
-const small = () => [...document.querySelectorAll('.ops a, .ops button, .ops input:not([type=hidden]):not([type=checkbox]), .ops select, .ops textarea, .ops summary, .ops label.ur-check')]
+const small = () => [...document.querySelectorAll('.dash a, .dash button, .dash input:not([type=hidden]):not([type=checkbox]), .dash select, .dash textarea, .dash summary, .dash label.ur-check')]
   .filter((el) => el.offsetParent !== null && !(el.tagName === 'A' && el.parentElement.tagName === 'P' && el.parentElement.childNodes.length > 1))
   .map((el) => ({ el, r: el.getBoundingClientRect() })).filter(({ r }) => r.height < 43.5 || r.width < 43.5)
   .map(({ el, r }) => el.tagName.toLowerCase() + ' "' + (el.textContent || el.name || '').trim().slice(0, 30) + '" ' + Math.round(r.width) + '×' + Math.round(r.height));
@@ -72,10 +72,33 @@ try {
     await check('stay', '/ops/stay/?id=' + ready.stay);
     await check('stay-draft', '/ops/stay/?id=' + ready.draft);
     await check('prices', '/ops/prices/');
+    await check('add', '/ops/add/');
+    await check('rooms', '/ops/rooms/');
+    await check('team', '/ops/team/');
+    const fit = await page.evaluate(() => [...document.querySelectorAll('.dash-tabs, .dash-side')].map((e) => getComputedStyle(e).display !== 'none'));
+    say(fit.join() === (width === 390 ? 'false,true' : 'true,false'), width === 390 ? 'a phone has the tabs along the bottom' : 'a computer has the side menu', fit.join());
+    if (width === 390) { // the rest of the menu opens with the keyboard and closes with Escape
+      await page.focus('.dash-more summary');
+      await page.keyboard.press('Enter');
+      const links = await page.evaluate(() => [...document.querySelectorAll('.dash-sheet a, .dash-sheet button')].filter((e) => e.offsetParent).map((e) => e.textContent.trim()).join());
+      say(links === 'Stays,Team,Notifications,Add a hotel,Log out', 'the phone menu lists the rest', links);
+      await page.screenshot({ path: path.join(SHOTS, 'ops-390-menu.png') });
+      await page.keyboard.press('Escape');
+      say(!(await page.isVisible('.dash-sheet')), '... and Escape closes it');
+    }
+
+    // The bell: the decisions of this run are in it; it opens in place, marks as read, and Escape gives the focus back.
+    await page.click('[data-bell]');
+    await page.waitForSelector('.dash-pop__foot');
+    say(await page.getAttribute('[data-bell]', 'aria-expanded') === 'true' && await page.evaluate(() => { const r = document.querySelector('.dash-pop').getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth; }), 'the bell opens the newest notifications, all of it on the screen');
+    await page.screenshot({ path: path.join(SHOTS, 'ops-' + width + '-bell.png') });
+    await page.keyboard.press('Escape');
+    say(!(await page.isVisible('.dash-pop')) && await page.evaluate(() => document.activeElement.matches('[data-bell]')), '... Escape closes it and the focus is on the bell again');
+    await check('notices', '/ops/notices/');
 
     // Focus: the first control reached by Tab inside the panel shows a ring.
     await page.goto(BASE + '/ops/prices/', { waitUntil: 'networkidle' });
-    await page.focus('.ops-nav a');
+    await page.focus('#main');
     await page.keyboard.press('Tab');
     const ring = await page.evaluate(() => { const s = getComputedStyle(document.activeElement); return document.activeElement.closest('.ops') ? s.outlineStyle + ' ' + s.outlineWidth : 'outside the panel'; });
     say(/^solid [3-9]px/.test(ring), 'keyboard focus shows a ring (' + ring + ')');
@@ -88,8 +111,8 @@ try {
     say((await page.textContent('.ops-alert')).includes('This stay cannot go live yet'), 'going live with things missing: the list is shown');
     await check('stay-refused', '', { refused: true });
     await page.goto(BASE + '/ops/prices/', { waitUntil: 'networkidle' });
-    const card = page.locator('article.ops-block', { hasText: 'Goes live by itself' }).first();
-    await card.locator('summary', { hasText: 'different traveller price' }).click();
+    const card = page.locator('article.ops-block', { hasText: 'NOT ON THE SITE' }).first();
+    await card.locator('summary', { hasText: 'Set your own price' }).click();
     await card.locator('input[name=sell]').fill('1');
     await card.locator('button[value=change]').click();
     await page.waitForSelector('.ops-alert');
@@ -97,7 +120,7 @@ try {
     await check('prices-refused', '', { refused: true });
     page._allow404 = false;
 
-    // The confirm before something that cannot be undone (ops.js): "Cancel" stops the form.
+    // The confirm before something that cannot be undone (dash.js): "Cancel" stops the form.
     await page.goto(BASE + '/ops/owner/?id=' + ready.owner, { waitUntil: 'networkidle' });
     if (await page.locator('button[value=approve]').count()) { // the first width approves the demo owner; the second finds them approved
       await page.click('button[value=approve]');

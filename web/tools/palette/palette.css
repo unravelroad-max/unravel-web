@@ -1,0 +1,32 @@
+/* Second colour version of the public site (30 Dec 2026). Main colour #14534B is the founder's; the other three follow from
+   it by the golden-angle rule. Loaded last by router.php in this folder; the site's own files are not changed.
+   The accent is only ever on something you can click. */
+:root{
+  --p-main:#14534B;--p-accent:#F2A53A;--p-light:#93CFC7;--p-dark:#08201D;
+  --brand-green:var(--p-main);--brand-coral:var(--p-main);--ur-yellow:var(--p-accent);
+  --ur-cream:color-mix(in srgb,var(--p-light) 12%,white);
+  --ur-road:var(--p-main);--ur-mist:var(--p-light);--ur-success:var(--p-main);--ur-focus:var(--p-main);
+}
+/* plans.css sets these again on its own blocks, so they are set there too. */
+:root,.pl-index,.pl-scene,.pl-over,.hm{
+  --ur-navy:var(--p-dark);--ur-road-deep:var(--p-main);--ur-sun:var(--p-light);
+  --ur-paper:color-mix(in srgb,var(--p-light) 3%,white);--ur-sand:color-mix(in srgb,var(--p-light) 35%,white);
+  --ur-muted:color-mix(in srgb,var(--p-dark) 75%,white);
+  --ur-ridge:color-mix(in srgb,var(--p-main) 70%,white);--ur-line:color-mix(in srgb,var(--p-main) 22%,white);
+}
+
+/* main: the big bands. light: soft bands. dark: text and the footer. */
+.ur-band--navy,.ur-closing,.hm-dark{background:var(--p-main)}
+.ur-band--sand{background:var(--p-light);--ur-muted:var(--p-dark)}
+.ur-footer{background:var(--p-dark)}
+::selection{background:var(--p-light)}
+
+/* accent: the main button, the chosen chip, the slider, and the line under a link */
+.ur-btn--primary:hover{background:color-mix(in srgb,var(--p-accent) 82%,white)}
+.ur-btn--secondary,.ur-btn--wa{background:var(--p-main)}
+.ur-btn--secondary:hover,.ur-btn--wa:hover,
+:is(.ur-band--navy,.ur-closing,.hm-dark) :is(.ur-btn--secondary,.ur-btn--wa){background:var(--p-dark)}
+a:not(.ur-btn){text-decoration-color:var(--p-accent)}
+.ur-chip input:checked+span,.pl-chips a[aria-current],.pl-hero .pl-chips a[aria-current]{background:var(--p-accent);border-color:var(--p-dark);color:var(--p-dark)}
+.st-range::-webkit-slider-thumb{background:var(--p-accent)}
+.st-range::-moz-range-thumb{background:var(--p-accent)}

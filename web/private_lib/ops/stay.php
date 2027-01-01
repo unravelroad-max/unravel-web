@@ -5,12 +5,17 @@
 /** One change to a stay, chosen by the posted "do". null never comes back: success goes to the page again. */
 function ur_ops_stay_change(PDO $pdo, array $stay, string $now): ?string
 {
+    // A visit date, a room or a photo can take a live stay off the site or change what is shown, so all of it waits for the founder.
+    if ($stay['status'] === 'live' && !ur_ops_founder()) {
+        return 'This stay is on the site, so only the founder can change it. Nothing was saved.';
+    }
     $id      = (int) $stay['id'];
     $today   = substr($now, 0, 10);
     $problem = null;
     $secrets = ur_ops_secrets($pdo, $id);
     $do      = $_POST['do'] ?? '';
-    $done    = function (string $say, string $part) use ($id): never {
+    $done    = function (string $say, string $part) use ($pdo, $stay, $id, $now): never {
+        ur_vendor_event($pdo, (int) $stay['vendor_id'], $stay['code'] . ': ' . $say, $now);
         ur_ops_go('stay', ['id' => $id], $say, $part);
     };
     $nul     = fn(string $s): ?string => $s === '' ? null : $s; // an empty answer is stored as "not given"
@@ -283,15 +288,18 @@ foreach ($rooms as $r) {
     $roomOptions[$r['id']] = ($r['public_name'] ?: 'no public name yet') . ' (owner: ' . $r['name'] . ')';
 }
 
-ur_ops_start($stay['code'], $err);
+ur_ops_start($stay['code'], $err, '/ops/stays/', (string) $stay['public_title']);
+$boss = ur_ops_founder();
 ?>
-<p>
+<p class="ops-state">
   <span class="ur-badge<?= $stay['status'] === 'live' ? '' : ' ur-badge--soon' ?>"><?= e(ucfirst($stay['status'])) ?></span>
   Owner: <a href="/ops/owner/?id=<?= (int) $owner['id'] ?>"><?= e($owner['name']) ?></a> (<?= e(UR_OPS_ACCOUNT[$owner['account_status']]) ?>)
 <?php if (ur_stay_public($pdo, $stay['code'], $now)): ?>
   · <a href="/stays/<?= e(strtolower($stay['code'])) ?>/">See what the public sees</a>
 <?php endif; ?>
 </p>
+
+<nav class="ops-jump" aria-label="On this page"><a href="#status">Status</a><a href="#public">Public facts</a><a href="#hidden">Hidden facts</a><a href="#visit">Visit</a><a href="#rooms">Rooms</a><a href="#photos">Photos</a></nav>
 
 <section aria-labelledby="s-status" class="ur-panel ops-block" id="status">
   <h2 id="s-status">Status</h2>
@@ -301,12 +309,16 @@ ur_ops_start($stay['code'], $err);
 <?php else: ?>
   <p><?= $stay['status'] === 'live' ? 'Live, and nothing is missing.' : 'Nothing is missing: it can be set live.' ?></p>
 <?php endif; ?>
+<?php if (!$boss): ?>
+  <p class="ur-muted">Only the founder sets a stay live or pauses it.<?= $stay['status'] === 'live' ? ' While it is on the site, only the founder can change anything below.' : '' ?></p>
+<?php else: ?>
   <form class="ops-row" method="post" action="<?= e($self) ?>">
     <?= ur_ops_csrf() ?><input type="hidden" name="do" value="status">
 <?php foreach (['live' => ['Set live', 'ur-btn--primary'], 'paused' => ['Pause', 'ur-btn--ghost'], 'draft' => ['Back to draft', 'ur-btn--ghost']] as $to => [$label, $class]): if ($to !== $stay['status']): ?>
     <button class="ur-btn <?= $class ?>" name="status" value="<?= $to ?>"><?= $label ?></button>
 <?php endif; endforeach; ?>
   </form>
+<?php endif; ?>
 </section>
 
 <section aria-labelledby="s-public" id="public">
@@ -389,7 +401,7 @@ foreach (UR_STAY_AMENITIES as $key => $label): ?>
     <h3>The owner calls it “<?= e($r['name']) ?>”</h3>
     <p><?= $r['unit'] === 'bed_night' ? 'Sold by the bed.' : 'Sold by the room.' ?>
        <?= $price !== null ? 'Traveller pays ' . e(ur_stay_money($price)) . ' a night.' : 'No live price.' ?>
-       <a href="/ops/prices/">Prices</a></p>
+       <a href="/ops/prices/">Prices</a> · <a href="/ops/rooms/?stay=<?= $id ?>">Free rooms</a></p>
     <div class="ops-grid">
       <?= ur_ops_field("r$rid-name", 'Public name', 'public_name', $o('public_name'), ['max' => 80, 'hint' => 'For example "Double room" or "Bed in a 6-bed dorm".']) ?>
 <?php if ($r['unit'] !== 'bed_night'): ?>

@@ -17,8 +17,8 @@ date_default_timezone_set('Asia/Kolkata');
 /**
  * The made-up stays. s = the traveller's weekday price in rupees, w = Friday and Saturday nights.
  * 'live' on a room: 'late' = its price starts one day after the first bookable night (so that night has no
- * price), 'soon' = its only price is pending and not live yet, 'auto' = a newer pending price that has
- * gone live by itself, 'wait' = a newer pending price that has not.
+ * price), 'soon' = its only price is pending, 'newer' = a newer approved price, 'wait' = a newer price that is
+ * still pending.
  */
 function ur_seed_stay_list(): array
 {
@@ -32,7 +32,7 @@ function ur_seed_stay_list(): array
             [['Bed in a 6-bed dorm', 'bed', 1, 'shared', 0, 500, null], ['Bed in a 4-bed dorm', 'bed', 1, 'shared', 1, 550, null], ['Private double room', 'room', 2, 'shared', 0, 1400, null]],
             ['common', 'dorm', 'room', 'view', 'dorm']],
         ['camp', 'Riverside camp, Kasol', 'Kasol', $hp, 'MAP', 'hot_water,meals,bonfire,view,parking',
-            [['Tent for two', 'room', 2, 'shared', 0, 1600, 1900, 'auto']], ['tent', 'view', 'tent']],
+            [['Tent for two', 'room', 2, 'shared', 0, 1600, 1900, 'newer']], ['tent', 'view', 'tent']],
         ['hotel', 'Hill-view hotel, Shimla', 'Shimla', $hp, 'CP', 'wifi,hot_water,heater,power_backup,parking,laundry,view',
             [['Double room', 'room', 2, 'private', 0, 2400, 2900], ['Triple room', 'room', 3, 'private', 0, 3100, null]], ['room', 'view', 'common', 'room']],
         ['hotel', 'Haveli hotel near the fort, Jaisalmer', 'Jaisalmer', $rj, 'CP', 'wifi,hot_water,ac,power_backup,meals,laundry',
@@ -93,13 +93,13 @@ function ur_seed_stays(PDO $pdo, string $now): array
         'Benedikt Aldous', 'Rosalind Quaye', 'Ferdinand Loxley', 'Winifred Garrow'];
     $today  = substr($now, 0, 10);
     $first  = ur_stay_first_night($today);
-    $rate   = function (int $room, int $sell, ?int $weekend, string $from, string $status, string $autoLive) use ($ins, $now): void {
+    $rate   = function (int $room, int $sell, ?int $weekend, string $from, string $status) use ($ins, $now): void {
         $paise = fn(?int $rupees) => $rupees === null ? [null, null, null] : [($rupees + 250) * 100, $rupees * 90, ur_stay_sell($rupees * 90)]; // regular, owner's price, traveller's price
         [$r, $n, $s]    = $paise($sell);
         [$wr, $wn, $ws] = $paise($weekend);
         $ins('stay_rates', ['room_id' => $room, 'valid_from' => $from, 'regular_paise' => $r, 'net_paise' => $n, 'sell_paise' => $s,
             'weekend_regular_paise' => $wr, 'weekend_net_paise' => $wn, 'weekend_sell_paise' => $ws,
-            'status' => $status, 'auto_live_at' => $autoLive, 'decided_at' => $status === 'approved' ? $now : null, 'created_at' => $now]);
+            'status' => $status, 'decided_at' => $status === 'approved' ? $now : null, 'created_at' => $now]);
     };
     $photos = ur_seed_stay_photos();
     $out    = [];
@@ -140,15 +140,15 @@ function ur_seed_stays(PDO $pdo, string $now): array
             // 'late' needs the first bookable night not to be a Tuesday (the card price is the first Tuesday's); true for 1 Feb 2027
             $from = $how === 'late' ? date('Y-m-d', strtotime($first . ' +1 day')) : date('Y-m-d', strtotime($today . ' -30 days'));
             if ($how === 'soon') {
-                $rate($id, $sell, $weekend, $from, 'pending', date('Y-m-d H:i:s', strtotime($now) + 40 * 3600));
+                $rate($id, $sell, $weekend, $from, 'pending');
                 continue;
             }
-            $rate($id, $sell, $weekend, $from, 'approved', $now);
-            if ($how === 'auto') { // ₹100 more from last week, never decided: it went live by itself two hours ago
-                $rate($id, $sell + 100, $weekend + 100, date('Y-m-d', strtotime($today . ' -7 days')), 'pending', date('Y-m-d H:i:s', strtotime($now) - 7200));
+            $rate($id, $sell, $weekend, $from, 'approved');
+            if ($how === 'newer') { // ₹100 more from last week, approved: it replaces the one before
+                $rate($id, $sell + 100, $weekend + 100, date('Y-m-d', strtotime($today . ' -7 days')), 'approved');
             }
-            if ($how === 'wait') { // ₹500 less, proposed today: not live for another 40 hours
-                $rate($id, $sell - 500, $weekend - 500, $today, 'pending', date('Y-m-d H:i:s', strtotime($now) + 40 * 3600));
+            if ($how === 'wait') { // ₹500 less, proposed today: not live until we approve it
+                $rate($id, $sell - 500, $weekend - 500, $today, 'pending');
             }
         }
         // a room the owner proposed and we have not named: never public

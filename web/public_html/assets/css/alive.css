@@ -1,0 +1,30 @@
+/* Unraveled Road: how the public pages answer a touch. Loaded after the page family's file wherever brand.css is
+   (render.php), so never in the owner or founder panels. Tokens only. alive.js adds the parts that follow a finger;
+   without it, or with reduced motion, everything here is still the plain, finished state. */
+:root{
+  --al-out:cubic-bezier(.16,1,.3,1);
+  /* a spring that settles once: let go of something and it comes back with a little weight */
+  --al-spring:linear(0,.28 8%,.72 18%,1.02 28%,1.09 36%,1.06 46%,.995 60%,.985 70%,1 100%);
+}
+::selection{background:var(--ur-yellow);color:var(--ur-navy)}
+.ur-input{caret-color:var(--ur-navy)}
+
+/* ---------- buttons: they give under the thumb, and the ink starts where it was touched ---------- */
+.ur-btn{position:relative;overflow:hidden;transition:background-color .15s,transform .45s var(--al-spring)}
+.ur-btn::after{content:"";position:absolute;left:var(--px,50%);top:var(--py,50%);width:24px;height:24px;margin:-12px;border-radius:50%;background:currentColor;opacity:0;pointer-events:none}
+.ur-btn:active,.ur-header__menu:active,.ur-sheet__close:active,.ur-form__back:active{transform:scale(.96);transition-duration:.15s,.08s}
+.ur-header__menu,.ur-sheet__close,.ur-form__back{transition:background-color .15s,transform .45s var(--al-spring)}
+.ur-header__menu[aria-expanded=true]{background:var(--ur-navy);color:var(--ur-cream)}
+.ur-chip span,.pl-chips a{transition:background-color .15s,color .15s,border-color .15s,transform .45s var(--al-spring)}
+.ur-chip input:active+span,.pl-chips a:active{transform:scale(.94);transition-duration:.15s,.15s,.15s,.08s}
+
+/* ---------- the menu's line is drawn from the left, and leaves to the right ---------- */
+.ur-header__nav a:not(.ur-wa-link){position:relative}
+.ur-header__nav a:not(.ur-wa-link):is(:hover,[aria-current]){text-decoration:none}
+.ur-header__nav a:not(.ur-wa-link)::after{content:"";position:absolute;left:0;right:0;bottom:9px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s var(--al-out)}
+.ur-header__nav a:not(.ur-wa-link):is(:hover,[aria-current])::after{transform:none;transform-origin:left}
+html.js .ur-header__nav.is-open a{align-self:flex-start}
+
+/* ---------- the quote sheet: pull it down by its head (phones) ---------- */
+@media (max-width:639.98px){html.motion .ur-sheet__head{touch-action:none}}
+.ur-sheet.is-let-go{transition:transform .45s var(--al-spring)}

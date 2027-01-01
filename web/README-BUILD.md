@@ -327,41 +327,96 @@ Design and the founder's decisions: `design/STAYS-BACKEND-DESIGN.md`. Built: own
 |---|---|---|
 | `/stays/`, `/stays/{code}/` | `public_html/stays.php`, `stay.php`, `private_lib/pages/stays-public.php`, `stays.css`, `stays.js` | Anyone |
 | `/partners/` | `public_html/partners.php` | Owners: what we offer, sign-up |
-| `/partner/…` | `public_html/partner.php`, `private_lib/partner.php`, `private_lib/partner/*.php`, `partner.css` | A logged-in owner |
-| `/ops/…` | `public_html/ops.php`, `private_lib/ops.php`, `private_lib/ops/*.php`, `ops.css`, `ops.js` | The founder only |
+| `/partner/…` | `public_html/partner.php`, `private_lib/partner.php`, `private_lib/partner/*.php`, `dash.css`, `partner.css`, `dash.js` | A logged-in owner |
+| `/ops/…` | `public_html/ops.php`, `private_lib/ops.php`, `private_lib/ops/*.php`, `dash.css`, `ops.css`, `dash.js` | The founder and the team; `UR_OPS_FOUNDER` lists what only a founder may do |
+| `/api/ops.php`, `/api/partner.php` | `private_lib/api.php` | JSON for the two dashboards, under the same logins (table below) |
 
-Shared by all three: `db/stays.sql` (tables), `private_lib/stays.php` (the price rule and the ONLY code public pages may use to read stays), `private_lib/auth.php` (logins, form tokens, the guess limiter).
+Shared by all three: `db/stays.sql`, `db/vendors-crm.sql`, `db/vendors-team.sql` (tables; import all three, in that order, once), `private_lib/stays.php` (the price rule and the ONLY code public pages may use to read stays), `private_lib/auth.php` (logins, form tokens, the guess limiter).
 
 Rules that must hold:
 
 - Public pages never read the table `stay_private` and never print an owner's own room name, a vendor name or a room count. `tests/stays-pages.php` searches every public page for them.
 - A stay is public only when: status `live`, visited within 12 months, a public title, a live room with a public name and a live price, and at least one photo.
-- The traveller's price is `ur_stay_sell()`: the owner's price ÷ 0.90, up to the next ₹50, never above the owner's regular price. A proposal is live when approved, or 48 hours after it was made if nobody declined it. Change the numbers only in the constants at the top of `private_lib/stays.php`.
+- The traveller's price is `ur_stay_sell()`: the owner's price ÷ 0.90, up to the next ₹50, never above the owner's regular price. Nothing an owner types is public by itself: a price is live only when it was approved in `/ops/prices/`, at the suggested price or at our own (28 Dec 2026; the 48-hour rule is gone). "Change what the traveller pays" sets our price later without touching what the owner receives. Change the numbers only in the constants at the top of `private_lib/stays.php`.
+- **How a hotel joins:** it applies at `/partners/` (home page: "Connect your hotel"), or we add it in `/ops/add/` and send an invitation. The invitation is a link that works once, for 14 days, for that email only. Both ways it waits for us: `ur_ops_owner_approve()` needs a confirmed email and every check in `UR_OPS_CHECKS`. Its history is in `vendor_events`; write to it with `ur_vendor_event()`.
 - Every form in `/partner/` and `/ops/` that changes something goes through `ur_auth_post_ok()`. Every owner query is limited by the `vendor_id` from `ur_auth_owner()`, through `ur_partner_own()`.
 - Links in emails use the site's real address, never the Host header of the request (only PHP's local server does).
+- **The dashboards have their own shell**, `ur_dash_start()` in `private_lib/dash.php`, not the public header and footer: a side menu on a computer, tabs along the bottom on a phone, the bell. Text is 16 px or more, colours are tokens only.
+- **The team:** a founder adds people on `/ops/team/`. Each gets a link by email that sets a password, works once, for 48 hours. A reset or "switch off" ends their session at once. The login in `config.php` is always a founder. What only a founder may do is checked in `ur_ops_run()` before the page runs: a new decision goes into `UR_OPS_FOUNDER`, and hiding its button is not enough. While a stay is live, only a founder may change anything about it (`ur_ops_stay_change()`): a visit date or a room can take it off the site. `ur_vendor_event()` and `ur_ops_team_event()` record who did it.
+- **Notifications:** `ur_notify()` in `private_lib/notices.php` is the only code that writes the table `notices`. Call it after the change is committed; it never throws. `'us'` is the founder and every active team member; a vendor's id is that owner, who is told only about their own hotel, never a note of ours or our share.
+- **Free rooms:** `ur_rooms_nights()` in `private_lib/rooms.php`: `units_total` less every `stay_blocks` row over the night, never under 0. The last date of a row is itself sold out. No public page reads it.
 - Photos are re-encoded with GD before they are kept. No GD: the upload is refused.
+
+JSON API. Every answer is `no-store`. 401 not logged in, 404 no such call or not yours, 405 wrong method, 403 no form token or not allowed, 422 a wrong value. A POST sends the page's `csrf` value as a form field.
+
+| Call (`?r=`) | Method | Who | What |
+|---|---|---|---|
+| `/api/ops.php` `overview` | GET | Founder, team | The figures of the overview |
+| `/api/ops.php` `rooms` (`stay`, `from`, `days` up to 31) | GET | Founder, team | Total, sold out and free, by room and night |
+| `/api/partner.php` `rooms` (the same) | GET | Owner, approved or paused | The same, for their own rooms |
+| `/api/partner.php` `soldout-add` (`room`, `date_from`, `date_to`, `units`), `soldout-remove` (`block`) | POST | Owner, approved | Mark nights as sold out, or open them again |
+| both: `notices`, `unread` | GET | Anyone logged in | Their own notifications, and how many are unread. `unread` does not keep an idle login alive |
+| both: `read` (`id`, or `all=1`) | POST | Anyone logged in | Mark their own as read |
 
 Tests (the database name must contain "test"; it is emptied):
 
-| Command (from `web/`) | Result on 24 Dec 2026 |
+| Command (from `web/`) | Last result |
 |---|---|
 | `php tests/run.php` | 334 passed |
-| `UR_TEST_DB='host=…;port=…;name=ur_test;user=…;pass=…' php tests/stays.php` | 64 passed |
-| `UR_TEST_DB='…name=ur_test_partner…' php tests/partner.php` | 232 passed |
-| `UR_TEST_DB='…name=ur_test_ops…' php tests/ops.php` | 282 passed (the real photo re-encode runs only where PHP has GD) |
+| `UR_TEST_DB='host=…;port=…;name=ur_test;user=…;pass=…' php tests/stays.php` | 63 passed |
+| `UR_TEST_DB='…name=ur_test_partner…' php tests/partner.php` | 268 passed (30 Dec 2026) |
+| `UR_TEST_DB='…name=ur_test_ops…' php tests/ops.php` | 413 passed (30 Dec 2026; the real photo re-encode runs only where PHP has GD) |
 | `UR_TEST_DB='…name=ur_test_public…' php tests/stays-pages.php` | 152 passed |
-| `UR_TEST_DB='…' node tools/checks/partner/check.mjs` | 49 passed |
-| `UR_TEST_DB='…' node tools/checks/ops/screens.mjs` | all passed |
+| `UR_TEST_DB='…' node tools/checks/partner/check.mjs` | 56 passed (29 Dec 2026) |
+| `UR_TEST_DB='…' node tools/checks/ops/screens.mjs` | 145 passed (29 Dec 2026) |
 | `BASE=… ROOT=… node tools/checks/stays/behaviour.mjs`, `frames.mjs` | 128 passed; 60 fps at CPU×4 |
 
 Demo data for the preview: `php tools/dev/seed-stays.php` (refuses any database without "dev" or "test" in its name). The pictures `public_html/assets/stays/demo-*.jpg` and `e2e-*.jpg` are drawings for the preview. Never upload them.
 
+## Plan pages (`/plans/`, added 28 Dec 2026)
+
+`/plans/` lists the states, `/plans/{state}/` is a full-screen photo with that state's plans on it, `/plans/{state}/{plan}/` is one day-by-day plan. `?for=solo|group|couple|honeymoon` shows only the plans tagged for that traveller (`for` in `plans.json`), and `/plans/?for=…` lists the plans themselves. Solo and friends get lesser-known places, honeymoons only slow trips; an empty `for` shows only under "Everyone". No page ever fills a gap with another traveller's plans.
+
+- **Files:** `private_data/plans.json` (the plans), `private_data/plan-photos.json` (photo credits), `private_lib/plans.php`, `public_html/plans.php`, `plans.css`, `assets/img/plans/`. No script of their own: the card opens into the scene with a CSS view transition.
+- **Colours:** the founder's four are in `brand.css`, loaded first on every public page (the one exception to "no colour values outside base.css"): cream `#FBF5E9` is the page and header, sun yellow `#F5A81C` the main button, deep green `#0F3D3A` the closing band and the ink of these pages, coral `#E4572E` only small dots and never text. A new public page lists `brand` first in its `css`.
+- **No tint over photos** (the founder's rule): a card's name sits under its photo. The only shade is plain black behind words on a full-screen photo; on phones it scrolls with the words, so they stay readable.
+- **Enquiry-only:** "Get my quote" opens WhatsApp with the plan's name. No prices, no fixed dates. The plans are separate from `packages.json`, so the quote sheet does not list them: it opens with the plan's name filled in (`prefill`). The three open trips link to their plans through `PL_TRIP` in `plans.php`.
+- **Photos:** licensed pictures of the place (Wikimedia Commons), never called our trips. Every one needs its `alt`, author, licence and source in `plan-photos.json`: the page prints them, and the licences ask for it. Three crops each: `-wide` 1920×1200, `-tall` 860×1290, `-card` 600×750, `-small` 420×420 (phones), and `-share.jpg` 1200×630 (the picture in a WhatsApp preview).
+- **A new plan:** add it to `plans.json` (`days`, or `stops` when there is no day plan yet), add its photo, then run `BASE=http://127.0.0.1:8000 php tests/plans.php`.
+- They are not in `sitemap.xml` yet: they are drafts until a vendor confirms them.
+
+## The home page (rebuilt 28 Dec 2026)
+
+A full-screen photo with a search, then four rows of plan cards: who is going, what kind of trip, which place, only a weekend. Then the steps, the reasons and adi. It replaced the drawn road, which is still in git; the thank-you, 404 and Meghalaya pages keep theirs (`road.css`, `road.js`).
+
+- **Files:** `public_html/index.php` (which cards, in lists at the top), `home.css` (layout only). Cards, colours and the opening photo come from the plan pages. The page has no script of its own.
+- **Search:** a plain form to `/plans/?region=…&for=…`, which `plans.php` sends on to the state's address. Works without JavaScript.
+- **Kinds of trip:** `moods` in `plans.json`, shown at `/plans/?mood=snow`. `short` is worked out: every plan of one or two nights.
+- **Not here on purpose:** prices, offers, countdowns, "best seller" labels, reviews.
+- "Plans" is the first link in the shared header (the founder asked for it).
+
 ## Bunny, the AI guide (`/plan-my-trip/`)
 
-Off until `'bunny' => ['on' => true, 'key' => '...']` is in `private_config/config.php` (every setting is explained in `config.sample.php`). Off means: the page is a 404 and the home page does not mention it.
+Off until `'bunny' => ['on' => true, 'key' => '...']` is in `private_config/config.php` (every setting is explained in `config.sample.php`). Off means: the chat page is a 404, and the Bunny section on the home page sends questions to adi on WhatsApp and says so. On, it sends them to the chat (`?q=`), which asks its five questions first and then answers.
+
+- **The home section:** `index.php`, `hello.js`, `bunny.css`. The mascot is `hello.webp` (the founder's video as an animated WebP, 12 frames a second, no sound), swapped with `hello-still.webp` when he is off screen or motion is off. The chat page still has the older drawn Bunny and his 25 faces.
 
 - **What it knows:** `private_data/bunny/*.md|txt|csv|json` (copy `_TEMPLATE.md`), `private_data/packages.json` and the live stays. `php tools/bunny-data.php` lists what is read and warns about phone numbers and supplier words. Anything in those files can be repeated to a visitor.
 - **Code:** `private_lib/bunny.php` (rules, limits, price guard), `public_html/api/bunny.php`, `assets/js/bunny.js`, `assets/css/bunny.css`, pictures in `assets/img/bunny/`.
 - **No key yet:** `php -S 127.0.0.1:3261 tools/dev/bunny-fake.php` pretends to be the AI. The local config points at it with `'url'`; delete that line when the real key goes in.
 - **Tests:** `php tests/bunny.php`.
 - WhatsApp numbers are checked for shape only, not by OTP.
+
+## Moving photos
+
+Plan photos come alive on the home, plans and trips pages: snow falls and slides off the slopes, water ripples, mist drifts, flags wave, the tiger looks about and blinks. `public_html/assets/js/scenes.js` says what happens in each photo, `photos.js` draws it, and `lake.js` only does the change of photo when "Where to?" changes. Load them in that order.
+
+- **When it plays:** a full-screen photo plays while it is in sight. A card plays under the pointer; on a phone it starts when 30% of the photo is on the screen and stops when the photo has left it.
+- **A new plan photo** needs its own entry in `scenes.js`; `tests/plans.php` fails without one. The keys are explained at the top of that file. All places are in percent of the whole original photo, and `m` says which part of it each cropped file shows: a wrong `m` puts the movement in the wrong place.
+- **People are never moved:** put them in `cut`. Snow, dust or mist may still drift in front of them.
+- Drifting cloud needs a wide `cut` round a tower or mast, or a ghost of it appears beside it.
+- Nothing runs with reduced motion or data saver on, or without WebGL: the still photo stays. A slow phone gets a softer picture, not a jerky one.
+
+## Second palette (comparison only)
+
+`php -S 127.0.0.1:8020 -t public_html tools/palette/router.php` shows the live pages with `tools/palette/palette.css` loaded last. The site's own files do not know about it. To adopt it, move those rules into `brand.css` and `plans.css`.

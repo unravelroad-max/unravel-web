@@ -18,8 +18,8 @@ if ($isPost) {
         $rate = ur_partner_own($pdo, $vid, 'rate', (int) ($_POST['rate'] ?? 0));
         $gone = false;
         if ($rate) {
-            $q = $pdo->prepare("DELETE FROM stay_rates WHERE id = ? AND status = 'pending' AND auto_live_at > ?");
-            $q->execute([$rate['rate_id'], $now]);
+            $q = $pdo->prepare("DELETE FROM stay_rates WHERE id = ? AND status = 'pending'");
+            $q->execute([$rate['rate_id']]);
             $gone = $q->rowCount() === 1;
         }
         if (!$gone) {
@@ -73,24 +73,24 @@ if ($isPost) {
         $prop = [
             'room' => $room, 'valid_from' => $from, 'regular' => $reg, 'net' => $net, 'sell' => ur_stay_sell($net),
             'weekend_regular' => $wReg, 'weekend_net' => $wNet, 'weekend_sell' => $wNet === null ? null : ur_stay_sell($wNet),
-            'auto_live_at' => ur_stay_auto_live_at($now),
         ];
     }
     if ($prop && $do === 'confirm') {
         $pdo->prepare(
             "INSERT INTO stay_rates (room_id, valid_from, regular_paise, net_paise, sell_paise, weekend_regular_paise, weekend_net_paise,
-                    weekend_sell_paise, status, auto_live_at, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'pending', ?, ?)"
-        )->execute([$room['room_id'], $from, $reg, $net, $prop['sell'], $wReg, $wNet, $prop['weekend_sell'], $prop['auto_live_at'], $now]);
+                    weekend_sell_paise, status, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'pending', ?)"
+        )->execute([$room['room_id'], $from, $reg, $net, $prop['sell'], $wReg, $wNet, $prop['weekend_sell'], $now]);
+        ur_notify($pdo, 'us', 'price', $room['code'] . ', “' . $room['name'] . '”: a price is waiting. The owner asks for ' . ur_stay_money($net) . ' a night.', '/ops/prices/#rate-' . ($rid = (int) $pdo->lastInsertId()), "rate:$rid:proposed", $now);
         // To the founder. No owner's name, phone or email: the stay code and the room are enough to find it.
-        ur_mail_send($cfg, 'New price proposal · ' . $room['code'] . ' · goes live ' . ur_partner_when($prop['auto_live_at']),
+        ur_mail_send($cfg, 'New price proposal · ' . $room['code'] . ' · needs your approval',
             'Stay ' . $room['code'] . ', room "' . $room['name'] . '" (room ' . $room['room_id'] . ")\n\n"
             . 'From:              ' . $from . "\n"
             . 'Regular price:     ' . ur_stay_money($reg) . "\n"
             . 'Owner receives:    ' . ur_stay_money($net) . "\n"
-            . 'Traveller pays:    ' . ur_stay_money($prop['sell']) . "\n"
+            . 'Suggested price:   ' . ur_stay_money($prop['sell']) . "\n"
             . ($wNet === null ? '' : 'Fri and Sat nights: regular ' . ur_stay_money($wReg) . ', owner ' . ur_stay_money($wNet) . ', traveller ' . ur_stay_money($prop['weekend_sell']) . "\n")
-            . "\nIt goes live by itself on " . ur_partner_when($prop['auto_live_at']) . " unless you approve, change or decline it first:\n" . ur_partner_origin() . "/ops/\n");
-        ur_partner_done($here, 'Your price for “' . $room['name'] . '” is sent. It goes live by itself on ' . ur_partner_when($prop['auto_live_at']) . ' unless we change or decline it.');
+            . "\nIt is not on the site. Approve it, set your own price or decline it here:\n" . ur_partner_origin() . "/ops/prices/\n");
+        ur_partner_done($here, 'Your price for “' . $room['name'] . '” is sent. It is not on the site yet: we check it first and email you when we decide.');
     }
     $step = $prop && $do === 'preview' ? 2 : 1;
     if ($errors) {
@@ -99,12 +99,11 @@ if ($isPost) {
 }
 
 $rooms = array_filter(ur_partner_rooms($pdo, $vid, $stayId), fn($r) => $r['status'] !== 'off');
-$rates = ur_partner_rates($pdo, $vid, $stayId, $now);
+$rates = ur_partner_rates($pdo, $vid, $stayId, $today);
 ur_partner_page_start(['title' => 'Prices', 'p' => 'rates', 'owner' => $owner, 'stay_q' => $stayQ, 'wide' => true]);
 ?>
-<p class="ur-eyebrow">Stay <?= e($stay['code']) ?></p>
 <h1 class="pt-h1">Prices</h1>
-<p class="ur-lede">Tell us the price you want to receive per night. We add our share and show you what travellers will pay before you confirm.</p>
+<p class="dash-sub">Stay <?= e($stay['code']) ?>. Tell us the price you want to receive per night. We add our share and show you about what travellers would pay. Nothing goes on the site until we approve it.</p>
 <?php
 ur_partner_note();
 ur_partner_stay_picker($stays, $stayId, 'rates');
@@ -116,15 +115,15 @@ if (!$approved): ?>
 <?php elseif ($step === 2): ?>
 <section class="pt-block pt-confirm" aria-labelledby="confirm-h">
   <h2 class="pt-h2" id="confirm-h" tabindex="-1" autofocus>Step 2 of 2: check and confirm</h2>
-  <p class="pt-confirm__say">This is what travellers will pay: <strong class="pt-confirm__price"><?= e(ur_stay_money($prop['sell'])) ?></strong> a night<?php if ($prop['weekend_sell'] !== null): ?>, and <strong class="pt-confirm__price"><?= e(ur_stay_money($prop['weekend_sell'])) ?></strong> on Friday and Saturday nights<?php endif; ?>.</p>
-  <p>It goes live on <strong><?= e(ur_partner_when($prop['auto_live_at'])) ?></strong> unless we change or decline it.</p>
+  <p class="pt-confirm__say">With our share, travellers would pay: <strong class="pt-confirm__price"><?= e(ur_stay_money($prop['sell'])) ?></strong> a night<?php if ($prop['weekend_sell'] !== null): ?>, and <strong class="pt-confirm__price"><?= e(ur_stay_money($prop['weekend_sell'])) ?></strong> on Friday and Saturday nights<?php endif; ?>.</p>
+  <p>It goes on the site only after we approve it. We may set another price for travellers, never above your regular price. What you receive stays the same.</p>
   <dl class="pt-facts">
     <div><dt>Room</dt><dd><?= e($prop['room']['name']) ?></dd></div>
     <div><dt>From</dt><dd><?= e(ur_partner_day($prop['valid_from'])) ?></dd></div>
     <div><dt>Your regular price</dt><dd><?= e(ur_stay_money($prop['regular'])) ?><?= $prop['weekend_regular'] !== null ? ' · ' . e(ur_stay_money($prop['weekend_regular'])) . ' Fri and Sat' : '' ?></dd></div>
     <div><dt>You receive</dt><dd><?= e(ur_stay_money($prop['net'])) ?><?= $prop['weekend_net'] !== null ? ' · ' . e(ur_stay_money($prop['weekend_net'])) . ' Fri and Sat' : '' ?> a night</dd></div>
   </dl>
-  <p class="ur-hint">The time is counted from the moment you confirm. A price cannot be edited later: to change it, withdraw it while it is waiting, or propose a new one.</p>
+  <p class="ur-hint">A price cannot be edited later: to change it, withdraw it while it is waiting, or propose a new one.</p>
   <form class="pt-form" method="post" action="<?= e($here) ?>">
     <input type="hidden" name="csrf" value="<?= e(ur_auth_csrf()) ?>">
 <?php foreach ($old as $k => $v): ?>
@@ -165,7 +164,7 @@ ur_partner_field(['name' => 'weekend_regular', 'label' => 'Regular price on thos
 ur_partner_field(['name' => 'weekend_net', 'label' => 'Your price from us on those nights (₹)', 'attrs' => ' inputmode="numeric" autocomplete="off"'], $old, $errors);
 ?>
   </fieldset>
-  <div class="ur-form__actions"><button type="submit" class="ur-btn ur-btn--primary">See what travellers will pay</button></div>
+  <div class="ur-form__actions"><button type="submit" class="ur-btn ur-btn--primary">See what travellers would pay</button></div>
 </form>
 </section>
 <?php endif;
@@ -175,7 +174,7 @@ if ($rates):
     foreach ($rates as $r) {
         $pair = fn(string $k): string => e(ur_stay_money((int) $r[$k])) . ($r['weekend_' . $k] !== null ? '<br><span class="ur-muted">' . e(ur_stay_money((int) $r['weekend_' . $k])) . ' Fri and Sat</span>' : '');
         $state = match ($r['state']) {
-            'waiting'  => ur_partner_chip('Waiting', 'wait') . '<br>Goes live by itself on ' . e(ur_partner_when($r['auto_live_at'])),
+            'waiting'  => ur_partner_chip('Waiting', 'wait') . '<br>Not on the site until we approve it',
             'live'     => ur_partner_chip('Live', 'ok') . ($r['until'] ? '<br>Until ' . e(ur_partner_day($r['until'])) : ''),
             'declined' => ur_partner_chip('Declined', 'bad'),
             default    => ur_partner_chip('Replaced', 'off'),

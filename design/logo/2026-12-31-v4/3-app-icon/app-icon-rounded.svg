@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Unraveled Road">
+<title>Unraveled Road</title>
+<rect width="200" height="200" rx="46" fill="#14534B"/><g transform="translate(100 100) scale(3.35)"><g transform="translate(0 0)"><clipPath id="z9"><circle r="18.8"/></clipPath><g clip-path="url(#z9)"><g transform="scale(1.16)"><rect x="-30" y="-30" width="60" height="60" fill="#FAD9AE"/><circle cx="2.500" cy="-2" r="8.300" fill="#E4572E"/><path d="M-30 4C-17 -1 -7 -1 2 2S19 4.500 30 1V30H-30Z" fill="#14534B"/></g></g><circle r="21.75" fill="none" stroke="#FBF5E9" stroke-width="6.5"/><g clip-path="url(#z9)"><path transform="scale(1.16)" d="M2.200 2C-6.500 4.500 -7 8.500 -1 11.500C4 14 3.500 19 -1.500 28H11.500C14.500 19 12.500 13 6.500 10C1.500 7.500 0 5.500 5.200 2.900Z" fill="#FBF5E9"/></g></g></g>
+</svg>

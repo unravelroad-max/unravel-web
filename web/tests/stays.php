@@ -71,7 +71,6 @@ same(['₹999', '₹12,345', '₹1,00,000', '₹12,34,567'], array_map('ur_stay_
 $ladies = ['unit' => 'bed_night', 'max_guests' => 1, 'price' => 30000, 'women_only' => 1];
 same(50000, ur_stay_from_price(['rooms' => array_merge([$ladies], $both['rooms'])], 2), '"from" leaves out a women-only room: a mixed group could not book it');
 same(30000, ur_stay_from_price(['rooms' => [$ladies]], 2), '... unless every room is women-only');
-same('2026-12-26 10:00:00', ur_stay_auto_live_at('2026-12-24 10:00:00'), 'a proposal goes live by itself 48 hours later');
 same('2027-02-01', ur_stay_first_night('2026-12-24'), 'nothing can be booked before 1 February 2027');
 same('2027-06-10', ur_stay_first_night('2027-06-10'), '... and from then on, today');
 
@@ -124,7 +123,7 @@ $ins('stay_private', ['stay_id' => $a, 'property_name' => 'Zarkonia Heights Lodg
 $room = fn(int $stayId, array $over = []) => $ins('stay_rooms', $over + ['stay_id' => $stayId, 'name' => 'Zarkonia Deluxe Suite', 'public_name' => 'Double room',
     'unit' => 'room_night', 'max_guests' => 2, 'units_total' => 37, 'status' => 'live', 'created_at' => $NOW]);
 $rate = fn(int $roomId, array $over = []) => $ins('stay_rates', $over + ['room_id' => $roomId, 'valid_from' => '2027-01-01', 'regular_paise' => 120000,
-    'net_paise' => 90000, 'sell_paise' => 100000, 'status' => 'approved', 'auto_live_at' => '2026-12-26 12:00:00', 'created_at' => $NOW]);
+    'net_paise' => 90000, 'sell_paise' => 100000, 'status' => 'approved', 'created_at' => $NOW]);
 $double   = $room($a);
 $dorm     = $room($a, ['name' => 'Zarkonia Bunk Hall', 'public_name' => 'Bed in a 6-bed dorm', 'unit' => 'bed_night', 'max_guests' => 1, 'bathroom' => 'shared', 'women_only' => 1]);
 $waiting  = $room($a, ['name' => 'Zarkonia Attic', 'public_name' => 'Attic room']);          // its only price is still waiting
@@ -132,8 +131,8 @@ $declined = $room($a, ['name' => 'Zarkonia Cellar', 'public_name' => 'Cellar roo
 $proposed = $room($a, ['name' => 'Zarkonia Annex', 'public_name' => 'Annex room', 'status' => 'proposed']);
 $unnamed  = $room($a, ['name' => 'Zarkonia Loft', 'public_name' => null]);                   // we have not named it yet
 $rate($double, ['weekend_regular_paise' => 150000, 'weekend_net_paise' => 117000, 'weekend_sell_paise' => 130000]);
-$rate($dorm, ['regular_paise' => 60000, 'net_paise' => 45000, 'sell_paise' => 50000, 'status' => 'pending', 'auto_live_at' => '2026-12-24 11:59:59']);
-$rate($waiting, ['status' => 'pending', 'auto_live_at' => '2026-12-24 12:00:01']);
+$rate($dorm, ['regular_paise' => 60000, 'net_paise' => 45000, 'sell_paise' => 50000, 'status' => 'approved']);
+$rate($waiting, ['status' => 'pending', 'created_at' => '2026-10-01 12:00:00']);
 $rate($declined, ['status' => 'declined']);
 $rate($proposed);
 $rate($unnamed);
@@ -151,7 +150,7 @@ group('Real database: what the public sees');
 $list = ur_stays_public($pdo, $NOW);
 same([ur_stay_code($a)], array_column($list, 'code'), 'only the live, recently visited stay with a priced room and a photo is listed');
 $s = $list[0] ?? ['rooms' => []];
-same(['Double room', 'Bed in a 6-bed dorm'], array_column($s['rooms'], 'name'), 'rooms: an approved price, and a pending price whose 48 hours have passed. Not: still waiting, declined, proposed room, unnamed room');
+same(['Double room', 'Bed in a 6-bed dorm'], array_column($s['rooms'], 'name'), 'rooms with an approved price. Not: a price nobody decided for 12 weeks, declined, proposed room, unnamed room');
 same([100000, 50000], array_column($s['rooms'], 'price'), 'each room shows the traveller\'s weekday price');
 same([130000, null], array_column($s['rooms'], 'weekend_price'), 'a weekend price only where it differs');
 same(['wifi' => 'Wi-Fi', 'hot_water' => 'Hot water'], $s['amenities'] ?? null, 'amenities come from the fixed list; an unknown key is dropped');
@@ -159,7 +158,7 @@ same(['2026-11', 'Breakfast included', '13:00', '11:00', 'ur-s-' . sprintf('%04d
 same('/assets/stays/a1b2c3d4e5f6.jpg', $s['photos'][0]['src'] ?? '', 'the photo path');
 same($s, ur_stay_public($pdo, strtolower(ur_stay_code($a)), $NOW), 'one stay by its slug is the same data');
 same(null, ur_stay_public($pdo, ur_stay_code($draft), $NOW), 'a draft stay cannot be opened by its code');
-same(['Double room', 'Bed in a 6-bed dorm', 'Attic room'], array_column(ur_stays_public($pdo, '2026-12-24 12:00:01')[0]['rooms'], 'name'), 'one second later the waiting price has gone live by itself');
+same(['Double room', 'Bed in a 6-bed dorm'], array_column(ur_stays_public($pdo, '2027-06-24 12:00:00')[0]['rooms'], 'name'), 'half a year later the waiting price is still not live: only an approval puts a price on the site');
 
 group('Real database: nothing hidden leaks');
 $json = json_encode($list);

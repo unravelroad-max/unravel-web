@@ -7,6 +7,7 @@
   var log = $('[data-log]'), start = $('[data-start]'), say = $('[data-say]'), quick = $('[data-quick]');
   var error = $('[data-error]'), back = $('[data-back]'), next = $('[data-next]'), text = say.elements.text;
   var steps = Array.prototype.slice.call(start.querySelectorAll('[data-q]')), at = 0, busy = false;
+  var asked = (new URLSearchParams(location.search).get('q') || '').trim().slice(0, text.maxLength); // from the home page
   var sprite = start.querySelector('.bn-msg img').src; // ".../good-vibes.webp?v=x"
 
   function el(tag, cls, txt) {
@@ -76,7 +77,7 @@
       busy = next.disabled = false;
       if (r.ok) {
         open();
-        send('Meri dates, mood aur budget ke hisaab se trip suggest karo.');
+        send(asked || 'Meri dates, mood aur budget ke hisaab se trip suggest karo.');
         return;
       }
       if (r.form_sig) { start.elements.form_ts.value = r.form_ts; start.elements.form_sig.value = r.form_sig; }
@@ -138,6 +139,7 @@
   fetch('/api/bunny.php').then(function (r) { return r.json(); }).then(function (r) {
     if (!r.ok || !r.chat.length || busy || at) return;
     open();
+    text.value = asked;
     r.chat.forEach(function (m) { if (m.who === 'you') you(m.text); else bunny(m.emote || 'good-vibes', m.text); });
   }).catch(function () {});
 })();

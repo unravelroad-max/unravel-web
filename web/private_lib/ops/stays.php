@@ -6,18 +6,17 @@ $rows = $pdo->query(
       ORDER BY FIELD(s.status, 'draft', 'paused', 'live'), s.id DESC"
 )->fetchAll();
 
-ur_ops_start('Stays');
+ur_ops_start('Stays', null, '', 'The hidden name is for us only. Travellers see the public title.');
 if (!$rows): ?>
-<p class="ur-muted">No stay yet. A draft stay is created when an owner is approved.</p>
-<?php else: ?>
-<ul class="ops-list">
-<?php foreach ($rows as $s): ?>
-  <li>
-    <a href="/ops/stay/?id=<?= (int) $s['id'] ?>"><?= e($s['code']) ?> · <?= $s['public_title'] !== '' ? e($s['public_title']) : 'no public title yet' ?></a>
-    <span>hidden name: <?= e($s['property_name'] ?? '') ?> · <?= e(UR_STAY_KINDS[$s['kind']]) ?><?= $s['region'] !== '' ? ', ' . e($s['region']) : '' ?> · <?= $s['verified_on'] ? 'visited ' . e(ur_ops_date($s['verified_on'])) : 'not visited' ?></span>
-    <span class="ur-badge<?= $s['status'] === 'live' ? '' : ' ur-badge--soon' ?>"><?= e(ucfirst($s['status'])) ?></span>
-  </li>
-<?php endforeach; ?>
-</ul>
-<?php endif;
+<div class="dash-empty"><p><strong>No stay yet.</strong></p><p>A draft stay is created when an owner is approved.</p></div>
+<?php else:
+    ur_ops_table('Stays', ['Stay', 'State', 'Hidden name', 'Kind and region', 'Last visit', 'Rooms'], array_map(fn($s) => [
+        '<a href="/ops/stay/?id=' . (int) $s['id'] . '">' . e($s['code']) . ' · ' . ($s['public_title'] !== '' ? e($s['public_title']) : 'no public title yet') . '</a>',
+        ur_ops_badge(ucfirst($s['status']), $s['status'] !== 'live'),
+        e($s['property_name'] ?? ''),
+        e(UR_STAY_KINDS[$s['kind']]) . ($s['region'] !== '' ? '<br><span class="ur-muted">' . e($s['region']) . '</span>' : ''),
+        $s['verified_on'] ? e(ur_ops_date($s['verified_on'])) : '<span class="ur-muted">not visited</span>',
+        '<a href="/ops/rooms/?stay=' . (int) $s['id'] . '">See free<span class="ur-vh"> rooms of ' . e($s['code']) . '</span></a>',
+    ], $rows));
+endif;
 ur_ops_end();

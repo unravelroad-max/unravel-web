@@ -1,5 +1,5 @@
 <?php
-/* Logins: owners in /partner/ and the founder in /ops/. One PHP session carries both.
+/* Logins: owners in /partner/, the founder and the team in /ops/. One PHP session carries both.
 
    Every page under /partner/ and /ops/ calls ur_auth_start() before any output.
    Every request there that changes something must pass ur_auth_post_ok(): it is a POST, it comes
@@ -16,8 +16,9 @@ require_once __DIR__ . '/mail.php';
 const UR_AUTH_IDLE  = 1800; // seconds without a request before a login ends
 const UR_AUTH_TRIES = 8;    // tries of one kind from one address in 10 minutes (the enquiry limiter's window)
 
-/** Start the session and mark the page as private. Call before any output. */
-function ur_auth_start(): void
+/** Start the session and mark the page as private. Call before any output. $here: false for a request nobody made
+    by hand (the bell asking for news), which must not keep an idle login alive. */
+function ur_auth_start(bool $here = true): void
 {
     if (session_status() === PHP_SESSION_ACTIVE) {
         return;
@@ -42,7 +43,9 @@ function ur_auth_start(): void
     if (time() - (int) ($_SESSION['seen'] ?? time()) > UR_AUTH_IDLE) {
         ur_auth_logout();
     }
-    $_SESSION['seen'] = time();
+    if ($here || !isset($_SESSION['seen'])) {
+        $_SESSION['seen'] = time();
+    }
     header('Cache-Control: no-store');
     header('X-Robots-Tag: noindex');
 }
@@ -170,11 +173,53 @@ function ur_auth_admin_login(array $cfg, string $user, string $password): bool
         return false;
     }
     session_regenerate_id(true);
+    unset($_SESSION['team']);
     $_SESSION['admin'] = ['at' => time(), 'key' => hash('sha256', $hash)];
     return true;
 }
 
-/** True while the founder is logged in: for 12 hours at most, and only until the password in config.php changes. */
+/** Log a team member in by email. False for a wrong email or password, a login switched off, or no password set yet. */
+function ur_auth_team_login(PDO $pdo, string $email, string $password, string $now): bool
+{
+    $q = $pdo->prepare('SELECT id, password_hash, session_epoch, active FROM team_users WHERE email = ?');
+    $q->execute([strtolower(trim($email))]);
+    $row = $q->fetch();
+    $ok  = password_verify($password, $row['password_hash'] ?? UR_AUTH_DUMMY); // the same work for an unknown email
+    if (!$row || !$ok || $row['password_hash'] === null || !$row['active']) {
+        return false;
+    }
+    session_regenerate_id(true);
+    unset($_SESSION['admin']);
+    $_SESSION['team'] = ['at' => time(), 'user' => (int) $row['id'], 'epoch' => (int) $row['session_epoch']];
+    $pdo->prepare('UPDATE team_users SET last_login_at = ? WHERE id = ?')->execute([$now, $row['id']]);
+    return true;
+}
+
+/**
+ * Who is logged in to /ops/, or null: ['who' => 'founder' | 'team:5', 'name', 'role' => 'founder' | 'member'].
+ * A team member is read from the database on every request, so switching them off or resetting them ends
+ * their session at once. Without a database only the founder of config.php is known.
+ */
+function ur_auth_staff(?PDO $pdo): ?array
+{
+    if (ur_auth_admin()) {
+        return ['who' => 'founder', 'name' => ucfirst((string) (ur_config()['ops']['user'] ?? 'founder')), 'role' => 'founder'];
+    }
+    $s = $_SESSION['team'] ?? null;
+    if (!is_array($s) || !$pdo || time() - (int) ($s['at'] ?? 0) >= 43200) {
+        return null;
+    }
+    $q = $pdo->prepare('SELECT id, name, role, session_epoch FROM team_users WHERE id = ? AND active = 1');
+    $q->execute([$s['user'] ?? 0]);
+    $row = $q->fetch();
+    if (!$row || (int) $row['session_epoch'] !== (int) ($s['epoch'] ?? -1)) {
+        unset($_SESSION['team']);
+        return null;
+    }
+    return ['who' => 'team:' . $row['id'], 'name' => $row['name'], 'role' => $row['role']];
+}
+
+/** True while the founder of config.php is logged in: for 12 hours at most, and only until the password in config.php changes. */
 function ur_auth_admin(): bool
 {
     $a = $_SESSION['admin'] ?? null;

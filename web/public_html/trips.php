@@ -3,6 +3,7 @@
    starting city, and a ledger where the place name, set very large, is the picture.
    ?hub=delhi re-aims everything; ?couple=1 and ?group=1 filter the ledger. Both work with no JavaScript. */
 require __DIR__ . '/../private_lib/render.php';
+require __DIR__ . '/../private_lib/plans.php';
 require __DIR__ . '/../private_lib/pages/trip-open.php'; // the compass helpers (cp_*); it prints nothing here
 
 $m      = cp_model();
@@ -20,8 +21,9 @@ ur_page_start([
     'description' => 'Goa, Kashmir and Jaisalmer from February 2027. Meghalaya is coming. Price on request: we quote for your exact dates in 24 hours.',
     'family'      => 'compass',
     'path'        => '/trips/',
-    'css'         => ['compass'],
-    'js'          => ['compass'],
+    'css'         => ['brand', 'plans', 'compass'],
+    'js'          => ['compass', 'scenes', 'photos'],
+    'head_js'     => 'nav-gate',
     'wa_text'     => $waBase . ($m['explicit'] ? ', starting from ' . $m['label'] : '') . '.',
 ]);
 ?>
@@ -31,7 +33,7 @@ ur_page_start([
 <section class="cp-top">
   <div class="ur-wrap cp-grid">
     <h1 class="cp-title" data-rise>Three trips open. A&nbsp;fourth on the way.</h1>
-    <p class="ur-lede cp-lede">Price on request — we quote for your exact dates in 24 hours.</p>
+    <p class="ur-lede cp-lede">Price on request — we quote for your exact dates in 24 hours. <a href="/plans/">See day-by-day plans for every state</a>.</p>
 
     <div class="cp-who">
       <fieldset class="cp-pick"><legend class="cp-pick__l">Who’s travelling?</legend>
@@ -107,7 +109,14 @@ ur_page_start([
 
     <p class="cp-empty" data-cp-empty<?= $open ? ' hidden' : '' ?>>Nothing for this yet. <a href="/custom-trip/">Tell us what you want →</a></p>
     <p class="cp-cap ur-muted">Bearings and straight-line distances from <span data-cp-hub><?= e($m['label']) ?></span> to <?= e(cp_cities($m)) ?>, rounded. They are approximate, and they are not travel distances. A compass, not a route.</p>
-    <p class="cp-photos ur-muted">No photographs here yet. We only show our own.</p>
+    <section class="cp-see" aria-labelledby="see-h">
+      <h2 id="see-h">See them day by day</h2>
+      <ul class="pl-grid">
+<?php foreach (PL_TRIP as $s) { $d = pl_plans()[$s]; pl_card("/plans/{$d['region']}/$s/", $s, "p-$s", $d['title'], pl_length($d), 'h3'); } ?>
+      </ul>
+      <p><a class="ur-btn ur-btn--ghost" href="/plans/">See every plan</a></p>
+      <?php pl_credits(array_values(PL_TRIP)); ?>
+    </section>
   </div>
 </section>
 </div>

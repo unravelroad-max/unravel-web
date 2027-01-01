@@ -15,7 +15,7 @@ if (!str_contains((string) $cfg['db']['name'], 'test')) {
 $pdo = ur_db($cfg);
 [$cmd, $email] = [$argv[1] ?? '', $argv[2] ?? ''];
 if ($cmd === 'wipe') {
-    foreach (['stay_blocks', 'stay_rates', 'stay_photos', 'stay_private', 'stay_rooms', 'stays', 'vendor_users', 'vendors'] as $table) {
+    foreach (['notices', 'stay_blocks', 'stay_rates', 'stay_photos', 'stay_private', 'stay_rooms', 'stays', 'vendor_users', 'vendors'] as $table) {
         $pdo->exec('DELETE FROM ' . $table);
     }
 } elseif ($cmd === 'approve') { // approve the owner and create their stay, as the founder's panel does

@@ -33,7 +33,7 @@ const scrollThrough = async (page, step = 120, wait = 16) => {
 const hidden = (page) => page.evaluate(() => {
   const bad = [];
   document.querySelectorAll('main *, .rd-journey *, .rd-wl *').forEach((el) => {
-    if (el.closest('dialog,[hidden],.ur-hp,.ur-chip input,[data-js],[data-nojs],template,.rd-live,.ur-visually-hidden,.rd-wide,.rd-narrow,.ur-done,#who-note,.ur-step:not(.is-current)')) return;
+    if (el.closest('dialog,[hidden],.ur-hp,.ur-chip input,[data-js],[data-nojs],template,.rd-live,.pl-mist,.ur-visually-hidden,.rd-wide,.rd-narrow,.ur-done,#who-note,.ur-step:not(.is-current)')) return;
     const cs = getComputedStyle(el);
     if (cs.display === 'none') return;
     if (+cs.opacity < 0.99 && !el.hasAttribute('opacity') && !el.closest('[opacity]')) bad.push(el.tagName + '.' + (el.getAttribute('class') || '') + ' opacity ' + cs.opacity);
@@ -76,48 +76,6 @@ for (const [mode, [opts, block]] of Object.entries(MODES)) for (const [name, url
   await ctx.close();
 }
 
-/* 3. Home: the road never climbs (the scroll-to-road sum needs that), and the vehicle keeps to the reading line. */
-for (const [w, h] of [[360, 640], [390, 844], [768, 1024], [1440, 900], [1920, 1080]]) {
-  const { ctx, page } = await open(PAGES.home, { viewport: { width: w, height: h } });
-  await page.waitForTimeout(2500);
-  const up = await page.evaluate(() => { const p = document.querySelector('.rd-ghost'), n = p.getTotalLength(); let worst = 0, last = -1e9; for (let i = 0; i <= n; i += 2) { const y = p.getPointAtLength(i).y; worst = Math.max(worst, last - y); last = Math.max(last, y); } return worst; });
-  say(up < 0.6, `road never climbs ${w}`, up.toFixed(2) + 'px');
-  const total = await page.evaluate(() => document.documentElement.scrollHeight - innerHeight);
-  await page.evaluate((y) => scrollTo(0, y), Math.round(total * 0.45));
-  await page.waitForTimeout(1800);
-  // R6: beside a stop's mark the vehicle waits a little off the line, so the line is read from its group, not its picture
-  const at = await page.evaluate(() => document.querySelector('.rd-live--car > g').getScreenCTM().f / innerHeight);
-  say(Math.abs(at - 0.55) < 0.03, `vehicle rides the 55% line ${w}`, (at * 100).toFixed(1) + '%');
-  await ctx.close();
-}
-
-/* 3b. The window changes size mid-page: the road is measured again and the vehicle is back on its line. */
-{
-  const { ctx, page, errors } = await open(PAGES.home, { viewport: { width: 1440, height: 900 } });
-  await page.waitForTimeout(2500);
-  await page.evaluate(() => scrollTo(0, 1500));
-  await page.waitForTimeout(1200);
-  await page.setViewportSize({ width: 390, height: 844 });
-  await page.waitForTimeout(600);
-  await page.evaluate(() => scrollTo(0, 2000));
-  await page.waitForTimeout(1800);
-  const r = await page.evaluate(() => { const g = document.querySelector('.rd-live--car > g'), c = g.getBoundingClientRect(), lane = [...document.querySelectorAll('.rd-lane')].map((l) => l.getBoundingClientRect()).find((b) => b.top < innerHeight * 0.55 && b.bottom > innerHeight * 0.55); return { at: g.getScreenCTM().f / innerHeight, off: lane ? Math.abs(c.left + c.width / 2 - lane.left - lane.width / 2) : -1, spans: document.querySelectorAll('.rd-span').length }; });
-  say(Math.abs(r.at - 0.55) < 0.03 && r.off >= 0 && r.off < 1.5 && !errors.length, 'after resizing 1440 to 390 the vehicle is on the road and on its line', `${(r.at * 100).toFixed(1)}% down, ${r.off.toFixed(1)}px off the lane centre ${errors.join(' | ')}`);
-  await ctx.close();
-}
-/* 3c. A slow first visit (site.js arrives 1.5 s late, after the first paint): what was already seen is not hidden and replayed. */
-{
-  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
-  const page = await ctx.newPage();
-  await page.route('**/site.js*', async (r) => { await new Promise((ok) => setTimeout(ok, 1500)); r.continue(); });
-  await page.addInitScript(() => { window.__low = 1; const look = () => { document.querySelectorAll('.rd-ridge,.rd-sun,.rd-hero h1,.rd-parked,.rd-live--car image').forEach((el) => { if (el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden') window.__low = Math.min(window.__low, +getComputedStyle(el).opacity); }); requestAnimationFrame(look); }; requestAnimationFrame(look); });
-  await page.goto(BASE + PAGES.home, { waitUntil: 'load' });
-  await page.waitForTimeout(2500);
-  const r = await page.evaluate(() => ({ painted: window.UR && UR.painted, low: window.__low, on: document.documentElement.classList.contains('rd-on') }));
-  say(r.painted && r.on && r.low > 0.99, 'slow first visit: the hero that was already painted is never hidden again', `painted ${r.painted}, lowest opacity seen ${r.low}`);
-  await ctx.close();
-}
-
 /* 4. Frame rate while scrolling with the CPU slowed 4x; which properties move; nothing still moving after 5 s. */
 for (const [w, h] of [[390, 844], [1440, 900]]) {
   const { ctx, page } = await open(PAGES.home, { viewport: { width: w, height: h } });
@@ -142,7 +100,7 @@ for (const [w, h] of [[390, 844], [1440, 900]]) {
   say(!layout.length, `only transform, opacity and stroke dashes move, ${w}`, layout.length ? layout.join(', ') : r.props.join(', '));
   await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 });
   await page.waitForTimeout(5200);
-  const still = await page.evaluate(() => new Promise((done) => { let n = 0; const o = new MutationObserver((l) => { n += l.length; }); o.observe(document.documentElement, { attributes: true, subtree: true }); setTimeout(() => { o.disconnect(); done({ n, css: document.getAnimations().filter((a) => a.playState === 'running').length }); }, 1500); }));
+  const still = await page.evaluate(() => new Promise((done) => { let n = 0; const o = new MutationObserver((l) => { n += l.length; }); o.observe(document.documentElement, { attributes: true, subtree: true }); setTimeout(() => { o.disconnect(); done({ n, css: document.getAnimations().filter((a) => a.playState === 'running' && a.timeline === document.timeline).length }); }, 1500); }));
   say(!still.n && !still.css, `nothing still moving 5 s after the last scroll, ${w}`, `${still.n} style changes, ${still.css} running CSS animations`);
   await ctx.close();
 }
@@ -150,7 +108,7 @@ for (const name of ['meghalaya', 'thanks', 'notfound']) {
   const { ctx, page } = await open(PAGES[name]);
   await scrollThrough(page);
   await page.waitForTimeout(5200);
-  const still = await page.evaluate(() => new Promise((done) => { let n = 0; const o = new MutationObserver((l) => { n += l.length; }); o.observe(document.documentElement, { attributes: true, subtree: true }); setTimeout(() => { o.disconnect(); done({ n, css: document.getAnimations().filter((a) => a.playState === 'running').length }); }, 1500); }));
+  const still = await page.evaluate(() => new Promise((done) => { let n = 0; const o = new MutationObserver((l) => { n += l.length; }); o.observe(document.documentElement, { attributes: true, subtree: true }); setTimeout(() => { o.disconnect(); done({ n, css: document.getAnimations().filter((a) => a.playState === 'running' && a.timeline === document.timeline).length }); }, 1500); }));
   say(!still.n && !still.css, `nothing still moving after 5 s, ${name}`, `${still.n} style changes, ${still.css} running CSS animations`);
   await ctx.close();
 }
@@ -159,7 +117,7 @@ for (const name of ['meghalaya', 'thanks', 'notfound']) {
 for (const [name, url] of Object.entries(PAGES)) {
   const { ctx, page } = await open(url, { viewport: { width: 1440, height: 900 } });
   await page.waitForTimeout(2000);
-  const want = await page.evaluate(() => [...document.querySelectorAll('a[href],button,input:not([type=hidden]),select,textarea')].filter((el) => !el.disabled && el.tabIndex >= 0 && el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden' && !el.closest('dialog:not([open]),[inert]')).length);
+  const want = await page.evaluate(() => [...document.querySelectorAll('a[href],button,input:not([type=hidden]),select,textarea,summary')].filter((el) => !el.disabled && el.checkVisibility() && el.tabIndex >= 0 && el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden' && !el.closest('dialog:not([open]),[inert]')).length);
   const seen = new Set(), noRing = [], off = [];
   for (let i = 0; i < want + 30; i++) {
     await page.keyboard.press('Tab');
@@ -182,81 +140,6 @@ for (const [name, url] of Object.entries(PAGES)) {
   say(reached >= want, `keyboard reaches every control, ${name}`, `${reached} of ${want} (radio groups count once per group by Tab)`);
   say(!noRing.length, `visible focus on every control, ${name}`, noRing.slice(0, 5).join(' | '));
   say(!off.length, `focused control is on screen, ${name}`, off.slice(0, 5).join(' | '));
-  await ctx.close();
-}
-
-/* 6. Home: the "Who's travelling?" chips, the quote sheet, and the first phone screen. */
-{
-  const { ctx, page, errors } = await open(PAGES.home, { viewport: { width: 360, height: 640 } });
-  await page.waitForTimeout(2500);
-  const first = await page.evaluate(() => ['.rd-hero h1', '.rd-hero .ur-lede', '.rd-hero .ur-btn--primary', '.rd-hero .ur-wa-link'].map((s) => { const r = document.querySelector(s).getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight; }));
-  say(first.every(Boolean), 'first phone screen 360x640 shows headline, line, Get my quote and Chat on WhatsApp', first.join(','));
-  const visible = () => page.evaluate(() => [...document.querySelectorAll('.rd-stops .rd-trip h3')].filter((el) => el.getClientRects().length).map((el) => el.textContent.trim()));
-  await page.locator('#who-couple').check({ force: true });
-  const couples = await visible();
-  await page.locator('#who-couple').uncheck({ force: true });
-  await page.locator('#who-group').check({ force: true });
-  const groups = await visible();
-  await page.locator('#who-group').uncheck({ force: true });
-  await page.locator('[data-rd-wf]').click(); // R2: a button that opens the note, not a chip that looks like a filter
-  const note = await page.evaluate(() => document.querySelector('#who-note').getClientRects().length > 0);
-  say(couples.length === 3 && groups.length === 2 && note, 'chips filter the trips', `couples: ${couples.join(', ')}; groups: ${groups.join(', ')}; women-first note shown: ${note}`);
-  await page.locator('[data-rd-wf]').click();
-  await page.locator('.rd-trip [data-quote-open]').first().click();
-  await page.waitForTimeout(900);
-  say(await page.evaluate(() => !!document.querySelector('dialog[open]')), 'Get my quote opens the quote sheet');
-  say(!errors.length, 'console errors, home interactions', errors.join(' | '));
-  await ctx.close();
-}
-
-/* 7. Home with the tunnel intro (fresh session, no ?loader=off): left to end, and skipped with Escape.
-   R1: from the moment the cover starts to leave, the hero scene is already in its final state: nothing hidden,
-   nothing fading, nothing moving. Watched on every frame from then until 1.5 s after the page is given back. */
-for (const how of ['plays to the end', 'skipped with Escape']) {
-  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
-  const page = await ctx.newPage();
-  const errors = [];
-  page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
-  page.on('pageerror', (e) => errors.push('pageerror: ' + e.message));
-  await page.addInitScript(() => {
-    const w = window; w.__r1 = { frames: 0, low: 1, moved: 0, waiting: 0, first: null, ended: 0 };
-    const look = () => {
-      const html = document.documentElement, state = html.getAttribute('data-intro');
-      if ((state === 'out' || state === null) && document.querySelector('.rd-scene')) {
-        const parts = [...document.querySelectorAll('.rd-ridge,.rd-sun,.rd-stars circle,.rd-scene .rd-bed,.rd-scene .rd-mid')];
-        const car = [...document.querySelectorAll('.rd-parked,.rd-live--car image')].filter((el) => getComputedStyle(el).visibility !== 'hidden' && el.getClientRects().length);
-        const low = Math.min(...parts.concat(car).map((el) => +getComputedStyle(el).opacity), car.length ? 1 : 0);
-        const moved = parts.filter((el) => getComputedStyle(el).transform !== 'none').length;
-        const undrawn = [...document.querySelectorAll('.rd-scene .rd-bed:not([data-rd])')].filter((el) => getComputedStyle(el).strokeDasharray !== 'none').length;
-        if (!w.__r1.first) w.__r1.first = { state, low, moved, undrawn, waiting: html.classList.contains('rd-intro') };
-        w.__r1.frames++; w.__r1.low = Math.min(w.__r1.low, low); w.__r1.moved += moved + undrawn; w.__r1.waiting += html.classList.contains('rd-intro') ? 1 : 0;
-      }
-      requestAnimationFrame(look);
-    };
-    requestAnimationFrame(look);
-    document.addEventListener('ur:intro-end', () => { w.__r1.ended = performance.now(); });
-  });
-  await page.goto(BASE + '/', { waitUntil: 'load' });
-  const covered = await page.evaluate(() => document.documentElement.hasAttribute('data-intro'));
-  if (how !== 'plays to the end') { await page.waitForTimeout(900); await page.keyboard.press('Escape'); }
-  await page.waitForFunction(() => !document.documentElement.hasAttribute('data-intro'), null, { timeout: 15000 }).catch(() => {});
-  const gone = await page.evaluate(() => !document.documentElement.hasAttribute('data-intro'));
-  for (let i = 0; i < 4; i++) { await page.screenshot({ path: path.join(HERE, 'shots', `intro-${how.split(' ')[0]}-after-${i}.png`) }); await page.waitForTimeout(100); }
-  await page.waitForTimeout(1500);
-  const r = await page.evaluate(() => ({ ...window.__r1, on: document.documentElement.classList.contains('rd-on'), h1: document.querySelector('.rd-hero h1').getBoundingClientRect().top }));
-  say(covered && gone, `intro ${how}: it covered the page, then gave it back`, `covered ${covered}, gone ${gone}`);
-  say(r.on && r.frames > 20 && r.first && r.first.low > 0.99 && !r.first.moved && !r.first.undrawn && !r.first.waiting, `R1 intro ${how}: hero scene in its final state at the first frame the cover starts to leave`, JSON.stringify(r.first));
-  say(r.low > 0.99 && !r.moved && !r.waiting && r.h1 > 0, `R1 intro ${how}: no fade and no settle afterwards`, `${r.frames} frames watched, lowest opacity ${r.low}, frames with a part moving or undrawn ${r.moved}, frames waiting ${r.waiting}`);
-  say(!errors.length, `intro ${how}: console errors`, errors.join(' | '));
-  await ctx.close();
-}
-/* 7b. No intro (a second visit in the session): the settle still plays, and ends whole. */
-{
-  const { ctx, page } = await open(PAGES.home);
-  const early = await page.evaluate(() => document.documentElement.classList.contains('rd-intro'));
-  await page.waitForTimeout(3500);
-  const end = await page.evaluate(() => ({ intro: document.documentElement.classList.contains('rd-intro'), parts: [...document.querySelectorAll('.rd-ridge,.rd-sun,.rd-stars circle,.rd-live--car image')].filter((el) => +getComputedStyle(el).opacity < 0.99).length }));
-  say(early && !end.intro && !end.parts, 'R1 no intro: the hero scene settles once and ends whole', `settling at load ${early}, still settling ${end.intro}, parts not shown ${end.parts}`);
   await ctx.close();
 }
 
@@ -289,87 +172,6 @@ if (SEND) {
 
 /* 9. The review fixes (design/REVIEW-FIXES.md, section R), one check or more per item. */
 const rect = (page, sel) => page.evaluate((s) => [...document.querySelectorAll(s)].filter((el) => el.getClientRects().length).map((el) => { const r = el.getBoundingClientRect(); return { l: r.left, r: r.right, t: r.top, b: r.bottom, text: el.textContent.replace(/\s+/g, ' ').trim() }; }), sel);
-{ // R2, R3, R4, R5, R10 on the home page
-  const { ctx, page, errors } = await open(PAGES.home);
-  await page.waitForTimeout(1500);
-  const status = () => page.evaluate(() => { const el = document.querySelector('.rd-status'); return el.getAttribute('role') + ': ' + el.textContent; });
-  await page.locator('#who-couple').check({ force: true });
-  const s1 = await status();
-  await page.locator('#who-group').check({ force: true });
-  const s2 = await status();
-  await page.locator('#who-couple').uncheck({ force: true });
-  const s3 = await status();
-  await page.locator('#who-group').uncheck({ force: true });
-  say(s1 === 'status: Showing 2 of 3 trips.' && s2 === 'status: Showing 3 of 3 trips.' && s3 === 'status: Showing 1 of 3 trips.', 'R2 the filter says its result through role=status', [s1, s2, s3].join(' / '));
-  const wf = () => page.evaluate(() => { const b = document.querySelector('[data-rd-wf]'), n = document.getElementById(b.getAttribute('aria-controls')), cs = getComputedStyle(b.querySelector('span')); return { tag: b.tagName, type: b.type, open: b.getAttribute('aria-expanded'), note: n.getClientRects().length > 0, mark: !!b.querySelector('i[aria-hidden=true]'), bg: cs.backgroundColor, stripe: getComputedStyle(n).borderLeftWidth !== getComputedStyle(n).borderRightWidth }; });
-  const w0 = await wf();
-  await page.locator('[data-rd-wf]').focus();
-  await page.keyboard.press('Enter');
-  const w1 = await wf();
-  await page.keyboard.press('Space');
-  const w2 = await wf();
-  say(w0.tag === 'BUTTON' && w0.type === 'button' && w0.mark && w0.open === 'false' && !w0.note && w1.open === 'true' && w1.note && w2.open === 'false' && !w2.note, 'R2 Women-first is a button with aria-expanded that opens and closes its note (keyboard)', JSON.stringify([w0.open, w0.note, w1.open, w1.note, w2.open, w2.note]));
-  say(w1.bg === w0.bg && !w1.stripe, 'R2 Women-first is never filled like an active filter; its note has no stripe', `closed ${w0.bg}, open ${w1.bg}`);
-  const rows = await page.evaluate(() => [...document.querySelectorAll('.rd-stops [data-who]')].map((li) => ({ who: li.dataset.who, btn: li.querySelector('.ur-btn').textContent.replace(/\s+/g, ' ').trim(), meta: li.querySelector('.rd-meta').innerText.replace(/\s+/g, ' ') })));
-  say(rows.length === 3 && rows.every((r) => /^Get my quote for /.test(r.btn)) && rows.filter((r) => /Groups of 8–10 · ages 18–35/.test(r.meta)).map((r) => r.who).join() === 'group', 'R3 trip rows say "Get my quote for {trip}"; the small-group trip says its group size and ages', rows.map((r) => r.btn + ' [' + r.meta + ']').join(' | '));
-  const head = await page.evaluate(() => document.querySelector('.rd-trips .rd-head').innerText);
-  say(/Price on request\. It depends on your dates and stay; the quote is free\./.test(head) && !/we quote for your exact dates/.test(head), 'R3 one price line under the trips heading');
-  const steps = await page.evaluate(() => ({ titles: [...document.querySelectorAll('.rd-step h3')].map((h) => h.textContent.trim()), whys: [...document.querySelectorAll('.rd-whys li')].map((l) => l.textContent.trim()), after: !!document.querySelector('.rd-how ol.rd-stops + .rd-whys'), paired: document.querySelectorAll('.rd-step .rd-why, .rd-key').length }));
-  const how = await ctx.newPage();
-  await how.goto(BASE + '/how-it-works/', { waitUntil: 'domcontentloaded' });
-  const real = await how.evaluate(() => [...document.querySelectorAll('.ps-step__title')].map((h) => h.textContent.trim()));
-  await how.close();
-  say(real.length === 4 && JSON.stringify(real) === JSON.stringify(steps.titles), 'R4 the step titles are those of /how-it-works/, exactly', steps.titles.join(' | '));
-  say(steps.whys.length === 4 && steps.after && !steps.paired, 'R4 the four reasons are their own list after the steps; no step is paired with a reason', steps.whys.join(' | '));
-  const adi = await page.evaluate(() => { const s = document.querySelector('.rd-photo'); return { label: s.getAttribute('aria-label'), text: s.textContent.trim(), block: document.querySelector('#founder').innerText.replace(/\s+/g, ' ') }; });
-  say(adi.label === 'Photo of adi, not added yet' && adi.text === 'Photo of adi: not added yet', 'R5 the stand-in wording', `${adi.label} / ${adi.text}`);
-  say(adi.block.includes('We’re new. First departures are from February 2027, so there are no reviews yet. What protects you: you pay only to the business account, you get a numbered invoice, and your voucher comes within 2 hours of confirmation or you get a full refund.'), 'R5 the "We’re new" lines follow the founder block');
-  const end = await page.evaluate(() => { const c = document.querySelectorAll('.ur-closing'), e = document.querySelector('.rd-end').getBoundingClientRect(), p = document.querySelector('.rd-ghost'), last = p.getPointAtLength(p.getTotalLength()), j = document.querySelector('.rd-journey').getBoundingClientRect(); return { bands: c.length, h: c[0] && c[0].querySelector('h2').textContent, old: document.querySelectorAll('.rd-end h2, .rd-end a').length, seam: c[0] ? Math.abs(c[0].getBoundingClientRect().top - e.bottom) : -1, navy: getComputedStyle(document.querySelector('.rd-end')).backgroundColor === getComputedStyle(c[0]).backgroundColor, roadEndsIn: last.y + j.top > e.top && last.y + j.top < e.bottom }; });
-  say(end.bands === 1 && end.h === 'Not seeing your trip?' && !end.old, 'R10 home uses the shared closing band, once; the hand-built one is gone', JSON.stringify(end));
-  say(end.seam < 1 && end.navy && end.roadEndsIn, 'R10 the road still ends at the band (in the same navy, touching it)', `seam ${end.seam}px, road ends inside the navy ${end.roadEndsIn}`);
-  say(!errors.length, 'console errors, review-fix checks on home', errors.join(' | '));
-  await ctx.close();
-}
-/* R6: the vehicle never rests on a stop's mark (390 px), and the marks keep 8 px from the screen edge. */
-{
-  const { ctx, page } = await open(PAGES.home);
-  await page.waitForTimeout(2500);
-  const marks = await page.evaluate(() => [...document.querySelectorAll('.rd-journey .rd-dot:not(.rd-dot--soon)')].filter((el) => el.getClientRects().length).map((el) => { const r = el.getBoundingClientRect(); return Math.round(r.top + r.height / 2 + scrollY); }));
-  let worst = 1e9, where = '', n = 0;
-  for (const y of marks) for (const off of [-34, -14, -3, 0, 3, 14, 34]) {
-    const to = Math.round(y + off - 844 * 0.55);
-    if (to < 0) continue;
-    await page.evaluate((v) => scrollTo(0, v), to);
-    await page.waitForTimeout(1100); // the scroll smoothing and the hop are both over
-    const gap = await page.evaluate(() => { const c = document.querySelector('.rd-live--car image').getBoundingClientRect(); return Math.min(...[...document.querySelectorAll('.rd-journey .rd-dot.is-on:not(.rd-dot--soon)')].map((el) => { const d = el.getBoundingClientRect(); return (c.right < d.left || d.right < c.left) ? 999 : Math.max(d.top - c.bottom, c.top - d.bottom); })); });
-    n++;
-    if (gap < worst) { worst = gap; where = `mark at ${y}, line ${off} px from it`; }
-  }
-  say(n > 30 && worst >= 2, 'R6 no stop mark under the vehicle at rest, 390 px', `${n} resting places beside ${marks.length} marks; nearest the vehicle comes to a mark: ${worst.toFixed(1)} px (${where})`);
-  await ctx.close();
-  for (const w of [320, 360, 390]) {
-    const { ctx, page } = await open(PAGES.home, { viewport: { width: w, height: 700 } });
-    await page.waitForTimeout(1500);
-    await scrollThrough(page, 240, 8);
-    const d = await rect(page, '.rd-journey .rd-dot');
-    const min = Math.min(...d.map((r) => Math.min(r.l, w - r.r)));
-    say(d.length >= 9 && min > 7.95, `R6 stop marks at least 8 px from the screen edge, ${w}`, `${d.length} marks, nearest ${min.toFixed(1)} px`);
-    await ctx.close();
-  }
-}
-/* R7: at 1440 the headline breaks after "road", and the two stretches of empty road are about half what they were (358 px). */
-{
-  const { ctx, page } = await open(PAGES.home, { viewport: { width: 1440, height: 900 } });
-  await page.waitForTimeout(2500);
-  const r = await page.evaluate(() => {
-    const Y = (s, e) => document.querySelector(s).getBoundingClientRect()[e] + scrollY;
-    const spans = [...document.querySelectorAll('.rd-hero h1 .rd-line')].map((el) => ({ text: el.textContent.trim(), rows: new Set([...el.getClientRects()].map((r) => Math.round(r.top))).size, top: el.getBoundingClientRect().top }));
-    return { lines: spans.length === 2 && spans.every((s) => s.rows === 1) && spans[1].top > spans[0].top + 20 ? spans.map((s) => s.text) : ['not two lines: ' + JSON.stringify(spans)], gap1: document.querySelector('#bunny') ? Math.max(Y('.bn-line', 'top') - Y('.rd-soon', 'bottom'), Y('#how-h', 'top') - Y('.bn-home img', 'bottom')) : Y('#how-h', 'top') - Y('.rd-soon', 'bottom') /* Bunny, when switched on, stands in this stretch */, gap2: Y('#adi-h', 'top') - Y('.rd-whys', 'bottom') };
-  });
-  say(r.lines.join(' / ') === 'Where every road / tells a story.', 'R7 headline at 1440 breaks as "Where every road / tells a story."', r.lines.join(' / '));
-  say(r.gap1 <= 215 && r.gap2 <= 215, 'R7 the two empty stretches of road at 1440 are 60% or less of the old 358 px', `after the Meghalaya card ${Math.round(r.gap1)} px, after How it works ${Math.round(r.gap2)} px (half would be 179)`);
-  await ctx.close();
-}
 /* R8: the Meghalaya page. */
 {
   for (const [w, h] of [[360, 640], [390, 844], [768, 1024], [1440, 900]]) {
@@ -399,21 +201,21 @@ const rect = (page, sel) => page.evaluate((s) => [...document.querySelectorAll(s
   for (const name of ['thanks', 'thanks-empty']) { const { ctx, page } = await open(PAGES[name]); titles[name] = await page.title(); await ctx.close(); }
   say(titles['thanks-empty'] === 'Nothing was sent | Unraveled Road' && titles.thanks === 'Request received | Unraveled Road', 'R9 /thank-you/ with no reference is titled "Nothing was sent"', JSON.stringify(titles));
   const cars = [];
-  for (const name of ['home', 'meghalaya', 'thanks', 'notfound']) {
+  for (const name of ['meghalaya', 'thanks', 'notfound']) {
     const { ctx, page } = await open(PAGES[name], { javaScriptEnabled: false });
     cars.push(...await page.evaluate(() => [...document.querySelectorAll('img[src*="car.svg"], image')].map((el) => el.getAttribute('src') || el.getAttribute('href'))));
     await ctx.close();
   }
-  say(cars.length === 4 && cars.every((u) => /^\/assets\/img\/road\/car\.svg\?v=[0-9a-z]+$/.test(u)), 'R9 every car.svg URL is printed through ur_asset()', cars.join(' | '));
+  say(cars.length === 3 && cars.every((u) => /^\/assets\/img\/road\/car\.svg\?v=[0-9a-z]+$/.test(u)), 'R9 every car.svg URL is printed through ur_asset()', cars.join(' | '));
   for (const w of [320, 390]) {
     const { ctx, page } = await open(PAGES.home, { viewport: { width: w, height: 844 } });
     await page.addStyleTag({ content: 'html{font-size:200%!important}' });
     await page.waitForTimeout(1500);
     await scrollThrough(page, 400, 8);
-    const out = (await rect(page, '.rd-journey .ur-btn')).filter((r) => r.r > w + 0.5 || r.l < 0);
+    const out = (await rect(page, '.hm .ur-btn')).filter((r) => r.r > w + 0.5 || r.l < 0);
     // sideways scroll is asked of 390 only: at 320 with text doubled the shared footer's links are 38 px too wide (reported, not ours)
     const side = w === 320 ? 0 : await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
-    say(!out.length && side <= 0, `R9 with text at 200% no button on the home road runs off a ${w} px screen`, out.map((r) => `${r.text} ${Math.round(r.l)}..${Math.round(r.r)}`).join(' | ') + ` sideways ${side}px`);
+    say(!out.length && side <= 0, `R9 with text at 200% no button on the home page runs off a ${w} px screen`, out.map((r) => `${r.text} ${Math.round(r.l)}..${Math.round(r.r)}`).join(' | ') + ` sideways ${side}px`);
     await ctx.close();
   }
 }

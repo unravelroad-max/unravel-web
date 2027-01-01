@@ -5,7 +5,7 @@ http_response_code(404);
 ur_page_start([
     'title'   => 'Page not found | Unraveled Road',
     'family'  => 'road',
-    'css'     => ['road'],
+    'css'     => ['brand', 'road'],
     'js'      => ['road'],
     'noindex' => true,
 ]);

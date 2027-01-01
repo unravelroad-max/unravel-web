@@ -27,20 +27,24 @@ RewriteRule (^|/)\.(?!well-known/) - [R=404,L]
 # THE_REQUEST is what the browser asked for, so the clean URLs rewritten below are not caught.
 # /404.php is left out because the 404 page itself is fetched that way.
 RewriteCond %{THE_REQUEST} ^\S+\s+[^?\s]*\.php[/?\s] [NC]
-RewriteCond %{REQUEST_URI} !^/(api/lead|api/bunny|404)\.php$
+RewriteCond %{REQUEST_URI} !^/(api/lead|api/bunny|api/ops|api/partner|404)\.php$
 RewriteRule ^ - [R=404,L]
 
 # Add the closing slash to a clean URL.
-RewriteRule ^(trips|custom-trip|how-it-works|about|cancellation-policy|payment-terms|privacy|thank-you|stays|partners|plan-my-trip|partner|ops)$ /$1/ [R=301,L]
+RewriteRule ^(trips|custom-trip|how-it-works|about|cancellation-policy|payment-terms|privacy|thank-you|stays|partners|plan-my-trip|plans|partner|ops)$ /$1/ [R=301,L]
 RewriteRule ^(trips|stays)/([a-z0-9-]+)$ /$1/$2/ [R=301,L]
-RewriteRule ^(partner|ops)/([a-z-]+)$ /$1/$2/ [R=301,L]
+RewriteRule ^(partner|ops|plans)/([a-z-]+)$ /$1/$2/ [R=301,L]
+RewriteRule ^plans/([a-z-]+)/([a-z-]+)$ /plans/$1/$2/ [R=301,L]
 
 # Clean URLs.
 RewriteRule ^trips/$ trips.php [L]
 # The slug from the path goes last so that it wins over a ?slug= in the query.
 RewriteRule ^trips/([a-z0-9-]+)/$ trip.php?%{QUERY_STRING}&slug=$1 [L]
-RewriteRule ^(custom-trip|how-it-works|about|cancellation-policy|payment-terms|privacy|thank-you|stays|partners|plan-my-trip)/$ $1.php [L]
+RewriteRule ^(custom-trip|how-it-works|about|cancellation-policy|payment-terms|privacy|thank-you|stays|partners|plan-my-trip|plans)/$ $1.php [L]
 RewriteRule ^stays/([a-z0-9-]+)/$ stay.php?%{QUERY_STRING}&code=$1 [L]
+# A state, or one plan in it.
+RewriteRule ^plans/([a-z-]+)/$ plans.php?%{QUERY_STRING}&region=$1&plan= [L]
+RewriteRule ^plans/([a-z-]+)/([a-z-]+)/$ plans.php?%{QUERY_STRING}&region=$1&plan=$2 [L]
 # The owner dashboard and the founder's panel: one file each, the page name in ?p=.
 RewriteRule ^(partner|ops)/$ $1.php [L]
 RewriteRule ^(partner|ops)/([a-z-]+)/$ $1.php?%{QUERY_STRING}&p=$2 [L]

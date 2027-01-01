@@ -11,6 +11,7 @@ if ($isPost) {
         $error = ['password' => 'Use a password of 10 to 72 characters'];
         http_response_code(422);
     } else {
+        $who = ur_partner_confirming($pdo, 'reset_token_hash', $raw);
         $q = $pdo->prepare(
             'UPDATE vendor_users SET password_hash = ?, session_epoch = session_epoch + 1, reset_token_hash = NULL, reset_expires_at = NULL,
                     email_verified_at = COALESCE(email_verified_at, ?), verify_token_hash = NULL
@@ -20,6 +21,7 @@ if ($isPost) {
         if ($raw === '' || $q->rowCount() !== 1) {
             $dead();
         }
+        ur_partner_confirmed($pdo, $who, $now);
         ur_auth_logout();
         ur_partner_done('/partner/login/', 'Your password is changed. Log in with the new one.');
     }

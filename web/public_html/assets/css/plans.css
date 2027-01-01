@@ -1,0 +1,161 @@
+/* Unraveled Road: the plan pages (/plans/…), and the cards and colours of the home page. Builds on base.css.
+   The founder's four colours come from brand.css; here green is also the ink.
+   A clicked card and the next page's scene share a view-transition-name, so the photo opens to full screen.
+   base.css turns page transitions and animations off for reduced motion; every end state here is the visible one. */
+
+::view-transition-group(*){animation-duration:.7s;animation-timing-function:cubic-bezier(.7,0,.15,1)}
+::view-transition-old(*),::view-transition-new(*){height:100%;object-fit:cover;overflow:clip}
+/* The header and the new title stay in front while a photo grows. */
+.ur-header{view-transition-name:ur-top}
+.pl-hero{view-transition-name:pl-words}
+::view-transition-old(pl-words){animation:pl-out .18s both}
+@keyframes pl-out{to{opacity:0}}
+/* The place being left stays put behind the growing photo, so the page never flashes cream in between. */
+.pl-scene,.pl-card img{view-transition-class:pl-place}
+/* One photo in two crops: the next crop covers the last one early in the move, so the two never show through each other. */
+::view-transition-old(*.pl-place){animation:none;mix-blend-mode:normal}
+::view-transition-new(*.pl-place){animation:pl-in .22s both;mix-blend-mode:normal}
+@keyframes pl-in{from{opacity:0}}
+::view-transition-old(*.pl-place):only-child{animation:none}
+::view-transition-group(pl-words){z-index:1}
+::view-transition-group(ur-top){z-index:2}
+
+/* Green and cream carry the page. Yellow is only the main button (on green); coral is only the day markers (on cream),
+   never text: coral on cream is too weak to read. */
+.pl-index,.pl-scene,.pl-over,.hm{
+  --ur-navy:var(--brand-green);
+  --ur-sun:color-mix(in srgb,var(--ur-yellow) 85%,var(--ur-cream));--ur-road-deep:var(--ur-navy);--ur-focus:var(--ur-navy);
+  --ur-paper:color-mix(in srgb,var(--ur-cream) 60%,white);--ur-muted:color-mix(in srgb,var(--ur-navy) 78%,var(--ur-cream));
+  --ur-ridge:color-mix(in srgb,var(--ur-navy) 65%,var(--ur-cream));--ur-line:color-mix(in srgb,var(--ur-navy) 18%,var(--ur-cream));
+}
+.pl-index,.hm{background:var(--ur-cream);color:var(--ur-navy)}
+
+/* ---------- the scene ---------- */
+.pl-scene{position:fixed;inset:0;z-index:-1;height:100lvh;overflow:hidden;background:var(--ur-navy)}
+.pl-scene img{display:block;width:100%;height:100%;object-fit:cover;animation:pl-push 2.5s var(--ur-ease) both}
+@keyframes pl-push{from{transform:scale(1.08)}to{transform:scale(1.02)}}
+/* The photo leans in as the page scrolls over it. */
+@media (prefers-reduced-motion:no-preference){
+  @supports (animation-timeline:scroll()){
+    .pl-scene picture{display:block;height:100%;animation:pl-lean linear both;animation-timeline:scroll();animation-range:0 100vh}
+  }
+}
+.pl-scene picture{display:block;height:100%}
+@keyframes pl-lean{to{transform:scale(1.1) translateY(-2%)}}
+
+.pl-over{--ur-focus:var(--ur-cream);color:var(--ur-cream)}
+.pl-hero{display:flex;flex-direction:column;justify-content:flex-end;min-height:68svh;padding-block:var(--ur-s5)}
+.pl-hero--full{min-height:calc(100svh - 72px);padding-bottom:var(--ur-s7)}
+.pl-hero h1{max-width:12em;margin-bottom:var(--ur-s3);font-size:clamp(3rem,1.6rem + 6.4vw,7rem);line-height:.95;text-shadow:0 2px 24px color-mix(in srgb,var(--ur-navy) 60%,transparent)}
+.pl-hero .ur-lede{text-shadow:0 1px 10px var(--ur-navy)}
+.pl-hero .ur-actions{margin-bottom:0}
+.pl-hero a:not(.ur-btn){color:inherit}
+.pl-hero .ur-actions a:not(.ur-btn),.pl-crumb a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.pl-crumb{margin-bottom:auto}
+.pl-hero .pl-crumb a{padding-inline:var(--ur-s4);border-radius:var(--ur-r-pill);background:var(--ur-navy);text-decoration:none}
+.pl-hero .pl-crumb a:hover{text-decoration:underline}
+
+/* Phones: the shade is behind the words and scrolls with them, so they never slide up onto bare sky. Black, not green: the photo keeps its colours. */
+@media (max-width:1023.9px){
+  .pl-hero{background:linear-gradient(transparent,color-mix(in srgb,black 54%,transparent) 34%,color-mix(in srgb,black 60%,transparent))}
+  .pl-plans{background:linear-gradient(color-mix(in srgb,black 60%,transparent),transparent 9rem)}
+}
+.pl-hours{margin:var(--ur-s3) 0 0}
+.pl-hero .pl-crumb a:focus-visible{box-shadow:0 0 0 8px var(--ur-navy)}
+
+/* ---------- who's travelling: links that look like the site's chips ---------- */
+.pl-chips{display:flex;flex-wrap:wrap;gap:var(--ur-s2);margin-block:var(--ur-s3)}
+.pl-chips a,.pl-hero .pl-chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 var(--ur-s4);border:1.5px solid var(--ur-ridge);border-radius:var(--ur-r-pill);background:var(--ur-paper);color:var(--ur-navy);font-weight:500;text-decoration:none}
+.pl-chips a[aria-current]{view-transition-name:pl-pill} /* the filled chip slides to the next choice */
+.pl-chips a:hover{border-color:var(--ur-navy)}
+.pl-chips a[aria-current],.pl-hero .pl-chips a[aria-current]{background:var(--ur-navy);color:var(--ur-cream);border-color:currentColor}
+
+/* ---------- cards ---------- */
+.pl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,max(8rem,50% - 6px)),1fr));gap:var(--ur-s3);margin:var(--ur-s5) 0;padding:0;list-style:none}
+.pl-card a{display:flex;flex-direction:column;height:100%;overflow:hidden;border-radius:var(--ur-r-card);background:var(--ur-paper);color:var(--ur-navy);text-decoration:none}
+.pl-card img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.pl-card a:focus-visible{outline-offset:3px}
+/* photos.js draws the moving photo exactly over the still one, under the name. */
+.pl-card a{position:relative}
+.pl-live{position:absolute;pointer-events:none}
+.pl-card__t{position:relative;background:var(--ur-paper);padding:var(--ur-s3)}
+.pl-card h2,.pl-card h3{margin-bottom:var(--ur-s1);font-size:1.1875rem;line-height:1.15}
+.pl-card a:hover :is(h2,h3){text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
+.pl-card__t span{display:block;font-size:1rem;line-height:1.4;text-wrap:balance;color:var(--ur-muted)}
+.pl-plans{display:flow-root;padding-bottom:var(--ur-s7)}
+.pl-for{max-width:36em;padding:var(--ur-s3) var(--ur-s4);border-radius:var(--ur-r-control);background:var(--ur-paper);color:var(--ur-navy)}
+
+@media (prefers-reduced-motion:no-preference){
+  .pl-card a{transition:transform .5s var(--al-spring)}
+  .pl-card a:active{transform:scale(.975);transition:transform .12s}
+  .pl-card img{transition:transform .5s var(--al-out)}
+  @media (hover:hover){.pl-card a:hover img{transform:scale(1.08)}} /* alive.js moves it with the pointer */
+  /* The coral dots grow in as their line comes up the screen. */
+  @supports (animation-timeline:view()){
+    .pl-days li::before,.hm-steps li::before{animation:pl-dot linear both;animation-timeline:view();animation-range:entry 0% cover 20%}
+  }
+}
+@keyframes pl-dot{from{transform:scale(0)}}
+
+/* ---------- lists of plans and places: no two rows the same ----------
+   Phones: one wide card, then two pairs that lean opposite ways. From 640 px: a double beside a single, then three.
+   Wide screens: every row has one double, left in one row and right in the next. A card left over at the end lies on its side. */
+.pl-flow{grid-template-columns:repeat(20,minmax(0,1fr));gap:var(--ur-s3)}
+.pl-flow .pl-card{grid-column:span 11}
+.pl-flow .pl-card:is(:nth-child(5n+3),:nth-child(5n+4)){grid-column:span 9}
+.pl-flow .pl-card:nth-child(5n+1){grid-column:1/-1}
+.pl-flow .pl-card img{flex:none;height:12.5rem;aspect-ratio:auto}
+.pl-flow .pl-card:nth-child(5n+1) img{height:15rem}
+.pl-flow .pl-card__t{flex:1}
+@media (max-width:639.98px){
+  .pl-flow .pl-card:is(:nth-child(5n+2),:nth-child(5n+4)):last-child{grid-column:1/-1}
+}
+
+.pl-more{margin-top:var(--ur-s8)}
+
+.pl-credits summary{min-height:44px;padding-block:var(--ur-s3);cursor:pointer}
+.pl-over .pl-plans .pl-credits{width:fit-content;max-width:100%;padding-inline:var(--ur-s4);border-radius:var(--ur-r-control);background:var(--ur-navy)}
+.pl-plans .pl-credits a{color:inherit}
+.pl-credits ul{padding-left:1.2em;overflow-wrap:anywhere}
+
+@media (min-width:640px){
+  .pl-grid{grid-template-columns:repeat(3,1fr);gap:var(--ur-s4)}
+}
+@media (min-width:1024px){
+  /* Wide screens: the shade sits behind the words on the left, the view on the right is the photo as it is. */
+  .pl-scene::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,black 72%,transparent),color-mix(in srgb,black 60%,transparent) 46%,transparent 82%)}
+  .pl-hero h1{max-width:7.5em}
+  .pl-grid{grid-template-columns:repeat(4,1fr)}
+  .pl-card h2,.pl-card h3{font-size:1.3125rem}
+}
+/* The mosaic of .pl-flow on wider screens; see the note above it. */
+@media (min-width:640px){
+  .pl-flow{grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--ur-s4)}
+  .pl-flow .pl-card:nth-child(n) img{height:15rem}
+}
+@media (min-width:640px) and (max-width:1023.98px){
+  .pl-flow .pl-card:nth-child(n){grid-column:span 4}
+  .pl-flow .pl-card:is(:nth-child(10n+1),:nth-child(10n+7)){grid-column:span 8}
+  .pl-flow .pl-card:nth-child(5n+4):last-child{grid-column:span 8}
+}
+@media (min-width:1024px){
+  .pl-flow .pl-card:nth-child(n){grid-column:span 3}
+  .pl-flow .pl-card:is(:nth-child(6n+1),:nth-child(6n),:nth-child(6n+2):last-child){grid-column:span 6}
+  .pl-flow .pl-card:nth-child(n) img{height:18rem}
+}
+/* The last one, alone in its row: it lies on its side, the photo no wider than its file. */
+@media (min-width:640px) and (max-width:1023.98px){
+  .pl-flow .pl-card:is(:nth-child(5n+1),:nth-child(5n+3)):last-child{grid-column:1/-1}
+  .pl-flow .pl-card:is(:nth-child(5n+1),:nth-child(5n+3)):last-child a{flex-direction:row}
+  .pl-flow .pl-card:is(:nth-child(5n+1),:nth-child(5n+3)):last-child img{width:60%}
+}
+@media (min-width:1024px){
+  .pl-flow .pl-card:is(:nth-child(6n+1),:nth-child(6n+4)):last-child{grid-column:1/-1}
+  .pl-flow .pl-card:nth-child(6n+5):last-child{grid-column:span 9}
+  .pl-flow .pl-card:is(:nth-child(6n+1),:nth-child(6n+4),:nth-child(6n+5)):last-child a{flex-direction:row}
+  .pl-flow .pl-card:is(:nth-child(6n+1),:nth-child(6n+4)):last-child img{width:50%}
+  .pl-flow .pl-card:nth-child(6n+5):last-child img{width:66%}
+}
+@media (min-width:640px){
+  .pl-flow .pl-card:last-child .pl-card__t{align-self:stretch;align-content:center}
+}

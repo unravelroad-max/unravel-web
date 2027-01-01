@@ -124,7 +124,7 @@ $extra   = function (string $token, array $stay, bool $priced = true, bool $phot
     $room = $ins('stay_rooms', ['stay_id' => $id, 'name' => $token . ' Suite', 'public_name' => 'Double room', 'unit' => 'room_night', 'max_guests' => 2, 'units_total' => 177, 'status' => 'live', 'created_at' => NOW]);
     if ($priced) {
         $ins('stay_rates', ['room_id' => $room, 'valid_from' => '2026-12-01', 'regular_paise' => 120000, 'net_paise' => 90000, 'sell_paise' => 100000,
-            'status' => 'approved', 'auto_live_at' => NOW, 'created_at' => NOW]);
+            'status' => 'approved', 'created_at' => NOW]);
     }
     if ($photo) {
         $ins('stay_photos', ['stay_id' => $id, 'file' => 'test-' . $id . '.jpg', 'width' => 1600, 'height' => 1067, 'alt_text' => 'A room', 'created_at' => NOW]);
@@ -147,7 +147,7 @@ foreach (ur_stays_public($pdo, NOW) as $st) {
 same(13, count($public), 'the contract lists 13 public stays: the 12 demo stays and the one with a hostile title');
 $slugOf = fn(string $title): string => array_search($title, array_column($public, 'title', 'slug'), true);
 $quote  = function (array $st, int $guests, string $checkin, int $nights) use ($pdo): ?array { // the cheapest room for a party and dates, by the contract
-    $rates = ur_stay_live_rates($pdo, array_column($st['rooms'], 'id'), NOW);
+    $rates = ur_stay_live_rates($pdo, array_column($st['rooms'], 'id'));
     $best  = null;
     foreach ($st['rooms'] as $room) {
         $q = ur_stay_quote($room, $rates[$room['id']] ?? [], $checkin, $nights, $guests);
@@ -389,12 +389,12 @@ ok(!str_contains($r['body'], 'href="/stays/"') && str_contains($r['body'], '<li>
 same(200, http($off, 'GET', '/stays/')['status'], '... and /stays/ itself still works');
 stop_server($off);
 
-group('The clock: a price goes live by itself, and the February line goes away');
-$wait = $slugOf('Small hotel, Candolim');   // a ₹500 cheaper price proposed at NOW, live by itself 40 hours on
+group('The clock: no price goes live by itself, and the February line goes away');
+$wait = $slugOf('Small hotel, Candolim');   // a ₹500 cheaper price is proposed, and nobody has decided it
 $soon = $slugOf('Lake-side homestay, Udaipur'); // its "Garden room" has only a pending price
 ok(cards(http($s, 'GET', '/stays/')['body'])[$wait]['price'] === '₹1,600' && !str_contains(http($s, 'GET', "/stays/$soon/")['body'], 'Garden room'), 'now: the pending price and the room with only a pending price are not shown');
-$t2 = serve($root, ['UR_TEST_NOW' => date('Y-m-d H:i:s', strtotime(NOW) + 41 * 3600)]);
-ok(cards(http($t2, 'GET', '/stays/')['body'])[$wait]['price'] === '₹1,350' && str_contains(http($t2, 'GET', "/stays/$soon/")['body'], 'Garden room'), '41 hours later, with nobody deciding: both are live');
+$t2 = serve($root, ['UR_TEST_NOW' => date('Y-m-d H:i:s', strtotime(NOW) + 41 * 86400)]);
+ok(cards(http($t2, 'GET', '/stays/')['body'])[$wait]['price'] === '₹1,600' && !str_contains(http($t2, 'GET', "/stays/$soon/")['body'], 'Garden room'), '41 days later, with nobody deciding: still neither is live');
 stop_server($t2);
 $t3 = serve($root, ['UR_TEST_NOW' => '2027-03-10 09:00:00']);
 $r  = http($t3, 'GET', "/stays/$slug/");

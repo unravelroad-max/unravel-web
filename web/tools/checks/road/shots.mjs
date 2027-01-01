@@ -11,7 +11,7 @@ const only = process.argv.slice(3);
 const PAGES = { home: '/?loader=off', intro: '/', meghalaya: '/trips/meghalaya/', thanks: '/thank-you/?ref=UR-2701-0042', 'thanks-empty': '/thank-you/', notfound: '/no-such-road/' };
 /* what to stop at on the way down: a selector is brought to 80 px under the top of the screen */
 const STOPS = {
-  home: ['#trips', '.rd-stop--soon', '#how', '.rd-whys', '#founder', '.rd-new', '.rd-end', '#closing'],
+  home: ['#who-h', '#mood-h', '#place-h', '#short-h', '#how', '#founder', '#closing'],
   meghalaya: ['.rd-mist', '#route-h', '#waitlist', '#checks-h', '#closing'],
 };
 const SIZES = (process.env.SIZES || '360x640,390x844,768x1024,1440x900').split(',').map((s) => s.split('x').map(Number));

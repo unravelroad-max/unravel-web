@@ -66,7 +66,7 @@ async function typeIn(page, id, text) {
 /* What every page must hold to: nothing wider than the screen, targets of 44 px, one h1, labels on fields. */
 const audit = (page) => page.evaluate(() => {
   const vis = (el) => { const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0 && getComputedStyle(el).visibility !== 'hidden'; };
-  const small = [...document.querySelectorAll('main button, main select, main input:not([type=hidden]):not([type=checkbox]), main a.ur-btn, main a.pt-act, .ur-header a, .ur-header button')]
+  const small = [...document.querySelectorAll('main button, main select, main input:not([type=hidden]):not([type=checkbox]), main a.ur-btn, main a.pt-act, .pt-cal a, .ur-header a, .ur-header button, .dash-top a, .dash-tabs a, .dash-tabs summary, .dash-side a, .dash-side button')]
     .filter((el) => vis(el) && !el.closest('.ur-hp') && el.getBoundingClientRect().height < 43.5).map((el) => (el.textContent || el.name).trim().slice(0, 30) + ' ' + Math.round(el.getBoundingClientRect().height));
   const unlabelled = [...document.querySelectorAll('main input:not([type=hidden]), main select')].filter((el) => vis(el) && !el.closest('.ur-hp') && !(el.labels && el.labels.length)).map((el) => el.name);
   return { wide: document.documentElement.scrollWidth - window.innerWidth, small, unlabelled, h1: document.querySelectorAll('h1').length, title: document.title };
@@ -140,7 +140,8 @@ try {
     /* the emailed link, then log in by keyboard */
     const link = mailLink('verify');
     await page.goto(link, { waitUntil: 'networkidle' });
-    ok('the emailed link: "Your email is confirmed"', (await page.textContent('h1')) === 'Your email is confirmed', link ? '' : 'no link in the outbox');
+    await Promise.all([page.waitForNavigation(), page.click('main button[type=submit], .pt-form button')]);
+    ok('the emailed link and its button: "Your email is confirmed"', (await page.textContent('h1')) === 'Your email is confirmed', link ? '' : 'no link in the outbox');
     await snap(page, '390-verify');
     await page.goto(BASE + '/partner/login/', { waitUntil: 'networkidle' });
     await typeIn(page, 'f-email', EMAIL); await typeIn(page, 'f-password', 'the wrong password');
@@ -161,10 +162,10 @@ try {
 
     /* the phone menu */
     await page.goto(BASE + '/partner/', { waitUntil: 'networkidle' });
-    const closed = await page.evaluate(() => getComputedStyle(document.querySelector('#ur-nav')).display);
-    await page.focus('[data-menu-toggle]'); await page.keyboard.press('Enter'); await page.waitForTimeout(500);
-    const menu = await page.evaluate(() => ({ open: getComputedStyle(document.querySelector('#ur-nav')).display !== 'none', links: [...document.querySelectorAll('#ur-nav a, #ur-nav button')].map((e) => e.textContent.trim()), wide: document.documentElement.scrollWidth - innerWidth }));
-    ok('phone menu: closed at first, opens with Enter, lists the five pages and Log out', closed === 'none' && menu.open && menu.links.join(',') === 'Home,Rooms,Prices,Sold-out dates,Profile,Log out' && menu.wide <= 0, closed + ' ' + JSON.stringify(menu));
+    const closed = !(await page.isVisible('.dash-sheet'));
+    await page.focus('.dash-more summary'); await page.keyboard.press('Enter'); await page.waitForTimeout(100);
+    const menu = await page.evaluate(() => ({ links: [...document.querySelectorAll('.dash-tabs a, .dash-tabs button')].filter((e) => e.offsetParent).map((e) => e.textContent.trim()), wide: document.documentElement.scrollWidth - innerWidth }));
+    ok('phone menu: four tabs; the rest opens with Enter: six pages and Log out in all', closed && menu.links.join(',') === 'Overview,Rooms,Availability,Prices,Notifications,Profile,Log out' && menu.wide <= 0, closed + ' ' + JSON.stringify(menu));
     await snap(page, '390-menu-open');
 
     /* approved: a room, by keyboard */
@@ -192,7 +193,7 @@ try {
     await page.keyboard.press('Control+A'); await page.keyboard.type('1000');
     await Promise.all([page.waitForNavigation(), page.keyboard.press('Enter')]);
     const step2 = await page.evaluate(() => ({ text: document.querySelector('.pt-confirm')?.textContent.replace(/\s+/g, ' ') || '', focus: document.activeElement.id, top: document.querySelector('#confirm-h')?.getBoundingClientRect().top }));
-    ok('step 2: "This is what travellers will pay: ₹1,150 a night", when it goes live, and the focus is on that box, in view', /This is what travellers will pay: ₹1,150 a night\./.test(step2.text) && /It goes live on \w{3} \d+ \w{3} \d{4}, \d+:\d\d [AP]M unless we change or decline it\./.test(step2.text) && step2.focus === 'confirm-h' && step2.top >= 0 && step2.top < 600, JSON.stringify(step2));
+    ok('step 2: "With our share, travellers would pay: ₹1,150 a night", that we approve it first, and the focus is on that box, in view', /With our share, travellers would pay: ₹1,150 a night\./.test(step2.text) && /It goes on the site only after we approve it\./.test(step2.text) && step2.focus === 'confirm-h' && step2.top >= 0 && step2.top < 600, JSON.stringify(step2));
     a = await audit(page);
     ok('390 step 2: no sideways scroll, 44 px targets', a.wide <= 0 && !a.small.length, JSON.stringify(a));
     await snap(page, '390-rates-step2', true);
@@ -201,7 +202,7 @@ try {
     ok('step 2: the first Tab stop after the heading is "Confirm this price"', next === 'Confirm this price', next);
     await Promise.all([page.waitForNavigation(), page.keyboard.press('Enter')]);
     const done = await page.evaluate(() => ({ note: document.querySelector('[role=status]')?.textContent || '', row: document.querySelector('.pt-table')?.textContent.replace(/\s+/g, ' ') || '' }));
-    ok('confirmed with Enter: the page names the time it goes live, and the list shows it waiting with a Withdraw button', /is sent\. It goes live by itself on /.test(done.note) && /Waiting/.test(done.row) && /₹1,150/.test(done.row) && /Withdraw/.test(done.row), JSON.stringify(done));
+    ok('confirmed with Enter: the page says it is not live yet, and the list shows it waiting with a Withdraw button', /is sent\. It is not on the site yet/.test(done.note) && /Waiting/.test(done.row) && /₹1,150/.test(done.row) && /Withdraw/.test(done.row), JSON.stringify(done));
     a = await audit(page);
     ok('390 prices with a row: no sideways scroll, 44 px targets', a.wide <= 0 && !a.small.length, JSON.stringify(a));
     await snap(page, '390-rates-list', true);
@@ -218,6 +219,22 @@ try {
     a = await audit(page);
     ok('sold-out dates are saved and listed; no sideways scroll, 44 px targets', /2 rooms/.test(await page.textContent('.pt-table')) && a.wide <= 0 && !a.small.length, JSON.stringify(a));
     await snap(page, '390-dates', true);
+    /* the calendar: two taps fill the form, and the last free room makes the night "Full" and rings the bell */
+    const far = new Date(Date.now() + 45 * 864e5); const month = far.toISOString().slice(0, 7);
+    await page.goto(BASE + '/partner/dates/?month=' + month, { waitUntil: 'networkidle' });
+    await page.click(`[data-day="${month}-10"]`); await page.click(`[data-day="${month}-12"]`);
+    ok('calendar: two taps fill in the first and the last night', (await page.evaluate(() => document.querySelector('#f-date_from').value + ' ' + document.querySelector('#f-date_to').value + ' ' + document.querySelectorAll('.is-picked').length)) === `${month}-10 ${month}-12 3`);
+    await page.fill('#f-units', '3');
+    await Promise.all([page.waitForNavigation(), page.press('#f-units', 'Enter')]);
+    ok('calendar: the three nights are Full, and the bell has one new line', (await page.locator('.pt-day.is-full').count()) === 3 && (await page.textContent('[data-bell-n]')) === '1', await page.textContent('[data-bell]'));
+    a = await audit(page);
+    ok('390 calendar: no sideways scroll, 44 px targets', a.wide <= 0 && !a.small.length, JSON.stringify(a));
+    await snap(page, '390-calendar', true);
+    await page.click('[data-bell]'); await page.waitForSelector('.dash-pop [data-notice]');
+    ok('bell: it says which room is fully sold out', /fully sold out/.test(await page.textContent('.dash-pop')));
+    await snap(page, '390-bell');
+    await page.click('.dash-pop__foot button'); await page.waitForFunction(() => document.querySelector('[data-bell-n]').hidden);
+    ok('bell: "Mark all as read" empties it', !(await page.isVisible('[data-bell-n]')));
 
     admin('live', EMAIL);
     await page.goto(BASE + '/partner/', { waitUntil: 'networkidle' });
@@ -238,15 +255,14 @@ try {
   /* ---------------------------------------------------------------- 2. the same pages at 1440 */
   {
     const { ctx, page, errors } = await open(browser, { viewport: { width: 1440, height: 900 }, storageState: state });
-    for (const [name, url] of [['partners', '/partners/'], ['home', '/partner/'], ['rooms', '/partner/rooms/'], ['rates', '/partner/rates/'], ['dates', '/partner/dates/'], ['profile', '/partner/profile/']]) {
+    for (const [name, url] of [['partners', '/partners/'], ['home', '/partner/'], ['rooms', '/partner/rooms/'], ['rates', '/partner/rates/'], ['dates', '/partner/dates/'], ['profile', '/partner/profile/'], ['notices', '/partner/notices/']]) {
       await page.goto(BASE + url, { waitUntil: 'networkidle' });
       const a = await audit(page);
       const table = await page.evaluate(() => { const t = document.querySelector('.pt-table td'); return t ? getComputedStyle(t).display : 'none-there'; });
       ok(`1440 ${url}: no sideways scroll, 44 px targets, labels, one h1` + (table === 'none-there' ? '' : ', the table is a table'), a.wide <= 0 && !a.small.length && !a.unlabelled.length && a.h1 === 1 && ['none-there', 'table-cell'].includes(table), JSON.stringify(a) + ' ' + table);
       await snap(page, '1440-' + name, true);
     }
-    const nav = await page.evaluate(() => ({ menu: getComputedStyle(document.querySelector('[data-menu-toggle]')).display, row: new Set([...document.querySelectorAll('#ur-nav > *')].map((e) => Math.round(e.getBoundingClientRect().top + e.getBoundingClientRect().height / 2))).size }));
-    ok('1440: the menu is a row of links, no Menu button', nav.menu === 'none' && nav.row === 1, JSON.stringify(nav));
+    ok('1440: the menu is down the side, no tabs along the bottom', await page.isVisible('.dash-side nav a[href="/partner/profile/"]') && !(await page.isVisible('.dash-tabs')));
     await page.goto(BASE + '/partner/rates/', { waitUntil: 'networkidle' });
     await page.fill('#f-regular', '2000'); await page.fill('#f-net', '1500'); await page.fill('#f-weekend_regular', '2400'); await page.fill('#f-weekend_net', '2000');
     await Promise.all([page.waitForNavigation(), page.press('#f-net', 'Enter')]);
@@ -267,7 +283,7 @@ try {
     const ring = await page.evaluate(() => { const s = getComputedStyle(document.activeElement); return s.outlineStyle + ' ' + s.outlineWidth; });
     ok('keyboard focus is visible (a 3 px outline)', ring === 'solid 3px', ring);
     const low = await page.evaluate(() => {
-      const lum = (c) => { const [r, g, b] = c.match(/[\d.]+/g).slice(0, 3).map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
+      const lum = (c) => { const [r, g, b] = c.match(/[\d.]+/g).slice(0, 3).map((v) => { v /= c.startsWith('color(') ? 1 : 255; /* color-mix() answers 0 to 1 */ return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
       const bg = (el) => { for (; el; el = el.parentElement) { const c = getComputedStyle(el).backgroundColor; if (!/rgba\(.*, 0\)|transparent/.test(c)) return c; } return 'rgb(255,255,255)'; };
       return [...document.querySelectorAll('main *')].filter((el) => [...el.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim()) && el.getBoundingClientRect().width > 0 && !el.closest('.ur-vh'))
         .map((el) => { const a = lum(getComputedStyle(el).color), b = lum(bg(el)); return [(Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05), el.className || el.tagName, el.textContent.trim().slice(0, 20)]; })
@@ -281,16 +297,21 @@ try {
   {
     const { ctx, page } = await open(browser, { storageState: state, javaScriptEnabled: false });
     await page.goto(BASE + '/partner/rates/');
-    ok('no JavaScript: the menu links are on the page without a Menu button', await page.isVisible('#ur-nav a[href="/partner/profile/"]') && !(await page.isVisible('[data-menu-toggle]')));
+    await page.click('.dash-more summary');
+    ok('no JavaScript: the phone menu still opens', await page.isVisible('.dash-sheet a[href="/partner/profile/"]'));
+    await page.click('.dash-more summary');
     await page.fill('#f-regular', '900'); await page.fill('#f-net', '800');
     await Promise.all([page.waitForNavigation(), page.click('main form.ur-form button[type=submit]')]);
-    ok('no JavaScript: step 2 shows the traveller\'s price', /This is what travellers will pay: ₹900 a night\./.test((await page.textContent('.pt-confirm')).replace(/\s+/g, ' ')));
+    ok('no JavaScript: step 2 shows the traveller\'s price', /With our share, travellers would pay: ₹900 a night\./.test((await page.textContent('.pt-confirm')).replace(/\s+/g, ' ')));
     await Promise.all([page.waitForNavigation(), page.click('button[value=confirm]')]);
     ok('no JavaScript: Confirm saves it', (await page.locator('.pt-table button:has-text("Withdraw")').count()) === 1);
     await snap(page, '390-nojs-rates', true);
     await Promise.all([page.waitForNavigation(), page.locator('.pt-table button:has-text("Withdraw")').first().click()]);
     ok('no JavaScript: Withdraw removes it', (await page.locator('.pt-table button:has-text("Withdraw")').count()) === 0);
-    await Promise.all([page.waitForNavigation(), page.click('.pt-logout button')]);
+    await page.click('.dash-bell');
+    ok('no JavaScript: the bell opens the notifications page', page.url() === BASE + '/partner/notices/');
+    await page.click('.dash-more summary');
+    await Promise.all([page.waitForNavigation(), page.click('.dash-sheet .dash-logout button')]);
     ok('no JavaScript: Log out ends at the log-in page', page.url() === BASE + '/partner/login/');
     await page.goto(BASE + '/partner/');
     ok('... and the dashboard is closed again', page.url() === BASE + '/partner/login/');

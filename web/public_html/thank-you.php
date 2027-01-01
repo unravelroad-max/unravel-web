@@ -13,7 +13,7 @@ ur_page_start([
     'title'   => ($ref ? 'Request received' : 'Nothing was sent') . ' | Unraveled Road',
     'family'  => 'road',
     'path'    => '/thank-you/',
-    'css'     => ['road'],
+    'css'     => ['brand', 'road'],
     'js'      => ['road'],
     'noindex' => true,
     'bar'     => false,

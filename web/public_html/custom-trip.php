@@ -6,7 +6,7 @@ ur_page_start([
     'description' => 'Not seeing your trip? Tell us where and when. We quote for your exact dates in 24 hours.',
     'family'      => 'person',
     'path'        => '/custom-trip/',
-    'css'         => ['person'],
+    'css'         => ['brand', 'person'],
     'js'          => ['person'],
     'bar'         => false,
 ]);
@@ -24,7 +24,7 @@ ur_page_start([
     <ul class="ps-facts ps-custom__held" aria-label="What happens next">
       <li>
         <p class="ps-fig" aria-hidden="true">1<small>hour</small></p>
-        <p>A reply on WhatsApp within 1 hour, 9 AM–9 PM. One person, for the whole trip.</p>
+        <p>A reply on WhatsApp, usually within the hour, 9 AM–9 PM. One person, for the whole trip.</p>
       </li>
       <li>
         <p class="ps-fig" aria-hidden="true">24<small>hours</small></p>

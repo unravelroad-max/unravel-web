@@ -32,6 +32,7 @@ $pages = [
     '/stays/'               => 'stays.php',
     '/partners/'            => 'partners.php',
     '/plan-my-trip/'        => 'plan-my-trip.php',
+    '/plans/'               => 'plans.php',
     '/partner/'             => 'partner.php',
     '/ops/'                 => 'ops.php',
 ];
@@ -67,6 +68,15 @@ if (preg_match('#^/stays/([a-z0-9-]+)(/?)$#', $path, $m)) {
     $_GET['code'] = $m[1];
     return $run('stay.php');
 }
+if (preg_match('#^/plans/([a-z-]+)(?:/([a-z-]+))?(/?)$#', $path, $m)) { // a state, or one plan in it
+    if ($m[3] === '') {
+        header('Location: ' . $path . '/', true, 301);
+        return true;
+    }
+    $_GET['region'] = $m[1];
+    $_GET['plan']   = $m[2];
+    return $run('plans.php');
+}
 if (preg_match('#^/(partner|ops)/([a-z-]+)(/?)$#', $path, $m)) { // the owner dashboard and the founder's panel
     if ($m[3] === '') {
         header('Location: ' . $path . '/', true, 301);
@@ -75,7 +85,7 @@ if (preg_match('#^/(partner|ops)/([a-z-]+)(/?)$#', $path, $m)) { // the owner da
     $_GET['p'] = $m[2];
     return $run($m[1] . '.php');
 }
-if (in_array($path, ['/api/lead.php', '/api/bunny.php'], true)) {
+if (in_array($path, ['/api/lead.php', '/api/bunny.php', '/api/ops.php', '/api/partner.php'], true)) {
     header('Cache-Control: no-store');
     chdir(__DIR__ . '/api');
     require __DIR__ . $path;

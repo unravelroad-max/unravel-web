@@ -73,7 +73,7 @@ ur_page_start([
     'description' => 'Stays our team has visited, with prices. Set your budget per person, per night. The name and exact address are shared after your booking is confirmed.',
     'family'      => 'compass',
     'path'        => '/stays/',
-    'css'         => ['stays'],
+    'css'         => ['brand', 'stays'],
     'js'          => ['stays'],
     'bar'         => false, // phones: the budget slider stays on screen instead
     'wa_text'     => 'Hi Unraveled Road, I’d like to ask about a stay.',

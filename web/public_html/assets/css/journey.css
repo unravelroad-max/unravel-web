@@ -1,0 +1,54 @@
+/* Unraveled Road: only on /plans/…, after plans.css: one plan's paper, its day-by-day road, and the move from one list to the next.
+   base.css turns both off for reduced motion. */
+
+/* ---------- one plan: the paper that slides over the scene ---------- */
+.pl-paper{padding-block:var(--ur-s6) var(--ur-s7);border-radius:var(--ur-s5) var(--ur-s5) 0 0;background:var(--ur-cream);color:var(--ur-navy);--ur-focus:var(--ur-navy)}
+.pl-facts{display:grid;gap:var(--ur-s4);margin:0}
+.pl-facts dt{color:var(--ur-muted)}
+.pl-facts dd{margin:0;font-size:1.3125rem;font-weight:700;line-height:1.25}
+.pl-facts small{display:block;max-width:24em;margin-top:var(--ur-s1);font-size:1.0625rem;font-weight:400}
+.pl-facts a{display:inline-flex;align-items:center;min-height:44px}
+.pl-sec{margin-top:var(--ur-s7);padding-top:var(--ur-s6);border-top:1px solid var(--ur-line);scroll-margin-top:var(--ur-header-h)}
+.pl-inc,.pl-who{display:grid;gap:var(--ur-s5);margin:0;padding:0;list-style:none}
+.pl-who h3{margin-bottom:var(--ur-s2)}
+.pl-who p{margin-bottom:0}
+.pl-who a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.pl-days{position:relative;margin:0 0 var(--ur-s5);padding:0;list-style:none}
+.pl-days li{position:relative;padding:0 0 var(--ur-s5) var(--ur-s6);border-left:2px solid var(--ur-line);margin-left:7px}
+.pl-days li:last-child{border-color:transparent}
+.pl-days li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--brand-coral)}
+.pl-days b{font-size:1.3125rem}
+.pl-days p{max-width:38em;margin:var(--ur-s1) 0 0;font-size:1.1875rem}
+
+@media (min-width:640px){
+  .pl-facts,.pl-inc,.pl-who{grid-template-columns:1fr 1fr}
+}
+@media (min-width:1024px){
+  .pl-sec{display:grid;grid-template-columns:1fr 2fr;gap:var(--ur-s6)}
+}
+
+/* The plan is a road: it fills in as you read, and the car keeps level with the line you are on. */
+@media (prefers-reduced-motion:no-preference){
+  @supports (animation-timeline:view()){
+    .pl-days::before,.pl-days::after{content:"";position:absolute;top:8px;bottom:var(--ur-s6);animation:pl-road linear both;animation-timeline:view(block 59% 40%);animation-range:cover}
+    .pl-days::before{z-index:1;left:7px;width:2px;background:var(--brand-coral);transform-origin:top}
+    .pl-days::after{left:-6px;z-index:3;width:28px;background:linear-gradient(var(--ur-navy),var(--ur-navy)) no-repeat 0 0/28px 48px;animation-name:pl-drive;
+      -webkit-mask:url(/assets/img/car-top.svg) no-repeat 0 0/28px 48px;mask:url(/assets/img/car-top.svg) no-repeat 0 0/28px 48px}
+    .pl-days li{padding-left:var(--ur-s7)}
+    .pl-days li::before{z-index:2}
+  }
+}
+@keyframes pl-road{from{transform:scaleY(0)}}
+@keyframes pl-drive{from{transform:none}to{transform:translateY(calc(100% - 48px))}}
+
+/* ---------- between pages of the same list (nav-gate.js): whole cards move to their new places ---------- */
+html:active-view-transition-type(filter){
+  .pl-card img{view-transition-name:none!important}
+  .pl-card a{view-transition-name:var(--card);view-transition-class:pl-kept}
+  .pl-hero{view-transition-name:none}
+  &::view-transition-group(*){animation-duration:.45s;animation-timing-function:var(--al-out)}
+  &::view-transition-old(*.pl-kept):only-child{animation:pl-go .2s both}
+  &::view-transition-new(*.pl-kept):only-child{animation:pl-come .4s .08s var(--al-out) both}
+}
+@keyframes pl-go{to{opacity:0;transform:scale(.92)}}
+@keyframes pl-come{from{opacity:0;transform:scale(.92)}}

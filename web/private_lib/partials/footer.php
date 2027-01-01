@@ -1,7 +1,7 @@
 <?php /* Site footer: navy, same on every page. */ ?>
 <footer class="ur-footer">
   <div class="ur-footer__in">
-    <img class="ur-footer__logo" src="<?= e(ur_asset('/assets/brand/horizontal-colour-on-dark.svg')) ?>" alt="<?= e(UR_NAME) ?>" width="161" height="48" loading="lazy">
+    <img class="ur-footer__logo" src="<?= e(ur_asset('/assets/brand/logo-on-dark.svg')) ?>" alt="<?= e(UR_NAME) ?>" width="191" height="80" loading="lazy">
     <ul class="ur-footer__list" aria-label="Contact">
       <li><a href="https://www.instagram.com/<?= e(UR_IG_BRAND) ?>/">Instagram @<?= e(UR_IG_BRAND) ?></a></li>
       <li><a href="https://www.instagram.com/<?= e(UR_IG_FOUNDER) ?>/">Founder @<?= e(UR_IG_FOUNDER) ?></a></li>

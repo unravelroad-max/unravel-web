@@ -27,7 +27,7 @@ ur_page_start([
     'description' => 'Enquire, get a quote in 24 hours, pay a 30–50% advance, and get your voucher in 2 hours or a full refund.',
     'family'      => 'person',
     'path'        => '/how-it-works/',
-    'css'         => ['person'],
+    'css'         => ['brand', 'person'],
     'js'          => ['person'],
 ]);
 ?>

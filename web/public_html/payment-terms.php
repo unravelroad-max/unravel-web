@@ -6,7 +6,7 @@ ur_page_start([
     'description' => 'A 30–50% advance, paid only to our business account, with a numbered invoice. Voucher in 2 hours or a full refund.',
     'family'      => 'person',
     'path'        => '/payment-terms/',
-    'css'         => ['person'],
+    'css'         => ['brand', 'person'],
     'js'          => ['person'],
 ]);
 ?>

@@ -124,7 +124,7 @@ function st_down(): never
     ur_page_start([
         'title'   => 'Stays cannot be shown right now | Unraveled Road',
         'family'  => 'compass',
-        'css'     => ['stays'],
+        'css'     => ['brand', 'stays'],
         'noindex' => true,
         'wa_text' => 'Hi Unraveled Road, I’d like to ask about a stay.',
     ]);

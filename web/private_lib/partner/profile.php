@@ -41,10 +41,10 @@ if ($isPost) {
 $q = $pdo->prepare('SELECT name, kind, contact_name, whatsapp, email, address_line, town, district, state, pincode, rooms_count, gstin, reg_number FROM vendors WHERE id = ?');
 $q->execute([$vid]);
 $v = $q->fetch();
-ur_partner_page_start(['title' => 'Profile', 'p' => 'profile', 'owner' => $owner]);
+ur_partner_page_start(['title' => 'Profile', 'p' => 'profile', 'owner' => $owner, 'wide' => true]);
 ?>
 <h1 class="pt-h1">Profile</h1>
-<p class="ur-lede">The details you gave when you signed up. To change anything except your WhatsApp number or password, message us.</p>
+<p class="dash-sub">The details you gave when you signed up. To change anything except your WhatsApp number or password, message us.</p>
 <?php ur_partner_note(); ?>
 <dl class="pt-facts">
 <?php foreach ([
@@ -59,6 +59,7 @@ ur_partner_page_start(['title' => 'Profile', 'p' => 'profile', 'owner' => $owner
 <?php if ($owner['status'] !== 'approved'): ?>
 <p class="pt-note">Your account is paused, so nothing can be changed here.</p>
 <?php else: ?>
+<div class="pt-cols">
 <section class="pt-block" aria-labelledby="wa-h">
 <h2 class="pt-h2" id="wa-h">Change your WhatsApp number</h2>
 <form class="ur-form pt-form" method="post" action="/partner/profile/">
@@ -80,5 +81,6 @@ ur_partner_field(['name' => 'password', 'label' => 'New password', 'type' => 'pa
   <div class="ur-form__actions"><button type="submit" class="ur-btn ur-btn--secondary">Change the password</button></div>
 </form>
 </section>
+</div>
 <?php endif;
 ur_partner_page_end();

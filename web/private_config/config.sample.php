@@ -65,8 +65,9 @@ return [
     /* The version of the privacy policy the consent box refers to. Stored with every lead. */
     'consent_version' => 'v1',
 
-    /* The founder's login for /ops/ (owners, stays, prices). Stays and the partner dashboard also
-       need the database above, with db/stays.sql imported after "new DOCS/schema.sql".
+    /* The founder's login for /ops/. The rest of the team is added inside it, on the Team page. Stays and the partner dashboard also
+       need the database above, with db/stays.sql, db/vendors-crm.sql and
+       db/vendors-team.sql imported, in that order, after "new DOCS/schema.sql".
        Make the hash with:   php -r 'echo password_hash("your long password", PASSWORD_DEFAULT), "\n";'
        Left empty, nobody can log in to /ops/. */
     'ops' => [
@@ -78,8 +79,8 @@ return [
        visited stays to be worth a visit; the page itself works either way. */
     'stays_nav' => false,
 
-    /* Bunny, the AI guide on /plan-my-trip/. Off, or with no key, the page is a 404 and the home page does
-       not mention it. The key is from openrouter.ai (Keys); set a credit limit on the key there too.
+    /* Bunny, the AI guide on /plan-my-trip/. Off, or with no key, the page is a 404 and the
+       Bunny section on the home page sends questions to WhatsApp instead. The key is from openrouter.ai (Keys); set a credit limit on the key there too.
        What Bunny knows: put .md, .txt, .csv or .json files in private_data/bunny/ (copy _TEMPLATE.md), then
        run "php tools/bunny-data.php" to see what it reads. The limits are messages, not chats. */
     'bunny' => [

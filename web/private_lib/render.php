@@ -66,6 +66,7 @@ function ur_page_start(array $page): void
         'path'        => strtok($_SERVER['REQUEST_URI'] ?? '/', '?'),
         'css'         => [],          // extra files in assets/css, without ".css"
         'js'          => [],          // extra files in assets/js, without ".js"
+        'head_js'     => '',          // one file in assets/js that must run before the first paint
         'package'     => '',          // trip slug this page is about
         'form_type'   => '',          // quote | custom | waitlist; worked out from 'package' when empty
         'wa_text'     => '',          // prefilled WhatsApp message for this page
@@ -75,6 +76,10 @@ function ur_page_start(array $page): void
         'intro'       => false,       // the tunnel intro, once per browser session (home page)
         'image'       => '/assets/brand/og-default.png',
     ];
+    if (in_array('brand', $page['css'], true)) { // the public pages, not the panels: how they answer a touch
+        $page['css'][] = 'alive';
+        $page['js'][]  = 'alive';
+    }
     if (!in_array($page['family'], ['road', 'person', 'compass'], true)) {
         $page['family'] = 'road';
     }

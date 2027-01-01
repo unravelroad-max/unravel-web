@@ -1,0 +1,9 @@
+/* The founder's four colours (28 Dec 2026), on every public page, after base.css. The one place they are written.
+   Used in a few places on purpose: cream is the page and the header, yellow the one main button, green the closing band
+   (and the plan pages' ink), coral only small dots on cream. Coral is never text: it is too weak to read. */
+:root{
+  --brand-green:#0F3D3A;--brand-coral:#E4572E;
+  --ur-cream:#FBF5E9;--ur-yellow:#F5A81C;
+}
+.ur-closing{background:var(--brand-green)}
+.ur-badge,.ur-eyebrow,.ur-standin{font-size:1rem} /* the site's own rule: no text under 16px */

@@ -181,6 +181,7 @@ function cp_ground(string $slug): void
 if (!isset($trip)) {
     return; // trips.php wanted the helpers only
 }
+require_once __DIR__ . '/../plans.php';
 
 /* ------------------------------------------------------------------ the page for one open trip */
 $m     = cp_model($trip['hubs'] ?? []);
@@ -193,11 +194,11 @@ $q     = cp_q($m);
 $path  = '/trips/' . $slug . '/';
 
 $has = fn(string $k): bool => !empty($trip[$k]);
+$see  = pl_plans()[PL_TRIP[$slug] ?? ''] ?? null; // the plan page that shows this trip day by day
 $missing = array_filter([
-    !$has('itinerary') ? 'We’re checking the day-by-day plan with our local partners. Ask for it with your quote.' : '',
-    !$has('included') && !$has('not_included') && !$has('likely_extras') ? 'What’s included, what’s not and what extras cost isn’t listed here yet. We tell you before you pay.' : '',
+    !$has('itinerary') && !$see ? 'We’re checking the day-by-day plan with our local partners. Ask for it with your quote.' : '',
+    !$has('included') && !$has('not_included') && !$has('likely_extras') && !isset($see['in']) ? 'What’s included, what’s not and what extras cost isn’t listed here yet. We tell you before you pay.' : '',
     !$has('stay_category') ? 'The stays for this trip aren’t listed here yet. Ask which ones with your quote.' : '',
-    !$has('images') ? 'No photographs here yet. We only show our own.' : '',
 ]);
 
 ur_page_start([
@@ -205,8 +206,8 @@ ur_page_start([
     'description' => $trip['seo']['description'],
     'family'      => 'compass',
     'path'        => $path,
-    'css'         => ['compass'],
-    'js'          => ['compass'],
+    'css'         => ['brand', 'plans', 'compass'],
+    'js'          => ['compass', 'scenes', 'photos'],
     'package'     => $slug,
     'wa_text'     => $waBase . ($m['explicit'] ? ', starting from ' . $m['label'] : '') . '.',
     'jsonld'      => ur_jsonld_trip($trip),
@@ -268,6 +269,20 @@ ur_page_start([
     </dl>
   </div>
 </section>
+
+<?php if ($see): ?>
+<section class="cp-sec" aria-labelledby="cp-see-h">
+  <div class="ur-wrap cp-sec__in">
+    <h2 id="cp-see-h">See it day by day</h2>
+    <div>
+      <ul class="pl-grid"><?php pl_card("/plans/{$see['region']}/{$see['slug']}/", $see['slug'], 'p-' . $see['slug'], $see['title'], pl_length($see), 'h3', true, PL_WIDE); ?></ul>
+<?php if ($trip['type'] === 'group'): ?>
+      <p>The plan is the same route as a private trip, for only your own group.</p>
+<?php endif; pl_credits([$see['slug']]); ?>
+    </div>
+  </div>
+</section>
+<?php endif; ?>
 
 <?php if ($has('summary') || $has('highlights')): ?>
 <section class="cp-sec" aria-labelledby="cp-why-h">

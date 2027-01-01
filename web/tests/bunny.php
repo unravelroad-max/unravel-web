@@ -35,7 +35,7 @@ foreach (array_keys(UR_BUNNY_EMOTES) as $name) {
         ok(false, "the picture for $name exists");
     }
 }
-same(count(UR_BUNNY_EMOTES) + 1, count(glob(WEB . '/public_html/assets/img/bunny/*.webp')), 'every emote has its picture, and there is the full figure');
+same(count(UR_BUNNY_EMOTES) + 3, count(glob(WEB . '/public_html/assets/img/bunny/*.webp')), 'every emote has its picture, and there is the full figure, the wave and its still');
 
 group('Opening a chat');
 $token = ur_form_token(time() - 10);
@@ -105,6 +105,7 @@ $off = new_root(['bunny' => ['on' => true, 'key' => '']]);
 $srv2 = start_server($off);
 same(503, http($srv2, 'POST', '/api/bunny.php', ['json' => $start])['status'], 'no key: no chat');
 same(404, http($srv2, 'GET', '/plan-my-trip.php')['status'], 'and no page');
-ok(!str_contains(http($srv2, 'GET', '/index.php')['body'], 'plan-my-trip'), 'and nothing on the home page');
-ok(str_contains(http($srv, 'GET', '/index.php')['body'], 'plan-my-trip'), 'switched on, the home page has Bunny');
+$home = http($srv2, 'GET', '/index.php')['body'];
+ok(!str_contains($home, 'plan-my-trip') && str_contains($home, 'id="bunny"') && str_contains($home, 'adi answers it'), 'the home page still has Bunny, sends questions to WhatsApp and says so');
+ok(str_contains(http($srv, 'GET', '/index.php')['body'], 'action="/plan-my-trip/"'), 'switched on, the home page sends questions to the chat');
 finish();

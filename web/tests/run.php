@@ -780,7 +780,7 @@ same(200, $r['status'], 'no Origin but our own page as Referer -> accepted');
 group('HTTP: pages (long-cached files carry a version stamp; what was typed comes back escaped)');
 $r = http($s, 'GET', '/index.php');
 $stamp = '\?v=[0-9a-z]+"';
-ok($r['status'] === 200 && preg_match('#src="/assets/brand/horizontal-colour\.svg' . $stamp . '#', $r['body']) === 1 && preg_match('#src="/assets/brand/horizontal-colour-on-dark\.svg' . $stamp . '#', $r['body']) === 1,
+ok($r['status'] === 200 && preg_match('#src="/assets/brand/logo\.svg' . $stamp . '#', $r['body']) === 1 && preg_match('#src="/assets/brand/logo-on-dark\.svg' . $stamp . '#', $r['body']) === 1,
     'the header and footer logos are printed through ur_asset(), with ?v=', $r['status']);
 preg_match_all('#<link rel="preload" href="([^"]+)" as="font"#', $r['body'], $m);
 $css = (string) file_get_contents(WEB . '/public_html/assets/css/base.css');

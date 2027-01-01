@@ -1,0 +1,21 @@
+UNRAVELED ROAD: LOGO FILES (30 December 2026)
+
+WHICH FILE TO USE
+Website, printing, designers     1-logo-svg       (stays sharp at any size)
+Canva, Word, posts               2-logo-png       (transparent background)
+Light background                 logo-colour
+Dark or green background         logo-for-dark-background
+One-colour stamps and bills      logo-black or logo-white
+Instagram and WhatsApp photo     5-social-media/profile-picture-1080.png
+App Store and iPhone             3-app-icon/app-store-icon-1024.png, apple-touch-icon.png
+Android                          3-app-icon/android-maskable-512.png
+Browser tab                      4-website-favicon
+
+COLOURS
+Green   #14534B
+Cream   #FBF5E9
+Coral   #E4572E
+Yellow  #F5A81C
+
+PLEASE DO NOT
+Stretch the logo, change its colours, or put the colour logo on a busy photo.

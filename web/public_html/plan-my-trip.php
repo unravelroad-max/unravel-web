@@ -11,7 +11,7 @@ ur_page_start([
     'description' => 'Tell Bunny your dates, mood and city. It suggests offbeat trips and stays from places we know.',
     'family'      => 'compass',
     'path'        => '/plan-my-trip/',
-    'css'         => ['bunny'],
+    'css'         => ['brand', 'bunny'],
     'js'          => ['bunny'],
     'bar'         => false,
 ]);

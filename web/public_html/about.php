@@ -19,12 +19,12 @@ ur_page_start([
     'description' => 'Unraveled Road is run by one person, adi, from Jaipur. About two years of independent travel across India.',
     'family'      => 'person',
     'path'        => '/about/',
-    'css'         => ['person'],
+    'css'         => ['brand', 'person'],
     'js'          => ['person'],
 ]);
 ?>
 <section class="ur-section ps-hero">
-  <div class="ur-wrap ps-hero__in ps-about">
+  <div class="ur-wrap">
     <div>
       <p class="ur-eyebrow">The founder</p>
       <h1 data-rise>Hi, I’m adi.</h1>
@@ -34,9 +34,6 @@ ur_page_start([
         <a class="ur-btn ur-btn--primary" href="#quote" data-quote-open>Get my quote</a>
         <a class="ur-wa-link" href="<?= e(ur_wa()) ?>"><span class="ur-wa-link__disc"><?= ur_icon('wa') ?></span><span>Chat on WhatsApp</span></a>
       </div>
-    </div>
-    <div class="ps-about__face" data-reveal>
-      <div class="ur-standin ps-face" role="img" aria-label="Photo of adi, not added yet"><span>Photo of adi: not added yet</span></div>
     </div>
   </div>
 </section>
@@ -88,7 +85,7 @@ ur_page_start([
   <div class="ur-wrap ps-split">
     <h2 id="why-h" data-reveal>Why travel with us</h2>
     <ul class="ps-rules ps-why" data-reveal-group>
-      <li data-reveal>One person on WhatsApp, reply within 1 hour</li>
+      <li data-reveal>One person on WhatsApp, usually a reply within the hour</li>
       <li data-reveal>Stays we’ve checked ourselves</li>
       <li data-reveal>What’s included, what’s not, what extras cost — before you pay</li>
       <li data-reveal>Pay only to our business account, with a numbered invoice</li>

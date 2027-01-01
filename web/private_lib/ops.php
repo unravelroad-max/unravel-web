@@ -1,8 +1,12 @@
 <?php
-/* The founder's panel at /ops/: owners, stays and their photos, price proposals.
+/* The panel at /ops/, for the founder and the team: hotels, stays and their photos, rooms, prices, the team.
    public_html/ops.php calls ur_ops_run(). Each page is one file in ops/: its changes first, then its screen.
 
+   A hotel joins in one of two ways: it applies at /partners/, or we add it here and invite it by email.
+   Either way it waits for us: approving needs a confirmed email and every check in UR_OPS_CHECKS.
+
    Rules kept here:
+   - UR_OPS_FOUNDER says what only the founder may do;
    - a GET never changes anything; every change passes ur_auth_post_ok() (auth.php);
    - text typed by an owner is hostile: every screen prints through e();
    - ur_ops_leak() refuses public text that names the property, the owner or where it is;
@@ -14,10 +18,23 @@ require_once __DIR__ . '/render.php';
 require_once __DIR__ . '/auth.php';
 require_once __DIR__ . '/stays.php';
 require_once __DIR__ . '/validate.php'; // ur_lead_text(), ur_lead_date()
+require_once __DIR__ . '/rooms.php';
+require_once __DIR__ . '/dash.php';
 
-const UR_OPS_PAGES    = ['' => 'home', 'owners' => 'owners', 'owner' => 'owner', 'stays' => 'stays', 'stay' => 'stay', 'prices' => 'prices'];
-const UR_OPS_ACCOUNT  = ['none' => 'No login', 'pending' => 'Waiting for approval', 'approved' => 'Approved', 'suspended' => 'Suspended'];
+const UR_OPS_PAGES    = ['' => 'home', 'owners' => 'owners', 'owner' => 'owner', 'add' => 'add', 'stays' => 'stays', 'stay' => 'stay', 'rooms' => 'rooms',
+    'prices' => 'prices', 'team' => 'team', 'notices' => 'notices'];
+const UR_OPS_ACCOUNT  = ['none' => 'Not joined', 'pending' => 'Waiting for approval', 'approved' => 'Approved', 'suspended' => 'Suspended', 'declined' => 'Declined'];
 const UR_OPS_PIPELINE = ['found', 'called', 'rates_asked', 'negotiating', 'rate_received', 'contracted', 'dropped'];
+/* What we verify before a hotel may join. All of them, every time. */
+const UR_OPS_CHECKS   = [
+    'call'   => 'Spoke to them on the number they gave',
+    'place'  => 'The hotel is real: found on the map, and photos or a video call match',
+    'papers' => 'GST or tourism registration checked, or noted below why there is none',
+    'owner'  => 'This person owns the hotel or may sign for it',
+];
+const UR_OPS_CONTACT  = ['call' => 'Phone call', 'whatsapp' => 'WhatsApp', 'email' => 'Email', 'visit' => 'Visit', 'note' => 'Note'];
+const UR_OPS_INVITE_DAYS = 14;
+const UR_OPS_JOIN_HOURS  = 48; // how long the link that sets a team member's password works
 /* The public words of a stay: column => [what the founder sees it called, longest allowed, may have line breaks]. */
 const UR_OPS_PUBLIC_TEXT = [
     'public_title' => ['Title', 120, false], 'region' => ['Region', 60, false], 'area_label' => ['Area', 80, false],
@@ -28,17 +45,49 @@ const UR_OPS_PHOTO_BYTES = 8 * 1024 * 1024;
 const UR_OPS_PHOTO_SIDE  = 12000; // pixels: anything larger is refused before it is opened
 const UR_OPS_PHOTO_LONG  = 1600;  // pixels on the long side after re-encoding
 const UR_OPS_PHOTO_MAX   = 30;    // photos per stay
-const UR_OPS_VISIT_WARN  = 60;    // days before a visit stops counting that the work list starts to show it
+const UR_OPS_VISIT_WARN  = 60;    // days before a visit stops counting that the overview starts to show it
 
-/** The whole panel. $p is the page name from the address: '' for the work list. */
+/* What only the founder may do, by page; '*' is everything there, looking included. ur_ops_run() checks it before the
+   page's file is even loaded, so hiding a button is never what protects a decision. */
+const UR_OPS_FOUNDER = [
+    'owner'  => ['approve', 'decline', 'reopen', 'suspend', 'unsuspend'],
+    'prices' => ['approve', 'change', 'reprice', 'decline'],
+    'stay'   => ['status'], // on and off the public site
+    'team'   => '*',
+];
+
+/** The whole panel. $p is the page name from the address: '' for the overview. */
 function ur_ops_run(string $p): void
 {
     ur_auth_start();
-    $cfg  = ur_config();
-    $post = ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST';
-    $err  = null;
+    $cfg   = ur_config();
+    $post  = ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST';
+    $err   = null;
+    $pdo   = ur_stays_db();
+    $staff = null;
+    try {
+        $staff = ur_auth_staff($pdo);
+    } catch (PDOException $e) {
+        error_log('ur-ops: a login could not be read (' . get_class($e) . ')'); // treated as logged out
+    }
 
-    if (!ur_auth_admin()) {
+    if ($p === 'join') { // the one-time link of a team member: no login needed, and none is used
+        if (!$pdo) {
+            ur_ops_stop(503, 'No database', 'The database cannot be reached. Try again in a minute.');
+        }
+        if ($post && !ur_auth_post_ok($cfg)) {
+            ur_ops_stop(403, 'Not saved', 'This page was open too long. Open the link in your email again.');
+        }
+        $now = ur_stays_now();
+        try {
+            require __DIR__ . '/ops/join.php';
+        } catch (PDOException $e) {
+            error_log('ur-ops: ' . get_class($e) . ' on the page "join"');
+            ur_ops_stop(500, 'Something went wrong', 'The database did not answer as expected. Open the link in your email again.');
+        }
+        return;
+    }
+    if (!$staff) {
         if ($p !== 'login') {
             ur_ops_go('login'); // a POST too: logged out, nothing changes
         }
@@ -50,7 +99,7 @@ function ur_ops_run(string $p): void
                 http_response_code(429);
                 header('Retry-After: 600');
                 $err = 'Too many tries. Wait 10 minutes, then try again.';
-            } elseif (ur_auth_admin_login($cfg, ur_lead_text($_POST, 'user'), is_string($_POST['pass'] ?? null) ? $_POST['pass'] : '')) {
+            } elseif (ur_ops_login($pdo, $cfg, ur_lead_text($_POST, 'user'), is_string($_POST['pass'] ?? null) ? $_POST['pass'] : '')) {
                 ur_ops_go('');
             } else {
                 http_response_code(401);
@@ -60,6 +109,7 @@ function ur_ops_run(string $p): void
         require __DIR__ . '/ops/login.php';
         return;
     }
+    ur_actor($staff);
 
     if ($p === 'login') {
         ur_ops_go('');
@@ -80,7 +130,10 @@ function ur_ops_run(string $p): void
     if (!isset(UR_OPS_PAGES[$p])) {
         ur_not_found();
     }
-    $pdo = ur_stays_db();
+    $only = UR_OPS_FOUNDER[$p] ?? [];
+    if (!ur_ops_founder() && ($only === '*' || ($post && in_array($_POST['do'] ?? '', $only, true)))) {
+        ur_ops_stop(403, 'Only the founder can do this', 'Nothing was changed. Ask the founder to do it.');
+    }
     if (!$pdo) {
         ur_ops_stop(503, 'No database', 'The database cannot be reached, or is not set up in config.php. Try again in a minute.');
     }
@@ -94,6 +147,67 @@ function ur_ops_run(string $p): void
         error_log('ur-ops: ' . get_class($e) . ' on the page "' . UR_OPS_PAGES[$p] . '"');
         ur_ops_stop(500, 'Something went wrong', 'The database did not answer as expected. Reload the page and check what was saved.');
     }
+}
+
+/** The founder's login from config.php, or a team member's email. A database that fails keeps members out, not the founder. */
+function ur_ops_login(?PDO $pdo, array $cfg, string $user, string $password): bool
+{
+    if (ur_auth_admin_login($cfg, $user, $password)) {
+        return true;
+    }
+    try {
+        return $pdo && ur_auth_team_login($pdo, $user, $password, ur_stays_now());
+    } catch (PDOException $e) {
+        error_log('ur-ops: a team login could not be checked (' . get_class($e) . ')');
+        return false;
+    }
+}
+
+/** True when a founder is making this request: the login in config.php, or a team login with that role. */
+function ur_ops_founder(): bool
+{
+    return (ur_actor()['role'] ?? '') === 'founder';
+}
+
+/** One line in the history of the team (team_events). */
+function ur_ops_team_event(PDO $pdo, string $note, string $now): void
+{
+    $pdo->prepare('INSERT INTO team_events (actor, note, created_at) VALUES (?, ?, ?)')->execute([ur_actor()['name'] ?? '', $note, $now]);
+}
+
+/** Make a one-time link for a team login and email it. The old password and every open session end now. */
+function ur_ops_team_link(PDO $pdo, array $cfg, int $id, string $now): bool
+{
+    require_once __DIR__ . '/partner.php'; // ur_partner_origin()
+    [$raw, $stored] = ur_auth_token();
+    $pdo->prepare('UPDATE team_users SET password_hash = NULL, session_epoch = session_epoch + 1, set_token_hash = ?, set_expires_at = ? WHERE id = ? AND active = 1')
+        ->execute([$stored, date('Y-m-d H:i:s', strtotime($now . ' +' . UR_OPS_JOIN_HOURS . ' hours')), $id]);
+    $q = $pdo->prepare('SELECT name, email FROM team_users WHERE id = ?');
+    $q->execute([$id]);
+    $u = $q->fetch();
+    return ur_auth_mail($cfg, $u['email'], 'Your ' . UR_NAME . ' team login', 'Hi ' . $u['name'] . ",\n\nOpen this link to choose your password for the " . UR_NAME . " team panel:\n"
+        . ur_partner_origin() . '/ops/join/?t=' . $raw . "\n\nIt works once, for " . UR_OPS_JOIN_HOURS . " hours. Your user name is this email address.\n\nIf you did not expect this, ignore it.\n");
+}
+
+/**
+ * The figures of the overview, each from its own table. rooms: ur_rooms_sum() for tonight, over the live
+ * rooms of live stays.
+ */
+function ur_ops_figures(PDO $pdo, string $now): array
+{
+    $today = substr($now, 0, 10);
+    $n     = fn(string $sql, array $args = []): int => (function () use ($pdo, $sql, $args) { $q = $pdo->prepare($sql); $q->execute($args); return (int) $q->fetchColumn(); })();
+    $rooms = array_filter(ur_rooms_nights($pdo, $today, 1), fn($r) => $r['stay_status'] === 'live' && $r['status'] === 'live');
+    return [
+        'date'            => $today,
+        'hotels_waiting'  => $n("SELECT COUNT(*) FROM vendors WHERE account_status = 'pending'"),
+        'hotels_approved' => $n("SELECT COUNT(*) FROM vendors WHERE account_status = 'approved'"),
+        'follow_ups_due'  => $n("SELECT COUNT(*) FROM vendors WHERE follow_up_on <= ? AND account_status <> 'declined'", [$today]),
+        'prices_waiting'  => $n("SELECT COUNT(*) FROM stay_rates WHERE status = 'pending'"),
+        'stays_live'      => $n("SELECT COUNT(*) FROM stays WHERE status = 'live'"),
+        'stays_not_live'  => $n("SELECT COUNT(*) FROM stays WHERE status <> 'live'"),
+        'tonight'         => ur_rooms_sum($rooms, $today),
+    ];
 }
 
 /** Go to a page of the panel (and a part of it), with an optional line to show there once. */
@@ -111,28 +225,34 @@ function ur_ops_stop(int $code, string $title, string $text): never
 {
     http_response_code($code);
     ur_ops_start($title);
-    echo '<p>' . e($text) . '</p><p><a href="/ops/">Back to the work list</a></p>';
+    echo '<p>' . e($text) . '</p><p><a href="/ops/">Back to the overview</a></p>';
     ur_ops_end();
     exit;
 }
 
-/** The top of every screen: the site's shell, the panel's own links, the heading, and what the last change said. */
-function ur_ops_start(string $title, ?string $err = null): void
+/** The top of every screen: the shell, the heading, and what the last change said. $here: the menu link it belongs under. */
+function ur_ops_start(string $title, ?string $err = null, string $here = '', string $sub = ''): void
 {
-    ur_page_start([
-        'title' => $title . ' | Unraveled Road ops', 'description' => 'Private.', 'family' => 'person',
-        'css' => ['ops'], 'js' => ['ops'], 'noindex' => true, 'bar' => false,
-    ]);
-    $here = strtok((string) ($_SERVER['REQUEST_URI'] ?? ''), '?');
-    echo '<div class="ur-wrap ops">' . "\n";
-    if (ur_auth_admin()) {
-        echo '<nav class="ops-nav" aria-label="Panel">';
-        foreach (['/ops/' => 'Work list', '/ops/owners/' => 'Owners', '/ops/stays/' => 'Stays', '/ops/prices/' => 'Prices'] as $href => $label) {
-            echo '<a href="' . $href . '"' . ($here === $href ? ' aria-current="page"' : '') . '>' . $label . '</a>';
+    $me    = ur_actor();
+    $links = [];
+    if ($me) {
+        $n = ['v' => 0, 'p' => 0];
+        try {
+            $n = ur_stays_db()?->query("SELECT (SELECT COUNT(*) FROM vendors WHERE account_status = 'pending') AS v, (SELECT COUNT(*) FROM stay_rates WHERE status = 'pending') AS p")->fetch() ?: $n;
+        } catch (PDOException $e) {
+            // the page itself says what is wrong
         }
-        echo '<form method="post" action="/ops/logout/">' . ur_ops_csrf() . '<button class="ur-textbtn">Log out</button></form></nav>' . "\n";
+        $links = [
+            '/ops/' => ['Overview', 'home'], '/ops/owners/' => ['Vendors', 'hotel', (int) $n['v']], '/ops/stays/' => ['Stays', 'stay'],
+            '/ops/rooms/' => ['Rooms', 'rooms'], '/ops/prices/' => ['Prices', 'price', (int) $n['p']],
+        ] + (ur_ops_founder() ? ['/ops/team/' => ['Team', 'team']] : []) + ['/ops/notices/' => ['Notifications', 'bell'], '/ops/add/' => ['Add a hotel', 'add']];
     }
-    echo '<h1>' . e($title) . "</h1>\n";
+    ur_dash_start([
+        'title' => $title . ' | Unraveled Road ops', 'side' => 'ops', 'css' => ['ops'], 'here' => $here !== '' ? $here : strtok((string) ($_SERVER['REQUEST_URI'] ?? ''), '?'),
+        'who' => $me['who'] ?? '', 'name' => $me['name'] ?? '', 'sub' => ($me['role'] ?? '') === 'founder' ? 'Founder' : 'Team member', 'links' => $links,
+        'tabs' => ['/ops/', '/ops/owners/', '/ops/rooms/', '/ops/prices/'], 'add' => $here === '/ops/add/' ? [] : ['/ops/add/', 'Add a hotel'], 'main' => 'ops',
+    ]);
+    echo '<h1>' . e($title) . "</h1>\n" . ($sub !== '' ? '<p class="dash-sub">' . e($sub) . "</p>\n" : '');
     $flash = (string) ($_SESSION['ops_flash'] ?? '');
     unset($_SESSION['ops_flash']);
     if ($flash !== '') {
@@ -147,8 +267,31 @@ function ur_ops_start(string $title, ?string $err = null): void
 
 function ur_ops_end(): void
 {
-    echo "</div>\n";
-    ur_page_end();
+    ur_dash_end();
+}
+
+/** A state in a pill. $wait: it is waiting for somebody. */
+function ur_ops_badge(string $text, bool $wait): string
+{
+    return '<span class="ur-badge' . ($wait ? ' ur-badge--soon' : '') . '">' . e($text) . '</span>';
+}
+
+/** A table that turns into stacked rows on a phone. Cells are HTML already: escape what you put in. The first cell heads its row. */
+function ur_ops_table(string $caption, array $heads, array $rows): void
+{
+    echo '<table class="dash-table" role="table"><caption class="ur-vh">' . e($caption) . '</caption><thead role="rowgroup"><tr role="row">';
+    foreach ($heads as $h) {
+        echo '<th role="columnheader" scope="col">' . e($h) . '</th>';
+    }
+    echo '</tr></thead><tbody role="rowgroup">';
+    foreach ($rows as $row) {
+        echo '<tr role="row">';
+        foreach (array_values($row) as $i => $cell) {
+            echo '<td role="cell"' . ($i ? ' data-label="' . e($heads[$i]) . '"' : '') . '><div>' . $cell . '</div></td>';
+        }
+        echo "</tr>\n";
+    }
+    echo "</tbody></table>\n";
 }
 
 function ur_ops_csrf(): string
@@ -347,7 +490,7 @@ function ur_ops_card_night(string $now): string
 
 /**
  * Why a stay cannot be shown to the public, as plain sentences; [] when nothing is missing.
- * $stay is its row from `stays`. Used for the work list and to refuse "live".
+ * $stay is its row from `stays`. Used for the overview and to refuse "live".
  */
 function ur_ops_stay_missing(PDO $pdo, array $stay, string $now): array
 {
@@ -373,10 +516,10 @@ function ur_ops_stay_missing(PDO $pdo, array $stay, string $now): array
         $miss[] = 'No room is set live with a public name.';
     }
     $night  = ur_ops_card_night($now);
-    $rates  = ur_stay_live_rates($pdo, array_column($named ?: $rooms, 'id'), $now);
+    $rates  = ur_stay_live_rates($pdo, array_column($named ?: $rooms, 'id'));
     $priced = array_filter($rates, fn($rows) => ur_stay_night_price($rows, $night) !== null);
     if (!$priced) {
-        $miss[] = 'No live price' . ($named ? ' for a live, named room' : '') . ' that has started by ' . ur_ops_date($night) . ' (approved, or left for ' . UR_STAY_AUTO_LIVE_HOURS . ' hours).';
+        $miss[] = 'No live price' . ($named ? ' for a live, named room' : '') . ' that has started by ' . ur_ops_date($night) . ' (you approve prices on the Prices page).';
     }
 
     $q = $pdo->prepare('SELECT COUNT(*) FROM stay_photos WHERE stay_id = ?');
@@ -410,6 +553,16 @@ function ur_ops_mail_owner(PDO $pdo, array $cfg, int $vendorId, string $subject,
         && ur_auth_mail($cfg, $to, $subject, $line1 . "\n\n" . $line2 . "\n");
 }
 
+/** After a decision on a hotel: tell the team what happened ("Zarkonia: approved") and the owner in their own words. */
+function ur_ops_told(PDO $pdo, int $vendorId, string $kind, string $us, string $owner, string $link, string $now): void
+{
+    $q = $pdo->prepare('SELECT name FROM vendors WHERE id = ?');
+    $q->execute([$vendorId]);
+    $key = "vendor:$vendorId:$kind:" . bin2hex(random_bytes(4)); // the same decision can be made again months later
+    ur_notify($pdo, 'us', $kind, $q->fetchColumn() . ': ' . $us . ' by ' . (ur_actor()['name'] ?? 'us') . '.', '/ops/owner/?id=' . $vendorId, $key, $now);
+    ur_notify($pdo, $vendorId, $kind, $owner, $link, $key, $now);
+}
+
 /** " The owner was emailed." or the opposite, to end the line the founder sees after a decision. */
 function ur_ops_mailed(bool $sent): string
 {
@@ -426,6 +579,11 @@ function ur_ops_owner_approve(PDO $pdo, int $vendorId, string $now): ?string
     $q->execute([$vendorId]);
     if ((int) $q->fetchColumn() === 0) {
         return 'This owner has not confirmed their email yet, so the account cannot be approved.';
+    }
+    $q = $pdo->prepare('SELECT checks FROM vendors WHERE id = ?');
+    $q->execute([$vendorId]);
+    if ($left = array_diff_key(UR_OPS_CHECKS, array_flip(explode(',', (string) $q->fetchColumn())))) {
+        return "Verify the hotel first. Still to do:\n" . implode("\n", $left);
     }
     $pdo->beginTransaction();
     // The status in the WHERE makes a second click (or a second tab) change nothing: one stay, never two.
@@ -453,8 +611,81 @@ function ur_ops_owner_approve(PDO $pdo, int $vendorId, string $now): ?string
             $v['pincode'], $v['contact_name'], $v['whatsapp'],
         ]);
     }
+    ur_vendor_event($pdo, $vendorId, 'Approved.', $now);
     $pdo->commit();
+    ur_ops_told($pdo, $vendorId, 'approved', 'approved', 'Your account is approved. Add your rooms and the price you want for each.', '/partner/rooms/', $now);
     return null;
+}
+
+/**
+ * The details of a hotel we enter ourselves, before it has joined. $v: what the boxes start with.
+ * Read back by ur_ops_vendor_read().
+ */
+function ur_ops_vendor_fields(array $v): string
+{
+    require_once __DIR__ . '/partner.php'; // the list of states
+    $f = fn(string $k): string => (string) ($v[$k] ?? '');
+    return '<div class="ops-grid">'
+        . ur_ops_field('n-name', 'Hotel name', 'name', $f('name'), ['max' => 120, 'attrs' => 'required'])
+        . ur_ops_field('n-kind', 'Kind', 'kind', $f('kind'), ['type' => 'select', 'options' => UR_STAY_KINDS])
+        . ur_ops_field('n-town', 'Town', 'town', $f('town'), ['max' => 60])
+        . ur_ops_field('n-state', 'State', 'state', $f('state'), ['type' => 'select', 'options' => ['' => 'Choose one'] + array_combine(UR_PARTNER_STATES, UR_PARTNER_STATES)])
+        . ur_ops_field('n-contact', 'Contact person', 'contact_name', $f('contact_name'), ['max' => 60])
+        . ur_ops_field('n-wa', 'WhatsApp number', 'whatsapp', $f('whatsapp'), ['type' => 'tel', 'max' => 16])
+        . ur_ops_field('n-email', 'Email', 'email', $f('email'), ['type' => 'email', 'max' => 120, 'hint' => 'Needed to send an invitation.'])
+        . '</div>';
+}
+
+/** The posted details of a hotel: the columns to write, or the sentence that refuses them. */
+function ur_ops_vendor_read(): array|string
+{
+    require_once __DIR__ . '/partner.php';
+    $problem = null;
+    $row     = [];
+    foreach (['name' => ['Hotel name', 120], 'town' => ['Town', 60], 'contact_name' => ['Contact person', 60]] as $k => [$label, $max]) {
+        $row[$k] = ur_ops_text($k, $label, $max, $problem);
+    }
+    $kind  = ur_lead_text($_POST, 'kind');
+    $state = ur_lead_text($_POST, 'state');
+    $typed = ur_lead_text($_POST, 'whatsapp');
+    $phone = $typed === '' ? '' : ur_lead_phone($typed);
+    $email = strtolower(ur_lead_text($_POST, 'email'));
+    $problem ??= match (true) {
+        mb_strlen($row['name']) < 2 => 'Enter the hotel’s name.',
+        !isset(UR_STAY_KINDS[$kind]) => 'Choose the kind of stay from the list.',
+        !in_array($state, UR_PARTNER_STATES, true) => 'Choose the state.',
+        $phone === null => 'The WhatsApp number must be a 10-digit Indian mobile number.',
+        $email !== '' && !ur_partner_email_ok($email) => 'That is not an email address.',
+        default => null,
+    };
+    return $problem ?? array_map(fn($x) => $x === '' ? null : $x, $row + ['kind' => $kind, 'state' => $state, 'region' => $state, 'whatsapp' => $phone, 'email' => $email]);
+}
+
+/**
+ * Make an invitation for a hotel that has not joined: the link's token to put in the email, and only its
+ * hash in the table. A new invitation replaces the one before. Returns [token, null] or [null, why not].
+ */
+function ur_ops_invite(PDO $pdo, int $vendorId, string $now): array
+{
+    require_once __DIR__ . '/partner.php';
+    $q = $pdo->prepare('SELECT email, account_status FROM vendors WHERE id = ?');
+    $q->execute([$vendorId]);
+    $v = $q->fetch();
+    if (!$v || $v['account_status'] !== 'none') {
+        return [null, 'This hotel has already joined or applied.'];
+    }
+    if (!ur_partner_email_ok((string) $v['email'])) {
+        return [null, 'Add the hotel’s email address first.'];
+    }
+    $q = $pdo->prepare('SELECT 1 FROM vendor_users WHERE email = ?');
+    $q->execute([strtolower($v['email'])]);
+    if ($q->fetch()) {
+        return [null, 'That email already has a partner account.'];
+    }
+    [$raw, $stored] = ur_auth_token();
+    $pdo->prepare("UPDATE vendors SET invite_token_hash = ?, invite_sent_at = ?, invite_expires_at = ? WHERE id = ? AND account_status = 'none'")
+        ->execute([$stored, $now, date('Y-m-d H:i:s', strtotime($now . ' +' . UR_OPS_INVITE_DAYS . ' days')), $vendorId]);
+    return [$raw, null];
 }
 
 /* ------------------------------------------------------------------ prices */
@@ -566,4 +797,21 @@ function ur_ops_photo_encode(string $src, int $imageType, string $dest): ?array
         imageflip($out, $turn === 4 ? IMG_FLIP_VERTICAL : IMG_FLIP_HORIZONTAL);
     }
     return $out && imagejpeg($out, $dest, 82) ? [imagesx($out), imagesy($out)] : null;
+}
+
+/** Make and email an invitation. Returns the sentence for the panel. */
+function ur_ops_invite_send(PDO $pdo, array $cfg, int $vendorId, string $now): string
+{
+    [$raw, $why] = ur_ops_invite($pdo, $vendorId, $now);
+    if ($raw === null) {
+        return 'Not invited: ' . $why;
+    }
+    $q = $pdo->prepare('SELECT name, email FROM vendors WHERE id = ?');
+    $q->execute([$vendorId]);
+    $v    = $q->fetch();
+    $sent = ur_auth_mail($cfg, $v['email'], 'An invitation to list your stay with ' . UR_NAME,
+        'We would like to list ' . $v['name'] . ' with ' . UR_NAME . ".\n\nOpen this link to see how it works and send us your details:\n" . ur_partner_origin() . '/partners/?invite=' . $raw . "\n\n"
+        . 'The link is for you only. It works until ' . date('j M Y', strtotime($now . ' +' . UR_OPS_INVITE_DAYS . ' days')) . ".\n\nIf you are not interested, ignore this email. Questions? Message us on WhatsApp " . UR_WA_DISPLAY . ".\n\n" . UR_NAME . "\n");
+    ur_vendor_event($pdo, $vendorId, $sent ? 'Invitation emailed.' : 'Invitation made, but the email did not go out.', $now);
+    return $sent ? 'The invitation was emailed.' : 'The invitation email did NOT go out. Check the mail settings, then send it again.';
 }

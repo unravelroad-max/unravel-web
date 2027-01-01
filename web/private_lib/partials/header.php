@@ -3,14 +3,14 @@
    links, WhatsApp, "Plan my trip". "Plan my trip" is printed twice, once for each layout, so that the
    order in the source is the order on screen in both; base.css shows one of the two. */
 $page = ur_page();
-$nav  = ['/trips/' => 'Trips', '/how-it-works/' => 'How it works', '/about/' => 'About'];
+$nav  = ['/plans/' => 'Plans', '/trips/' => 'Trips', '/how-it-works/' => 'How it works', '/about/' => 'About', '/partners/' => 'For hotels'];
 if (!empty(ur_config()['stays_nav'])) { // off until /stays/ has enough visited stays (config.sample.php)
-    $nav = ['/trips/' => 'Trips', '/stays/' => 'Stays'] + $nav;
+    $nav = ['/plans/' => 'Plans', '/trips/' => 'Trips', '/stays/' => 'Stays'] + $nav;
 }
 ?>
 <header class="ur-header">
   <div class="ur-header__in">
-    <a class="ur-header__logo" href="/"<?= $page['path'] === '/' ? ' aria-current="page"' : '' ?>><img src="<?= e(ur_asset('/assets/brand/horizontal-colour.svg')) ?>" alt="<?= e(UR_NAME) ?>, home" width="134" height="40"></a>
+    <a class="ur-header__logo" href="/"<?= $page['path'] === '/' ? ' aria-current="page"' : '' ?>><img src="<?= e(ur_asset('/assets/brand/logo.svg')) ?>" alt="<?= e(UR_NAME) ?>, home" width="134" height="56"></a>
     <a class="ur-btn ur-btn--secondary ur-btn--sm ur-header__plan" href="#quote" data-quote-open>Plan my trip</a>
     <button type="button" class="ur-header__menu" data-menu-toggle data-js aria-expanded="false" aria-controls="ur-nav">Menu</button>
     <nav class="ur-header__nav" id="ur-nav" aria-label="Main">

@@ -56,12 +56,8 @@ for (const [w, h] of [[320, 568], [360, 640], [390, 844]]) {
 {
   const { ctx, page } = await open(browser, { viewport: { width: 390, height: 844 }, ...still });
   await page.goto(BASE + '/about/', { waitUntil: 'load' });
-  const a = await page.evaluate(() => {
-    const top = (s) => document.querySelector(s).getBoundingClientRect().top, face = document.querySelector('.ps-face');
-    return { h1: top('h1'), lede: top('.ps-hero .ur-lede'), face: top('.ps-face'), label: face.getAttribute('aria-label'), text: face.textContent.trim(), role: face.getAttribute('role') };
-  });
-  ok('P4 About at 390: the headline and intro come before the stand-in', a.h1 < a.lede && a.lede < a.face, `h1 ${Math.round(a.h1)}, intro ${Math.round(a.lede)}, stand-in ${Math.round(a.face)}`);
-  ok('P4 About: stand-in wording', a.text === 'Photo of adi: not added yet' && a.label === 'Photo of adi, not added yet' && a.role === 'img', `"${a.text}" / "${a.label}"`);
+  // the "photo not added yet" box came off on 28 Dec 2026: the page has no picture until there is a real one
+  ok('P4 About: no empty photo box', await page.evaluate(() => !document.querySelector('.ps-face') && !!document.querySelector('.ps-hero h1')));
 
   for (const name of ['pay', 'privacy', 'about']) {
     await page.goto(BASE + PAGES[name], { waitUntil: 'load' });

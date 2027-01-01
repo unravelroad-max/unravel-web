@@ -14,7 +14,7 @@ ur_page_start([
     'description' => 'What you get back if you cancel a trip with Unraveled Road, by how many days are left before departure.',
     'family'      => 'person',
     'path'        => '/cancellation-policy/',
-    'css'         => ['person'],
+    'css'         => ['brand', 'person'],
     'js'          => ['person'],
 ]);
 ?>

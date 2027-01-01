@@ -9,7 +9,7 @@ require __DIR__ . '/../private_lib/partner.php';
 
 $p      = is_string($_GET['p'] ?? '') ? (string) ($_GET['p'] ?? '') : '?';
 $open   = ['login', 'verify', 'forgot', 'reset'];                       // no login needed
-$inside = ['' => 'home', 'rooms' => 'rooms', 'rates' => 'rates', 'dates' => 'dates', 'profile' => 'profile'];
+$inside = ['' => 'home', 'rooms' => 'rooms', 'rates' => 'rates', 'dates' => 'dates', 'profile' => 'profile', 'notices' => 'notices'];
 if ($p !== 'logout' && !in_array($p, $open, true) && !isset($inside[$p])) {
     ur_not_found();
 }
@@ -52,15 +52,18 @@ try {
         }
         $approved = $owner['status'] === 'approved';
         $paused   = $owner['status'] === 'suspended';
-        if ($isPost && !$approved) {
+        $declined = $owner['status'] === 'declined';
+        if ($isPost && !$approved && $p !== 'notices') { // anyone may mark their own news as read
             ur_partner_stop(403, 'Nothing was changed', $paused
                 ? 'Your account is paused. You can read everything here, but you cannot change anything. Message us if you think this is a mistake.'
-                : 'Your account is waiting for our approval. Until then you cannot change anything here.', $owner, $p);
+                : ($declined ? 'We cannot list this stay for now. Message us if something has changed.' : 'Your account is waiting for our approval. Until then you cannot change anything here.'), $owner, $p);
         }
-        if (!$approved && !$paused && $p !== '') {
-            ur_partner_stop(403, 'Not open yet', 'This page opens when we have approved your account. We are checking the details you sent. We will email you when it is done.', $owner, $p);
+        if (!$approved && !$paused && $p !== '' && $p !== 'notices') {
+            $declined
+                ? ur_partner_stop(403, 'Not open', 'We cannot list this stay for now. Message us if something has changed.', $owner, $p)
+                : ur_partner_stop(403, 'Not open yet', 'This page opens when we have approved your account. We are checking the details you sent. We will email you when it is done.', $owner, $p);
         }
-        if ($p !== '' && $p !== 'profile') { // rooms, prices and sold-out dates belong to one stay
+        if (!in_array($p, ['', 'profile', 'notices'], true)) { // rooms, prices and sold-out dates belong to one stay
             $stays = ur_partner_stays($pdo, $owner['vendor_id']);
             if (!$stays) {
                 ur_partner_stop($isPost ? 403 : 200, 'We are setting up your listing', 'Your account is approved. We are now creating your listing. This page opens as soon as that is done; you do not need to do anything.', $owner, $p);

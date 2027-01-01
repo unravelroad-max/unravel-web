@@ -121,7 +121,7 @@ html.motion.rd-intro :is(.rd-ridge,.rd-sun,.rd-stars circle,.rd-scene .rd-bed:no
 /* the hero fills the first screen, so the route and its vehicle start below it */
 .rd-wl__hero{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:calc(100svh - 65px);padding-top:var(--ur-s5)}
 .rd-wl__hero .ur-wrap{position:relative;z-index:1;width:100%}
-.rd-coming{display:inline-flex;align-items:center;min-height:28px;padding:2px var(--ur-s3);border:1px solid var(--ur-mist);border-radius:var(--ur-r-pill);font-size:.875rem;font-weight:600;line-height:1.2}
+.rd-coming{display:inline-flex;align-items:center;min-height:28px;padding:2px var(--ur-s3);border:1px solid var(--ur-mist);border-radius:var(--ur-r-pill);font-size:1rem;font-weight:600;line-height:1.2}
 .rd-crumb{margin-bottom:var(--ur-s4)}
 .rd-crumb a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 .rd-wl h1{margin-top:var(--ur-s4)}

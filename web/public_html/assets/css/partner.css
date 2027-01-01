@@ -17,17 +17,12 @@
 .pt-steps li+li{margin-top:var(--ur-s3)}
 .pt-steps li::marker{font-weight:600}
 
-/* the header: links only, no "Plan my trip". Log out is a form, drawn as the links are. */
-.pt-logout{display:inline-flex;margin:0}
-.pt-logout .ur-textbtn{min-height:48px;color:var(--ur-navy);text-decoration:none}
-.pt-logout .ur-textbtn:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}
-
 /* a line that says what just happened, or why something is closed */
 .pt-note{margin:var(--ur-s5) 0;padding:var(--ur-s3) var(--ur-s4);border:1px solid var(--ur-line);border-left:4px solid var(--ur-ridge);border-radius:var(--ur-r-control);background:var(--ur-paper)}
 .pt-note--ok{border-left-color:var(--ur-success);font-weight:600}
 
 /* status chips: the word carries the meaning, the colour only repeats it */
-.pt-chip{display:inline-flex;align-items:center;min-height:28px;padding:2px var(--ur-s3);border:1.5px solid var(--ur-ridge);border-radius:var(--ur-r-pill);background:var(--ur-paper);color:var(--ur-navy);font-size:.875rem;font-weight:600;line-height:1.2;letter-spacing:0;white-space:nowrap}
+.pt-chip{display:inline-flex;align-items:center;min-height:28px;padding:2px var(--ur-s3);border:1.5px solid var(--ur-ridge);border-radius:var(--ur-r-pill);background:var(--ur-paper);color:var(--ur-navy);font-size:1rem;font-weight:600;line-height:1.2;letter-spacing:0;white-space:nowrap}
 .pt-chip--ok{border-color:var(--ur-success);color:var(--ur-success)}
 .pt-chip--wait{border-color:var(--ur-sun);background:var(--ur-sun)}
 .pt-chip--bad{border-color:var(--ur-error);color:var(--ur-error)}
@@ -63,7 +58,7 @@
 .pt-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .pt-table tr{display:block;padding:var(--ur-s3) 0;border-bottom:1px solid var(--ur-line)}
 .pt-table td{display:grid;grid-template-columns:minmax(0,9.5rem) minmax(0,1fr);gap:var(--ur-s3);padding:var(--ur-s1) 0;text-align:left;vertical-align:top;overflow-wrap:anywhere}
-.pt-table td::before{content:attr(data-label);color:var(--ur-muted);font-size:.9375rem;font-weight:600}
+.pt-table td::before{content:attr(data-label);color:var(--ur-muted);font-weight:600}
 .pt-table td:empty{display:none}
 .pt-cell{min-width:0}
 
@@ -74,10 +69,39 @@
   .pt-table thead{position:static;width:auto;height:auto;clip-path:none}
   .pt-table tr{display:table-row;padding:0;border:0}
   .pt-table th,.pt-table td{display:table-cell;padding:var(--ur-s3) var(--ur-s4) var(--ur-s3) 0;border-bottom:1px solid var(--ur-line);text-align:left}
-  .pt-table th{font-size:.9375rem;color:var(--ur-muted);vertical-align:bottom}
+  .pt-table th{color:var(--ur-muted);vertical-align:bottom}
   .pt-table td::before{content:none}
   .pt-table td:empty{display:table-cell}
 }
-@media (min-width:1024px){
-  .pt-logout .ur-textbtn{min-height:44px}
+
+/* Inside the dashboard shell (dash.css): smaller headings, and no coloured stripe on the notes. */
+.dash .pt-page{padding-top:var(--ur-s5)}
+.dash .pt-h1{font-size:1.625rem}
+.dash .pt-h2{font-size:1.25rem}
+.dash .pt-h3{font-size:1.0625rem}
+.dash .pt-block{margin-top:var(--ur-s5);padding-top:var(--ur-s5)}
+.dash .pt-note{border-left:1px solid var(--ur-line);background:var(--dash-soft)}
+.dash .pt-note--ok{border:2px solid var(--ur-success);background:var(--ur-paper)}
+.pt-avail>*,.pt-cols>*{min-width:0}
+
+/* availability: one room, one month */
+.pt-cal__head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--ur-s2) var(--ur-s4);margin-top:var(--ur-s4)}
+.pt-cal__head .pt-h2{margin:0}
+.pt-cal{width:100%;margin:var(--ur-s3) 0;border-collapse:separate;border-spacing:3px;table-layout:fixed}
+.pt-cal th{color:var(--ur-muted);font-weight:500}
+.pt-cal td{padding:0}
+.pt-day{display:grid;place-items:center;align-content:center;min-height:56px;border:1px solid transparent;border-radius:8px;background:color-mix(in srgb,var(--ur-success) 14%,var(--ur-paper));color:var(--ur-navy);line-height:1.25;text-decoration:none;font-variant-numeric:tabular-nums}
+.pt-day b{font-weight:500}
+.pt-day>span{font-weight:700}
+.pt-day.is-some{background:color-mix(in srgb,var(--ur-sun) 32%,var(--ur-paper))}
+.pt-day.is-full{border-color:var(--ur-error);background:color-mix(in srgb,var(--ur-error) 12%,var(--ur-paper));color:var(--ur-error)}
+.pt-day.is-past{background:none;color:var(--ur-muted)}
+a.pt-day:hover{border-color:var(--ur-navy)}
+.pt-day.is-picked{border-color:var(--ur-navy);background:var(--ur-navy);color:var(--ur-cream)}
+
+@media (min-width:1100px){
+  .pt-avail{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(320px,1fr);gap:0 var(--ur-s7);align-items:start}
+  .dash .pt-avail>.pt-block{margin-top:var(--ur-s4);padding-top:0;border-top:0}
+  .pt-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--ur-s7)}
+  .pt-day{min-height:64px}
 }

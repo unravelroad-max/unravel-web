@@ -4,8 +4,6 @@
 /* what the full figure says: beside his face, with a tail towards it */
 .bn-line{position:relative;margin:0;padding:var(--ur-s3) var(--ur-s4);border:1.5px solid var(--ur-navy);border-radius:var(--ur-r-card);background:var(--ur-paper);font-weight:600;line-height:1.35}
 .bn-line::before{content:"";position:absolute;left:-8px;top:28px;width:13px;height:13px;border:solid var(--ur-navy);border-width:0 0 1.5px 1.5px;background:inherit;transform:rotate(45deg)}
-.bn-home{display:flex;align-items:flex-start;gap:var(--ur-s4)}
-.bn-home .bn-line{flex:1;min-width:0;max-width:20em}
 .bn__chat{display:flex;flex-direction:column;gap:var(--ur-s4);min-width:0}
 .bn-log{display:grid;gap:var(--ur-s3);align-content:start}
 .bn-log:empty{display:none}
@@ -33,17 +31,22 @@
 html.motion .bn-log>.bn-msg img{animation:bn-pop .35s var(--ur-ease)}
 @keyframes bn-pop{from{transform:scale(.6);opacity:0}}
 
-/* home */
-.bn-home img{display:block;flex:none;width:min(150px,38vw)}
-.bn-home__say{padding:var(--ur-s5);border:1px solid var(--ur-line);border-radius:var(--ur-r-card);background:var(--ur-paper)}
-.bn-home__say>:last-child{margin-bottom:0}
+/* home: one card, Bunny's own mint picture filling one side of it */
+.bn-hello{display:grid;overflow:hidden;border:1.5px solid var(--ur-line);border-radius:var(--ur-r-card);background:var(--ur-paper)}
+.bn-hello>img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;object-position:top;background:#a9d3b9}
+.bn-hello__say{display:grid;gap:var(--ur-s4);align-content:center;padding:var(--ur-s5) var(--ur-s4)}
+.bn-hello__say>*{margin:0}
+.bn-hello__ask{display:grid;gap:var(--ur-s3)}
+.bn-hello__ask textarea.ur-input{min-height:72px;resize:none}
+.bn-hello__ideas{display:flex;flex-wrap:wrap;gap:var(--ur-s2);padding:0;list-style:none}
+.bn-hello__ideas a{display:inline-flex;align-items:center;min-height:44px;padding:0 var(--ur-s4);border:1.5px solid var(--ur-ridge);border-radius:var(--ur-r-pill);font-weight:500;text-decoration:none}
+.bn-hello__ideas a:hover{border-color:var(--ur-navy)}
 @media (min-width:1024px){
-  #bunny{padding-block:var(--ur-s6)}
-  .bn-home{flex-direction:column-reverse;align-items:center}
-  .bn-home img{width:180px}
-  .bn-home .bn-line::before{left:50%;top:auto;bottom:-8px;margin-left:-7px;border-width:0 1.5px 1.5px 0}
   .bn-fig{display:flex;align-items:flex-start;gap:var(--ur-s4)}
-  .bn-home__say{align-self:center}
+  .bn-hello{grid-template-columns:5fr 6fr}
+  .bn-hello>img{height:100%;min-height:30rem;aspect-ratio:auto}
+  .bn-hello__say{padding:var(--ur-s7)}
+  .bn-hello__ask .ur-btn{justify-self:start}
   .bn__in{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--ur-s7);align-items:start}
   .bn__body{flex:none;width:auto;height:min(52vh,520px)}
   .bn-log{max-height:56vh;overflow-y:auto;overscroll-behavior:contain}

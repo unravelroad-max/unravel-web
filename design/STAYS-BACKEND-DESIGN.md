@@ -12,6 +12,8 @@ location stays hidden until payment; the YouPI gateway is added later.
 
 Lines marked **(my call)** are choices adi did not make. Each can be changed.
 
+> **Changed on 28 Dec 2026:** a price no longer goes live by itself. Only an approval in `/ops/prices/` puts it on the site. Wherever this document says 36 to 72 or 48 hours, that part is out of date.
+
 ## Decided by adi on 24 Dec 2026 (these override anything below that differs)
 
 1. **Unraveled Road is the seller.**

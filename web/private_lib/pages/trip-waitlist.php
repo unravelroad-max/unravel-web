@@ -7,7 +7,7 @@ ur_page_start([
     'description' => $trip['seo']['description'],
     'family'      => 'road',
     'path'        => '/trips/' . $trip['slug'] . '/',
-    'css'         => ['road'],
+    'css'         => ['brand', 'road'],
     'js'          => ['road'],
     'package'     => $trip['slug'],
     'bar'         => false, // the form is in the page

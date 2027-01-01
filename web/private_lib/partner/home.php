@@ -5,15 +5,27 @@ ur_partner_page_start(['title' => 'Home', 'p' => '', 'owner' => $owner, 'wide' =
 $account = [
     'approved'  => ['Approved', 'ok', 'Your account is approved.'],
     'suspended' => ['Paused', 'bad', 'Your account is paused. You can read everything here, but you cannot change anything. Message us if you think this is a mistake.'],
+    'declined'  => ['Not accepted', 'bad', 'We cannot list this stay for now, so the other pages are locked. Message us if something has changed.'],
 ][$owner['status']] ?? ['Waiting for approval', 'wait', 'We are checking the details you sent. We will email you when your account is approved. Until then the other pages are locked.'];
 ?>
-<p class="ur-eyebrow">Partner area</p>
 <h1 class="pt-h1"><?= e($owner['name']) ?></h1>
 <?php ur_partner_note(); ?>
 <section class="pt-block" aria-labelledby="acct-h">
   <h2 class="pt-h2" id="acct-h">Your account <?= ur_partner_chip($account[0], $account[1]) ?></h2>
   <p><?= e($account[2]) ?></p>
 </section>
+<?php if (in_array($owner['status'], ['approved', 'suspended'], true) && $stays) {
+    $all   = ur_rooms_nights($pdo, $today, 30, $owner['vendor_id']);
+    $sum   = ur_rooms_sum($all, $today);
+    $shut  = array_filter($all ? array_keys($all[0]['nights']) : [], fn($n) => !array_filter($all, fn($r) => $r['nights'][$n]['free'] > 0));
+    $asked = array_sum(array_map(fn($s) => count(array_filter(ur_partner_rates($pdo, $owner['vendor_id'], (int) $s['id'], $today), fn($r) => $r['state'] === 'waiting')), $stays));
+    ur_dash_figures([
+        ['Free tonight', ur_rooms_sum_say($sum, 'free') ?: '0 rooms', 'of ' . (ur_rooms_sum_say($sum, 'total') ?: '0 rooms') . ' you listed', '/partner/dates/'],
+        ['Nights with nothing free', count($shut), 'in the next 30 days', '/partner/dates/'],
+        ['Kinds of room', count($all), 'listed with us', '/partner/rooms/'],
+        ['Prices waiting', $asked, 'for our approval', '/partner/rates/'],
+    ]);
+} ?>
 <?php if ($owner['status'] !== 'approved' && $owner['status'] !== 'suspended'): ?>
 <?php elseif (!$stays): ?>
 <section class="pt-block" aria-labelledby="stay-h">
@@ -28,8 +40,8 @@ $account = [
         $sid   = (int) $s['id'];
         $q     = count($stays) > 1 ? '?stay=' . $sid : '';
         $rooms = ur_partner_rooms($pdo, $owner['vendor_id'], $sid);
-        $live  = ur_stay_live_rates($pdo, array_column($rooms, 'id'), $now);
-        $wait  = array_filter(ur_partner_rates($pdo, $owner['vendor_id'], $sid, $now), fn($r) => $r['state'] === 'waiting');
+        $live  = ur_stay_live_rates($pdo, array_column($rooms, 'id'));
+        $wait  = array_filter(ur_partner_rates($pdo, $owner['vendor_id'], $sid, $today), fn($r) => $r['state'] === 'waiting');
         $shown = $s['status'] === 'live' ? ur_stay_public($pdo, (string) $s['code'], $now) : null;
         [$word, $tone, $say] = match (true) {
             $shown !== null             => ['Live on the site', 'ok', 'Travellers can see it.'],
@@ -64,14 +76,14 @@ $account = [
         }
         ur_partner_table('Rooms of stay ' . $s['code'], ['Room', 'State', 'Travellers pay now'], $rows);
 ?>
-  <p><a href="/partner/rooms/<?= e($q) ?>">Rooms</a> · <a href="/partner/rates/<?= e($q) ?>">Prices</a> · <a href="/partner/dates/<?= e($q) ?>">Sold-out dates</a></p>
+  <p><a href="/partner/rooms/<?= e($q) ?>">Rooms</a> · <a href="/partner/rates/<?= e($q) ?>">Prices</a> · <a href="/partner/dates/<?= e($q) ?>">Availability</a></p>
 <?php endif; ?>
 
 <?php if ($wait): ?>
-  <h3 class="pt-h3">Prices waiting to go live</h3>
+  <h3 class="pt-h3">Prices waiting for our approval</h3>
   <ul class="pt-list">
 <?php foreach ($wait as $r): ?>
-    <li><strong><?= e($r['room']) ?></strong>: travellers pay <?= e(ur_stay_money((int) $r['sell_paise'])) ?> a night from <?= e(ur_partner_day($r['valid_from'])) ?>. It goes live by itself on <strong><?= e(ur_partner_when($r['auto_live_at'])) ?></strong> unless we change or decline it.</li>
+    <li><strong><?= e($r['room']) ?></strong>: you receive <?= e(ur_stay_money((int) $r['net_paise'])) ?> a night from <?= e(ur_partner_day($r['valid_from'])) ?>. It is not on the site until we approve it. We email you when we decide.</li>
 <?php endforeach; ?>
   </ul>
 <?php endif; ?>

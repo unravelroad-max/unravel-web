@@ -8,7 +8,7 @@ ur_page_start([
     'description' => 'What Unraveled Road stores when you send an enquiry, why, and how to have it deleted.',
     'family'      => 'person',
     'path'        => '/privacy/',
-    'css'         => ['person'],
+    'css'         => ['brand', 'person'],
     'js'          => ['person'],
 ]);
 ?>
@@ -88,9 +88,11 @@ ur_page_start([
         <li>Your password, stored only in a scrambled form that we cannot read back.</li>
         <li>The time you accepted the partner terms, and which version.</li>
         <li>The rooms, prices and sold-out dates you enter.</li>
+        <li>What we note when we check your stay: which checks are done, when we spoke, and our decision.</li>
       </ul>
       <p>We use these to check your property, to contact you and to show your stay to travellers. Travellers see your area, not your property’s name or address, until their booking is confirmed.</p>
       <p>While you are on the partner pages, one cookie keeps you logged in. It ends when you close the browser or after 30 minutes without use. It is not used to follow you.</p>
+      <p>If we would like to list your stay, we may write down its name, town, contact person, phone number and email ourselves and email you an invitation. Tell us and we delete it.</p>
       <p>To have your partner account and its details deleted, ask on WhatsApp or by email.</p>
     </section>
 

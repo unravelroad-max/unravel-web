@@ -112,7 +112,8 @@ html.motion .cp-strip.is-on .cp-strip__in{animation:cp-drop .25s var(--ur-ease)}
 .cp-row--soon .cp-ground{stroke-dasharray:7 7}
 .cp-row--soon .cp-geo,.cp-row--soon .cp-row__km{color:inherit}
 .cp-empty{margin:0;padding-block:var(--ur-s6);border-bottom:1px solid var(--ur-navy);font-size:1.3125rem;font-weight:600}
-.cp-photos{margin:var(--ur-s2) 0 0}
+.cp-see{margin-top:var(--ur-s7)}
+@media (min-width:640px){.cp-see .pl-grid{grid-template-columns:repeat(3,1fr)}}
 
 /* ---------- one trip ---------- */
 .cp-hero{padding-block:var(--ur-s3) var(--ur-s6)}
@@ -160,7 +161,7 @@ html.motion .cp-strip.is-on .cp-strip__in{animation:cp-drop .25s var(--ur-ease)}
 .cp-else{display:grid;margin:0;padding:0;list-style:none}
 .cp-else a{display:grid;gap:var(--ur-s1);padding-block:var(--ur-s4);border-top:1px solid var(--ur-line);color:var(--ur-navy);text-decoration:none}
 .cp-else li:first-child a{padding-top:0;border:0}
-.cp-else__n{font:800 clamp(2.5rem,1.8rem + 3vw,4rem)/1 var(--font-display);font-stretch:75%}
+.cp-else__n{overflow-wrap:anywhere;font:800 clamp(2.5rem,1.8rem + 3vw,4rem)/1 var(--font-display);font-stretch:75%}
 .cp-else__n--any{font-weight:600}
 .cp-else__f{font-weight:600;color:var(--ur-road-deep);text-decoration:underline;text-underline-offset:.16em;text-decoration-thickness:1px}
 .cp-else a:hover .cp-else__f{text-decoration-thickness:2px}

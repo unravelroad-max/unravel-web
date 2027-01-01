@@ -14,6 +14,8 @@ require_once __DIR__ . '/render.php';
 require_once __DIR__ . '/auth.php';
 require_once __DIR__ . '/stays.php';
 require_once __DIR__ . '/validate.php';
+require_once __DIR__ . '/rooms.php';
+require_once __DIR__ . '/dash.php';
 
 const UR_PARTNER_RESET_MINUTES = 30;
 const UR_PARTNER_MONTHS_AHEAD  = 18;  // how far ahead a price or a sold-out date may start
@@ -46,6 +48,13 @@ function ur_partner_gstin_ok(string $g): bool
 function ur_partner_password_ok(mixed $p): bool
 {
     return is_string($p) && mb_strlen($p) >= 10 && strlen($p) <= 72;
+}
+
+/** An address we may write to: lower case, nothing quoted (a quoted name can smuggle in a second address). */
+function ur_partner_email_ok(string $email): bool
+{
+    return strlen($email) <= 120 && filter_var($email, FILTER_VALIDATE_EMAIL) !== false
+        && preg_match('/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/', $email) === 1;
 }
 
 /** 'Y-m-d' of the last day a price or a sold-out date may start, seen from $today. */
@@ -89,8 +98,7 @@ function ur_partner_signup_check(array $in): array
         $e['whatsapp'] = 'Enter a 10-digit Indian mobile number';
     }
     $email = strtolower($t('email'));
-    if (strlen($email) > 120 || filter_var($email, FILTER_VALIDATE_EMAIL) === false
-        || !preg_match('/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/', $email)) { // no quoted names: they can smuggle a second address
+    if (!ur_partner_email_ok($email)) {
         $e['email'] = 'Enter an email address, like name@example.com';
     }
     if (!ur_partner_password_ok($in['password'] ?? null)) {
@@ -140,11 +148,22 @@ function ur_partner_signup_check(array $in): array
     ]];
 }
 
+/** The vendor an invitation link belongs to, while it can still be used; otherwise null. */
+function ur_partner_invite(PDO $pdo, string $raw, string $now): ?array
+{
+    $q = $pdo->prepare("SELECT id, name, kind, town, state, contact_name, whatsapp, email, invite_token_hash FROM vendors
+                         WHERE invite_token_hash = ? AND invite_expires_at > ? AND account_status = 'none'");
+    $q->execute([ur_auth_token_hash($raw), $now]);
+    return $q->fetch() ?: null;
+}
+
 /**
  * Create the owner's account from a checked sign-up row. Returns the raw email-confirmation token,
  * or null when that email already has a login (nothing is written then).
+ * $invite is the vendor from ur_partner_invite(): their record is filled in instead of a new one being
+ * made, and '' is returned, because the link itself reached them at that email address.
  */
-function ur_partner_signup_save(PDO $pdo, array $row, string $hash, string $now): ?string
+function ur_partner_signup_save(PDO $pdo, array $row, string $hash, string $now, ?array $invite = null): ?string
 {
     [$raw, $stored] = ur_auth_token();
     $pdo->beginTransaction();
@@ -155,19 +174,29 @@ function ur_partner_signup_save(PDO $pdo, array $row, string $hash, string $now)
             $pdo->rollBack();
             return null;
         }
-        $pdo->prepare(
-            "INSERT INTO vendors (name, kind, region, town, contact_name, whatsapp, email, gstin, rooms_count, pipeline,
-                    address_line, district, state, pincode, reg_number, account_status, terms_version, terms_accepted_at)
-             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'found', ?, ?, ?, ?, ?, 'pending', ?, ?)"
-        )->execute([
-            $row['name'], $row['kind'], $row['region'], $row['town'], $row['contact_name'], $row['whatsapp'], $row['email'],
-            $row['gstin'], $row['rooms_count'], $row['address_line'], $row['district'], $row['state'], $row['pincode'],
-            $row['reg_number'], UR_STAY_TERMS_VERSION, $now,
-        ]);
-        $pdo->prepare('INSERT INTO vendor_users (vendor_id, email, password_hash, verify_token_hash, created_at) VALUES (?, ?, ?, ?, ?)')
-            ->execute([(int) $pdo->lastInsertId(), $row['email'], $hash, $stored, $now]);
+        $set = array_diff_key($row, ['password' => 1]) + ['account_status' => 'pending', 'terms_version' => UR_STAY_TERMS_VERSION, 'terms_accepted_at' => $now];
+        if ($invite) {
+            // This very link in the WHERE: one used twice, withdrawn or replaced a moment ago changes nothing.
+            $set['checks'] = ''; // what we ticked before was about our own record, not about what they have just sent
+            $u = $pdo->prepare('UPDATE vendors SET ' . implode(' = ?, ', array_keys($set)) . " = ?, invite_token_hash = NULL
+                                 WHERE id = ? AND account_status = 'none' AND invite_token_hash = ? AND invite_expires_at > ?");
+            $u->execute([...array_values($set), $invite['id'], $invite['invite_token_hash'], $now]);
+            if ($u->rowCount() !== 1) {
+                $pdo->rollBack();
+                return null;
+            }
+            $vendorId = (int) $invite['id'];
+        } else {
+            $pdo->prepare('INSERT INTO vendors (' . implode(', ', array_keys($set)) . ') VALUES (' . implode(', ', array_fill(0, count($set), '?')) . ')')
+                ->execute(array_values($set));
+            $vendorId = (int) $pdo->lastInsertId();
+        }
+        $pdo->prepare('INSERT INTO vendor_users (vendor_id, email, password_hash, verify_token_hash, email_verified_at, created_at) VALUES (?, ?, ?, ?, ?, ?)')
+            ->execute([$vendorId, $row['email'], $hash, $invite ? null : $stored, $invite ? $now : null, $now]);
+        ur_vendor_event($pdo, $vendorId, $invite ? 'Accepted the invitation and sent their details.' : 'Applied on the website.', $now);
         $pdo->commit();
-        return $raw;
+        ur_notify($pdo, 'us', 'application', 'New application: ' . $row['name'] . ', ' . $row['town'] . '.', '/ops/owner/?id=' . $vendorId, "vendor:$vendorId:applied", $now);
+        return $invite ? '' : $raw;
     } catch (PDOException $e) {
         $pdo->rollBack();
         if ($e->getCode() === '23000') { // two sign-ups with one email at the same moment: the second already has an account
@@ -211,19 +240,35 @@ function ur_partner_log(Throwable $e): void
     error_log(sprintf('ur-partner: %s code=%s at %s:%d', get_class($e), (string) $e->getCode(), basename($e->getFile()), $e->getLine()));
 }
 
+/** Before a link is used up: the vendor whose email it is about to confirm, or null. $column is one of our two token columns. */
+function ur_partner_confirming(PDO $pdo, string $column, string $raw): ?array
+{
+    $q = $pdo->prepare('SELECT v.id, v.name FROM vendor_users u JOIN vendors v ON v.id = u.vendor_id WHERE u.' . $column . ' = ? AND u.email_verified_at IS NULL');
+    $q->execute([ur_auth_token_hash($raw)]);
+    return $q->fetch() ?: null;
+}
+
+/** ... and after it: tell us the hotel can be checked now. */
+function ur_partner_confirmed(PDO $pdo, ?array $vendor, string $now): void
+{
+    if ($vendor) {
+        ur_notify($pdo, 'us', 'confirmed', $vendor['name'] . ' confirmed their email. Check the hotel, then decide.', '/ops/owner/?id=' . $vendor['id'], 'vendor:' . $vendor['id'] . ':confirmed', $now);
+    }
+}
+
 /* ------------------------------------------------------------------ what an owner may read */
 
 /**
  * THE ownership check. A room, or the room that holds a price ('rate') or a sold-out row ('block'),
  * only when it belongs to this owner. Every page that takes an id from the request goes through here.
  * Returns the room (room_id, stay_id, code, name, unit, max_guests, units_total, bathroom, women_only,
- * room_status) and, for a rate, rate_status and auto_live_at; or null.
+ * room_status) and, for a rate, rate_status; or null.
  */
 function ur_partner_own(PDO $pdo, int $vendorId, string $what, int $id): ?array
 {
     [$join, $extra, $key] = [
         'room'  => ['', '', 'r.id'],
-        'rate'  => [' JOIN stay_rates x ON x.room_id = r.id', ', x.id AS rate_id, x.status AS rate_status, x.auto_live_at', 'x.id'],
+        'rate'  => [' JOIN stay_rates x ON x.room_id = r.id', ', x.id AS rate_id, x.status AS rate_status', 'x.id'],
         'block' => [' JOIN stay_blocks x ON x.room_id = r.id', ', x.id AS block_id', 'x.id'],
     ][$what];
     $q = $pdo->prepare(
@@ -258,25 +303,23 @@ function ur_partner_rooms(PDO $pdo, int $vendorId, int $stayId): array
 /**
  * Every price of one of the owner's stays, newest first, each with 'room' (the owner's name for it),
  * 'state' (waiting | live | declined | replaced) and 'until' (the day a live price stops because a
- * newer one starts, or null). A price is live when approved, or still pending once auto_live_at has
- * passed: the same rule as ur_stay_live_rates().
+ * newer one starts, or null). A price is live only when approved: the same rule as ur_stay_live_rates().
  */
-function ur_partner_rates(PDO $pdo, int $vendorId, int $stayId, string $now): array
+function ur_partner_rates(PDO $pdo, int $vendorId, int $stayId, string $today): array
 {
     $q = $pdo->prepare(
         'SELECT x.id, x.room_id, r.name AS room, x.valid_from, x.regular_paise, x.net_paise, x.sell_paise,
-                x.weekend_regular_paise, x.weekend_net_paise, x.weekend_sell_paise, x.status, x.auto_live_at
+                x.weekend_regular_paise, x.weekend_net_paise, x.weekend_sell_paise, x.status
            FROM stay_rates x JOIN stay_rooms r ON r.id = x.room_id JOIN stays s ON s.id = r.stay_id
-          WHERE s.vendor_id = ? AND s.id = ? ORDER BY x.room_id, x.valid_from, x.id'
+          WHERE s.vendor_id = ? AND s.id = ? ORDER BY x.room_id, x.valid_from, x.decided_at, x.id'
     );
     $q->execute([$vendorId, $stayId]);
     $rows  = $q->fetchAll();
-    $first = ur_stay_first_night(substr($now, 0, 10));
+    $first = ur_stay_first_night($today);
     $live  = []; // room_id => indexes of its live rows, oldest start first
     foreach ($rows as $i => $r) {
         $rows[$i]['until'] = null;
-        $rows[$i]['state'] = $r['status'] === 'declined' ? 'declined'
-            : ($r['status'] === 'pending' && $r['auto_live_at'] > $now ? 'waiting' : 'live');
+        $rows[$i]['state'] = ['pending' => 'waiting', 'approved' => 'live', 'declined' => 'declined'][$r['status']];
         if ($rows[$i]['state'] === 'live') {
             $live[$r['room_id']][] = $i;
         }
@@ -301,62 +344,29 @@ function ur_partner_day(string $ymd): string
     return date('j M Y', strtotime($ymd));
 }
 
-/** "Sat 26 Dec 2026, 10:15 AM" (India time) */
-function ur_partner_when(string $at): string
-{
-    return date('D j M Y, g:i A', strtotime($at));
-}
-
 /* ------------------------------------------------------------------ the dashboard shell */
 
 /**
  * Start a page under /partner/. $opt: title, p (the page name, '' for home), owner (from ur_auth_owner(), or null),
  * stay_q ('' or '?stay=7', kept on the menu links when the owner has several stays).
- * The public site's header, quote sheet and bottom bar are left out on purpose: this is not a page for travellers.
  */
 function ur_partner_page_start(array $opt): void
 {
     $owner = $opt['owner'] ?? null;
     $p     = (string) ($opt['p'] ?? '');
     $q     = (string) ($opt['stay_q'] ?? '');
-    ur_page([ // every key the shared partials read
-        'title' => $opt['title'] . ' | Partners | ' . UR_NAME, 'description' => 'The partner area of ' . UR_NAME . ', for stay owners.',
-        'family' => 'person', 'path' => '/partner/' . ($p === '' ? '' : $p . '/'), 'css' => ['partner'], 'js' => [],
-        'package' => '', 'form_type' => 'custom', 'wa_text' => 'Hi Unraveled Road, I own a stay and have a question about the partner area.',
-        'jsonld' => [], 'noindex' => true, 'bar' => false, 'intro' => false, 'image' => '/assets/brand/og-default.png',
+    ur_dash_start([
+        'title' => $opt['title'] . ' | Partners | ' . UR_NAME, 'side' => 'partner', 'css' => ['partner'], 'here' => '/partner/' . ($p === '' ? '' : $p . '/'),
+        'who' => $owner ? 'owner:' . $owner['vendor_id'] : '', 'name' => $owner['name'] ?? '', 'sub' => 'Partner',
+        'links' => ['/partner/' => ['Overview', 'home'], '/partner/rooms/' . $q => ['Rooms', 'rooms'], '/partner/dates/' . $q => ['Availability', 'dates'],
+            '/partner/rates/' . $q => ['Prices', 'price'], '/partner/notices/' => ['Notifications', 'bell'], '/partner/profile/' => ['Profile', 'person']],
+        'tabs' => ['/partner/', '/partner/rooms/' . $q, '/partner/dates/' . $q, '/partner/rates/' . $q], 'main' => 'pt-page' . (empty($opt['wide']) ? ' ur-read' : ''),
     ]);
-    header('Content-Type: text/html; charset=utf-8');
-    require __DIR__ . '/partials/head.php';
-    require __DIR__ . '/partials/icons.php';
-    $links = $owner
-        ? ['' => 'Home', 'rooms' => 'Rooms', 'rates' => 'Prices', 'dates' => 'Sold-out dates', 'profile' => 'Profile']
-        : ['login' => 'Log in'];
-    echo '<header class="ur-header"><div class="ur-header__in">'
-        . '<a class="ur-header__logo" href="' . ($owner ? '/partner/' : '/') . '"><img src="' . e(ur_asset('/assets/brand/horizontal-colour.svg'))
-        . '" alt="' . e(UR_NAME) . ($owner ? ', partner home' : ', home') . '" width="134" height="40"></a>'
-        . '<button type="button" class="ur-header__menu" data-menu-toggle data-js aria-expanded="false" aria-controls="ur-nav">Menu</button>'
-        . '<nav class="ur-header__nav" id="ur-nav" aria-label="Partner area">';
-    foreach ($links as $name => $label) {
-        $href = '/partner/' . ($name === '' ? '' : $name . '/') . (in_array($name, ['rooms', 'rates', 'dates'], true) ? $q : '');
-        echo '<a href="' . e($href) . '"' . ($name === $p ? ' aria-current="page"' : '') . '>' . e($label) . '</a>';
-    }
-    if ($owner) {
-        echo '<form class="pt-logout" method="post" action="/partner/logout/"><input type="hidden" name="csrf" value="' . e(ur_auth_csrf())
-            . '"><button type="submit" class="ur-textbtn">Log out</button></form>';
-    } else {
-        echo '<a href="/partners/">Become a partner</a>';
-    }
-    echo "</nav></div></header>\n" . '<main id="main" tabindex="-1">' . "\n" . '<div class="ur-section pt-page"><div class="ur-wrap' . (empty($opt['wide']) ? ' ur-read' : '') . '">' . "\n";
 }
 
 function ur_partner_page_end(): void
 {
-    echo "</div></div>\n</main>\n";
-    require __DIR__ . '/partials/footer.php';
-    foreach (['anime.v1.min', 'site'] as $name) { // site.js: the phone menu, and the "js" class the inline script waits for
-        echo '<script src="' . e(ur_asset('/assets/js/' . $name . '.js')) . '" defer></script>' . "\n";
-    }
-    echo "</body>\n</html>\n";
+    ur_dash_end();
 }
 
 /** A whole page that says one thing, with the given status, and stop. */

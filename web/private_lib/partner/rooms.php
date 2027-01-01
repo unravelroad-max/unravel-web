@@ -53,6 +53,8 @@ if ($isPost) {
         }
         $pdo->prepare("INSERT INTO stay_rooms (stay_id, name, unit, max_guests, units_total, bathroom, women_only, status, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, 'proposed', ?)")
             ->execute([$stayId, ...$vals, $now]);
+        $new = (int) $pdo->lastInsertId();
+        ur_notify($pdo, 'us', 'room', $stay['code'] . ': the owner added “' . $name . '”, ' . ur_rooms_say($many, $unit) . '.', '/ops/stay/?id=' . $stayId . '#room-' . $new, "room:$new:added", $now);
         ur_partner_done($here, 'The room “' . $name . '” is added. Now propose a price for it.');
     }
     http_response_code(422);
@@ -68,9 +70,8 @@ if ($isPost) {
 $rooms = ur_partner_rooms($pdo, $vid, $stayId);
 ur_partner_page_start(['title' => 'Rooms', 'p' => 'rooms', 'owner' => $owner, 'stay_q' => $stayQ, 'wide' => true]);
 ?>
-<p class="ur-eyebrow">Stay <?= e($stay['code']) ?></p>
 <h1 class="pt-h1">Rooms</h1>
-<p class="ur-lede">Tell us each kind of room or dorm you have. We check it on our visit, then make it live.</p>
+<p class="dash-sub">Stay <?= e($stay['code']) ?>. Tell us each kind of room or dorm you have. We check it on our visit, then make it live.</p>
 <?php
 ur_partner_note();
 ur_partner_stay_picker($stays, $stayId, 'rooms');

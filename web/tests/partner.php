@@ -117,7 +117,7 @@ if (!str_contains($dbc['name'], 'test')) {
 }
 $root = new_root(['secret' => 'partner-test-secret-0123456789abcdef', 'mail' => ['transport' => 'file'], 'db' => $dbc]);
 $pdo  = ur_db(ur_config());
-foreach (['stay_blocks', 'stay_rates', 'stay_photos', 'stay_private', 'stay_rooms', 'stays', 'vendor_users', 'vendors'] as $table) {
+foreach (['notices', 'stay_blocks', 'stay_rates', 'stay_photos', 'stay_private', 'stay_rooms', 'stays', 'vendor_users', 'vendors'] as $table) {
     $pdo->exec('DELETE FROM ' . $table);
 }
 $s = routed_server($root);
@@ -192,10 +192,10 @@ ok($r['status'] === 200 && $c['cookie'] !== '' && csrf_in($r['body']) === tok($c
 ok(!isset($r['headers']['x-robots-tag']) && str_contains($r['body'], '<link rel="canonical" href="https://unraveledroad.com/partners/">') && !str_contains($r['body'], 'name="robots"'), 'it may be indexed: a canonical link, no noindex');
 ok(str_contains($r['headers']['cache-control'] ?? '', 'no-store'), 'it is never cached (it carries a token)');
 $t = $text($r['body']);
-ok(str_contains($t, 'The price goes live by itself 48 hours after you propose it, unless we change or decline it.') && str_contains($t, 'Your stay appears on the site only after that visit, with our photos.')
+ok(str_contains($t, 'Nothing you type goes straight on the site: we approve every price first, and email you when we do.') && str_contains($t, 'Your stay appears on the site only after that visit, with our photos.')
     && str_contains($t, 'Travellers see your area, not your name or address, until their booking is confirmed.') && str_contains($t, 'How and when you are paid is agreed with you in writing before your first booking.')
-    && str_contains($t, 'It must be lower than your regular price.') && str_contains($t, 'You see the traveller’s price before it goes live.'), 'it says how the price, the visit, the hidden address and payment work');
-ok(str_contains($t, 'Partner terms (draft p1)') && str_contains($t, 'The founder has not confirmed these terms yet.') && str_contains($t, 'A price you proposed holds for every booking already confirmed at it.'), 'the partner terms are there, marked as a draft');
+    && str_contains($t, 'It must be lower than your regular price.') && str_contains($t, 'We add our share and set the traveller’s price.'), 'it says how the price, the visit, the hidden address and payment work');
+ok(str_contains($t, 'Partner terms (draft p2)') && str_contains($t, 'The founder has not confirmed these terms yet.') && str_contains($t, 'A price you proposed holds for every booking already confirmed at it.'), 'the partner terms are there, marked as a draft');
 ok(!preg_match('/name="terms"[^>]*checked/', $r['body']) && substr_count($r['body'], 'name="terms"') === 1, 'the terms box is not ticked');
 ok(substr_count($r['body'], '<option') >= 36 + 5 && str_contains($r['body'], '>Hostel or dormitory</option>') && str_contains($r['body'], '>Ladakh</option>'), 'the kinds and the states are choices');
 function csrf_in(string $html): string
@@ -212,9 +212,9 @@ same([303, '/partners/?sent=1#signup'], [$r['status'], $r['headers']['location']
 $sentPage = go($s, $a, 'GET', '/partners/?sent=1');
 ok($sentPage['status'] === 200 && str_contains($sentPage['body'], 'Check your email') && !str_contains($sentPage['body'], 'name="password"'), 'that page says "Check your email" and has no form');
 $v = $one('SELECT * FROM vendors WHERE email = ?', ['owner.a@example.test']);
-same(['Testwala Riverside Home', 'homestay', 'Himachal Pradesh', 'Manali', 'Zubeida Testwala', '+919812300011', '27AAPFU0939F1ZV', 6, 'found', '12 Testing Lane, Old Town', 'Kullu', 'Himachal Pradesh', '175131', 'HP/HS/2024/118', 'pending', 'p1'],
+same(['Testwala Riverside Home', 'homestay', 'Himachal Pradesh', 'Manali', 'Zubeida Testwala', '+919812300011', '27AAPFU0939F1ZV', 6, 'found', '12 Testing Lane, Old Town', 'Kullu', 'Himachal Pradesh', '175131', 'HP/HS/2024/118', 'pending', 'p2'],
     $v ? [$v['name'], $v['kind'], $v['region'], $v['town'], $v['contact_name'], $v['whatsapp'], $v['gstin'], (int) $v['rooms_count'], $v['pipeline'], $v['address_line'], $v['district'], $v['state'], $v['pincode'], $v['reg_number'], $v['account_status'], $v['terms_version']] : null,
-    'vendors row: every column from the form, account_status pending, pipeline found, terms p1');
+    'vendors row: every column from the form, account_status pending, pipeline found, terms p2');
 ok($v && $recent($v['terms_accepted_at']) && $v['notes'] === null && $v['red_flags'] === null, 'the time the terms were accepted is now, in Jaipur time; our own columns are untouched');
 $u = $one('SELECT * FROM vendor_users WHERE email = ?', ['owner.a@example.test']);
 [$mail, $verifyA] = mail_to($root, 'owner.a@example.test');
@@ -267,14 +267,55 @@ ok($r['status'] === 403 && $n() === 1, 'another session\'s token: 403');
 $r = go($s, $c, 'POST', '/partners/', form(['email' => 'new@example.test']) + $signed, ['origin' => 'https://evil.example']);
 ok($r['status'] === 403 && $n() === 1, 'sent from another site: 403');
 
+group('Sign-up from an invitation');
+reset_rate($root);
+$invited = function (string $email, string $until = '+14 days') use ($run): array {
+    [$raw, $stored] = ur_auth_token();
+    return [$raw, $run("INSERT INTO vendors (name, kind, region, state, town, email, pipeline, notes, invite_token_hash, invite_sent_at, invite_expires_at) VALUES ('Quiet Orchard', 'homestay', 'Sikkim', 'Sikkim', 'Yuksom', ?, 'called', 'ours', ?, NOW(), ?)",
+        [$email, $stored, date('Y-m-d H:i:s', strtotime($until))])];
+};
+[$raw, $iv] = $invited('invited@example.test');
+$run("UPDATE vendors SET checks = 'call,place,papers,owner' WHERE id = ?", [$iv]);
+$i = client();
+$r = go($s, $i, 'GET', '/partners/?invite=' . $raw);
+ok($r['status'] === 200 && str_contains($r['body'], 'We invited you.') && str_contains($r['body'], 'value="Quiet Orchard"') && str_contains($r['body'], 'value="invited@example.test"') && str_contains($r['body'], ' readonly') && !str_contains($r['body'], '>ours<') && !str_contains($r['body'], '"ours"'), 'the link opens the form with what we know filled in, and none of our own notes');
+$count = (int) $val('SELECT COUNT(*) FROM vendors');
+$r = signup($s, $i, ['invite' => $raw, 'email' => 'someone.else@example.test', 'property_name' => 'Quiet Orchard Homestay']);
+$row = $one('SELECT * FROM vendors WHERE id = ?', [$iv]);
+same([303, $count, 'pending', 'Quiet Orchard Homestay', 'invited@example.test', null, 'called', 'ours'], [$r['status'], (int) $val('SELECT COUNT(*) FROM vendors'), $row['account_status'], $row['name'], $row['email'], $row['invite_token_hash'], $row['pipeline'], $row['notes']],
+    'sending it fills in the record we had, keeps the invited address whatever is posted, uses the link up, and still waits for our approval');
+same('', $row['checks'], 'what we ticked before they sent their details has to be checked again');
+ok($recent($val('SELECT email_verified_at FROM vendor_users WHERE vendor_id = ?', [$iv])), 'the email counts as confirmed: the link reached them there');
+same('Accepted the invitation and sent their details.', $val('SELECT note FROM vendor_events WHERE vendor_id = ?', [$iv]), 'it is in the history');
+ok(!str_contains(mail_to($root, 'invited@example.test')[0], '/partner/verify/') && str_contains(mail_to($root, $founder)[0], 'You invited them'), 'no confirm link is sent; the founder is told an invited owner answered');
+$r = go($s, $i, 'GET', '/partners/?invite=' . $raw);
+ok($r['status'] === 200 && str_contains($r['body'], 'has been used already') && !str_contains($r['body'], 'Quiet Orchard') && !str_contains($r['body'], ' readonly'), 'the used link gives an empty form and says so');
+$r = signup($s, $i, ['invite' => $raw, 'email' => 'again@example.test']);
+same([410, 0], [$r['status'], (int) $val('SELECT COUNT(*) FROM vendor_users WHERE email = ?', ['again@example.test'])], 'posting with a used link: 410, nothing saved');
+[$late, $lateId] = $invited('late@example.test', '-1 minute');
+same([410, 0], [signup($s, $i, ['invite' => $late, 'email' => 'late@example.test'])['status'], (int) $val('SELECT COUNT(*) FROM vendor_users WHERE email = ?', ['late@example.test'])], 'an expired link: 410, nothing saved');
+[$old, $swapId] = $invited('swap@example.test');
+$held = ur_partner_invite($pdo, $old, date('Y-m-d H:i:s'));
+$run('UPDATE vendors SET invite_token_hash = ? WHERE id = ?', [ur_auth_token()[1], $swapId]);
+$swap = ['name' => 'Swap', 'email' => 'swap@example.test', 'password' => 'x'];
+same([null, 0], [ur_partner_signup_save($pdo, $swap, 'hash', date('Y-m-d H:i:s'), $held), (int) $val('SELECT COUNT(*) FROM vendor_users WHERE email = ?', ['swap@example.test'])], 'a link replaced while the form was being sent saves nothing');
+$run('DELETE FROM vendors WHERE id = ?', [$swapId]);
+$r = go($s, $i, 'GET', '/partners/?invite[]=x');
+ok($r['status'] === 200 && !str_contains($r['body'], 'invitation link'), 'a list instead of a link is ignored');
+$run('DELETE FROM vendor_users WHERE vendor_id = ?', [$iv]);
+$run('DELETE FROM vendors WHERE id IN (?, ?)', [$iv, $lateId]);
+
 group('Confirming the email');
 $r = go($s, $c, 'GET', '/partner/verify/?t=' . str_repeat('0', 32));
 ok($r['status'] === 404 && $val('SELECT email_verified_at FROM vendor_users') === null, 'a made-up link confirms nothing');
 $r = go($s, $c, 'GET', '/partner/verify/?t=' . $verifyA);
+ok($r['status'] === 200 && str_contains($r['body'], 'Confirm my email') && $val('SELECT email_verified_at FROM vendor_users') === null, 'opening the link only shows a button: a mail scanner confirms nothing');
+same([403, null], [go($s, $c, 'POST', '/partner/verify/', ['t' => $verifyA, 'csrf' => 'x'])['status'], $val('SELECT email_verified_at FROM vendor_users')], 'nor does a form that is not ours');
+$r = go($s, $c, 'POST', '/partner/verify/', ['t' => $verifyA]);
 $u = $one('SELECT * FROM vendor_users');
-ok($r['status'] === 200 && str_contains($r['body'], 'Your email is confirmed') && $recent($u['email_verified_at']) && $u['verify_token_hash'] === null, 'the emailed link confirms the email and its token is cleared');
+ok($r['status'] === 200 && str_contains($r['body'], 'Your email is confirmed') && $recent($u['email_verified_at']) && $u['verify_token_hash'] === null, 'the button confirms the email and the token is cleared');
 $r = go($s, $c, 'GET', '/partner/verify/?t=' . $verifyA);
-ok($r['status'] === 404 && str_contains($r['body'], 'does not work any more'), 'the link works once');
+ok($r['status'] === 404 && str_contains($r['body'], 'does not work any more') && go($s, $c, 'POST', '/partner/verify/', ['t' => $verifyA])['status'] === 404, 'the link works once');
 ok(go($s, $c, 'GET', '/partner/verify/')['status'] === 404 && go($s, $c, 'GET', '/partner/verify/?t[]=x')['status'] === 404, 'no token, or a token sent as a list: the same plain answer');
 
 group('Logging in');
@@ -416,25 +457,24 @@ $r = go($s, $A, 'POST', '/partner/rates/', ['do' => 'preview'] + $rate);
 same(115000, ur_stay_sell(100000), '(₹1,000 for the owner is ₹1,150 for the traveller)');
 ok($r['status'] === 200 && $nRates() === 0 && count(outbox($root)) === $mails, 'step 1 saves nothing and emails nobody');
 $t = $text($r['body']);
-ok(str_contains($t, 'This is what travellers will pay: ' . ur_stay_money(ur_stay_sell(100000)) . ' a night.') && str_contains($t, 'It goes live on ') && str_contains($t, ' unless we change or decline it.'), 'step 2 shows the traveller\'s price from ur_stay_sell() and when it goes live', $t);
-ok(preg_match('/It goes live on (.+?) unless/', $t, $m) === 1 && abs(strtotime(str_replace(',', '', $m[1])) - time() - 48 * 3600) <= 90, '... 48 hours from now', $m[1] ?? '');
+ok(str_contains($t, 'With our share, travellers would pay: ' . ur_stay_money(ur_stay_sell(100000)) . ' a night.') && str_contains($t, 'It goes on the site only after we approve it.') && !str_contains($t, 'by itself'), 'step 2 shows the price from ur_stay_sell(), and says that we approve it first', $t);
 ok(!str_contains($r['body'], '#') || !preg_match('/<form[^>]*method="post"[^>]*action="[^"]*#/', $r['body']), 'no form posts to an address with "#" (a browser would then skip autofocus)');
 ok(preg_match('/id="confirm-h"[^>]*autofocus/', $r['body']) === 1 && str_contains($r['body'], 'name="do" value="confirm"') && str_contains($r['body'], 'name="do" value="back"') && str_contains($r['body'], 'name="net" value="1000"') && !str_contains($r['body'], 'name="sell'), 'with Confirm and Back, carrying what was typed and no price for the traveller');
 $r = go($s, $A, 'POST', '/partner/rates/', ['do' => 'back'] + $rate);
 ok($r['status'] === 200 && $nRates() === 0 && str_contains($r['body'], 'Propose a price') && preg_match('/name="regular"[^>]*value="1200"/', $r['body']) === 1 && preg_match('/name="net"[^>]*value="1000"/', $r['body']) === 1 && str_contains($r['body'], '<option value="' . $roomA . '" selected>'), 'Back returns to step 1 with everything still filled in');
-$r = go($s, $A, 'POST', '/partner/rates/', ['do' => 'confirm', 'sell_paise' => '1', 'sell' => '1', 'status' => 'approved', 'auto_live_at' => '2020-01-01 00:00:00'] + $rate);
+$r = go($s, $A, 'POST', '/partner/rates/', ['do' => 'confirm', 'sell_paise' => '1', 'sell' => '1', 'status' => 'approved', 'decided_at' => '2020-01-01 00:00:00'] + $rate);
 $row = $one('SELECT * FROM stay_rates');
 same([303, '/partner/rates/', 1], [$r['status'], $r['headers']['location'] ?? '', $nRates()], 'Confirm saves one proposal');
 same([$roomA, $first, 120000, 100000, ur_stay_sell(100000), null, null, null, 'pending', null], [(int) $row['room_id'], $row['valid_from'], (int) $row['regular_paise'], (int) $row['net_paise'], (int) $row['sell_paise'], $row['weekend_regular_paise'], $row['weekend_net_paise'], $row['weekend_sell_paise'], $row['status'], $row['decided_at']],
     'the row: paise, sell_paise from ur_stay_sell(), pending; a status or price slipped into the form is ignored');
-ok($recent($row['auto_live_at'], 48 * 3600) && $row['auto_live_at'] === ur_stay_auto_live_at($row['created_at']) && $recent($row['created_at']), 'auto_live_at is 48 hours after it was made');
+ok($recent($row['created_at']), 'made now');
 [$note] = mail_to($root, $founder);
-ok(count(outbox($root)) === $mails + 1 && str_contains($note, 'New price proposal') && str_contains($note, $codeA) && str_contains($note, 'Deluxe double') && str_contains($note, 'Traveller pays:    ₹1,150') && str_contains($note, 'Owner receives:    ₹1,000'), 'the founder is emailed the stay code, the room and the three prices');
+ok(count(outbox($root)) === $mails + 1 && str_contains($note, 'New price proposal') && str_contains($note, $codeA) && str_contains($note, 'Deluxe double') && str_contains($note, 'Suggested price:   ₹1,150') && str_contains($note, 'It is not on the site.') && str_contains($note, 'Owner receives:    ₹1,000'), 'the founder is emailed the stay code, the room and the three prices');
 ok(!str_contains($note, 'example.test') && !str_contains($note, '98123') && !str_contains($note, 'Zubeida') && !str_contains($note, 'Testwala'), '... and nothing about who the owner is');
 $r = go($s, $A, 'GET', '/partner/rates/');
-ok(str_contains($r['body'], 'Goes live by itself on ' . ur_partner_when($row['auto_live_at'])) && str_contains($r['body'], 'Waiting') && str_contains($r['body'], 'Withdraw') && str_contains($r['body'], '₹1,150'), 'the list shows it waiting, with the exact time it goes live, and a Withdraw button');
+ok(str_contains($r['body'], 'Not on the site until we approve it') && str_contains($r['body'], 'Waiting') && str_contains($r['body'], 'Withdraw') && str_contains($r['body'], '₹1,150'), 'the list shows it waiting for us, with a Withdraw button');
 $r = go($s, $A, 'GET', '/partner/');
-ok(str_contains($r['body'], 'Prices waiting to go live') && str_contains($r['body'], ur_partner_when($row['auto_live_at'])) && str_contains($r['body'], 'No live price yet'), 'home: the waiting price with the same exact time; the room has no live price yet');
+ok(str_contains($r['body'], 'Prices waiting for our approval') && str_contains($r['body'], 'It is not on the site until we approve it.') && str_contains($r['body'], 'No live price yet'), 'home: the waiting price says so too; the room has no live price yet');
 
 group('Prices: what is refused');
 $try = function (array $over, string $do = 'confirm') use ($s, &$A, $rate) { return go($s, $A, 'POST', '/partner/rates/', ['do' => $do] + $over + $rate); };
@@ -469,29 +509,29 @@ foreach ($cases as $what => $over) {
 same([], $missed, count($cases) . ' wrong proposals sent straight to Confirm: each 422, each back on step 1, none saved');
 same(403, $try([], 'approve')['status'], 'an action that does not exist is refused');
 $r = $try(['room' => $dorm, 'regular' => '700', 'net' => '600', 'weekend_regular' => '900', 'weekend_net' => '810', 'valid_from' => date('Y-m-d', strtotime($first . ' +30 days'))], 'preview');
-ok($r['status'] === 200 && str_contains($text($r['body']), 'This is what travellers will pay: ' . ur_stay_money(ur_stay_sell(60000)) . ' a night, and ' . ur_stay_money(ur_stay_sell(81000)) . ' on Friday and Saturday nights.'), 'with weekend prices, step 2 shows both traveller prices');
+ok($r['status'] === 200 && str_contains($text($r['body']), 'With our share, travellers would pay: ' . ur_stay_money(ur_stay_sell(60000)) . ' a night, and ' . ur_stay_money(ur_stay_sell(81000)) . ' on Friday and Saturday nights.'), 'with weekend prices, step 2 shows both traveller prices');
 $r = $try(['room' => $dorm, 'regular' => '700', 'net' => '600', 'weekend_regular' => '900', 'weekend_net' => '810', 'valid_from' => date('Y-m-d', strtotime($first . ' +30 days'))]);
 $row = $one('SELECT * FROM stay_rates WHERE room_id = ?', [$dorm]);
 same([303, 70000, 60000, ur_stay_sell(60000), 90000, 81000, ur_stay_sell(81000)], [$r['status'], (int) $row['regular_paise'], (int) $row['net_paise'], (int) $row['sell_paise'], (int) $row['weekend_regular_paise'], (int) $row['weekend_net_paise'], (int) $row['weekend_sell_paise']], 'and both are saved, each from ur_stay_sell()');
 $dormRate = (int) $row['id'];
-ok(str_contains(go($s, $A, 'GET', '/partner/rates/')['body'], 'is sent. It goes live by itself on'), 'the line after sending names the time');
+ok(str_contains(go($s, $A, 'GET', '/partner/rates/')['body'], 'is sent. It is not on the site yet'), 'the line after sending says it is not live');
 
 group('Prices: withdrawing, and the four states');
 $rateA = (int) $val('SELECT id FROM stay_rates WHERE room_id = ?', [$roomA]);
 $r = go($s, $A, 'POST', '/partner/rates/', ['do' => 'withdraw', 'rate' => $dormRate]);
 ok($r['status'] === 303 && $val('SELECT COUNT(*) FROM stay_rates WHERE id = ?', [$dormRate]) == 0, 'a waiting proposal can be withdrawn: the row is gone');
-$pdo->exec("UPDATE stay_rates SET auto_live_at = NOW() - INTERVAL 1 MINUTE WHERE id = $rateA");
+$pdo->exec("UPDATE stay_rates SET status = 'approved', decided_at = NOW() WHERE id = $rateA");
 $r = go($s, $A, 'POST', '/partner/rates/', ['do' => 'withdraw', 'rate' => $rateA]);
-ok($r['status'] === 403 && $nRates() === 1 && str_contains($r['body'], 'only while it is still waiting'), 'once its time has passed it is live and cannot be withdrawn');
-$approved = $run("INSERT INTO stay_rates (room_id, valid_from, regular_paise, net_paise, sell_paise, status, auto_live_at, decided_at, created_at) VALUES (?, ?, 150000, 120000, 135000, 'approved', NOW() + INTERVAL 40 HOUR, NOW(), NOW())", [$roomA, date('Y-m-d', strtotime($first . ' +60 days'))]);
-$declined = $run("INSERT INTO stay_rates (room_id, valid_from, regular_paise, net_paise, sell_paise, status, auto_live_at, decided_at, created_at) VALUES (?, ?, 150000, 130000, 145000, 'declined', NOW() + INTERVAL 40 HOUR, NOW(), NOW())", [$roomA, $first]);
-$old = $run("INSERT INTO stay_rates (room_id, valid_from, regular_paise, net_paise, sell_paise, status, auto_live_at, decided_at, created_at) VALUES (?, '2026-06-01', 150000, 90000, 100000, 'approved', NOW() - INTERVAL 90 DAY, NOW(), NOW() - INTERVAL 92 DAY)", [$roomA]);
+ok($r['status'] === 403 && $nRates() === 1 && str_contains($r['body'], 'only while it is still waiting'), 'once we have approved it, it cannot be withdrawn');
+$approved = $run("INSERT INTO stay_rates (room_id, valid_from, regular_paise, net_paise, sell_paise, status, decided_at, created_at) VALUES (?, ?, 150000, 120000, 135000, 'approved', NOW(), NOW())", [$roomA, date('Y-m-d', strtotime($first . ' +60 days'))]);
+$declined = $run("INSERT INTO stay_rates (room_id, valid_from, regular_paise, net_paise, sell_paise, status, decided_at, created_at) VALUES (?, ?, 150000, 130000, 145000, 'declined', NOW(), NOW())", [$roomA, $first]);
+$old = $run("INSERT INTO stay_rates (room_id, valid_from, regular_paise, net_paise, sell_paise, status, decided_at, created_at) VALUES (?, '2026-06-01', 150000, 90000, 100000, 'approved', NOW(), NOW() - INTERVAL 92 DAY)", [$roomA]);
 same([403, 403, 403], [go($s, $A, 'POST', '/partner/rates/', ['do' => 'withdraw', 'rate' => $approved])['status'], go($s, $A, 'POST', '/partner/rates/', ['do' => 'withdraw', 'rate' => $declined])['status'], go($s, $A, 'POST', '/partner/rates/', ['do' => 'withdraw', 'rate' => 999999])['status']], 'an approved price, a declined one and one that does not exist cannot be withdrawn');
 same(4, $nRates(), '... all four rows are still there');
 $try(['room' => $dorm, 'regular' => '700', 'net' => '600']);
-$states = array_column(ur_partner_rates($pdo, $vidA, $stayA, date('Y-m-d H:i:s')), 'state', 'id');
+$states = array_column(ur_partner_rates($pdo, $vidA, $stayA, date('Y-m-d')), 'state', 'id');
 $dormRate = (int) $val('SELECT id FROM stay_rates WHERE room_id = ?', [$dorm]);
-same(['live', 'live', 'declined', 'replaced', 'waiting'], [$states[$rateA], $states[$approved], $states[$declined], $states[$old], $states[$dormRate]], 'states: gone live by itself, approved for later, declined, replaced by a newer one, waiting');
+same(['live', 'live', 'declined', 'replaced', 'waiting'], [$states[$rateA], $states[$approved], $states[$declined], $states[$old], $states[$dormRate]], 'states: approved, approved for later, declined, replaced by a newer one, waiting');
 $r = go($s, $A, 'GET', '/partner/rates/');
 ok($r['status'] === 200 && substr_count($r['body'], 'pt-chip--ok">Live') === 2 && str_contains($r['body'], '>Declined<') && str_contains($r['body'], '>Replaced<') && str_contains($r['body'], '>Waiting<') && substr_count($r['body'], 'value="withdraw"') === 1
     && str_contains($r['body'], 'Until ' . ur_partner_day(date('Y-m-d', strtotime($first . ' +59 days')))), 'the list says so in words, offers Withdraw only on the waiting one, and says until when the current price runs');
@@ -545,7 +585,7 @@ same(403, go($s, $A, 'POST', '/partner/dates/', ['do' => 'remove', 'block' => $b
 
 // ---------------------------------------------------------------------------------------------
 group('Owner A cannot read or change owner B\'s things');
-go($s, $c2, 'GET', '/partner/verify/?t=' . $verifyB);
+go($s, $c2, 'POST', '/partner/verify/', ['t' => $verifyB]);
 $vidB = (int) $val('SELECT id FROM vendors WHERE email = ?', ['owner.b@example.test']);
 $pdo->exec("UPDATE vendors SET account_status = 'approved' WHERE id = $vidB");
 $stayB = $newStay($vidB, 'hostel');
@@ -628,10 +668,13 @@ $src = '';
 foreach (array_merge(glob(WEB . '/private_lib/partner/*.php'), [WEB . '/private_lib/partner.php', WEB . '/public_html/partner.php', WEB . '/public_html/partners.php']) as $file) {
     $src .= preg_replace('#/\*.*?\*/|//[^\n]*#s', '', file_get_contents($file)); // code only: the comments name what is forbidden
 }
-ok(!preg_match('/red_flags|google_rating|audited_at|stay_private|stay_photos|\\bnotes\\b|SELECT\\s+\\*|\\b\\w\\.\\*/i', $src) && substr_count($src, 'pipeline') === 1,
-    'the owner-side code never names those columns or that table and never selects "*" (pipeline appears once: set to found at sign-up)');
+ok(!preg_match('/red_flags|google_rating|audited_at|stay_private|stay_photos|\\bnotes\\b|SELECT\\s+\\*|\\b\\w\\.\\*/i', $src) && !str_contains($src, 'pipeline'),
+    'the owner-side code never names those columns or that table and never selects "*" (the pipeline starts at its default, found)');
 preg_match_all('/UPDATE\\s+(\\w+)\\s+SET\\s+(.*?)\\s+WHERE/is', $src, $updates, PREG_SET_ORDER);
-$wrong = array_filter($updates, fn($u) => !in_array($u[1], ['vendor_users', 'stay_rooms', 'vendors'], true) || preg_match('/status|public_name|paise|vendor_id|stay_id|email\\s*=/i', $u[2])
+// The one other write to vendors: an invited hotel fills in its own record, once, and it still waits for us.
+$invite = array_filter($updates, fn($u) => $u[1] === 'vendors' && str_contains($u[2], 'implode') && str_ends_with($u[2], 'invite_token_hash = NULL'));
+ok(count($invite) === 1 && str_contains($src, "account_status = 'none' AND invite_token_hash = ? AND invite_expires_at > ?") && substr_count($src, "['account_status' => 'pending'") === 1, 'an invitation can only turn "not joined" into "waiting for approval"');
+$wrong = array_filter(array_diff_key($updates, $invite), fn($u) => !in_array($u[1], ['vendor_users', 'stay_rooms', 'vendors'], true) || preg_match('/status|public_name|paise|vendor_id|stay_id|email\\s*=/i', $u[2])
     || ($u[1] === 'vendors' && !preg_match('/^whatsapp = \\?$/', $u[2])));
 ok(count($updates) >= 5 && !$wrong && !preg_match('/(INSERT INTO|DELETE FROM)\\s+(stays|stay_private|stay_photos|vendors\\s+WHERE)\\b/i', $src) && preg_match_all('/INSERT INTO\\s+(\\w+)/', $src, $ins) && !array_diff($ins[1], ['vendors', 'vendor_users', 'stay_rooms', 'stay_rates', 'stay_blocks']),
     'it writes only: a sign-up, a room, a price proposal, sold-out dates, a WhatsApp number, a password. Never a stay, a status, a public name or a price after it is made', array_column($wrong, 0));
@@ -729,6 +772,75 @@ foreach (['/partner/rooms/?do=delete&room=' . $dorm, '/partner/rates/?do=withdra
     go($s, $A, 'GET', $path);
 }
 same($gets, [(int) $val('SELECT COUNT(*) FROM stay_rooms'), $nRates(), $nBlocks()], 'the same actions sent as GET do nothing');
+
+group('The JSON API of the dashboard, and what the bell says');
+$json = fn(array $r) => json_decode($r['body'], true);
+$api  = '/api/partner.php?r=';
+$bad  = [];
+foreach (['rooms', 'notices', 'unread', 'read', 'soldout-add', 'soldout-remove', 'nope'] as $call) {
+    foreach (['GET', 'POST'] as $how) {
+        $x = fresh($s);
+        $r = go($s, $x, $how, $api . $call);
+        if ($r['status'] !== 401) {
+            $bad[] = "$how $call {$r['status']}";
+        }
+    }
+}
+same([], $bad, 'logged out: 401 for every call');
+$vB = $run("INSERT INTO vendors (name, kind, region, town, account_status) VALUES ('Second Owner', 'hotel', 'Goa', 'Anjuna', 'approved')");
+$run('INSERT INTO vendor_users (vendor_id, email, password_hash, email_verified_at, created_at) VALUES (?, ?, ?, NOW(), NOW())', [$vB, 'api.b@example.test', ur_auth_hash('api b password')]);
+$sB = $run("INSERT INTO stays (vendor_id, code, kind, created_at) VALUES (?, 'UR-S-API', 'hotel', NOW())", [$vB]);
+$rB = $run("INSERT INTO stay_rooms (stay_id, name, unit, units_total, created_at) VALUES (?, 'Garden rooms', 'room_night', 2, NOW())", [$sB]);
+$B  = login($s, $root, 'api.b@example.test', 'api b password');
+$n1 = date('Y-m-d', strtotime('+40 days'));
+$n2 = date('Y-m-d', strtotime('+41 days'));
+$r  = go($s, $B, 'GET', $api . 'rooms&from=' . $n1 . '&days=3');
+$d  = $json($r);
+ok($r['status'] === 200 && array_column($d['rooms'], 'room_id') === [$rB] && str_contains($r['headers']['cache-control'] ?? '', 'no-store') && !str_contains($r['body'], 'vendor_id') && !str_contains($r['body'], 'hotel'), 'rooms: their own only, never stored, nothing of ours in it', $r['body']);
+$sA = (int) $val('SELECT id FROM stays WHERE vendor_id = ? LIMIT 1', [$vidA]);
+$rA = (int) $val('SELECT id FROM stay_rooms WHERE stay_id = ? LIMIT 1', [$sA]);
+$bA = (int) $val('SELECT b.id FROM stay_blocks b JOIN stay_rooms r ON r.id = b.room_id JOIN stays x ON x.id = r.stay_id WHERE x.vendor_id = ? LIMIT 1', [$vidA]);
+ok($sA > 0 && $rA > 0 && $bA > 0, 'owner A has a stay, a room and sold-out dates to try');
+same([404, 404], [go($s, $B, 'GET', $api . 'rooms&stay=' . $sA)['status'], go($s, $B, 'GET', $api . 'rooms&stay=999999')['status']], 'another owner’s stay answers like one that does not exist');
+$cnt  = fn(): array => [(int) $val('SELECT COUNT(*) FROM stay_blocks'), (int) $val('SELECT COUNT(*) FROM notices')];
+$was  = $cnt();
+$sell = ['room' => $rB, 'date_from' => $n1, 'date_to' => $n2, 'units' => '1'];
+same([422, 404, 405, 403, 422, 404], [go($s, $B, 'POST', $api . 'soldout-add', ['room' => $rA] + $sell)['status'], go($s, $B, 'POST', $api . 'soldout-remove', ['block' => $bA])['status'], go($s, $B, 'GET', $api . 'soldout-add')['status'],
+    go($s, $B, 'POST', $api . 'soldout-add', ['csrf' => 'x'] + $sell)['status'], go($s, $B, 'POST', $api . 'soldout-add', ['units' => '3'] + $sell)['status'], go($s, $B, 'GET', $api . 'overview')['status']],
+    'another owner’s room and dates, a GET, no token, more rooms than there are, and our own figures: all refused');
+same($was, $cnt(), '... and nothing changed');
+same(200, go($s, $B, 'POST', $api . 'soldout-add', $sell)['status'], 'one of two rooms sold out');
+$kinds = fn(string $who): array => $pdo->query("SELECT kind FROM notices WHERE recipient = '$who' AND link LIKE '%stay=$sB&%' ORDER BY id")->fetchAll(PDO::FETCH_COLUMN);
+same([['soldout'], []], [$kinds('founder'), $kinds('owner:' . $vB)], 'we are told; one room is still free, so nobody hears "fully sold out"');
+go($s, $B, 'POST', '/partner/dates/', ['do' => 'add', 'date_to' => $n1] + $sell);
+same([['soldout', 'soldout', 'full'], ['full']], [$kinds('founder'), $kinds('owner:' . $vB)], 'the last one, by the plain form: both sides hear that it is full');
+go($s, $B, 'POST', $api . 'soldout-add', ['date_to' => $n1] + $sell);
+same(['full'], $kinds('owner:' . $vB), 'a night that was full already is not announced again');
+$d = $json(go($s, $B, 'GET', $api . 'rooms&from=' . $n1 . '&days=3'))['rooms'][0]['nights'];
+same([0, 1, 2], array_column($d, 'free'), 'three rows over one night of two rooms: 0 free, then 1, then 2');
+$cal = go($s, $B, 'GET', '/partner/dates/?month=' . substr($n1, 0, 7))['body'];
+ok(preg_match('~pt-day is-full" data-day="' . $n1 . '" href="[^"]*[?]night=' . $n1 . '&amp;[^"]*#date-form"~', $cal) === 1, 'the calendar shows that night as full, and each day is a link that fills the form');
+ok(str_contains(go($s, $B, 'GET', '/partner/dates/?night=' . $n2)['body'], 'value="' . $n2 . '"'), '... which it does without JavaScript');
+same(200, go($s, $B, 'POST', $api . 'soldout-remove', ['block' => (int) $val('SELECT MAX(id) FROM stay_blocks WHERE room_id = ?', [$rB])])['status'], 'removed');
+same('open', $val("SELECT kind FROM notices WHERE recipient = 'founder' ORDER BY id DESC LIMIT 1"), '... and we are told');
+$tell = fn(): int => (int) $val("SELECT COUNT(*) FROM notices WHERE recipient = 'founder' AND dedupe_key LIKE ?", ["room:$rB:%"]);
+$rows = $cnt()[0];
+for ($i = 0; $i < 12; $i++) {
+    go($s, $B, 'POST', $api . 'soldout-add', $sell);
+    $last = go($s, $B, 'POST', $api . 'soldout-remove', ['block' => (int) $val('SELECT MAX(id) FROM stay_blocks WHERE room_id = ?', [$rB])])['status'];
+}
+same([200, $rows, UR_ROOMS_NEWS], [$last, $cnt()[0], $tell()], 'adding and removing all day: every change is saved, but the team hears of one room ' . UR_ROOMS_NEWS . ' times a day at most');
+$nA = $run("INSERT INTO notices (recipient, kind, title, link, dedupe_key, created_at) VALUES (?, 'test', 'For A', '/partner/', 'a1', NOW())", ['owner:' . $vidA]);
+same([404, 404], [go($s, $B, 'POST', $api . 'read', ['id' => $nA])['status'], go($s, $B, 'POST', '/partner/notices/', ['do' => 'one', 'id' => $nA])['status']], 'owner B cannot mark owner A’s as read');
+same([['unread' => 0], null], [$json(go($s, $B, 'POST', $api . 'read', ['all' => '1'])), $val('SELECT read_at FROM notices WHERE id = ?', [$nA])], '... not even with "all"');
+ok(!str_contains(go($s, $B, 'GET', '/partner/notices/')['body'], 'For A') && !str_contains(go($s, $B, 'GET', $api . 'notices')['body'], 'For A'), '... nor read them');
+same(401, go($s, $B, 'GET', '/api/ops.php?r=overview')['status'], 'an owner’s login opens nothing of our own API');
+$pdo->exec("UPDATE vendors SET account_status = 'pending' WHERE id = $vB");
+same([403, 403, 200, 200], [go($s, $B, 'GET', $api . 'rooms')['status'], go($s, $B, 'POST', $api . 'soldout-add', $sell)['status'], go($s, $B, 'GET', $api . 'unread')['status'], go($s, $B, 'GET', '/partner/notices/')['status']], 'not approved: no rooms and no changes, but their notifications');
+$pdo->exec("UPDATE vendors SET account_status = 'suspended' WHERE id = $vB");
+same([200, 403], [go($s, $B, 'GET', $api . 'rooms')['status'], go($s, $B, 'POST', $api . 'soldout-add', $sell)['status']], 'paused: reading only');
+$k = $pdo->query("SELECT DISTINCT kind FROM notices WHERE recipient = 'founder'")->fetchAll(PDO::FETCH_COLUMN);
+same([], array_values(array_diff(['application', 'confirmed', 'room', 'price', 'soldout', 'full', 'open'], $k)), 'in this whole run we were told of applications, confirmed emails, rooms, prices and sold-out dates');
 
 group('A paused (suspended) owner');
 $pdo->exec("UPDATE vendors SET account_status = 'suspended' WHERE id = $vidA");

@@ -6,7 +6,7 @@
 /* ---------- the big figures: thin and wide. Deep blue: the brand blue is too faint at this weight.
    They may wrap (after a dash) when a visitor enlarges or spaces out the text. ---------- */
 .ps-fig{margin:0;color:var(--ur-road-deep);font-size:var(--ps-fig,clamp(3.5rem,17vw,6rem));font-weight:200;font-stretch:125%;line-height:.9;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.ps-fig small{margin-inline:.4rem .5rem;color:var(--ur-navy);font-size:max(.875rem,.17em);font-weight:600;font-stretch:75%;letter-spacing:.08em;line-height:1;text-transform:uppercase}
+.ps-fig small{margin-inline:.4rem .5rem;color:var(--ur-navy);font-size:max(1rem,.17em);font-weight:600;font-stretch:75%;letter-spacing:.08em;line-height:1;text-transform:uppercase}
 .ps-fig .ps-fig__pre{margin-left:0}
 .ps-fig small:last-child{margin-right:0}
 .ur-band--navy .ps-fig{color:var(--ur-mist)}
@@ -34,7 +34,7 @@
 .ps-day__dot{border:3px solid var(--ur-navy);background:var(--ur-mist)}
 .ps-day__ring{border:2px solid var(--ur-sun);opacity:0}
 .ps-day.is-open .ps-day__dot{background:var(--ur-sun)}
-.ps-day__t{top:26px;transform:translateX(-50%);font-size:.875rem;font-weight:600;font-stretch:75%;letter-spacing:.08em;line-height:1.4;white-space:nowrap}
+.ps-day__t{top:26px;transform:translateX(-50%);font-size:1rem;font-weight:600;font-stretch:75%;letter-spacing:.08em;line-height:1.4;white-space:nowrap}
 .ps-day__t--am{left:37.5%}
 .ps-day__t--pm{left:87.5%}
 .ps-day__say{margin:var(--ur-s2) 0 0;line-height:1.4;text-wrap:pretty}
@@ -70,7 +70,7 @@
 .ps-table th,.ps-table td{padding:var(--ur-s4) 0;border-bottom:1px solid var(--ur-line);text-align:left;vertical-align:top}
 .ur-band--sand .ps-table th,.ur-band--sand .ps-table td{border-bottom-color:var(--ur-ridge)}
 .ps-doc .ps-table tbody tr:last-child>*{border-bottom:0}
-.ps-table thead th{padding-block:var(--ur-s3);font-size:.9375rem;font-weight:600;font-stretch:75%;letter-spacing:.08em;line-height:1.3;text-transform:uppercase}
+.ps-table thead th{padding-block:var(--ur-s3);font-size:1rem;font-weight:600;font-stretch:75%;letter-spacing:.08em;line-height:1.3;text-transform:uppercase}
 .ps-table th:first-child{width:46%;padding-right:var(--ur-s4)}
 .ps-table tbody th{padding-top:calc(var(--ur-s4) + .35rem);font-size:1.1875rem;font-weight:600;line-height:1.25}
 .ps-table .ps-fig{--ps-fig:clamp(2.5rem,11vw,3.25rem)}

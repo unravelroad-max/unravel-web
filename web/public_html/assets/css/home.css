@@ -1,0 +1,73 @@
+/* Unraveled Road: the home page. Cards, scene and colours come from plans.css; this is only the layout around them. */
+
+.hm-hero{position:relative;isolation:isolate;overflow:hidden}
+.hm-hero .pl-scene{position:absolute;height:100%}
+.hm-hero .pl-hero{min-height:calc(92svh - 64px)}
+/* On phones the search pushes the words up, so the shade starts higher than on a plan page. */
+@media (max-width:1023.9px){
+  .hm-hero .pl-hero{background:none}
+  .hm-hero .pl-scene::after{content:"";position:absolute;inset:0;background:linear-gradient(color-mix(in srgb,black 20%,transparent),color-mix(in srgb,black 55%,transparent) 26%,color-mix(in srgb,black 55%,transparent))}
+}
+.hm h2+.pl-grid{margin-top:0}
+
+/* ---------- the search ---------- */
+.hm-find{display:grid;gap:var(--ur-s3);max-width:52rem;margin-top:var(--ur-s4);padding:var(--ur-s4);border-radius:var(--ur-r-card);background:var(--ur-cream);color:var(--ur-navy);--ur-focus:var(--ur-navy)}
+
+/* The drawing of the opening photo (lake.js) lies exactly on the photo, at the size plans.css leaves it. */
+.hm-lake{position:absolute;inset:0;width:100%;height:100%;transform:scale(1.02);pointer-events:none}
+
+/* ---------- kinds of trip: one picture wall, each name on a paper tab cut into its photo ---------- */
+.hm-moods{padding-top:0}
+.hm-mosaic{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:13rem;grid-auto-rows:9.5rem;gap:var(--ur-s2);margin:var(--ur-s5) 0;padding:0;list-style:none}
+.hm-mosaic .pl-card{grid-column:span 3}
+.hm-mosaic .pl-card:nth-child(1){grid-column:1/-1}
+.hm-mosaic .pl-card:nth-child(2){grid-row:span 2}
+.hm-mosaic .pl-card:nth-child(5){grid-column:span 2}
+.hm-mosaic .pl-card:nth-child(6){grid-column:span 4}
+.hm-mosaic a{position:relative;border-bottom-left-radius:0;background:var(--ur-cream)}
+.hm-mosaic img{height:100%;aspect-ratio:auto}
+.hm-mosaic .pl-card:nth-child(3) img{object-position:bottom} /* beaches: the sand, not the tree */
+.hm-mosaic .pl-card__t{position:absolute;left:0;bottom:0;max-width:calc(100% - var(--ur-s4));padding:var(--ur-s2) var(--ur-s4) var(--ur-s2) var(--ur-s3);border-top-right-radius:var(--ur-r-card);background:var(--ur-cream)}
+.hm-mosaic h3{margin:0}
+
+/* ---------- the one dark band ---------- */
+.hm-dark{background:var(--ur-navy);color:var(--ur-cream);--ur-focus:var(--ur-cream)}
+.hm-more{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weight:600}
+
+/* ---------- how it works: the coral dot is the day marker of the plan pages ---------- */
+.hm-steps{display:grid;gap:var(--ur-s4);margin:var(--ur-s5) 0 var(--ur-s8);padding:0;list-style:none}
+.hm-steps li{position:relative;padding-left:var(--ur-s6)}
+.hm-steps li::before{content:"";position:absolute;left:0;top:5px;width:14px;height:14px;border-radius:50%;background:var(--brand-coral)}
+.hm-steps h3{margin:0 0 var(--ur-s1)}
+.hm-steps p{margin:0}
+.hm-trust{display:grid;gap:var(--ur-s7);margin-bottom:var(--ur-s6)}
+.hm-links{display:flex;flex-wrap:wrap;gap:0 var(--ur-s5)}
+.hm-links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+
+/* ---------- for hotel owners ---------- */
+.hm-hotels{border-top:1px solid var(--ur-line)}
+.hm-hotels .ur-actions a:not(.ur-btn){display:inline-flex;align-items:center;min-height:44px}
+
+@media (min-width:640px){
+  .hm-find{grid-template-columns:1fr 1fr auto;align-items:end}
+  .hm-steps{grid-template-columns:1fr 1fr}
+}
+@media (min-width:1024px){
+  .hm .ur-section{padding-block:var(--ur-s8)}
+  .hm .hm-moods{padding-top:0}
+  .hm-hero .pl-hero h1{max-width:9em;margin-bottom:var(--ur-s5);font-size:clamp(4.5rem,6.7vw,6rem)}
+  .hm .pl-index{padding-top:0}
+  .hm-steps{grid-template-columns:repeat(4,1fr)}
+  .hm-steps li{padding:var(--ur-s6) var(--ur-s4) 0 0}
+  .hm-hotels__in{display:grid;grid-template-columns:1fr auto;align-items:center;gap:var(--ur-s8)}
+  .hm-trust{grid-template-columns:1fr 1fr;gap:var(--ur-s8)}
+}
+@media (min-width:640px){
+  .hm-mosaic{grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:none;grid-auto-rows:clamp(11rem,20vw,17rem);gap:var(--ur-s3)}
+  .hm-mosaic .pl-card:nth-child(1){grid-area:1/1/3/5}
+  .hm-mosaic .pl-card:nth-child(2){grid-area:1/5/2/8}
+  .hm-mosaic .pl-card:nth-child(3){grid-area:1/8/2/10}
+  .hm-mosaic .pl-card:nth-child(4){grid-area:2/5/3/7}
+  .hm-mosaic .pl-card:nth-child(5){grid-area:2/7/3/10}
+  .hm-mosaic .pl-card:nth-child(6){grid-area:1/10/3/13}
+}

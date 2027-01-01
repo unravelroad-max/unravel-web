@@ -46,6 +46,9 @@ if ($page['family'] === 'road') {
 <?= $href ? '<link rel="stylesheet" href="' . e($href) . '">' : '<!-- not built yet: ' . e($name) . '.css -->' ?>
 
 <?php endforeach; ?>
+<?php if ($page['head_js'] !== ''): ?>
+<script src="<?= e(ur_asset('/assets/js/' . $page['head_js'] . '.js')) ?>"></script>
+<?php endif; ?>
 <script><?= UR_INLINE_JS ?></script>
 <?php foreach ($page['jsonld'] as $ld): ?>
 <script type="application/ld+json"><?= json_encode($ld, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP) ?></script>

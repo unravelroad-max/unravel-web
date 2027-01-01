@@ -139,7 +139,8 @@ html:not(.js) [data-js],html.js [data-nojs]{display:none!important}
 .ur-header{background:var(--ur-cream);border-bottom:1px solid var(--ur-line)}
 .ur-header__in{display:flex;flex-wrap:wrap;align-items:center;gap:0 var(--ur-s2);max-width:calc(var(--ur-w) + 2*var(--ur-pad));min-height:64px;margin-inline:auto;padding:var(--ur-s2) var(--ur-pad)}
 .ur-header__logo{display:flex;align-items:center;min-height:44px;margin-right:auto}
-.ur-header__logo img{display:block;width:120px}
+.ur-header__logo img{display:block;width:auto;height:51px}
+@media (max-width:359.9px){.ur-header__logo img{height:36px}} /* so "Plan my trip" and Menu stay on one line */
 .ur-header__plan{padding-inline:var(--ur-s3)}
 .ur-header__cta{display:none}
 .ur-header__menu{min-height:44px;padding:0 var(--ur-s3);border:1.5px solid var(--ur-navy);border-radius:var(--ur-r-control);background:none;font-weight:600;cursor:pointer}
@@ -151,7 +152,7 @@ html.js .ur-header__nav:not(.is-open){display:none}
 
 /* ---------- footer ---------- */
 .ur-footer__in{display:grid;gap:var(--ur-s5);max-width:calc(var(--ur-w) + 2*var(--ur-pad));margin-inline:auto;padding:var(--ur-s7) var(--ur-pad)}
-.ur-footer__logo{display:block;width:161px}
+.ur-footer__logo{display:block;width:auto;height:80px}
 .ur-footer__list{margin:0;padding:0;list-style:none}
 .ur-footer__list a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
 .ur-footer{border-top:1px solid var(--ur-ridge)}
@@ -261,7 +262,6 @@ html.motion [data-rise] .ur-word{display:inline-block;max-width:100%;overflow-wr
 /* ---------- wider screens ---------- */
 @media (min-width:640px){
   :root{--ur-pad:24px}
-  .ur-header__logo img{width:134px}
   .ur-cards{grid-template-columns:repeat(2,1fr)}
   .ur-footer__in{grid-template-columns:1fr 1fr}
   html.js .ur-sheet{inset:0 0 0 auto;width:440px;height:100dvh;max-height:none;border-radius:var(--ur-r-card) 0 0 var(--ur-r-card)}
@@ -273,6 +273,7 @@ html.motion [data-rise] .ur-word{display:inline-block;max-width:100%;overflow-wr
   .ur-section{padding-block:var(--ur-s9)}
   .ur-header{position:sticky;top:0;z-index:30}
   .ur-header__in{flex-wrap:nowrap;gap:var(--ur-s5);min-height:72px}
+  .ur-header__logo img{height:56px}
   .ur-header__menu,.ur-header__plan{display:none}
   .ur-header__nav,html.js .ur-header__nav,html.js .ur-header__nav:not(.is-open){display:flex;flex:none;flex-direction:row;flex-wrap:nowrap;gap:var(--ur-s5);padding:0}
   .ur-header__cta{display:inline-flex}

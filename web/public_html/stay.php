@@ -43,7 +43,7 @@ ur_page_start([
     'description' => $stay['kind_label'] . ' in ' . $place . ', visited by our team. From ' . ur_stay_money(st_best($plain, 2, 1)['ppn']) . ' a person a night for 2 people. The name and exact address are shared after your booking is confirmed.',
     'family'      => 'compass',
     'path'        => '/stays/' . $stay['slug'] . '/',
-    'css'         => ['stays'],
+    'css'         => ['brand', 'stays'],
     'js'          => ['stays'],
     'image'       => $stay['photos'][0]['src'] ?? '/assets/brand/og-default.png',
     'wa_text'     => 'Hi Unraveled Road, I’m looking at stay ' . $stay['code'] . ' (' . $stay['title'] . ').',
